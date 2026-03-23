@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RET p.G691S</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>RET p.G691S</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>RET</td></tr><tr><td>Mutation (CDS)</td><td>c.2071G&gt;A</td></tr><tr><td>Mutation (AA)</td><td>p.G691S</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=resolved' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/resolved' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>RET p.G691S (rs1799939) is a common nonsynonymous variant in exon 11 of RET, a receptor tyrosine kinase implicated in development (ENS, kidney) and cancer (e.g., MEN2, MTC) [<a href="#ref-1" class="ref-link" title="RET receptor signaling: Function in development, metabolic disease, and cancer">1</a>, <a href="#ref-2" class="ref-link" title="The role of the ret proto-oncogene in human disease">2</a>]. Several studies suggest G691S may modulate susceptibility or age at onset for medullary thyroid carcinoma (MTC) and act as a genetic modifier, though findings are heterogeneous across cohorts [<a href="#ref-3" class="ref-link" title="Molecular Basis of Medullary Thyroid Carcinoma: The Role of RET Polymorphisms">3</a>, <a href="#ref-4" class="ref-link" title="The involvement of the RET variant G691S in medullary thyroid carcinoma susceptibility">4</a>, <a href="#ref-5" class="ref-link" title="The modifier role of RET-G691S polymorphism in hereditary medullary thyroid carcinoma: functional characterization and expression/penetrance studies">5</a>]. Curated phosphosite resources report multiple nearby serine phosphosites in this region (e.g., S686–S690, S696), consistent with a serine-rich, phosphorylation-competent context around residue 691 [<a href="#ref-6" class="ref-link" title="EPSD: Eukaryotic Phosphorylation Site Database">6</a>]. Within the analyzed, solvent-accessible local windows, we observe a gain of a central S at 691 and evidence-supported phosphosite windows spanning S686–S690 and S696 (structured results below) [<a href="#ref-6" class="ref-link" title="EPSD: Eukaryotic Phosphorylation Site Database">6</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>RET G691S creates a novel S691 phospho-motif predicted to recruit PKC-family kinases, biasing RET signaling/trafficking programs that can modify medullary thyroid carcinoma risk or onset</h3><p>RET G691S introduces a new serine at center_pos 691, creating a novel phospho-acceptor whose local motif shows predicted kinase-specificity gains for multiple PKC isoforms (e.g., PRKCA/PRKCB/PRKCD/PRKCE/PRKCZ; direction=gain) relative to WT at this position [<a href="#ref-6" class="ref-link" title="EPSD: Eukaryotic Phosphorylation Site Database">6</a>]. This predicted kinase–substrate rewiring could couple RET’s juxtamembrane region to PKC-dependent regulatory inputs, potentially shifting the balance of receptor signaling vs. trafficking/downmodulation programs that are known to shape RTK output [<a href="#ref-1" class="ref-link" title="RET receptor signaling: Function in development, metabolic disease, and cancer">1</a>, <a href="#ref-2" class="ref-link" title="The role of the ret proto-oncogene in human disease">2</a>]. In MTC, where RET genotype is a key determinant of disease biology, such a PKC-coupled regulatory “tuning” at S691 could act as a genetic modifier that influences penetrance/age-at-onset rather than serving as a strong standalone driver, consistent with prior reports of heterogeneous modifier associations for G691S [<a href="#ref-3" class="ref-link" title="Molecular Basis of Medullary Thyroid Carcinoma: The Role of RET Polymorphisms">3</a>, <a href="#ref-4" class="ref-link" title="The involvement of the RET variant G691S in medullary thyroid carcinoma susceptibility">4</a>, <a href="#ref-5" class="ref-link" title="The modifier role of RET-G691S polymorphism in hereditary medullary thyroid carcinoma: functional characterization and expression/penetrance studies">5</a>].</p><h4>Disease context</h4><ul><li>Medullary thyroid carcinoma (modifier/susceptibility context for RET-G691S) [<a href="#ref-3" class="ref-link" title="Molecular Basis of Medullary Thyroid Carcinoma: The Role of RET Polymorphisms">3</a>, <a href="#ref-4" class="ref-link" title="The involvement of the RET variant G691S in medullary thyroid carcinoma susceptibility">4</a>, <a href="#ref-5" class="ref-link" title="The modifier role of RET-G691S polymorphism in hereditary medullary thyroid carcinoma: functional characterization and expression/penetrance studies">5</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>691</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 691 (S)</p><p class='muted'>Position: <strong>691</strong></p><figure class="card">  <figcaption><strong>691</strong></figcaption>  <pre class="codeblock">
+Positions:  684                                691                                698  
+Wildtype:   P    V    S    Y    S    S    S    <span class="mut">G</span>    A    R    R    P    S    L    D    
+Mutant:     P    V    S    Y    S    S    S    <span class="mut">S</span>    A    R    R    P    S    L    D    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>PRKCA</td><td>0.00%</td><td>75.75%</td><td>+75.75%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>PRKCZ</td><td>0.00%</td><td>73.97%</td><td>+73.97%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>PRKCD</td><td>0.00%</td><td>66.91%</td><td>+66.91%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (or a custom phospho-peptide PRM assay) detects phosphorylation at RET S691 in G691S-expressing cells but not in WT RET, establishing whether the new acceptor is used in cells (directionality/occupancy to be measured, not assumed) [<a href="#ref-6" class="ref-link" title="EPSD: Eukaryotic Phosphorylation Site Database">6</a>].</li><li>Acute PKC perturbation (pan-PKC inhibitor or isoform-selective inhibition/knockdown) causes a larger change in RET S691 phosphorylation signal in G691S than in WT (mechanism-discriminating dependency on PKC-family activity) [<a href="#ref-6" class="ref-link" title="EPSD: Eukaryotic Phosphorylation Site Database">6</a>].</li><li>Compared with WT RET, G691S shows a PKC-dependent shift in RET output markers (e.g., downstream pathway phosphorylation readouts chosen based on the RET context/model) and/or altered receptor trafficking kinetics; the key discriminator is that the shift is reduced/abolished when S691 is removed (S691A) [<a href="#ref-1" class="ref-link" title="RET receptor signaling: Function in development, metabolic disease, and cancer">1</a>, <a href="#ref-2" class="ref-link" title="The role of the ret proto-oncogene in human disease">2</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>RET-null or low-RET cell line engineered to express WT RET vs RET G691S at matched levels (stable or inducible) [<a href="#ref-1" class="ref-link" title="RET receptor signaling: Function in development, metabolic disease, and cancer">1</a>].</li><li>MTC-relevant cellular system (e.g., TT cells) with CRISPR knock-in of G691S or knockdown/rescue with WT vs G691S constructs [<a href="#ref-3" class="ref-link" title="Molecular Basis of Medullary Thyroid Carcinoma: The Role of RET Polymorphisms">3</a>].</li></ul><h4>Assays</h4><ul><li>Site-centric phospho readout: PRM/SRM targeted phosphoproteomics for the peptide containing S691 (and optionally adjacent S690/S696) across WT/G691S and kinase-perturbed conditions [<a href="#ref-6" class="ref-link" title="EPSD: Eukaryotic Phosphorylation Site Database">6</a>].</li><li>Causal site perturbation: compare RET-G691S vs RET-G691S/S691A (non-phosphorylatable) and RET-G691S/S691D or S691E (phosphomimetic proxy) for RET output/trafficking phenotypes [<a href="#ref-6" class="ref-link" title="EPSD: Eukaryotic Phosphorylation Site Database">6</a>].</li><li>Kinase perturbation: pharmacologic PKC inhibition and/or isoform-specific CRISPRi/siRNA (e.g., PRKCA, PRKCD, PRKCZ) followed by epistasis testing (does inhibition phenocopy S691A, and is there no added effect in the S691A background?) [<a href="#ref-6" class="ref-link" title="EPSD: Eukaryotic Phosphorylation Site Database">6</a>].</li><li>Phenotype endpoints aligned to modifier logic: proliferation/survival under RET-ligand stimulation and/or measures of signaling duration (time-course) rather than only peak activation, to capture tuning effects [<a href="#ref-1" class="ref-link" title="RET receptor signaling: Function in development, metabolic disease, and cancer">1</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for RET expression and surface abundance (since trafficking changes can mimic signaling changes) and ensure matched receptor levels across constructs [<a href="#ref-1" class="ref-link" title="RET receptor signaling: Function in development, metabolic disease, and cancer">1</a>].</li><li>Include kinase-dead RET or RET inhibitor controls to ensure observed pathway outputs are RET-dependent rather than PKC-only effects [<a href="#ref-1" class="ref-link" title="RET receptor signaling: Function in development, metabolic disease, and cancer">1</a>].</li><li>Because kinase_events are specificity predictions, interpret phosphorylation direction only after direct phospho-quantification at S691 under defined stimuli [<a href="#ref-6" class="ref-link" title="EPSD: Eukaryotic Phosphorylation Site Database">6</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>A custom targeted MS assay may be more feasible than a phospho-S691 antibody initially, since S691 is newly created and may lack commercial reagents [<a href="#ref-6" class="ref-link" title="EPSD: Eukaryotic Phosphorylation Site Database">6</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>Kinase-events reflect predicted specificity rewiring at S691, not confirmed phosphorylation or kinase usage; direct site phospho-quantification and kinase-dependency are required [<a href="#ref-6" class="ref-link" title="EPSD: Eukaryotic Phosphorylation Site Database">6</a>].</li><li>Provided literature supports G691S as a modifier in MTC but does not establish a phosphorylation-based mechanism, so mechanistic novelty is high but requires experimental validation [<a href="#ref-3" class="ref-link" title="Molecular Basis of Medullary Thyroid Carcinoma: The Role of RET Polymorphisms">3</a>, <a href="#ref-4" class="ref-link" title="The involvement of the RET variant G691S in medullary thyroid carcinoma susceptibility">4</a>, <a href="#ref-5" class="ref-link" title="The modifier role of RET-G691S polymorphism in hereditary medullary thyroid carcinoma: functional characterization and expression/penetrance studies">5</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><p class='muted'>No differential-expression table was returned for this run.</p></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC8948417/' target='_blank' rel='noopener'>RET receptor signaling: Function in development, metabolic disease, and cancer</a></p><p class='muted'>Comprehensive review of RET biology, ligands/co-receptors, signaling phosphotyrosines, developmental roles (ENS, kidney), and disease associations (HSCR, MEN2, cancer).</p><p class='muted' style='margin-top:6px'>ID: <code>Takahashi2022ProcJpnAcadB</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/9212645/' target='_blank' rel='noopener'>The role of the ret proto-oncogene in human disease</a></p><p class='muted'>Early review establishing RET as causative in MEN2A/MEN2B and Hirschsprung disease and outlining oncogenic activation mechanisms.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID9212645</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://www.mdpi.com/1422-0067/13/1/221' target='_blank' rel='noopener'>Molecular Basis of Medullary Thyroid Carcinoma: The Role of RET Polymorphisms</a></p><p class='muted'>Review discussing RET polymorphisms including G691S and S904S in the context of MTC susceptibility and phenotype modulation; reports associations in some cohorts.</p><p class='muted' style='margin-top:6px'>ID: <code>MDPI2012IJMS</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://onlinelibrary.wiley.com/doi/10.1002/ijc.27967' target='_blank' rel='noopener'>The involvement of the RET variant G691S in medullary thyroid carcinoma susceptibility</a></p><p class='muted'>Study/meta-analysis evaluating association of G691S with MTC risk; addresses conflicting evidence and quantifies effect sizes across datasets.</p><p class='muted' style='margin-top:6px'>ID: <code>IJC2013</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC4373282/' target='_blank' rel='noopener'>The modifier role of RET-G691S polymorphism in hereditary medullary thyroid carcinoma: functional characterization and expression/penetrance studies</a></p><p class='muted'>Functional work showing G691S enhances ERK activation and transforming properties of RET-S891A in vitro, with clinical data suggesting earlier onset in carriers.</p><p class='muted' style='margin-top:6px'>ID: <code>Colombo2015OJRD</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='http://epsd.biocuckoo.org' target='_blank' rel='noopener'>EPSD: Eukaryotic Phosphorylation Site Database</a></p><p class='muted'>Curated resource of experimentally supported phosphorylation sites used here to annotate serine phosphosites near RET residue 691.</p><p class='muted' style='margin-top:6px'>ID: <code>EPSDDatabase</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

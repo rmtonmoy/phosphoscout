@@ -1,0 +1,144 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>STK33 p.S56L</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>STK33 p.S56L</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>STK33</td></tr><tr><td>Mutation (CDS)</td><td>c.167C&gt;T</td></tr><tr><td>Mutation (AA)</td><td>p.S56L</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=Q9BYT3' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/Q9BYT3' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>STK33 p.S56L substitutes a serine at residue 56 with leucine; EPSD annotates S56 as a phosphorylation site and also reports nearby serine phosphosites (e.g., S50/S53) in this N‑terminal region [<a href="#ref-8" class="ref-link" title="EPSD 2.0: An updated database of eukaryotic protein phosphorylation sites">8</a>]. STK33 is primarily associated with spermatogenesis and male infertility rather than established oncogenic driver roles [<a href="#ref-5" class="ref-link" title="Entry - 607670 - Serine/Threonine Protein Kinase 33; STK33">5</a>, <a href="#ref-6" class="ref-link" title="STK33 Phosphorylates Fibrous Sheath Protein AKAP3/4 to Regulate Sperm Flagellum Function">6</a>, <a href="#ref-7" class="ref-link" title="Novel frameshift mutation in STK33 associated with asthenozoospermia and MMAF">7</a>], and proposed KRAS-dependency remains contested in the literature [<a href="#ref-1" class="ref-link" title="STK33 Kinase Activity Is Nonessential in KRAS-Dependent Cancer Cells">1</a>, <a href="#ref-3" class="ref-link" title="STK33 kinase inhibitor BRD-8899 has no effect on KRAS-dependent cells; biochemical characterization indicates autophosphorylation and vimentin phosphorylation">3</a>, <a href="#ref-4" class="ref-link" title="Synthetic Lethal Interaction between Oncogenic KRAS and STK33 Suppression">4</a>]. The EPSD-supported phosphosite context indicates this region is relevant for phosphorylation signaling, and the S56L change removes the serine acceptor at position 56 (details below) [<a href="#ref-8" class="ref-link" title="EPSD 2.0: An updated database of eukaryotic protein phosphorylation sites">8</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>STK33 S56L disrupts an N-terminal multi-site phospho-regulatory module (S50/S53/S56) by predicted loss of CK1 and TBK1/IKBKE recognition at S53 and ablation of S56, impairing sperm flagellum function and contributing to male infertility (MMAF/asthenozoospermia) .</h3><p>STK33 S56L removes a proven phosphorylation acceptor at S56 (center_pos 56), which is predicted to abolish kinase recognition for a broad set of kinases at that site (direction: loss across multiple kinases) and thereby disrupt local phospho-dependent regulation in the N-terminus [<a href="#ref-8" class="ref-link" title="EPSD 2.0: An updated database of eukaryotic protein phosphorylation sites">8</a>]. In the same N-terminal module, the mutation is predicted to reduce kinase–substrate specificity at the nearby phosphosite S53 (center_pos 53) for CK1 family kinases (CSNK1A1/CSNK1G1/CSNK1G2; direction: loss) and innate/IKK-related kinases TBK1 and IKBKE (direction: loss), consistent with rewiring of site recognition rather than a measured phosphorylation change [<a href="#ref-8" class="ref-link" title="EPSD 2.0: An updated database of eukaryotic protein phosphorylation sites">8</a>]. Because STK33 is implicated in sperm flagellum function via phosphorylation of fibrous sheath proteins (e.g., AKAP3/AKAP4), a disruption of N-terminal phospho-regulation is predicted to impair STK33-dependent flagellar assembly or motility programs, contributing to asthenozoospermia/MMAF phenotypes [<a href="#ref-5" class="ref-link" title="Entry - 607670 - Serine/Threonine Protein Kinase 33; STK33">5</a>, <a href="#ref-6" class="ref-link" title="STK33 Phosphorylates Fibrous Sheath Protein AKAP3/4 to Regulate Sperm Flagellum Function">6</a>, <a href="#ref-7" class="ref-link" title="Novel frameshift mutation in STK33 associated with asthenozoospermia and MMAF">7</a>]. This hypothesis predicts altered phosphorylation state/occupancy at S53 and loss of S56 phosphorylation as measurable molecular consequences, but the directionality at S53 must be established experimentally (e.g., decreased occupancy vs compensatory phosphorylation by alternate kinases) [<a href="#ref-8" class="ref-link" title="EPSD 2.0: An updated database of eukaryotic protein phosphorylation sites">8</a>].</p><h4>Disease context</h4><ul><li>Male infertility with multiple morphological abnormalities of the sperm flagella (MMAF)/asthenozoospermia [<a href="#ref-5" class="ref-link" title="Entry - 607670 - Serine/Threonine Protein Kinase 33; STK33">5</a>, <a href="#ref-7" class="ref-link" title="Novel frameshift mutation in STK33 associated with asthenozoospermia and MMAF">7</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>53</strong></h4><p class='muted'>Known phosphosite at position 53 in the EPSD database</p><p class='muted'>Position: <strong>53</strong></p><figure class="card">  <figcaption><strong>53</strong></figcaption>  <pre class="codeblock">
+Positions:  46                                                56                  60   
+Wildtype:   S    S    I    G    S    A    E    S    L    I    <span class="mut">S</span>    L    E    R    K    
+Mutant:     S    S    I    G    S    A    E    S    L    I    <span class="mut">L</span>    L    E    R    K    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>IKBKE</td><td>71.43%</td><td>36.42%</td><td>−35.01%</td><td><span style='color:#dc2626;font-weight:700'>loss</span></td></tr><tr><td>TBK1</td><td>72.33%</td><td>38.48%</td><td>−33.85%</td><td><span style='color:#dc2626;font-weight:700'>loss</span></td></tr><tr><td>CSNK1A1</td><td>67.05%</td><td>37.91%</td><td>−29.14%</td><td><span style='color:#dc2626;font-weight:700'>loss</span></td></tr></tbody></table></div></div><div class='card' style='margin:10px 0'><h4><strong>56</strong></h4><p class='muted'>Position 56 was a proven phosphosite (S) in the EPSD database before mutation</p><p class='muted'>Position: <strong>56</strong></p><figure class="card">  <figcaption><strong>56</strong></figcaption>  <pre class="codeblock">
+Positions:  49                                 56                                 63   
+Wildtype:   G    S    A    E    S    L    I    <span class="mut">S</span>    L    E    R    K    K    E    K    
+Mutant:     G    S    A    E    S    L    I    <span class="mut">L</span>    L    E    R    K    K    E    K    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>TBK1</td><td>84.67%</td><td>0.00%</td><td>−84.67%</td><td><span style='color:#dc2626;font-weight:700'>loss</span></td></tr><tr><td>IKBKE</td><td>77.76%</td><td>0.00%</td><td>−77.76%</td><td><span style='color:#dc2626;font-weight:700'>loss</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (PRM/SRM) detects loss of phosphorylation occupancy at STK33 S56 (center_pos 56) in S56L vs WT, while S53 (center_pos 53) shows a quantifiable change in occupancy that must be empirically resolved (predicted direction: reduced occupancy due to specificity loss for CSNK1A1/TBK1/IKBKE) [<a href="#ref-8" class="ref-link" title="EPSD 2.0: An updated database of eukaryotic protein phosphorylation sites">8</a>].</li><li>In vitro kinase assays using synthetic peptides spanning the S53 window (WT vs S56L background sequence) show reduced phosphorylation efficiency by CK1 (e.g., CSNK1A1) and TBK1/IKBKE on the mutant sequence relative to WT (mechanism-discriminating readout matching predicted specificity loss) [<a href="#ref-8" class="ref-link" title="EPSD 2.0: An updated database of eukaryotic protein phosphorylation sites">8</a>].</li><li>In spermatid/flagellar differentiation models, STK33 S56L reduces STK33-dependent phosphorylation signatures on known flagellar substrates (e.g., AKAP3/AKAP4 phospho-pattern changes by phosphoproteomics), alongside impaired motility/flagellar structural metrics (e.g., increased MMAF-like morphological defects) [<a href="#ref-6" class="ref-link" title="STK33 Phosphorylates Fibrous Sheath Protein AKAP3/4 to Regulate Sperm Flagellum Function">6</a>, <a href="#ref-7" class="ref-link" title="Novel frameshift mutation in STK33 associated with asthenozoospermia and MMAF">7</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Mouse spermatid-derived cell models or ex vivo mouse spermatids with STK33 perturbation/readouts of flagellar proteins [<a href="#ref-6" class="ref-link" title="STK33 Phosphorylates Fibrous Sheath Protein AKAP3/4 to Regulate Sperm Flagellum Function">6</a>].</li><li>HEK293T or similar for biochemical/kinase assays of STK33 N-terminal phosphosite peptides and for expressing WT vs S56L STK33 constructs [<a href="#ref-8" class="ref-link" title="EPSD 2.0: An updated database of eukaryotic protein phosphorylation sites">8</a>].</li></ul><h4>Assays</h4><ul><li>Site perturbation: generate STK33 S53A and S53D/E (phospho-null/mimic) and compare to S56L and WT to test whether S53 state mediates S56L phenotypes (epistasis at the site level) [<a href="#ref-8" class="ref-link" title="EPSD 2.0: An updated database of eukaryotic protein phosphorylation sites">8</a>].</li><li>Kinase perturbation: inhibit/knockdown CSNK1A1 and/or TBK1/IKBKE (chemical inhibitors or CRISPR/siRNA) and measure S53 phospho-occupancy (targeted MS) plus downstream flagellar substrate phospho-signatures (AKAP3/4 phosphoproteomics) [<a href="#ref-6" class="ref-link" title="STK33 Phosphorylates Fibrous Sheath Protein AKAP3/4 to Regulate Sperm Flagellum Function">6</a>, <a href="#ref-8" class="ref-link" title="EPSD 2.0: An updated database of eukaryotic protein phosphorylation sites">8</a>].</li><li>Rescue/epistasis: if S56L phenotypes are driven by loss of S53 recognition, then (i) expressing phosphomimetic S53D/E should partially rescue substrate phospho-signatures and motility/flagellar readouts in S56L background, and (ii) CK1/TBK1/IKBKE perturbation should phenocopy WT→S56L differences and reduce the marginal effect of introducing S56L (dependency-shift test) [<a href="#ref-6" class="ref-link" title="STK33 Phosphorylates Fibrous Sheath Protein AKAP3/4 to Regulate Sperm Flagellum Function">6</a>, <a href="#ref-8" class="ref-link" title="EPSD 2.0: An updated database of eukaryotic protein phosphorylation sites">8</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for total STK33 protein abundance and localization (tagged WT vs S56L) to distinguish phospho-regulatory effects from altered stability/trafficking [<a href="#ref-6" class="ref-link" title="STK33 Phosphorylates Fibrous Sheath Protein AKAP3/4 to Regulate Sperm Flagellum Function">6</a>].</li><li>Include kinase-dead STK33 controls to separate effects of STK33 catalytic activity from N-terminal phospho-regulation on scaffolding/localization [<a href="#ref-6" class="ref-link" title="STK33 Phosphorylates Fibrous Sheath Protein AKAP3/4 to Regulate Sperm Flagellum Function">6</a>].</li><li>Use matched peptide controls for S50/S53/S56 windows to ensure observed kinase effects are site-specific and not due to global assay conditions [<a href="#ref-8" class="ref-link" title="EPSD 2.0: An updated database of eukaryotic protein phosphorylation sites">8</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>If phospho-specific antibodies to STK33 S53/S56 are unavailable, targeted MS on tryptic peptides covering S53/S56 provides a direct, quantitative phospho readout suitable for testing predicted occupancy changes and kinase-dependency [<a href="#ref-8" class="ref-link" title="EPSD 2.0: An updated database of eukaryotic protein phosphorylation sites">8</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>Kinase events indicate predicted substrate-recognition rewiring, not measured phosphorylation levels; phosphorylation direction at S53 requires direct measurement (e.g., targeted phosphoproteomics) [<a href="#ref-8" class="ref-link" title="EPSD 2.0: An updated database of eukaryotic protein phosphorylation sites">8</a>].</li><li>STK33 infertility mechanisms are supported, but the specific functional role of the N-terminal S50/S53/S56 phospho-module in spermatids is not established in the provided literature and remains to be validated [<a href="#ref-6" class="ref-link" title="STK33 Phosphorylates Fibrous Sheath Protein AKAP3/4 to Regulate Sperm Flagellum Function">6</a>, <a href="#ref-7" class="ref-link" title="Novel frameshift mutation in STK33 associated with asthenozoospermia and MMAF">7</a>].</li><li>TBK1/IKBKE involvement here is based on predicted motif recognition changes and may not reflect physiological kinase–substrate pairing in germ cells without additional evidence [<a href="#ref-8" class="ref-link" title="EPSD 2.0: An updated database of eukaryotic protein phosphorylation sites">8</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>STK33</span><span class='chip'>TBK1</span><span class='chip'>IKBKE</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;testis&#x27; and cell_type == &#x27;spermatid&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;testis&#x27; and cell_type == &#x27;Sertoli cell&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>STK33</td><td>+0.265</td><td>0.528</td><td>15.0</td><td>4.66 &times; 10<sup>&minus;8</sup></td><td>1.40 &times; 10<sup>&minus;7</sup></td></tr><tr><td>TBK1</td><td>−0.047</td><td>−0.142</td><td>−2.6</td><td>2.54 &times; 10<sup>&minus;2</sup></td><td>3.81 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><div class='barrier'>Non-significant (p ≥ 0.05)</div><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>IKBKE</td><td>−0.001</td><td>−0.007</td><td>−0.1</td><td>9.10 &times; 10<sup>&minus;1</sup></td><td>9.10 &times; 10<sup>&minus;1</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><ul><li>Hypothesis: STK33 S56L alters TBK1/IKBKE recognition at S53, impairing flagellar regulation (MMAF/asthenozoospermia)</li><li>Data slice chosen: human testis, normal only; cross-cell-type contrast (spermatid vs Sertoli) due to lack of disease-labeled infertility data</li><li>Genes tested: STK33, TBK1, IKBKE</li></ul><h5>Mechanistic expectations</h5><ul><li>PTM/kinase-specificity mechanism; no explicit mRNA-direction predictions</li><li>Indirect expression expectations: STK33 should be present in late germ cells (flagellar program); TBK1/IKBKE co-expression in the same cells would be context-relevant but not required</li></ul><h5>Observed results</h5><ul><li>STK33 enriched in spermatids vs Sertoli (logFC +0.265; d +0.528; q 1.4e-7)</li><li>TBK1 modestly lower in spermatids (logFC −0.047; d −0.142; q 0.038)</li><li>IKBKE ~no difference (logFC −0.0008; d −0.0069; q 0.91)</li></ul><h5>Alignment assessment</h5><ul><li>STK33 enrichment in spermatids supports germ-cell/flagellar relevance</li><li>TBK1/IKBKE are not enriched in spermatids relative to Sertoli; limited evidence for strong co-expression with STK33 at the mRNA level in this contrast</li><li>Absence of infertility disease context prevents testing disease-vs-normal directionality; mechanism is post-translational, so mRNA changes are not required</li></ul><h5>Conclusion</h5><ul><li>VERDICT = UNINFORMATIVE</li><li>The data confirm STK33 localization to spermatids (contextual support) but do not provide disease-related or direction-of-effect evidence for the proposed TBK1/IKBKE specificity rewiring; confidence low due to PTM-only mechanism and lack of infertility samples.</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/21742770/' target='_blank' rel='noopener'>STK33 Kinase Activity Is Nonessential in KRAS-Dependent Cancer Cells</a></p><p class='muted'>Demonstrates that STK33 kinase activity is not required for the survival of KRAS-dependent cancer cell lines; STK33 inhibitors did not show KRAS-selective cytotoxicity.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID21742770</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://aacrjournals.org/cancerres/article/71/17/5818/568085/STK33-Kinase-Activity-Is-Nonessential-in-KRAS' target='_blank' rel='noopener'>STK33 Kinase Activity Is Nonessential in KRAS-Dependent Cancer Cells</a></p><p class='muted'>Full Cancer Research article detailing high-throughput inhibitor screens and functional assays that argue against KRAS-specific dependency on STK33.</p><p class='muted' style='margin-top:6px'>ID: <code>CancerRes2011Babij</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC3286931/' target='_blank' rel='noopener'>STK33 kinase inhibitor BRD-8899 has no effect on KRAS-dependent cells; biochemical characterization indicates autophosphorylation and vimentin phosphorylation</a></p><p class='muted'>Biochemical and cell-based studies characterize STK33 activity, showing autophosphorylation and phosphorylation of vimentin; no selective effect on KRAS-dependent viability.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC3286931</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://www.cell.com/fulltext/S0092-8674(09)00316-X' target='_blank' rel='noopener'>Synthetic Lethal Interaction between Oncogenic KRAS and STK33 Suppression</a></p><p class='muted'>Initial report proposing that KRAS-mutant cells depend on STK33, suggesting a synthetic lethal interaction.</p><p class='muted' style='margin-top:6px'>ID: <code>Cell2009Scholl</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://www.omim.org/entry/607670' target='_blank' rel='noopener'>Entry - 607670 - Serine/Threonine Protein Kinase 33; STK33</a></p><p class='muted'>Gene entry summarizing STK33 function and human genetics; highlights roles in spermatogenesis and associations with male infertility.</p><p class='muted' style='margin-top:6px'>ID: <code>OMIM607670</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC10245119/' target='_blank' rel='noopener'>STK33 Phosphorylates Fibrous Sheath Protein AKAP3/4 to Regulate Sperm Flagellum Function</a></p><p class='muted'>Demonstrates that STK33 phosphorylates AKAP3/AKAP4 in sperm, regulating flagellar structure and motility; links STK33 to male fertility.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC10245119</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/34155512/' target='_blank' rel='noopener'>Novel frameshift mutation in STK33 associated with asthenozoospermia and MMAF</a></p><p class='muted'>Clinical genetics study identifying a pathogenic STK33 frameshift variant in infertile men with asthenozoospermia and multiple morphological abnormalities of the flagella.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID34155512</code></p></article><article class='card' id='ref-8'><p><strong>[8]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/40581078/' target='_blank' rel='noopener'>EPSD 2.0: An updated database of eukaryotic protein phosphorylation sites</a></p><p class='muted'>Comprehensive resource curating experimentally supported phosphorylation sites across eukaryotes, used here to annotate STK33 phosphosites (e.g., S50, S53, S56).</p><p class='muted' style='margin-top:6px'>ID: <code>PMID40581078</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

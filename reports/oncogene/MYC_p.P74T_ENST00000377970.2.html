@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MYC p.P74T</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>MYC p.P74T</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>MYC</td></tr><tr><td>Mutation (CDS)</td><td>c.220C&gt;A</td></tr><tr><td>Mutation (AA)</td><td>p.P74T</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=P01106' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/P01106' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>The MYC p.P74T (ENST00000377970; c.220C&gt;A) variant is cataloged in somatic cancer resources but lacks curated oncogenicity or therapeutic annotations on OncoKB [<a href="#ref-1" class="ref-link" title="Somatic MYC P74T - Mutation Effect - OncoKB">1</a>, <a href="#ref-2" class="ref-link" title="The Catalogue of Somatic Mutations in Cancer (COSMIC)">2</a>]. c‑Myc’s N‑terminal TAD harbors regulatory phosphorylation sites (notably the T58/S62 phosphodegron) that modulate stability and oncogenic activity [<a href="#ref-4" class="ref-link" title="Structural and Biophysical Insights into Myc Oncoprotein Function">4</a>, <a href="#ref-5" class="ref-link" title="Phosphorylation regulates c‑Myc’s oncogenic activity in vivo">5</a>, <a href="#ref-6" class="ref-link" title="Direct Phosphorylation and Stabilization of MYC by Aurora B Kinase">6</a>]. Within the mutation‑centered window, evidence‑supported phosphosites are present at residues 73 (T), 77 (S), and 79 (S) in MYC, and the P74T substitution creates a potential new threonine phospho‑acceptor at 74 according to EPSD annotations [<a href="#ref-9" class="ref-link" title="EPSD: a well‑annotated data resource of protein phosphorylation sites in eukaryotes">9</a>]</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>MYC P74T creates a new T74 phospho-acceptor that rewires predicted MAPK/CDK/GSK3 specificity to reprogram the nearby MYC N‑terminal phosphodegron circuitry and stabilize oncogenic MYC programs in cancer</h3><p>The MYC P74T substitution is predicted to create a new threonine phospho-acceptor at center_pos 74 and strongly gains kinase-substrate compatibility for MAPK family members (e.g., MAPK1/ERK2 gain) and multiple CDKs (e.g., CDK2 gain), with an additional predicted gain for GSK3A at this new site [<a href="#ref-5" class="ref-link" title="Phosphorylation regulates c‑Myc’s oncogenic activity in vivo">5</a>, <a href="#ref-9" class="ref-link" title="EPSD: a well‑annotated data resource of protein phosphorylation sites in eukaryotes">9</a>]. Because MYC N-terminal phosphorylation cascades govern MYC stability and oncogenic output (classically via Ras/MAPK-linked phosphorylation and GSK3-linked degron control), the emergence of a new, kinase-compatible T74 site could divert or reorder local phosphorylation/isomerization/turnover logic within the N-terminal transactivation domain, thereby shifting MYC protein half-life and transcriptional drive in cancer-relevant contexts (prediction; requires direct phospho-quantitation at T74 and downstream stability assays to determine directionality) [<a href="#ref-3" class="ref-link" title="Myc proto-oncogene protein (Human) – UniProt P01106">3</a>, <a href="#ref-4" class="ref-link" title="Structural and Biophysical Insights into Myc Oncoprotein Function">4</a>, <a href="#ref-5" class="ref-link" title="Phosphorylation regulates c‑Myc’s oncogenic activity in vivo">5</a>]. This mechanism is relevant to tumorigenesis models where altering MYC phosphorylation state accelerates cancer phenotypes and to cancers broadly characterized by MYC dysregulation (context support) [<a href="#ref-2" class="ref-link" title="The Catalogue of Somatic Mutations in Cancer (COSMIC)">2</a>, <a href="#ref-7" class="ref-link" title="Altering MYC phosphorylation in the epidermis increases the stem cell compartment and accelerates tumorigenesis">7</a>, <a href="#ref-8" class="ref-link" title="T-cell dysfunction upon expression of MYC with altered phosphorylation">8</a>]</p><h4>Disease context</h4><ul><li>Human cancers with MYC dysregulation (general) [<a href="#ref-2" class="ref-link" title="The Catalogue of Somatic Mutations in Cancer (COSMIC)">2</a>, <a href="#ref-3" class="ref-link" title="Myc proto-oncogene protein (Human) – UniProt P01106">3</a>]</li><li>Skin squamous cell carcinoma / epidermal tumorigenesis (phospho-regulated MYC-driven) [<a href="#ref-7" class="ref-link" title="Altering MYC phosphorylation in the epidermis increases the stem cell compartment and accelerates tumorigenesis">7</a>]</li><li>T-cell malignancy / transformation contexts sensitive to MYC phosphoregulation [<a href="#ref-8" class="ref-link" title="T-cell dysfunction upon expression of MYC with altered phosphorylation">8</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>74</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 74 (T)</p><p class='muted'>Position: <strong>74</strong></p><figure class="card">  <figcaption><strong>74</strong></figcaption>  <pre class="codeblock">
+Positions:  67                                 74                                 81   
+Wildtype:   K    F    E    L    L    P    T    <span class="mut">P</span>    P    L    S    P    S    R    R    
+Mutant:     K    F    E    L    L    P    T    <span class="mut">T</span>    P    L    S    P    S    R    R    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>MAPK1</td><td>0.00%</td><td>93.36%</td><td>+93.36%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>CDK2</td><td>0.00%</td><td>83.98%</td><td>+83.98%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>GSK3A</td><td>0.00%</td><td>61.45%</td><td>+61.45%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (PRM/SRM) detects a P74T-specific phosphopeptide consistent with phosphorylation at MYC T74 (center_pos 74), whereas WT lacks this phosphopeptide (phospho readout; presence/abundance and stimulus dependence must be measured to establish directionality) [<a href="#ref-9" class="ref-link" title="EPSD: a well‑annotated data resource of protein phosphorylation sites in eukaryotes">9</a>].</li><li>MEK/ERK pathway stimulation (e.g., EGF/serum) or CDK-cycle synchronization produces a larger change in MYC pT74 signal in P74T vs WT, and this signal is preferentially sensitive to MEK inhibition (for MAPK1/ERK) and/or CDK inhibition (for CDK2), consistent with the predicted kinase-compatibility gains (mechanism-discriminating) [<a href="#ref-5" class="ref-link" title="Phosphorylation regulates c‑Myc’s oncogenic activity in vivo">5</a>].</li><li>Compared with WT, MYC P74T shows an altered MYC protein half-life and/or altered ubiquitin-proteasome turnover kinetics, measurable by cycloheximide chase ± proteasome inhibition (directionality to be determined experimentally) [<a href="#ref-4" class="ref-link" title="Structural and Biophysical Insights into Myc Oncoprotein Function">4</a>, <a href="#ref-5" class="ref-link" title="Phosphorylation regulates c‑Myc’s oncogenic activity in vivo">5</a>].</li><li>Cells expressing MYC P74T show a shifted dependency profile in viability/transformation assays such that MEK/ERK or CDK perturbation has a differential effect compared with WT MYC, consistent with the new kinase-wiring node at T74 (mechanism-discriminating) [<a href="#ref-3" class="ref-link" title="Myc proto-oncogene protein (Human) – UniProt P01106">3</a>, <a href="#ref-5" class="ref-link" title="Phosphorylation regulates c‑Myc’s oncogenic activity in vivo">5</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Isogenic human cell line with endogenous MYC edited to P74T vs WT (CRISPR knock-in) to preserve regulation [<a href="#ref-3" class="ref-link" title="Myc proto-oncogene protein (Human) – UniProt P01106">3</a>].</li><li>MYC-driven epidermal or keratinocyte tumorigenesis model systems where MYC phosphorylation perturbation is phenotypically relevant (contextual validation) [<a href="#ref-7" class="ref-link" title="Altering MYC phosphorylation in the epidermis increases the stem cell compartment and accelerates tumorigenesis">7</a>].</li><li>T-cell model systems used to study functional consequences of MYC phospho-variants (contextual validation) [<a href="#ref-8" class="ref-link" title="T-cell dysfunction upon expression of MYC with altered phosphorylation">8</a>].</li></ul><h4>Assays</h4><ul><li>Develop/validate a MYC pT74 assay: phospho-specific antibody if feasible, otherwise targeted MS (PRM) for the mutant phosphopeptide; include λ-phosphatase control to confirm phosphorylation specificity [<a href="#ref-9" class="ref-link" title="EPSD: a well‑annotated data resource of protein phosphorylation sites in eukaryotes">9</a>].</li><li>Site-causality test: express MYC P74T vs MYC P74A (non-phosphorylatable at 74) vs MYC P74E (phosphomimetic proxy) and compare MYC stability (cycloheximide chase), ubiquitination, and transcriptional reporter output (E-box reporter) [<a href="#ref-3" class="ref-link" title="Myc proto-oncogene protein (Human) – UniProt P01106">3</a>, <a href="#ref-4" class="ref-link" title="Structural and Biophysical Insights into Myc Oncoprotein Function">4</a>].</li><li>Kinase-dependency test: perturb ERK/MAPK axis (MEK inhibitors) and CDK axis (CDK2 or pan-CDK inhibitors; genetic knockdown where possible) and measure effects on pT74 signal, MYC half-life, and MYC-driven phenotypes (proliferation/transformation) [<a href="#ref-5" class="ref-link" title="Phosphorylation regulates c‑Myc’s oncogenic activity in vivo">5</a>].</li><li>Epistasis/rescue: if P74T increases MYC stability/phenotype, test whether blocking T74 phosphorylation (P74A) suppresses the phenotype and whether enforced ERK/CDK activation (or inhibition) modulates P74T effects more strongly than WT, tying kinase activity → site phosphorylation → phenotype [<a href="#ref-5" class="ref-link" title="Phosphorylation regulates c‑Myc’s oncogenic activity in vivo">5</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for differences in MYC expression level by using endogenous editing or matched inducible expression and verify comparable MYC mRNA/protein baseline levels across constructs [<a href="#ref-3" class="ref-link" title="Myc proto-oncogene protein (Human) – UniProt P01106">3</a>].</li><li>Include WT MYC and a known phosphoregulation control (e.g., T58A or S62A) as benchmark comparators for stability/phenotype assays (control logic; specific site effects must be interpreted carefully) [<a href="#ref-5" class="ref-link" title="Phosphorylation regulates c‑Myc’s oncogenic activity in vivo">5</a>, <a href="#ref-7" class="ref-link" title="Altering MYC phosphorylation in the epidermis increases the stem cell compartment and accelerates tumorigenesis">7</a>].</li><li>Because kinase-events are predicted specificity changes, directly measure pT74 (and nearby pT73/pS77) rather than inferring phosphorylation from phenotypes alone [<a href="#ref-9" class="ref-link" title="EPSD: a well‑annotated data resource of protein phosphorylation sites in eukaryotes">9</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>The key technical risk is availability of a robust pT74 readout; targeted MS of the mutant peptide provides a practical path to quantify T74 phosphorylation without requiring an antibody, enabling clean tests of kinase-perturbation sensitivity and site-causality via P74A/P74E variants [<a href="#ref-9" class="ref-link" title="EPSD: a well‑annotated data resource of protein phosphorylation sites in eukaryotes">9</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>Kinase-events represent predicted kinase-substrate compatibility changes, not measured phosphorylation levels; phosphorylation at T74 must be empirically demonstrated and quantified to establish directionality [<a href="#ref-9" class="ref-link" title="EPSD: a well‑annotated data resource of protein phosphorylation sites in eukaryotes">9</a>].</li><li>Downstream consequences (MYC stability/transcriptional output) are inferred from known MYC phosphoregulation paradigms rather than being mutation-specific literature for P74T, so causal links require direct validation [<a href="#ref-1" class="ref-link" title="Somatic MYC P74T - Mutation Effect - OncoKB">1</a>, <a href="#ref-5" class="ref-link" title="Phosphorylation regulates c‑Myc’s oncogenic activity in vivo">5</a>].</li><li>The hypothesis focuses on the newly created T74 site; contributions from rewiring at neighboring known sites (e.g., T73, S77) could confound interpretation and should be co-measured in phosphoproteomics panels [<a href="#ref-9" class="ref-link" title="EPSD: a well‑annotated data resource of protein phosphorylation sites in eukaryotes">9</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>MYC</span><span class='chip'>MAPK1</span><span class='chip'>CDK2</span><span class='chip'>GSK3A</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;lung&#x27; and cell_type == &#x27;pulmonary alveolar type 2 cell&#x27; and disease == &#x27;lung adenocarcinoma&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;lung&#x27; and cell_type == &#x27;pulmonary alveolar type 2 cell&#x27; and disease == &#x27;normal&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>MAPK1</td><td>−0.257</td><td>−0.395</td><td>−61.3</td><td>1.04 &times; 10<sup>&minus;2</sup></td><td>4.15 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><div class='barrier'>Non-significant (p ≥ 0.05)</div><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>MYC</td><td>+0.060</td><td>0.130</td><td>12.5</td><td>5.10 &times; 10<sup>&minus;2</sup></td><td>1.02 &times; 10<sup>&minus;1</sup></td></tr><tr><td>GSK3A</td><td>−0.010</td><td>−0.034</td><td>−3.6</td><td>1.70 &times; 10<sup>&minus;1</sup></td><td>1.70 &times; 10<sup>&minus;1</sup></td></tr><tr><td>CDK2</td><td>−0.007</td><td>−0.033</td><td>−3.8</td><td>1.63 &times; 10<sup>&minus;1</sup></td><td>1.70 &times; 10<sup>&minus;1</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><p>Human lung adenocarcinoma vs normal in pulmonary alveolar type 2 (AT2) cells; primary data; genes tested: MYC, MAPK1, CDK2, GSK3A</p><h5>Mechanistic expectations</h5><p>Hypothesis is PTM-centric (MYC P74T creates a new T74 phospho-acceptor, rewiring MAPK/CDK/GSK3 inputs to stabilize oncogenic MYC). This does not require mRNA up/down for MYC or kinases, but one might see indirect support via higher MYC mRNA and/or kinase mRNA in tumor epithelial cells if transcriptional programs are reinforced.</p><h5>Observed results</h5><ul><li>MYC: +0.060 (d=0.130, q=0.102) small, borderline</li><li>MAPK1: −0.257 (d=−0.395, q=0.042) significantly lower in tumor</li><li>CDK2: −0.0066 (d=−0.033, q=0.170) ~no change</li><li>GSK3A: −0.010 (d=−0.034, q=0.170) ~no change</li></ul><h5>Alignment assessment</h5><ul><li>Only MAPK1 shows a non-trivial, significant change—and it is decreased in tumor AT2 cells; however, the hypothesis concerns kinase–substrate specificity and phosphorylation of MYC (protein-level control), so kinase mRNA is a weak proxy for activity.</li><li>MYC mRNA is only modestly higher with borderline FDR (q≈0.102), not meeting a conservative support threshold (|logFC|≥0.10 or |d|≥0.10 with q≤0.10).</li><li>Collectively, the four-gene panel shows weak/discordant mRNA shifts; no coordinated transcriptional pattern expected by the strictly PTM mechanism is evident.</li></ul><h5>Conclusion</h5><p>VERDICT = UNINFORMATIVE. Current single-cell mRNA differences in AT2 cells do not robustly support or contradict the PTM-specific MYC P74T kinase-rewiring mechanism; effects are small and the mechanism is post-translational. Confidence: low–medium (good disease-matched epithelial context but PTM-centric mechanism and limited gene panel).</p></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://www.oncokb.org/gene/MYC/P74T' target='_blank' rel='noopener'>Somatic MYC P74T - Mutation Effect - OncoKB</a></p><p class='muted'>Mutation-specific page for MYC p.P74T. Listed as a somatic variant with no curated oncogenicity/therapeutic level-of-evidence annotation.</p><p class='muted' style='margin-top:6px'>ID: <code>OncoKB_MYCP74T</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC2705836/' target='_blank' rel='noopener'>The Catalogue of Somatic Mutations in Cancer (COSMIC)</a></p><p class='muted'>Overview of the COSMIC database, a comprehensive resource of somatic mutations in human cancer.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC2705836</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://www.uniprot.org/uniprotkb/P01106/entry' target='_blank' rel='noopener'>Myc proto-oncogene protein (Human) – UniProt P01106</a></p><p class='muted'>Curated entry describing MYC function, interactions (e.g., MAX), and disease relevance.</p><p class='muted' style='margin-top:6px'>ID: <code>UniProtP01106</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC7226237/' target='_blank' rel='noopener'>Structural and Biophysical Insights into Myc Oncoprotein Function</a></p><p class='muted'>Review of MYC structure–function, emphasizing N‑terminal regulatory motifs (MYC boxes) and their roles in transcriptional control and turnover.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC7226237</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC3077809/' target='_blank' rel='noopener'>Phosphorylation regulates c‑Myc’s oncogenic activity in vivo</a></p><p class='muted'>Review/experimental insights into how phosphorylation at T58/S62 governs c‑Myc stability and oncogenic potential.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC3077809</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://www.cell.com/cancer-cell/fulltext/S1535-6108(20)30040-4' target='_blank' rel='noopener'>Direct Phosphorylation and Stabilization of MYC by Aurora B Kinase</a></p><p class='muted'>Reports kinase-mediated regulation of MYC stability and interplay with S62/T58 phosphorylation circuitry.</p><p class='muted' style='margin-top:6px'>ID: <code>CancerCell2020AuroraB</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://www.nature.com/articles/s41389-020-00261-3' target='_blank' rel='noopener'>Altering MYC phosphorylation in the epidermis increases the stem cell compartment and accelerates tumorigenesis</a></p><p class='muted'>Genetic alteration of MYC phosphorylation (e.g., T58A) in skin models enhances tumorigenesis, underscoring phosphoregulation importance.</p><p class='muted' style='margin-top:6px'>ID: <code>Oncogenesis2020Epidermis</code></p></article><article class='card' id='ref-8'><p><strong>[8]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC9262837/' target='_blank' rel='noopener'>T-cell dysfunction upon expression of MYC with altered phosphorylation</a></p><p class='muted'>Demonstrates functional consequences of altered MYC phosphorylation on T‑cell transformation and dysfunction.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC9262837</code></p></article><article class='card' id='ref-9'><p><strong>[9]</strong> <a href='https://academic.oup.com/bib/article-abstract/22/1/298/5686325' target='_blank' rel='noopener'>EPSD: a well‑annotated data resource of protein phosphorylation sites in eukaryotes</a></p><p class='muted'>Describes the EPSD database aggregating experimentally supported phosphorylation sites across eukaryotes.</p><p class='muted' style='margin-top:6px'>ID: <code>EPSD2021</code></p></article><article class='card' id='ref-10'><p><strong>[10]</strong> <a href='https://bioinformaticslab.sussex.ac.uk/MOKCa-3D/mutationLevel/MYC/893012' target='_blank' rel='noopener'>MOKCa‑3D Mutation Summary: MYC P74T</a></p><p class='muted'>Mutation‑centric page reporting MYC P74T position and frequency in structural/annotation context.</p><p class='muted' style='margin-top:6px'>ID: <code>MOKCa3D_MYCP74T</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ALPK2 p.R136S</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>ALPK2 p.R136S</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>ALPK2</td></tr><tr><td>Mutation (CDS)</td><td>c.408G&gt;T</td></tr><tr><td>Mutation (AA)</td><td>p.R136S</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=Q86TB3' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/Q86TB3' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>ALPK2 p.R136S (ENST00000361673.3) lies in the N-terminal region outside the C-terminal alpha-kinase catalytic domain architecture [<a href="#ref-1" class="ref-link" title="ALPK2 - Alpha-protein kinase 2 (Human) UniProt entry Q86TB3">1</a>, <a href="#ref-2" class="ref-link" title="Conserved Domain: Alpha_kinase_ALPK2 (cd16974)">2</a>]. This variant has been observed in cancer genomics resources and datasets (database record and cohort listing) without established clinical significance [<a href="#ref-6" class="ref-link" title="ActiveDriverDB: ALPK2 R136S">6</a>, <a href="#ref-7" class="ref-link" title="TrAp: a tree approach for fingerprinting subclonal tumor composition">7</a>]. The AlphaFold structural model indicates high solvent accessibility around residue 136, a context permissive for kinase access to an introduced serine [<a href="#ref-9" class="ref-link" title="Q86TB3 - AlphaFold Protein Structure Database">9</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>ALPK2 R136S creates an N-terminal phospho-switch (S136) that rewires CK1-family docking to shift WNT/β-catenin control and promote ovarian cancer metastasis</h3><p>ALPK2 p.R136S introduces a new solvent-accessible serine phospho-acceptor at center_pos 136 (S136) in the N-terminus outside the alpha-kinase catalytic domain, creating a novel regulatory phospho-switch candidate [<a href="#ref-1" class="ref-link" title="ALPK2 - Alpha-protein kinase 2 (Human) UniProt entry Q86TB3">1</a>, <a href="#ref-2" class="ref-link" title="Conserved Domain: Alpha_kinase_ALPK2 (cd16974)">2</a>, <a href="#ref-6" class="ref-link" title="ActiveDriverDB: ALPK2 R136S">6</a>, <a href="#ref-9" class="ref-link" title="Q86TB3 - AlphaFold Protein Structure Database">9</a>]. The mutation is predicted to cause kinase–substrate specificity gains at S136 for CK1-family kinases (CSNK1D, CSNK1G1/2) and GRK2 (ADRBK1), indicating potential recruitment of these kinases to the new site (specificity rewiring, not measured phosphorylation) [<a href="#ref-6" class="ref-link" title="ActiveDriverDB: ALPK2 R136S">6</a>]. Because ALPK2 has been reported to negatively regulate WNT/β-catenin signaling, a new CK1-docked phosphorylation node at S136 is hypothesized to alter ALPK2’s regulatory interactions and shift β-catenin pathway control in a way that favors invasive/metastatic phenotypes (directionality to be established by phospho-readouts) [<a href="#ref-3" class="ref-link" title="ALPK2 Promotes Cardiogenesis in Zebrafish and Human Pluripotent Stem Cells">3</a>]. This mechanism is proposed to be disease-relevant in high-grade serous ovarian cancer, where ALPK2 is reported among hub genes associated with metastasis/progression [<a href="#ref-10" class="ref-link" title="Characterization of candidate factors associated with the metastasis and progression of high-grade serous ovarian cancer">10</a>].</p><h4>Disease context</h4><ul><li>High-grade serous ovarian cancer (metastasis/progression) [<a href="#ref-10" class="ref-link" title="Characterization of candidate factors associated with the metastasis and progression of high-grade serous ovarian cancer">10</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>136</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 136 (S)</p><p class='muted'>Position: <strong>136</strong></p><figure class="card">  <figcaption><strong>136</strong></figcaption>  <pre class="codeblock">
+Positions:  129                                136                                143  
+Wildtype:   T    G    T    H    E    E    E    <span class="mut">R</span>    A    N    Q    I    D    E    K    
+Mutant:     T    G    T    H    E    E    E    <span class="mut">S</span>    A    N    Q    I    D    E    K    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>CSNK1G2</td><td>0.00%</td><td>67.93%</td><td>+67.93%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>GRK2</td><td>0.00%</td><td>66.06%</td><td>+66.06%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>CSNK1D</td><td>0.00%</td><td>60.30%</td><td>+60.30%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted MS (PRM/SRM) detects an ALPK2 phosphopeptide containing pS136 in ALPK2-R136S-expressing cells, with absent/strongly reduced signal in ALPK2-WT or ALPK2-S136A controls (presence/stoichiometry to be measured rather than assumed) [<a href="#ref-6" class="ref-link" title="ActiveDriverDB: ALPK2 R136S">6</a>].</li><li>Acute perturbation of CK1 activity (e.g., CK1δ/ε/γ inhibition or CRISPR knockdown of CSNK1D/CSNK1G2) reduces the pS136 peptide signal and selectively alters β-catenin pathway readouts (e.g., TCF/LEF reporter and nuclear β-catenin), with a larger effect in R136S than WT (dependency shift prediction) [<a href="#ref-3" class="ref-link" title="ALPK2 Promotes Cardiogenesis in Zebrafish and Human Pluripotent Stem Cells">3</a>, <a href="#ref-6" class="ref-link" title="ActiveDriverDB: ALPK2 R136S">6</a>].</li><li>Mechanism-discriminating epistasis: ALPK2-R136S increases invasion/migration relative to WT in an ovarian cancer setting, but the effect is abolished by ALPK2-S136A (site removal) and phenocopied or partially mimicked by a phosphomimetic S136D/E, establishing causality of the new site rather than other ALPK2 functions (direction to be empirically determined) [<a href="#ref-6" class="ref-link" title="ActiveDriverDB: ALPK2 R136S">6</a>, <a href="#ref-10" class="ref-link" title="Characterization of candidate factors associated with the metastasis and progression of high-grade serous ovarian cancer">10</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Ovarian cancer cell lines with invasive phenotypes (e.g., OVCAR8 or SKOV3) engineered to express ALPK2-WT vs ALPK2-R136S vs ALPK2-R136S/S136A (isogenic background via CRISPR knock-in or doxy-inducible cDNA with endogenous ALPK2 suppression) [<a href="#ref-10" class="ref-link" title="Characterization of candidate factors associated with the metastasis and progression of high-grade serous ovarian cancer">10</a>].</li><li>3D spheroid/mesothelial clearance assays to model metastatic traits in HGSOC-relevant systems [<a href="#ref-10" class="ref-link" title="Characterization of candidate factors associated with the metastasis and progression of high-grade serous ovarian cancer">10</a>].</li></ul><h4>Assays</h4><ul><li>Targeted phosphoproteomics for ALPK2 pS136-containing peptide and total ALPK2 quantification (to decouple abundance vs phosphorylation) [<a href="#ref-6" class="ref-link" title="ActiveDriverDB: ALPK2 R136S">6</a>].</li><li>Kinase dependency tests: CSNK1D/CSNK1G2 CRISPRi/siRNA and/or CK1 chemical inhibition with time-course phospho-readouts (pS136) and WNT/β-catenin activity (TCF/LEF luciferase, nuclear β-catenin immunoblot/IF) [<a href="#ref-3" class="ref-link" title="ALPK2 Promotes Cardiogenesis in Zebrafish and Human Pluripotent Stem Cells">3</a>, <a href="#ref-6" class="ref-link" title="ActiveDriverDB: ALPK2 R136S">6</a>].</li><li>Phenotype assays: migration/invasion (transwell, wound healing) and 3D dissemination; couple to epistasis by comparing ALPK2-R136S vs ALPK2-R136S/S136A under CK1 perturbation to test site↔kinase↔phenotype linkage [<a href="#ref-6" class="ref-link" title="ActiveDriverDB: ALPK2 R136S">6</a>, <a href="#ref-10" class="ref-link" title="Characterization of candidate factors associated with the metastasis and progression of high-grade serous ovarian cancer">10</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for ALPK2 expression level and subcellular localization across constructs to avoid misattributing abundance/localization changes to phosphorylation effects [<a href="#ref-1" class="ref-link" title="ALPK2 - Alpha-protein kinase 2 (Human) UniProt entry Q86TB3">1</a>].</li><li>Include kinase-perturbation specificity controls (rescue with inhibitor-resistant CK1 where feasible, or multiple independent guides/siRNAs) to ensure effects are CK1-dependent rather than off-target [<a href="#ref-6" class="ref-link" title="ActiveDriverDB: ALPK2 R136S">6</a>].</li><li>Discriminate WNT pathway effects from general stress signaling by including orthogonal pathway reporters and assessing cell cycle/apoptosis markers in parallel [<a href="#ref-3" class="ref-link" title="ALPK2 Promotes Cardiogenesis in Zebrafish and Human Pluripotent Stem Cells">3</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>Because S136 is mutation-created, phospho-detection is best done by targeted MS rather than relying on commercial phospho-antibodies; if MS confirms robust occupancy, a custom pS136 antibody can be generated for broader screening [<a href="#ref-6" class="ref-link" title="ActiveDriverDB: ALPK2 R136S">6</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>Kinase events represent predicted specificity rewiring at S136 and do not establish that S136 is phosphorylated in cells or which kinase performs it without direct phospho- and kinase-dependency assays [<a href="#ref-6" class="ref-link" title="ActiveDriverDB: ALPK2 R136S">6</a>].</li><li>ALPK2’s reported WNT/β-catenin regulatory role is context-dependent and derived from developmental models, requiring validation in ovarian cancer models before interpreting downstream phenotypes [<a href="#ref-3" class="ref-link" title="ALPK2 Promotes Cardiogenesis in Zebrafish and Human Pluripotent Stem Cells">3</a>].</li><li>The ovarian cancer linkage is currently association-based (hub gene/prognostic/metastasis correlation) rather than mutation-specific evidence for R136S [<a href="#ref-7" class="ref-link" title="TrAp: a tree approach for fingerprinting subclonal tumor composition">7</a>, <a href="#ref-10" class="ref-link" title="Characterization of candidate factors associated with the metastasis and progression of high-grade serous ovarian cancer">10</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>ALPK2</span><span class='chip'>CSNK1D</span><span class='chip'>CSNK1G2</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;fallopian tube&#x27; and cell_type == &#x27;fallopian tube secretory epithelial cell&#x27; and disease == &#x27;malignant ovarian serous tumor&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;fallopian tube&#x27; and cell_type == &#x27;fallopian tube secretory epithelial cell&#x27; and disease == &#x27;normal&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>CSNK1D</td><td>+0.137</td><td>0.270</td><td>14.9</td><td>4.27 &times; 10<sup>&minus;2</sup></td><td>1.28 &times; 10<sup>&minus;1</sup></td></tr></tbody></table></div><div class='barrier'>Non-significant (p ≥ 0.05)</div><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>CSNK1G2</td><td>−0.039</td><td>−0.105</td><td>−4.8</td><td>1.30 &times; 10<sup>&minus;1</sup></td><td>1.96 &times; 10<sup>&minus;1</sup></td></tr><tr><td>ALPK2</td><td>+0.000</td><td>0.001</td><td>0.1</td><td>9.66 &times; 10<sup>&minus;1</sup></td><td>9.66 &times; 10<sup>&minus;1</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><ul><li>Disease focus = high-grade serous ovarian cancer (HGSOC) with FTSEC origin</li><li>Comparison = FTSEC cells in malignant ovarian serous tumor vs normal</li><li>Genes tested = ALPK2 (hypothesized phospho-switch), CK1 family members CSNK1D and CSNK1G2</li></ul><h5>Mechanistic expectations</h5><ul><li>Hypothesis is PTM-specific (ALPK2 R136S rewires CK1 docking); mRNA up/down is not required</li><li>If transcriptional support exists, one might see increased ALPK2 and/or CK1 isoforms in tumor cells relevant to HGSOC</li></ul><h5>Observed results (primary FTSEC context)</h5><ul><li>CSNK1D: logFC +0.137, d 0.270, q 0.128 → mild up, borderline FDR (above 0.10)</li><li>CSNK1G2: logFC −0.039, d −0.105, q 0.196 → slight down, not significant</li><li>ALPK2: logFC ~0.00002, d 0.001, q 0.966 → unchanged</li></ul><h5>Secondary check (ovary epithelial cell slice; ovarian cancer vs normal)</h5><ul><li>ALPK2 small up (logFC +0.010, d 0.107, q 0.194), CSNK1D small up (logFC +0.034, d 0.066, q 0.194), CSNK1G2 near-null; none FDR-significant</li></ul><h5>Alignment assessment</h5><ul><li>No coherent, FDR-significant upregulation of ALPK2 or CK1 genes in tumor FTSECs</li><li>CSNK1D shows a modest, borderline increase that is directionally compatible but below conservative q-threshold</li><li>Given the PTM-centric mechanism, absence of mRNA shifts neither supports nor contradicts the phospho-switch model</li></ul><h5>Conclusion</h5><ul><li>VERDICT = UNINFORMATIVE</li><li>Current single-cell mRNA patterns do not provide robust support or contradiction; small CSNK1D uptrend is suggestive but not decisive</li><li>Confidence: low (PTM-driven mechanism, modest effects, only partial/borderline signals).</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://www.uniprot.org/uniprotkb/Q86TB3/entry' target='_blank' rel='noopener'>ALPK2 - Alpha-protein kinase 2 (Human) UniProt entry Q86TB3</a></p><p class='muted'>UniProt knowledgebase entry for ALPK2 describing it as an atypical alpha-protein kinase with functional annotations and domain features.</p><p class='muted' style='margin-top:6px'>ID: <code>UniProt_Q86TB3</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://www.ncbi.nlm.nih.gov/Structure/cdd/cddsrv.cgi?uid=cd16974' target='_blank' rel='noopener'>Conserved Domain: Alpha_kinase_ALPK2 (cd16974)</a></p><p class='muted'>NCBI CDD entry outlining ALPK2 domain architecture, including C-terminal alpha-kinase domain and Ig-like domains.</p><p class='muted' style='margin-top:6px'>ID: <code>NCBI_CDD_cd16974</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://www.sciencedirect.com/science/article/pii/S2589004218300191' target='_blank' rel='noopener'>ALPK2 Promotes Cardiogenesis in Zebrafish and Human Pluripotent Stem Cells</a></p><p class='muted'>Reports ALPK2 induction during cardiomyocyte lineage commitment and a role as a negative regulator of WNT/β-catenin signaling in zebrafish and hPSC models.</p><p class='muted' style='margin-top:6px'>ID: <code>iScience2018_ALPK2Cardiogenesis</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC7311700/' target='_blank' rel='noopener'>Atypical ALPK2 kinase is not essential for cardiac development and function</a></p><p class='muted'>Mouse knockout study demonstrates ALPK2 is dispensable for cardiac development and baseline function; no changes in cardiac WNT signaling observed.</p><p class='muted' style='margin-top:6px'>ID: <code>Bogomolovas2020AJP</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://cansar.ai/target/Q86TB3/synopsis/diseases' target='_blank' rel='noopener'>Protein ALPK2 - Overview - canSAR.ai</a></p><p class='muted'>Target synopsis indicating ALPK2 molecular associations and deregulation across several cancers; mutation frequencies generally low.</p><p class='muted' style='margin-top:6px'>ID: <code>canSAR_Q86TB3</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://www.activedriverdb.org/mutation/show/NM_052947/136/S' target='_blank' rel='noopener'>ActiveDriverDB: ALPK2 R136S</a></p><p class='muted'>Database entry showing the ALPK2 R136S variant occurrence and functional context annotations.</p><p class='muted' style='margin-top:6px'>ID: <code>ActiveDriverDB2021_ALPK2_R136S</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://academic.oup.com/nar/article-pdf/41/17/e165/25362599/gkt641.pdf' target='_blank' rel='noopener'>TrAp: a tree approach for fingerprinting subclonal tumor composition</a></p><p class='muted'>Methodological paper listing somatic mutations across samples; includes ALPK2.R136S among observed alterations in analyzed datasets.</p><p class='muted' style='margin-top:6px'>ID: <code>Strino2013NAR</code></p></article><article class='card' id='ref-8'><p><strong>[8]</strong> <a href='https://www.ncbi.nlm.nih.gov/gene/115701' target='_blank' rel='noopener'>ALPK2 alpha kinase 2 [Homo sapiens (human)] - NCBI Gene</a></p><p class='muted'>Gene summary page for ALPK2 including functional annotations and selected literature links.</p><p class='muted' style='margin-top:6px'>ID: <code>NCBIGene115701</code></p></article><article class='card' id='ref-9'><p><strong>[9]</strong> <a href='https://alphafold.ebi.ac.uk/entry/Q86TB3' target='_blank' rel='noopener'>Q86TB3 - AlphaFold Protein Structure Database</a></p><p class='muted'>Predicted 3D structure for ALPK2 used to assess residue-level solvent accessibility around position 136.</p><p class='muted' style='margin-top:6px'>ID: <code>AlphaFold_Q86TB3</code></p></article><article class='card' id='ref-10'><p><strong>[10]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/35487243/' target='_blank' rel='noopener'>Characterization of candidate factors associated with the metastasis and progression of high-grade serous ovarian cancer</a></p><p class='muted' style='margin-top:6px'>ID: <code>PMID35487243</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

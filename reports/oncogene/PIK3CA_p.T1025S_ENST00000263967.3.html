@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PIK3CA p.T1025S</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>PIK3CA p.T1025S</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>PIK3CA</td></tr><tr><td>Mutation (CDS)</td><td>c.3073A&gt;T</td></tr><tr><td>Mutation (AA)</td><td>p.T1025S</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=P42336' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/P42336' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>PIK3CA p.T1025S resides in the kinase domain (residues ~696–1068), within the exon 20 region frequently harboring activating mutations [<a href="#ref-1" class="ref-link" title="Targeting the PI3-kinase/Akt/mTOR Signaling Pathway">1</a>, <a href="#ref-2" class="ref-link" title="Structural Effects of Oncogenic PI3Kα Mutations">2</a>]. PIK3CA encodes the class IA PI3K catalytic subunit that generates PIP3 to engage AKT/mTOR signaling [<a href="#ref-1" class="ref-link" title="Targeting the PI3-kinase/Akt/mTOR Signaling Pathway">1</a>]. Within the local 29-mer, one evidence-supported phosphosite-centered 15-mer (center at 1025) was identified and is solvent-accessible by AlphaFold-derived RSA (≥0.1 within ±3 of the center) [<a href="#ref-4" class="ref-link" title="Highly accurate protein structure prediction with AlphaFold">4</a>]. Kinase-specificity scoring on this window shows substantial increases for S/T kinases PAK1/PAK2/PAK3 at the mutant (S) center relative to wild type (T), meeting internal thresholds (computational analysis).</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>PIK3CA T1025S creates a predicted PAK1/2/3-recognized phosphosite that functionally couples Rac/PAK signaling to PI3Kα output, amplifying AKT/mTOR pathway dependence in cancer</h3><p>PIK3CA T1025S (kinase domain) creates a new Ser phospho-acceptor at center_pos 1025 within the solvent-accessible window DIAYIRKSLALDKTE, with predicted kinase-substrate specificity gains for PAK1, PAK2, and PAK3 versus the wild-type Thr-centered motif (all direction=gain), implying that PAK-family kinases could more readily recognize/target this site in the mutant protein [<a href="#ref-2" class="ref-link" title="Structural Effects of Oncogenic PI3Kα Mutations">2</a>]. If this predicted rewiring results in increased phosphorylation occupancy at S1025 (to be tested), it could alter PI3Kα catalytic regulation or protein-protein interactions in a way that increases downstream PI3K/AKT/mTOR signaling output and growth/survival phenotypes that are commonly driven by PIK3CA dysregulation in cancer [<a href="#ref-1" class="ref-link" title="Targeting the PI3-kinase/Akt/mTOR Signaling Pathway">1</a>, <a href="#ref-3" class="ref-link" title="PI3K/AKT/mTOR signaling transduction pathway and targeted therapy">3</a>]. This hypothesis specifically links Rac/PAK signaling inputs to PI3Kα activity through the de novo S1025 site, creating a testable dependency on PAK activity in the PIK3CA T1025S context [<a href="#ref-1" class="ref-link" title="Targeting the PI3-kinase/Akt/mTOR Signaling Pathway">1</a>].</p><h4>Disease context</h4><ul><li>Solid tumors with frequent PIK3CA alterations and PI3K/AKT/mTOR pathway dependence (e.g., breast cancer) [<a href="#ref-1" class="ref-link" title="Targeting the PI3-kinase/Akt/mTOR Signaling Pathway">1</a>, <a href="#ref-3" class="ref-link" title="PI3K/AKT/mTOR signaling transduction pathway and targeted therapy">3</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>1025</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 1025 (S)</p><p class='muted'>Position: <strong>1025</strong></p><figure class="card">  <figcaption><strong>1025</strong></figcaption>  <pre class="codeblock">
+Positions:  1018                               1025                               1032 
+Wildtype:   D    I    A    Y    I    R    K    <span class="mut">T</span>    L    A    L    D    K    T    E    
+Mutant:     D    I    A    Y    I    R    K    <span class="mut">S</span>    L    A    L    D    K    T    E    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>PAK3</td><td>11.60%</td><td>64.17%</td><td>+52.57%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>PAK1</td><td>11.88%</td><td>64.22%</td><td>+52.34%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>PAK2</td><td>15.17%</td><td>67.16%</td><td>+51.98%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (or a custom phospho-S1025 antibody) detects phosphorylation at PIK3CA residue 1025 in T1025S cells/tumors, and this signal is reduced upon pharmacologic or genetic PAK1/2/3 inhibition, consistent with the predicted gain of PAK recognition at this site (directionality and kinase attribution to be experimentally established) [<a href="#ref-2" class="ref-link" title="Structural Effects of Oncogenic PI3Kα Mutations">2</a>].</li><li>Compared with WT PIK3CA, expression of PIK3CA T1025S increases PI3K-pathway output markers (e.g., p-AKT and/or downstream mTOR pathway phospho-markers) in a manner that is selectively sensitive to PAK inhibition (mechanism-discriminating dependency shift vs. PI3K inhibition alone) [<a href="#ref-1" class="ref-link" title="Targeting the PI3-kinase/Akt/mTOR Signaling Pathway">1</a>].</li><li>A site-causality test: introducing an S1025A substitution in the T1025S background (T1025S/S1025A) diminishes the PAK-inhibitor sensitivity and/or downstream PI3K/AKT/mTOR signaling changes attributed to the mutant, indicating the phenotype depends on the new phospho-acceptor rather than a generic kinase-domain perturbation [<a href="#ref-1" class="ref-link" title="Targeting the PI3-kinase/Akt/mTOR Signaling Pathway">1</a>, <a href="#ref-2" class="ref-link" title="Structural Effects of Oncogenic PI3Kα Mutations">2</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Isogenic cell lines engineered to express PIK3CA WT vs T1025S at comparable levels (e.g., breast epithelial/cancer lines where PI3K pathway is relevant) [<a href="#ref-3" class="ref-link" title="PI3K/AKT/mTOR signaling transduction pathway and targeted therapy">3</a>].</li><li>In vitro kinase assays using recombinant PAK1/PAK2 and p110α peptides/protein spanning residue 1025 (WT vs T1025S) to test direct phosphorylation capacity [<a href="#ref-2" class="ref-link" title="Structural Effects of Oncogenic PI3Kα Mutations">2</a>].</li></ul><h4>Assays</h4><ul><li>Phosphosite readout: PRM/SRM targeted MS for the 1025 phosphopeptide (and/or development/validation of a phospho-S1025 antibody) with and without PAK inhibition/knockdown [<a href="#ref-2" class="ref-link" title="Structural Effects of Oncogenic PI3Kα Mutations">2</a>].</li><li>Kinase perturbation: PAK1/2/3 knockdown/CRISPRi and/or group I PAK inhibitors, coupled to measurement of PI3K/AKT/mTOR pathway markers (p-AKT, p-S6K/p-S6 as appropriate) [<a href="#ref-1" class="ref-link" title="Targeting the PI3-kinase/Akt/mTOR Signaling Pathway">1</a>].</li><li>Site perturbation epistasis: compare T1025S vs T1025S+S1025A (non-phosphorylatable) and optionally T1025S+S1025D/E (phosphomimetic proxy) for pathway output and growth/survival phenotypes; test whether PAK inhibition effects are lost in S1025A (rescue/epistasis logic) [<a href="#ref-1" class="ref-link" title="Targeting the PI3-kinase/Akt/mTOR Signaling Pathway">1</a>].</li><li>Phenotype: proliferation/survival under growth-factor limitation, anchorage-independent growth, and/or invasion assays; assess whether PAK inhibition phenocopies S1025A in the T1025S background (mechanism-discriminating) [<a href="#ref-1" class="ref-link" title="Targeting the PI3-kinase/Akt/mTOR Signaling Pathway">1</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for differences in PIK3CA expression and p85 binding/complex formation across constructs to avoid attributing abundance effects to phosphorylation [<a href="#ref-2" class="ref-link" title="Structural Effects of Oncogenic PI3Kα Mutations">2</a>].</li><li>Include PI3Kα catalytic inhibition as a pathway control to confirm that phenotypes remain PI3K-axis dependent rather than off-target PAK effects [<a href="#ref-1" class="ref-link" title="Targeting the PI3-kinase/Akt/mTOR Signaling Pathway">1</a>].</li><li>Because kinase_events are specificity predictions, directly verify whether PAKs phosphorylate S1025 (in vitro and in cells) before interpreting downstream signaling changes as phosphorylation-mediated [<a href="#ref-2" class="ref-link" title="Structural Effects of Oncogenic PI3Kα Mutations">2</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>S1025 is a de novo site created by the mutation, enabling clean causality tests via S1025A/S1025D(E) add-back strategies in an otherwise matched kinase-domain sequence [<a href="#ref-2" class="ref-link" title="Structural Effects of Oncogenic PI3Kα Mutations">2</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>No provided reference directly reports PIK3CA S1025 phosphorylation or PAK→PIK3CA phosphorylation, so kinase-to-site linkage is currently prediction-driven and must be experimentally validated before downstream claims [<a href="#ref-2" class="ref-link" title="Structural Effects of Oncogenic PI3Kα Mutations">2</a>].</li><li>The mutation is a T→S within the kinase domain; functional effects could arise from subtle structural changes independent of phosphorylation, requiring site-causality epistasis (S1025A/D(E)) to disambiguate [<a href="#ref-2" class="ref-link" title="Structural Effects of Oncogenic PI3Kα Mutations">2</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>PIK3CA</span><span class='chip'>PAK1</span><span class='chip'>PAK2</span><span class='chip'>PAK3</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;breast&#x27; and cell_type == &#x27;mammary gland epithelial cell&#x27; and disease == &#x27;breast carcinoma&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;breast&#x27; and cell_type == &#x27;mammary gland epithelial cell&#x27; and disease == &#x27;normal&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>PAK2</td><td>−0.170</td><td>−0.275</td><td>−13.7</td><td>2.71 &times; 10<sup>&minus;3</sup></td><td>1.08 &times; 10<sup>&minus;2</sup></td></tr><tr><td>PIK3CA</td><td>−0.097</td><td>−0.325</td><td>−30.0</td><td>2.12 &times; 10<sup>&minus;2</sup></td><td>4.25 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><div class='barrier'>Non-significant (p ≥ 0.05)</div><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>PAK3</td><td>−0.026</td><td>−0.145</td><td>−12.4</td><td>5.13 &times; 10<sup>&minus;2</sup></td><td>6.83 &times; 10<sup>&minus;2</sup></td></tr><tr><td>PAK1</td><td>+0.039</td><td>0.128</td><td>5.0</td><td>1.25 &times; 10<sup>&minus;1</sup></td><td>1.25 &times; 10<sup>&minus;1</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><p>breast carcinoma vs normal in mammary gland epithelial cells (primary-data only; non-zero cells validated)</p><h5>Mechanistic expectations</h5><ul><li>hypothesis is PTM-centric (PIK3CA T1025S creates a PAK1/2/3 site) → does not require mRNA upregulation, but supportive expression pattern would be coordinated higher PAKs and/or PIK3CA in tumor epithelium where PI3K/AKT dependence is proposed</li><li>Genes queried: PIK3CA, PAK1, PAK2, PAK3</li></ul><h5>Observed results</h5><ul><li>PIK3CA ↓ (LFC −0.097, d −0.33, q 0.042)</li><li>PAK2 ↓ (LFC −0.170, d −0.28, q 0.011)</li><li>PAK1 slight ↑, not significant (LFC +0.039, q 0.125)</li><li>PAK3 near-flat, not significant (LFC −0.026, q 0.068)</li></ul><h5>Alignment assessment</h5><ul><li>No coherent co-upregulation of PAKs and PIK3CA in tumor epithelium; instead, PIK3CA and PAK2 are modestly but significantly lower vs normal</li><li>Because the mechanism hinges on phosphorylation rewiring rather than transcription, these mRNA patterns neither demonstrate the predicted coupling nor robustly falsify it</li></ul><h5>Cross-check (secondary context)</h5><p>lung adenocarcinoma AT2 cells also show PIK3CA ↓ (LFC −0.098, q 0.045) and PAK2 ↓ (LFC −0.121, q 0.045), similar direction</p><h5>Conclusion</h5><ul><li>VERDICT: UNINFORMATIVE</li><li>confidence: low (PTM-only mechanism; transcript levels may not reflect activity).</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC3811932/' target='_blank' rel='noopener'>Targeting the PI3-kinase/Akt/mTOR Signaling Pathway</a></p><p class='muted'>Comprehensive review of the PI3K/AKT/mTOR pathway, oncogenic alterations including PIK3CA mutations/amplifications, and targeted therapies.</p><p class='muted' style='margin-top:6px'>ID: <code>Hassan2013PMC3811932</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC3172713/' target='_blank' rel='noopener'>Structural Effects of Oncogenic PI3Kα Mutations</a></p><p class='muted'>Structural/biochemical analysis of p110α; delineates domain architecture and effects of oncogenic mutations, noting the kinase domain spans ~696–1068.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC3172713</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://molecular-cancer.biomedcentral.com/articles/10.1186/s12943-023-01827-6' target='_blank' rel='noopener'>PI3K/AKT/mTOR signaling transduction pathway and targeted therapy</a></p><p class='muted'>Recent review detailing prevalence of PIK3CA mutations across cancers and therapeutic strategies targeting the PI3K axis.</p><p class='muted' style='margin-top:6px'>ID: <code>Liu2023MolecularCancer</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://www.nature.com/articles/41586-021-03819-2' target='_blank' rel='noopener'>Highly accurate protein structure prediction with AlphaFold</a></p><p class='muted'>Describes AlphaFold2, enabling use of predicted structures to derive residue solvent accessibility metrics.</p><p class='muted' style='margin-top:6px'>ID: <code>Jumper2021Nature</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

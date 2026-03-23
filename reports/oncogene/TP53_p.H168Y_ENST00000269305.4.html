@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TP53 p.H168Y</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>TP53 p.H168Y</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>TP53</td></tr><tr><td>Mutation (CDS)</td><td>c.502C&gt;T</td></tr><tr><td>Mutation (AA)</td><td>p.H168Y</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=P04637' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/P04637' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>TP53 p.H168Y resides within the DNA-binding core domain (approx. residues 102–292) and is reported as loss-of-function on OncoKB [<a href="#ref-3" class="ref-link" title="UniProtKB - P04637 (Cellular tumor antigen p53)">3</a>, <a href="#ref-4" class="ref-link" title="Somatic TP53 H168Y | OncoKB">4</a>]. Within the mutation-centered 29-mer, EPSD indicates an evidence-supported phosphosite at S166; H168Y introduces a central tyrosine at position 168 within a solvent-accessible context, suggesting altered tyrosine kinase recognition potential [<a href="#ref-6" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites Across Eukaryotic Species">6</a>]. These findings position H168Y in a functionally critical region of p53 where local phosphorylation may modulate activity and interactions [<a href="#ref-1" class="ref-link" title="Tumor-Suppressor Functions of the TP53 Pathway">1</a>, <a href="#ref-2" class="ref-link" title="Unraveling the Guardian: p53&#x27;s Multifaceted Role in the DNA Damage Response">2</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>TP53 H168Y creates a novel pY168 site with predicted DDR1 recognition gain, potentially diverting p53 core-domain signaling toward collagen/DDR1-dependent survival programs in epithelial tumors .</h3><p>TP53 H168Y introduces a new solvent-accessible tyrosine phospho-acceptor at center_pos 168 (Y168) in the p53 DNA-binding core domain, and the mutation is predicted to confer a strong gain in DDR1 substrate recognition at this new site (DDR1 gain event) [<a href="#ref-4" class="ref-link" title="Somatic TP53 H168Y | OncoKB">4</a>, <a href="#ref-6" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites Across Eukaryotic Species">6</a>]. DDR1 is a collagen-activated receptor tyrosine kinase implicated in epithelial cell behavior in collagen-rich environments, so DDR1-mediated engagement of the new pY168 motif is predicted to create a conditional RTK→p53 crosstalk node that modulates p53’s DNA damage response/transcriptional programs (directionality to be measured as pY168 abundance and p53 target gene activation rather than assumed) [<a href="#ref-1" class="ref-link" title="Tumor-Suppressor Functions of the TP53 Pathway">1</a>, <a href="#ref-2" class="ref-link" title="Unraveling the Guardian: p53&#x27;s Multifaceted Role in the DNA Damage Response">2</a>]. Mechanistically, the novel pY168 mark is predicted to alter p53 core-domain protein–protein interactions and/or promoter selectivity under ECM/collagen stimulation, biasing cells toward reduced p53 tumor-suppressor outputs (cell-cycle arrest/apoptosis) and increased survival/migration phenotypes relevant to carcinoma progression [<a href="#ref-1" class="ref-link" title="Tumor-Suppressor Functions of the TP53 Pathway">1</a>, <a href="#ref-2" class="ref-link" title="Unraveling the Guardian: p53&#x27;s Multifaceted Role in the DNA Damage Response">2</a>].</p><h4>Disease context</h4><ul><li>Breast carcinoma (epithelial context; ECM/collagen-rich microenvironment) [<a href="#ref-1" class="ref-link" title="Tumor-Suppressor Functions of the TP53 Pathway">1</a>].</li><li>Other solid tumors with frequent TP53 alterations where DDR1-collagen signaling is active (inference) [<a href="#ref-1" class="ref-link" title="Tumor-Suppressor Functions of the TP53 Pathway">1</a>].</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>168</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 168 (Y)</p><p class='muted'>Position: <strong>168</strong></p><figure class="card">  <figcaption><strong>168</strong></figcaption>  <pre class="codeblock">
+Positions:  161                                168                                175  
+Wildtype:   A    I    Y    K    Q    S    Q    <span class="mut">H</span>    M    T    E    V    V    R    R    
+Mutant:     A    I    Y    K    Q    S    Q    <span class="mut">Y</span>    M    T    E    V    V    R    R    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>DDR1</td><td>0.00%</td><td>87.59%</td><td>+87.59%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (PRM/SRM) or an engineered phospho-specific antibody detects phosphorylation at TP53 Y168 specifically in H168Y-expressing cells, with signal increasing upon collagen stimulation and decreasing with DDR1 inhibition/knockdown (phospho directionality to be empirically established) [<a href="#ref-6" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites Across Eukaryotic Species">6</a>].</li><li>DDR1 perturbation (small-molecule DDR1 inhibitor or CRISPR/siRNA) selectively changes p53 pathway functional outputs in H168Y versus WT TP53 backgrounds (e.g., p21/CDKN1A and PUMA/BBC3 induction after DNA damage), consistent with a new DDR1→p53 coupling mediated by Y168 (discriminating dependency shift readout) [<a href="#ref-1" class="ref-link" title="Tumor-Suppressor Functions of the TP53 Pathway">1</a>, <a href="#ref-2" class="ref-link" title="Unraveling the Guardian: p53&#x27;s Multifaceted Role in the DNA Damage Response">2</a>].</li><li>Under collagen-rich 3D culture, H168Y cells show a DDR1-dependent shift in cell fate (reduced apoptosis/cell-cycle arrest and/or increased invasion/migration) that is blunted by a non-phosphorylatable Y168F reversion (H168Y→F) or a Y168E/Y168D phosphomimetic proxy (if interpretable), linking the phenotype to the new site (site-causality readout) [<a href="#ref-1" class="ref-link" title="Tumor-Suppressor Functions of the TP53 Pathway">1</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Isogenic human mammary epithelial or breast cancer cell lines engineered to express TP53 WT vs TP53 H168Y at endogenous levels (knock-in or TP53-null reconstitution) [<a href="#ref-1" class="ref-link" title="Tumor-Suppressor Functions of the TP53 Pathway">1</a>].</li><li>3D collagen gel culture systems to engage DDR1/collagen signaling (phenotype context) [<a href="#ref-1" class="ref-link" title="Tumor-Suppressor Functions of the TP53 Pathway">1</a>].</li></ul><h4>Assays</h4><ul><li>Site-level phospho readout: targeted MS quantification of the TP53 peptide containing Y168 (± collagen, ± DDR1 inhibitor/KO) to validate whether pY168 occurs and whether it is DDR1-dependent [<a href="#ref-6" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites Across Eukaryotic Species">6</a>].</li><li>Kinase dependency: DDR1 inhibition or genetic depletion followed by p53 transcriptional output assays (qPCR/RNA-seq for canonical p53 targets; p53 reporter) after genotoxic stress (e.g., doxorubicin/IR) [<a href="#ref-1" class="ref-link" title="Tumor-Suppressor Functions of the TP53 Pathway">1</a>, <a href="#ref-2" class="ref-link" title="Unraveling the Guardian: p53&#x27;s Multifaceted Role in the DNA Damage Response">2</a>].</li><li>Epistasis/rescue: compare TP53 H168Y vs TP53 H168Y+Y168F (non-phosphorylatable) for (i) pY168 signal, (ii) p53 target induction, and (iii) collagen-dependent survival/migration; test whether DDR1 perturbation phenocopies Y168F and whether re-expression of DDR1 rescues only when Y168 is present (site↔kinase↔phenotype coupling) [<a href="#ref-1" class="ref-link" title="Tumor-Suppressor Functions of the TP53 Pathway">1</a>, <a href="#ref-6" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites Across Eukaryotic Species">6</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for global TP53 loss-of-function effects by including a TP53-null line and a known DNA-contact TP53 mutant to distinguish generic p53 inactivity from the specific DDR1–pY168 coupling prediction [<a href="#ref-1" class="ref-link" title="Tumor-Suppressor Functions of the TP53 Pathway">1</a>, <a href="#ref-4" class="ref-link" title="Somatic TP53 H168Y | OncoKB">4</a>].</li><li>Verify DDR1 pathway engagement via DDR1 autophosphorylation markers and collagen dependence to ensure the kinase arm is activated during tests (avoid interpreting negative pY168 as model-context failure) [<a href="#ref-1" class="ref-link" title="Tumor-Suppressor Functions of the TP53 Pathway">1</a>].</li><li>Use multiple DDR1 inhibitors/sgRNAs to control off-target effects and include rescue with inhibitor-resistant DDR1 where feasible [<a href="#ref-1" class="ref-link" title="Tumor-Suppressor Functions of the TP53 Pathway">1</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>Because kinase-event data indicate predicted specificity rewiring (not measured phosphorylation), the first pass should prioritize direct detection of pY168 by targeted MS; functional assays should be performed under defined DDR1-activating (collagen) and p53-activating (DNA damage) conditions to maximize interpretability [<a href="#ref-2" class="ref-link" title="Unraveling the Guardian: p53&#x27;s Multifaceted Role in the DNA Damage Response">2</a>, <a href="#ref-6" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites Across Eukaryotic Species">6</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>Only one significant kinase event (DDR1 gain) is available, limiting pathway triangulation from kinase rewiring alone [<a href="#ref-6" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites Across Eukaryotic Species">6</a>].</li><li>No provided reference directly links DDR1 to phosphorylation of p53, so the DDR1→p53 coupling is a novel prediction requiring direct biochemical validation (in vitro kinase assay with DDR1 and p53 H168Y peptide/protein) [<a href="#ref-6" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites Across Eukaryotic Species">6</a>].</li><li>TP53 H168Y is annotated as loss-of-function, so separating generic core-domain dysfunction from a specific pY168-driven neomorphic signaling effect will require careful isogenic controls and site-mutant epistasis [<a href="#ref-1" class="ref-link" title="Tumor-Suppressor Functions of the TP53 Pathway">1</a>, <a href="#ref-4" class="ref-link" title="Somatic TP53 H168Y | OncoKB">4</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>TP53</span><span class='chip'>DDR1</span><span class='chip'>MAPK1</span><span class='chip'>MAPK3</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;lung&#x27; and cell_type in [&#x27;pulmonary alveolar type 2 cell&#x27;, &#x27;pulmonary alveolar type 1 cell&#x27;, &#x27;epithelial cell of lung&#x27;] and disease == &#x27;lung adenocarcinoma&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;lung&#x27; and cell_type in [&#x27;pulmonary alveolar type 2 cell&#x27;, &#x27;pulmonary alveolar type 1 cell&#x27;, &#x27;epithelial cell of lung&#x27;] and disease == &#x27;normal&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>MAPK1</td><td>−0.239</td><td>−0.382</td><td>−83.6</td><td>7.62 &times; 10<sup>&minus;3</sup></td><td>3.05 &times; 10<sup>&minus;2</sup></td></tr><tr><td>DDR1</td><td>+0.100</td><td>0.226</td><td>29.0</td><td>2.19 &times; 10<sup>&minus;2</sup></td><td>4.39 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><div class='barrier'>Non-significant (p ≥ 0.05)</div><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>MAPK3</td><td>−0.020</td><td>−0.062</td><td>−9.9</td><td>6.43 &times; 10<sup>&minus;2</sup></td><td>8.57 &times; 10<sup>&minus;2</sup></td></tr><tr><td>TP53</td><td>−0.003</td><td>−0.011</td><td>−1.7</td><td>3.37 &times; 10<sup>&minus;1</sup></td><td>3.37 &times; 10<sup>&minus;1</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><ul><li>Human lung epithelial compartment aggregated (AT2, AT1, generic lung epithelial cell)</li><li>Comparison: lung adenocarcinoma vs normal, primary data only</li></ul><h5>Mechanistic expectations</h5><ul><li>Hypothesis is PTM/conditional: DDR1 recognition of p53-Y168 (mutation-specific) and collagen/DDR1→MAPK signaling promoting survival</li><li>mRNA-level expectations are weak/indirect: DDR1 may be higher in epithelial tumors; TP53 and MAPK1/3 mRNA not necessarily increased by pathway activation</li></ul><h5>Observed results (ln(CPTT+1) logFC; positive = higher in cancer)</h5><ul><li>DDR1: +0.10, d=0.23, q=0.044 → modest up in cancer</li><li>MAPK1: -0.24, d=-0.38, q=0.030 → decreased in cancer</li><li>MAPK3: -0.02, d=-0.06, q=0.086 → near-zero/slight decrease</li><li>TP53: -0.00, q=0.34 → no change</li></ul><h5>Alignment assessment</h5><ul><li>DDR1 upregulation in lung adenocarcinoma epithelium is directionally consistent with DDR1 involvement in carcinoma microenvironments</li><li>MAPK1/3 do not show transcriptional upregulation; MAPK1 is modestly down, which does not directly contradict a signaling-level activation model since pathway activity is post-translational</li><li>TP53 mRNA is unchanged, as expected for a mutation-driven PTM mechanism</li><li>Data lack mutation status (TP53 H168Y) and collagen/stress context, limiting interpretability</li></ul><h5>Conclusion</h5><ul><li>VERDICT = UNINFORMATIVE</li><li>Rationale: Mechanism is PTM- and condition-dependent; only modest DDR1 mRNA increase is observed and MAPK1/3/TP53 mRNA provide no coherent directional support. Confidence: low (PTM-only mechanism, multi–cell-type aggregation, no mutation/stimulus information).</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC4852799/' target='_blank' rel='noopener'>Tumor-Suppressor Functions of the TP53 Pathway</a></p><p class='muted'>Comprehensive review of p53 biology, including DNA damage response, cell-cycle arrest, apoptosis, and senescence.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC4852799</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC11641486/' target='_blank' rel='noopener'>Unraveling the Guardian: p53&#x27;s Multifaceted Role in the DNA Damage Response</a></p><p class='muted'>Review of p53 as a transcription factor orchestrating DNA repair, apoptosis, and other stress responses.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC11641486</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://www.uniprot.org/uniprotkb/P04637/entry' target='_blank' rel='noopener'>UniProtKB - P04637 (Cellular tumor antigen p53)</a></p><p class='muted'>Curated protein entry detailing domains, function, and disease associations of human p53.</p><p class='muted' style='margin-top:6px'>ID: <code>UniProtP04637</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://www.oncokb.org/gene/TP53/H168Y' target='_blank' rel='noopener'>Somatic TP53 H168Y | OncoKB</a></p><p class='muted'>Knowledgebase entry annotating TP53 H168Y within the DNA-binding domain and characterizing it as likely loss-of-function.</p><p class='muted' style='margin-top:6px'>ID: <code>OncoKBTP53H168Y</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://civicdb.org/molecular-profiles/3651/summary' target='_blank' rel='noopener'>Molecular Profiles: TP53 H168Y Summary | CIViC</a></p><p class='muted'>Community-curated summary page for TP53 H168Y; limited variant-specific evidence listed.</p><p class='muted' style='margin-top:6px'>ID: <code>CIViCH168Y</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://www.biorxiv.org/content/10.1101/2025.01.13.632887v1.full.pdf' target='_blank' rel='noopener'>EPSD 2.0: An Updated Database of Protein Phosphorylation Sites Across Eukaryotic Species</a></p><p class='muted'>Describes the updated EPSD phosphorylation database used here for site evidence.</p><p class='muted' style='margin-top:6px'>ID: <code>EPSD2025</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0138245' target='_blank' rel='noopener'>Clinical Validation of Targeted Next Generation Sequencing for Oncogenic Mutations</a></p><p class='muted'>Methodological study mentioning TP53 H168Y among variants encountered in validation contexts.</p><p class='muted' style='margin-top:6px'>ID: <code>PLOSOne2015NGSTP53</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

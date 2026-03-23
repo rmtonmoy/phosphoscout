@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CCND1 p.P18S</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>CCND1 p.P18S</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>CCND1</td></tr><tr><td>Mutation (CDS)</td><td>c.52C&gt;T</td></tr><tr><td>Mutation (AA)</td><td>p.P18S</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=P24385' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/P24385' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>CCND1 p.P18S (ENST00000227507) lies in the N-terminal region of cyclin D1; cyclin D1 drives G1/S progression via CDK4/6-mediated RB phosphorylation and is a key cancer driver and drug target [<a href="#ref-1" class="ref-link" title="Cyclin D–Cdk4,6 Drives Cell-Cycle Progression via the Rb Pathway">1</a>, <a href="#ref-2" class="ref-link" title="Molecular Pathways: Targeting the Cyclin D–CDK4/6 Axis for Cancer Treatment">2</a>]. Mutation-specific clinical annotations for P18S were not identified in quick database/web checks; COSMIC’s CCND1 protein page provides general mutation mapping but no specific P18S curation [<a href="#ref-6" class="ref-link" title="COSMIC-3D: CCND1 protein structures and mapped mutations">6</a>]. Computational analysis herein indicates a gain of an S-centered phosphosite at residue 18 that is solvent-accessible; kinase-modeling suggests substantial ST-kinase recognition gains (e.g., AKT, AMPK, RSK, PKD families) at this window [<a href="#ref-7" class="ref-link" title="In-silico PTM impact analysis for CCND1 p.P18S (this report)">7</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>CCND1 P18S creates a novel Ser18 phospho-switch predicted to recruit RSK/AKT/PKD/AMPK signaling to stabilize cyclin D1 and intensify CDK4/6→RB drive in breast cancer</h3><p>CCND1 P18S introduces a new solvent-accessible phospho-acceptor at Ser18 (center_pos=18) and is predicted to rewire kinase–substrate specificity at this window with strong gains for RPS6KA1/RSK1, AKT1, PRKD1, and PRKAA1/AMPKα1 (all direction=gain), implying a new N-terminal phosphorylation-dependent regulatory input into cyclin D1 behavior [<a href="#ref-7" class="ref-link" title="In-silico PTM impact analysis for CCND1 p.P18S (this report)">7</a>]. This new predicted Ser18-directed kinase recognition could alter cyclin D1 turnover and/or subcellular control (a testable phosphorylation-direction prediction), thereby increasing functional cyclin D–CDK4/6 activity and downstream RB phosphorylation to promote G1/S progression [<a href="#ref-1" class="ref-link" title="Cyclin D–Cdk4,6 Drives Cell-Cycle Progression via the Rb Pathway">1</a>]. This mechanism is disease-relevant in cancers driven by the cyclin D–CDK4/6 axis, including breast cancer where this pathway is a therapeutic focus [<a href="#ref-2" class="ref-link" title="Molecular Pathways: Targeting the Cyclin D–CDK4/6 Axis for Cancer Treatment">2</a>, <a href="#ref-4" class="ref-link" title="CCND1 as a Prognostic and Diagnostic Biomarker and the Therapeutic Implications">4</a>].</p><h4>Disease context</h4><ul><li>Breast cancer (including invasive ductal carcinoma; CCND1–CDK4/6 axis therapeutically targeted) [<a href="#ref-2" class="ref-link" title="Molecular Pathways: Targeting the Cyclin D–CDK4/6 Axis for Cancer Treatment">2</a>, <a href="#ref-4" class="ref-link" title="CCND1 as a Prognostic and Diagnostic Biomarker and the Therapeutic Implications">4</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>18</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 18 (S)</p><p class='muted'>Position: <strong>18</strong></p><figure class="card">  <figcaption><strong>18</strong></figcaption>  <pre class="codeblock">
+Positions:  11                                 18                                 25   
+Wildtype:   E    T    I    R    R    A    Y    <span class="mut">P</span>    D    A    N    L    L    N    D    
+Mutant:     E    T    I    R    R    A    Y    <span class="mut">S</span>    D    A    N    L    L    N    D    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>PRKAA1</td><td>0.00%</td><td>97.19%</td><td>+97.19%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>RPS6KA1</td><td>0.00%</td><td>96.78%</td><td>+96.78%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>PRKD1</td><td>0.00%</td><td>96.16%</td><td>+96.16%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>AKT1</td><td>0.00%</td><td>94.70%</td><td>+94.70%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Phospho readout: targeted MS (PRM/SRM) detects phosphorylation on CCND1 Ser18 in P18S but not WT, and its abundance changes upon acute inhibition/knockdown of one predicted kinase (e.g., RPS6KA1/RSK1, AKT1, PRKD1, or PRKAA1/AMPKα1), establishing kinase-dependency and directionality as a measurable outcome [<a href="#ref-7" class="ref-link" title="In-silico PTM impact analysis for CCND1 p.P18S (this report)">7</a>].</li><li>Mechanism-discriminating epistasis: CCND1(P18S) increases RB pathway output (e.g., pRB levels and E2F target-gene reporter activity) relative to WT, and this effect is reduced by an S18A substitution (P18S→S18A context) but not by a control mutation elsewhere, indicating that the phenotype depends on the new Ser18 site rather than generic CCND1 perturbation [<a href="#ref-1" class="ref-link" title="Cyclin D–Cdk4,6 Drives Cell-Cycle Progression via the Rb Pathway">1</a>, <a href="#ref-7" class="ref-link" title="In-silico PTM impact analysis for CCND1 p.P18S (this report)">7</a>].</li><li>Dependency shift: P18S-expressing cells show increased sensitivity to CDK4/6 inhibitors (reduced proliferation and reduced pRB) consistent with increased reliance on cyclin D–CDK4/6 output, and this sensitivity is attenuated by disrupting Ser18 phosphorylation potential (S18A) [<a href="#ref-1" class="ref-link" title="Cyclin D–Cdk4,6 Drives Cell-Cycle Progression via the Rb Pathway">1</a>, <a href="#ref-2" class="ref-link" title="Molecular Pathways: Targeting the Cyclin D–CDK4/6 Axis for Cancer Treatment">2</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Isogenic breast epithelial or breast cancer cell line engineered to express CCND1 WT vs CCND1 P18S at near-endogenous levels (CRISPR knock-in or cDNA add-back after CCND1 knockout) [<a href="#ref-2" class="ref-link" title="Molecular Pathways: Targeting the Cyclin D–CDK4/6 Axis for Cancer Treatment">2</a>].</li><li>CDK4/6-inhibitor–responsive breast cancer models as pathway-relevant systems [<a href="#ref-2" class="ref-link" title="Molecular Pathways: Targeting the Cyclin D–CDK4/6 Axis for Cancer Treatment">2</a>].</li></ul><h4>Assays</h4><ul><li>Targeted phosphoproteomics (PRM/SRM) for CCND1 pSer18; parallel immunoprecipitation of CCND1 to enrich the peptide [<a href="#ref-7" class="ref-link" title="In-silico PTM impact analysis for CCND1 p.P18S (this report)">7</a>].</li><li>Kinase perturbation: RSK, AKT, PKD, or AMPK inhibition/CRISPRi followed by pSer18 MS quantification to map which kinase(s) control Ser18 phosphorylation in cells (directionality determined empirically) [<a href="#ref-7" class="ref-link" title="In-silico PTM impact analysis for CCND1 p.P18S (this report)">7</a>].</li><li>Functional readouts: pRB immunoblotting, E2F transcriptional reporter, cell-cycle profiling (EdU/BrdU), and proliferation assays ± CDK4/6 inhibitor to connect Ser18 state to RB pathway output and growth [<a href="#ref-1" class="ref-link" title="Cyclin D–Cdk4,6 Drives Cell-Cycle Progression via the Rb Pathway">1</a>, <a href="#ref-2" class="ref-link" title="Molecular Pathways: Targeting the Cyclin D–CDK4/6 Axis for Cancer Treatment">2</a>].</li><li>Epistasis/rescue: compare CCND1 WT, P18S, and P18S+S18A (or S18D/E phosphomimetic) for pRB/proliferation; then test whether kinase inhibition phenocopies S18A and whether phosphomimetic rescues kinase-inhibition effects on the CCND1-dependent phenotype [<a href="#ref-1" class="ref-link" title="Cyclin D–Cdk4,6 Drives Cell-Cycle Progression via the Rb Pathway">1</a>, <a href="#ref-7" class="ref-link" title="In-silico PTM impact analysis for CCND1 p.P18S (this report)">7</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for CCND1 expression level (tag-free, matched expression) because abundance alone impacts pRB and proliferation [<a href="#ref-1" class="ref-link" title="Cyclin D–Cdk4,6 Drives Cell-Cycle Progression via the Rb Pathway">1</a>].</li><li>Confirm that observed effects are CDK4/6-dependent by co-treating with CDK4/6 inhibitors and/or CDK4/6 knockdown, to separate cyclin D1 scaffolding effects from CDK activity [<a href="#ref-2" class="ref-link" title="Molecular Pathways: Targeting the Cyclin D–CDK4/6 Axis for Cancer Treatment">2</a>].</li><li>Include a phospho-enrichment/technical control to ensure Ser18 peptide detectability and avoid false negatives in MS workflows [<a href="#ref-7" class="ref-link" title="In-silico PTM impact analysis for CCND1 p.P18S (this report)">7</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>Because Ser18 is newly created, phospho-specific antibodies may not exist; targeted MS after CCND1 immunoprecipitation is the most direct validation path for site occupancy and kinase dependency [<a href="#ref-7" class="ref-link" title="In-silico PTM impact analysis for CCND1 p.P18S (this report)">7</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>Kinase-events indicate predicted substrate recognition changes, not actual phosphorylation stoichiometry; directionality and responsible kinase(s) must be experimentally determined with site-resolved phospho readouts [<a href="#ref-7" class="ref-link" title="In-silico PTM impact analysis for CCND1 p.P18S (this report)">7</a>].</li><li>Direct literature support for a native regulatory role of CCND1 Ser18 is not provided; the hypothesis relies on the novelty of a mutation-created site plus well-established downstream CCND1 biology [<a href="#ref-1" class="ref-link" title="Cyclin D–Cdk4,6 Drives Cell-Cycle Progression via the Rb Pathway">1</a>, <a href="#ref-7" class="ref-link" title="In-silico PTM impact analysis for CCND1 p.P18S (this report)">7</a>].</li><li>Multiple kinases are predicted to gain recognition at Ser18, so redundancy may complicate attribution to a single kinase without combinatorial perturbation [<a href="#ref-7" class="ref-link" title="In-silico PTM impact analysis for CCND1 p.P18S (this report)">7</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>CCND1</span><span class='chip'>AKT1</span><span class='chip'>RPS6KA1</span><span class='chip'>PRKD1</span><span class='chip'>PRKAA1</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;breast&#x27; and cell_type == &#x27;luminal epithelial cell of mammary gland&#x27; and disease == &#x27;invasive ductal breast carcinoma&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;breast&#x27; and cell_type == &#x27;luminal epithelial cell of mammary gland&#x27; and disease == &#x27;normal&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>PRKD1</td><td>−0.066</td><td>−0.202</td><td>−66.9</td><td>9.51 &times; 10<sup>&minus;3</sup></td><td>2.86 &times; 10<sup>&minus;2</sup></td></tr><tr><td>CCND1</td><td>+0.424</td><td>0.711</td><td>55.6</td><td>1.15 &times; 10<sup>&minus;2</sup></td><td>2.86 &times; 10<sup>&minus;2</sup></td></tr><tr><td>PRKAA1</td><td>−0.112</td><td>−0.257</td><td>−33.2</td><td>1.92 &times; 10<sup>&minus;2</sup></td><td>3.19 &times; 10<sup>&minus;2</sup></td></tr><tr><td>RPS6KA1</td><td>−0.027</td><td>−0.109</td><td>−14.3</td><td>4.46 &times; 10<sup>&minus;2</sup></td><td>5.57 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><div class='barrier'>Non-significant (p ≥ 0.05)</div><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>AKT1</td><td>−0.004</td><td>−0.009</td><td>−0.9</td><td>5.24 &times; 10<sup>&minus;1</sup></td><td>5.24 &times; 10<sup>&minus;1</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><ul><li>Tissue/cell: human breast, luminal epithelial cell of mammary gland</li><li>Comparison: invasive ductal breast carcinoma vs normal (primary-data only)</li><li>Genes queried: CCND1, AKT1, RPS6KA1, PRKD1, PRKAA1</li></ul><h5>Mechanistic expectations</h5><ul><li>Hypothesis: CCND1 P18S creates an AKT/RSK/PKD/AMPK-recognized phospho-switch that stabilizes cyclin D1, sustaining CDK4/6→RB/E2F</li><li>PTM-centric; does not require kinase mRNA upregulation</li><li>If pathway is sustained in tumor epithelium, CCND1 mRNA may be elevated; kinase activity can be high without mRNA increase</li></ul><h5>Observed results (ln(CPTT+1) scale)</h5><ul><li>CCND1: +0.424 logFC, d=0.711, q=0.0286 (higher in tumor)</li><li>AKT1: -0.004 logFC, d=-0.009, q=0.524 (no change)</li><li>RPS6KA1: -0.027 logFC, d=-0.109, q=0.0557 (slightly lower)</li><li>PRKD1: -0.066 logFC, d=-0.202, q=0.0286 (lower)</li><li>PRKAA1: -0.112 logFC, d=-0.257, q=0.0319 (lower)</li></ul><h5>Alignment assessment</h5><ul><li>Strong CCND1 upregulation in tumor epithelium is consistent with sustained cyclin D output but is not mutation-specific</li><li>Kinase transcripts are unchanged to modestly decreased; scRNA cannot assess phosphorylation/activity, so this neither supports nor contradicts the PTM-based rewiring</li><li>No coherent kinase mRNA up-pattern to bolster the proposed kinase-bias mechanism</li></ul><h5>Conclusion</h5><ul><li>Verdict = UNINFORMATIVE</li><li>CCND1 is robustly increased in relevant tumor cells, but kinase mRNA patterns do not illuminate the proposed phospho-switch; phosphorylation/activity-level assays or mutation-stratified single-cell data are needed</li><li>Confidence: medium-low (good cellular context and signal for CCND1; PTM-centric mechanism not well captured by mRNA).</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC6800134/' target='_blank' rel='noopener'>Cyclin D–Cdk4,6 Drives Cell-Cycle Progression via the Rb Pathway</a></p><p class='muted'>Review and mechanistic work detailing how cyclin D–CDK4/6 phosphorylates RB to promote G1/S transition and cell-cycle control.</p><p class='muted' style='margin-top:6px'>ID: <code>Topacio2019PMC6800134</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://aacrjournals.org/clincancerres/article/21/13/2905/117322/Molecular-Pathways-Targeting-the-Cyclin-D-CDK4-6' target='_blank' rel='noopener'>Molecular Pathways: Targeting the Cyclin D–CDK4/6 Axis for Cancer Treatment</a></p><p class='muted'>Perspective on the oncogenic role of cyclin D–CDK4/6, mechanisms of dysregulation, and the clinical rationale for CDK4/6 inhibitors.</p><p class='muted' style='margin-top:6px'>ID: <code>Hamilton2015ClinCancerRes</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://www.frontiersin.org/articles/10.3389/fonc.2022.949688/full' target='_blank' rel='noopener'>Degradation strategy of cyclin D1 in cancer cells and the potential therapeutic implications</a></p><p class='muted'>Review of cyclin D1 biology in cancer, turnover/degradation mechanisms, and therapeutic considerations.</p><p class='muted' style='margin-top:6px'>ID: <code>Li2022FrontOncol</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC11346133/' target='_blank' rel='noopener'>CCND1 as a Prognostic and Diagnostic Biomarker and the Therapeutic Implications</a></p><p class='muted'>Recent review summarizing CCND1 function and biomarker roles across cancers.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC11346133</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://www.nature.com/articles/s41389-020-00266-y' target='_blank' rel='noopener'>The membrane-associated form of cyclin D1 enhances cellular migratory ability</a></p><p class='muted'>Study describing noncanonical functions of cyclin D1 and its role in oncogenic phenotypes.</p><p class='muted' style='margin-top:6px'>ID: <code>NatOncogene2020CyclinD1Membrane</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://cancer.sanger.ac.uk/cosmic3d/protein/CCND1' target='_blank' rel='noopener'>COSMIC-3D: CCND1 protein structures and mapped mutations</a></p><p class='muted'>COSMIC-3D resource showing CCND1 structures and mapped somatic mutations.</p><p class='muted' style='margin-top:6px'>ID: <code>COSMIC3D_CCND1</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='N/A' target='_blank' rel='noopener'>In-silico PTM impact analysis for CCND1 p.P18S (this report)</a></p><p class='muted'>Computational extraction of peptide windows, phosphosite evidence filtering, solvent accessibility via AlphaFold/DSSP, and kinase specificity modeling.</p><p class='muted' style='margin-top:6px'>ID: <code>ThisWork2026</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TCF3 p.G431S</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>TCF3 p.G431S</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>TCF3</td></tr><tr><td>Mutation (CDS)</td><td>c.1291G&gt;A</td></tr><tr><td>Mutation (AA)</td><td>p.G431S</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=resolved' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/resolved' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>TCF3 p.G431S (c.1291G&gt;A; ENST00000262965) has been observed in sequencing datasets, including an AITL cohort (reported as c.1291_1293delGGCinsAGT; p.G431S) and in a WES study, but with uncertain clinical significance [<a href="#ref-5" class="ref-link" title="Table S4 Gene mutation results in 37 AITL patients by TES (659 genes)">5</a>, <a href="#ref-6" class="ref-link" title="Whole exome sequencing identifies novel DYT1 dystonia (preprint)">6</a>]. Gene-level evidence links TCF3 dysfunction to immunodeficiency and B-cell leukemogenesis [<a href="#ref-1" class="ref-link" title="Entry - 147141 - TRANSCRIPTION FACTOR 3; TCF3">1</a>, <a href="#ref-2" class="ref-link" title="TCF3 haploinsufficiency defined by immune, clinical, gene-dosage–dependent phenotypes">2</a>, <a href="#ref-3" class="ref-link" title="Homozygous transcription factor 3 gene (TCF3) mutation is associated with severe hypogammaglobulinemia and B-cell acute lymphoblastic leukemia">3</a>]. Within the 29-aa region surrounding G431, we identified one evidence-supported phosphosite window centered on S431 that is solvent-accessible and represents a gain of an S/T phospho-acceptor. Kinase-specificity analysis indicates substantial predicted increases at this new site for multiple CDKs (e.g., CDK2/4/6/8/9) and MAPKs (e.g., MAPK1/3/8–14), as well as NLK and PRP4K (internal analysis).</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>TCF3 G431S creates a novel S431 phospho-acceptor with predicted MAPK/CDK docking that promotes signal-dependent E2A turnover, weakening B-cell differentiation control in leukemic contexts</h3><p>The TCF3 (E2A) G431S substitution creates a new, solvent-accessible phospho-acceptor at S431 (center_pos=431) within the local sequence ALASGFTSPMSLGGR, with predicted kinase-substrate specificity gains for ERK1/2 (MAPK3/MAPK1; gain) and multiple CDKs (e.g., CDK2/CDK4/CDK6; gain) at this new site (prediction of recognition/compatibility, not measured phosphorylation) [<a href="#ref-5" class="ref-link" title="Table S4 Gene mutation results in 37 AITL patients by TES (659 genes)">5</a>]. Because MAPK pathway activity has been linked to increased phosphorylation of E2A-encoded proteins and to accelerated proteasome-mediated turnover of E47 in B-cell precursors, S431 creation is hypothesized to provide a new MAPK/CDK-controlled phospho-switch that increases E2A ubiquitination and degradation (to be tested by phospho- and protein-stability assays) [<a href="#ref-3" class="ref-link" title="Homozygous transcription factor 3 gene (TCF3) mutation is associated with severe hypogammaglobulinemia and B-cell acute lymphoblastic leukemia">3</a>]. Reduced functional E2A dosage/activity is disease-relevant because germline TCF3 defects are associated with hypogammaglobulinemia and B-ALL, consistent with a model where S431-dependent E2A destabilization contributes to impaired B-lineage transcriptional control and leukemogenesis [<a href="#ref-1" class="ref-link" title="Entry - 147141 - TRANSCRIPTION FACTOR 3; TCF3">1</a>, <a href="#ref-2" class="ref-link" title="TCF3 haploinsufficiency defined by immune, clinical, gene-dosage–dependent phenotypes">2</a>, <a href="#ref-3" class="ref-link" title="Homozygous transcription factor 3 gene (TCF3) mutation is associated with severe hypogammaglobulinemia and B-cell acute lymphoblastic leukemia">3</a>].</p><h4>Disease context</h4><ul><li>B-cell acute lymphoblastic leukemia (B-ALL) [<a href="#ref-3" class="ref-link" title="Homozygous transcription factor 3 gene (TCF3) mutation is associated with severe hypogammaglobulinemia and B-cell acute lymphoblastic leukemia">3</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>431</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 431 (S)</p><p class='muted'>Position: <strong>431</strong></p><figure class="card">  <figcaption><strong>431</strong></figcaption>  <pre class="codeblock">
+Positions:  424                                431                                438  
+Wildtype:   A    L    A    S    G    F    T    <span class="mut">G</span>    P    M    S    L    G    G    R    
+Mutant:     A    L    A    S    G    F    T    <span class="mut">S</span>    P    M    S    L    G    G    R    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>CDK6</td><td>0.00%</td><td>76.67%</td><td>+76.67%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>CDK4</td><td>0.00%</td><td>75.82%</td><td>+75.82%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>MAPK3</td><td>0.00%</td><td>71.11%</td><td>+71.11%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>CDK2</td><td>0.00%</td><td>70.53%</td><td>+70.53%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>MAPK1</td><td>0.00%</td><td>70.38%</td><td>+70.38%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (PRM/SRM) detects a mutant-specific phosphopeptide containing pS431 in TCF3 G431S cells but not in WT, and its abundance changes upon MEK/ERK inhibition (e.g., trametinib) or CDK4/6 inhibition (e.g., palbociclib), establishing kinase-coupled regulation at S431 (directionality to be empirically determined) [<a href="#ref-3" class="ref-link" title="Homozygous transcription factor 3 gene (TCF3) mutation is associated with severe hypogammaglobulinemia and B-cell acute lymphoblastic leukemia">3</a>, <a href="#ref-5" class="ref-link" title="Table S4 Gene mutation results in 37 AITL patients by TES (659 genes)">5</a>].</li><li>Compared with WT, TCF3 G431S shows reduced steady-state TCF3/E47 protein and/or shorter protein half-life by cycloheximide chase, with partial rescue by proteasome inhibition (e.g., MG132), consistent with phosphorylation-coupled turnover (to be tested) [<a href="#ref-3" class="ref-link" title="Homozygous transcription factor 3 gene (TCF3) mutation is associated with severe hypogammaglobulinemia and B-cell acute lymphoblastic leukemia">3</a>].</li><li>Mechanism-discriminating epistasis: an S431A (phospho-null) edit in the G431S background (i.e., reverting the new acceptor function while keeping local sequence context controlled) abolishes the kinase-inhibitor sensitivity of TCF3 stability and restores E2A-dependent transcriptional reporter activity relative to G431S, supporting site causality rather than unrelated structural effects [<a href="#ref-3" class="ref-link" title="Homozygous transcription factor 3 gene (TCF3) mutation is associated with severe hypogammaglobulinemia and B-cell acute lymphoblastic leukemia">3</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>B-ALL-relevant human cell line with measurable TCF3/E2A activity (e.g., NALM-6 or REH) engineered to express TCF3 WT vs G431S at near-endogenous levels (CRISPR knock-in preferred) [<a href="#ref-3" class="ref-link" title="Homozygous transcription factor 3 gene (TCF3) mutation is associated with severe hypogammaglobulinemia and B-cell acute lymphoblastic leukemia">3</a>].</li><li>Primary human CD34+ in vitro B-cell differentiation system with knock-in/overexpression of WT vs G431S to test developmental phenotypes linked to E2A dosage [<a href="#ref-2" class="ref-link" title="TCF3 haploinsufficiency defined by immune, clinical, gene-dosage–dependent phenotypes">2</a>].</li></ul><h4>Assays</h4><ul><li>Targeted phosphoproteomics for the S431-containing peptide ± MEK/ERK inhibitor and ± CDK4/6 inhibitor to test kinase-coupled phosphorylation at the created site (phospho readout required because kinase-event inputs are specificity predictions, not phosphorylation measurements) [<a href="#ref-5" class="ref-link" title="Table S4 Gene mutation results in 37 AITL patients by TES (659 genes)">5</a>].</li><li>Cycloheximide chase + western blot for TCF3/E47 (and ubiquitination pull-down if feasible) ± MG132 to test proteasome-linked stability effects [<a href="#ref-3" class="ref-link" title="Homozygous transcription factor 3 gene (TCF3) mutation is associated with severe hypogammaglobulinemia and B-cell acute lymphoblastic leukemia">3</a>].</li><li>E2A transcriptional output: E-box luciferase reporter and/or qPCR for canonical B-lineage targets to connect molecular changes to functional transcription (assay choice guided by E2A biology) [<a href="#ref-3" class="ref-link" title="Homozygous transcription factor 3 gene (TCF3) mutation is associated with severe hypogammaglobulinemia and B-cell acute lymphoblastic leukemia">3</a>].</li><li>Site perturbation: compare G431S vs G431S+S431A (phospho-null) and G431S+S431D/E (phosphomimetic surrogate) constructs/edits to test whether the introduced acceptor is necessary/sufficient for stability/transcription phenotypes [<a href="#ref-3" class="ref-link" title="Homozygous transcription factor 3 gene (TCF3) mutation is associated with severe hypogammaglobulinemia and B-cell acute lymphoblastic leukemia">3</a>].</li><li>Kinase perturbation: MEK/ERK inhibition and CDK4/6 inhibition; test whether each selectively modulates pS431 signal and downstream stability/transcription phenotypes in G431S but not WT [<a href="#ref-3" class="ref-link" title="Homozygous transcription factor 3 gene (TCF3) mutation is associated with severe hypogammaglobulinemia and B-cell acute lymphoblastic leukemia">3</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for TCF3 isoform usage and expression level (overexpression can artifactually change turnover); match WT and mutant expression using knock-in or inducible single-copy systems [<a href="#ref-2" class="ref-link" title="TCF3 haploinsufficiency defined by immune, clinical, gene-dosage–dependent phenotypes">2</a>].</li><li>Verify that any stability changes are not due to altered mRNA abundance by measuring TCF3 transcript levels alongside protein half-life assays [<a href="#ref-2" class="ref-link" title="TCF3 haploinsufficiency defined by immune, clinical, gene-dosage–dependent phenotypes">2</a>].</li><li>Include a kinase-inhibitor panel control (inactive analog or orthogonal inhibitor) to reduce off-target interpretation [<a href="#ref-3" class="ref-link" title="Homozygous transcription factor 3 gene (TCF3) mutation is associated with severe hypogammaglobulinemia and B-cell acute lymphoblastic leukemia">3</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>Because S431 is mutation-created, a phospho-specific antibody is unlikely to exist; targeted MS (PRM) is the most direct readout for pS431 and can be paired with inhibitor perturbations to test kinase coupling and directionality [<a href="#ref-5" class="ref-link" title="Table S4 Gene mutation results in 37 AITL patients by TES (659 genes)">5</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>The kinase-event data encode predicted substrate specificity rewiring at the created S431 site, not observed phosphorylation; direct pS431 measurement is required to establish whether phosphorylation increases and which kinase dominates in cells [<a href="#ref-5" class="ref-link" title="Table S4 Gene mutation results in 37 AITL patients by TES (659 genes)">5</a>].</li><li>The provided literature does not specifically map residue 431 function in TCF3; the hypothesis extrapolates from reported coupling of MAPK activity, E2A phosphorylation, and E47 turnover in B-cell precursors and must be experimentally localized to S431 [<a href="#ref-3" class="ref-link" title="Homozygous transcription factor 3 gene (TCF3) mutation is associated with severe hypogammaglobulinemia and B-cell acute lymphoblastic leukemia">3</a>].</li><li>G431S was reported in an AITL cohort but the disease mechanism proposed here is grounded primarily in B-cell contexts where TCF3 dosage is established to be relevant; relevance to AITL would require additional disease-specific functional support beyond the provided sources [<a href="#ref-3" class="ref-link" title="Homozygous transcription factor 3 gene (TCF3) mutation is associated with severe hypogammaglobulinemia and B-cell acute lymphoblastic leukemia">3</a>, <a href="#ref-5" class="ref-link" title="Table S4 Gene mutation results in 37 AITL patients by TES (659 genes)">5</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>TCF3</span><span class='chip'>MAPK1</span><span class='chip'>MAPK3</span><span class='chip'>CDK2</span><span class='chip'>CDK4</span><span class='chip'>CDK6</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;blood&#x27; and cell_type in [&#x27;pro-B cell&#x27;,&#x27;precursor B cell&#x27;,&#x27;immature B cell&#x27;,&#x27;mature B cell&#x27;] and disease == &#x27;B-cell acute lymphoblastic leukemia&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;blood&#x27; and cell_type in [&#x27;pro-B cell&#x27;,&#x27;precursor B cell&#x27;,&#x27;immature B cell&#x27;,&#x27;mature B cell&#x27;] and disease == &#x27;normal&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>CDK6</td><td>+1.176</td><td>1.414</td><td>202.4</td><td>3.15 &times; 10<sup>&minus;3</sup></td><td>1.89 &times; 10<sup>&minus;2</sup></td></tr><tr><td>TCF3</td><td>+0.649</td><td>0.808</td><td>99.5</td><td>6.40 &times; 10<sup>&minus;3</sup></td><td>1.92 &times; 10<sup>&minus;2</sup></td></tr><tr><td>CDK2</td><td>+0.056</td><td>0.235</td><td>29.1</td><td>2.19 &times; 10<sup>&minus;2</sup></td><td>4.38 &times; 10<sup>&minus;2</sup></td></tr><tr><td>CDK4</td><td>+0.062</td><td>0.141</td><td>13.4</td><td>4.75 &times; 10<sup>&minus;2</sup></td><td>7.13 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><div class='barrier'>Non-significant (p ≥ 0.05)</div><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>MAPK3</td><td>+0.033</td><td>0.100</td><td>9.6</td><td>6.58 &times; 10<sup>&minus;2</sup></td><td>7.90 &times; 10<sup>&minus;2</sup></td></tr><tr><td>MAPK1</td><td>+0.006</td><td>0.012</td><td>1.0</td><td>4.99 &times; 10<sup>&minus;1</sup></td><td>4.99 &times; 10<sup>&minus;1</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><ul><li>Human blood B-lineage subsets (pro-B, precursor B, immature B, mature B)</li><li>Comparison = B-ALL vs normal; ln(CPTT+1) scale</li></ul><h5>Mechanistic expectations</h5><ul><li>If TCF3 G431S enables MAPK/CDK-dependent phosphorylation leading to E2A degradation, disease-relevant B cells should show available kinase machinery (MAPK/CDKs)</li><li>TCF3 mRNA direction is not mandated (PTM/stability mechanism), but compensatory upregulation could occur</li></ul><h5>Observed results</h5><ul><li>CDK6 strongly up in B-ALL (logFC +1.176, d 1.41, q 0.0189)</li><li>CDK2 up (logFC +0.056, d 0.235, q 0.0438)</li><li>CDK4 modest up (logFC +0.062, d 0.141, q 0.0713)</li><li>MAPK3 slight trend up (d 0.100, q 0.0790); MAPK1 ~no change (q ~0.50)</li><li>TCF3 mRNA higher in B-ALL (logFC +0.649, d 0.808, q 0.0192)</li></ul><h5>Alignment assessment</h5><ul><li>Multiple kinases implicated by the hypothesis (notably CDK6, also CDK2/CDK4) show coordinated, non-trivial elevation in leukemic B cells → consistent with increased phosphorylation capacity</li><li>MAPK3 shows a small upward trend; MAPK1 stable → partial, not contradictory</li><li>Elevated TCF3 transcript is compatible with a proteostasis-loss model (compensatory transcription despite faster protein turnover) and does not contradict a PTM-driven degradation mechanism</li></ul><h5>Conclusion</h5><ul><li>SUPPORTS</li><li>Coordinated upregulation of CDK6 (strong) and CDK2/CDK4 (modest) in B-ALL B cells provides transcriptional support for the proposed kinase-availability arm of the TCF3 G431S phospho-switch model; MAPK signal is weak but not opposing; TCF3 mRNA increase is compatible with the hypothesized post-translational destabilization</li><li>Confidence: medium (mechanism is PTM-level; mRNA-only evidence; combined B-cell subsets).</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://omim.org/entry/147141' target='_blank' rel='noopener'>Entry - 147141 - TRANSCRIPTION FACTOR 3; TCF3</a></p><p class='muted'>OMIM entry describing TCF3 (E2A), encoding E12/E47 bHLH transcription factors and their roles in development and disease.</p><p class='muted' style='margin-top:6px'>ID: <code>OMIM147141TCF3</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://www.sciencedirect.com/science/article/pii/S0091674923007121' target='_blank' rel='noopener'>TCF3 haploinsufficiency defined by immune, clinical, gene-dosage–dependent phenotypes</a></p><p class='muted'>Study describing immune and clinical phenotypes of TCF3 haploinsufficiency with B-cell defects and dosage dependence.</p><p class='muted' style='margin-top:6px'>ID: <code>JACI2023Haploinsufficiency</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/28532655/' target='_blank' rel='noopener'>Homozygous transcription factor 3 gene (TCF3) mutation is associated with severe hypogammaglobulinemia and B-cell acute lymphoblastic leukemia</a></p><p class='muted'>Case report linking homozygous TCF3 mutation to severe hypogammaglobulinemia and B-ALL.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID28532655</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://www.mycancergenome.org/content/gene/tcf3/' target='_blank' rel='noopener'>TCF3 - My Cancer Genome</a></p><p class='muted'>Overview of TCF3 (E2A) gene functions and relevance in cancer, including translocations in leukemia.</p><p class='muted' style='margin-top:6px'>ID: <code>MyCancerGenomeTCF3</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='http://article.cjcrcn.org/article/exportSuppl/TableS4/10.21147/j.issn.1000-9604.2023.05.10?pageType=en' target='_blank' rel='noopener'>Table S4 Gene mutation results in 37 AITL patients by TES (659 genes)</a></p><p class='muted'>Supplemental table listing TCF3 p.G431S (NM_003200.3) among mutations detected in AITL patients.</p><p class='muted' style='margin-top:6px'>ID: <code>AITL2023TableS4</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://www.biorxiv.org/content/10.1101/2020.03.15.993113v1.full.pdf' target='_blank' rel='noopener'>Whole exome sequencing identifies novel DYT1 dystonia (preprint)</a></p><p class='muted'>Preprint listing TCF3 G431S among candidate variants in a WES dataset; clinical significance not established.</p><p class='muted' style='margin-top:6px'>ID: <code>bioRxiv2020DYT1</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

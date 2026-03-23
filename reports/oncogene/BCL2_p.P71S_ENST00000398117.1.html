@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BCL2 p.P71S</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>BCL2 p.P71S</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>BCL2</td></tr><tr><td>Mutation (CDS)</td><td>c.211C&gt;T</td></tr><tr><td>Mutation (AA)</td><td>p.P71S</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure</strong></figcaption><p class='muted'>No structure could be resolved for this report.</p></figure><div class='card'><p>BCL2 p.P71S lies adjacent to the Ser70 phosphorylation hotspot that modulates BCL-2 function and integrates MAPK signaling [<a href="#ref-3" class="ref-link" title="Regulation of Bcl2 Phosphorylation and Potential Significance for Apoptosis">3</a>, <a href="#ref-4" class="ref-link" title="Glycochenodeoxycholate induces Bcl-2 phosphorylation at Ser70 via ERK1/2">4</a>]. Differential scanning around P71S indicates a mutation-gained S71 site with broad predicted ST-kinase recognition increases.</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>BCL2 P71S creates an AKT-recognized phospho-switch at S71 that functionally substitutes for canonical S70 control, promoting apoptosis resistance in BCL2-driven B-cell lymphoma</h3><p>P71S introduces S71 and predicts strong AKT1/2/3 recognition gains adjacent to the Ser70 hotspot, offering an AKT-dependent route to tune BCL-2’s anti-apoptotic function in lymphoma (prediction; requires phospho validation) [<a href="#ref-1" class="ref-link" title="Anti-apoptotic BCL-2 family members in development">1</a>, <a href="#ref-2" class="ref-link" title="BCL-2 Family Proteins: Critical Checkpoints of Apoptotic Cell Death">2</a>, <a href="#ref-3" class="ref-link" title="Regulation of Bcl2 Phosphorylation and Potential Significance for Apoptosis">3</a>, <a href="#ref-4" class="ref-link" title="Glycochenodeoxycholate induces Bcl-2 phosphorylation at Ser70 via ERK1/2">4</a>].</p><h4>Disease context</h4><ul><li>Follicular lymphoma (BCL2-driven B-cell lymphoma) [<a href="#ref-2" class="ref-link" title="BCL-2 Family Proteins: Critical Checkpoints of Apoptotic Cell Death">2</a>, <a href="#ref-5" class="ref-link" title="BCL2 c.211C&gt;T (p.P71S) variant aggregation">5</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>71</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 71 (S)</p><p class='muted'>Position: <strong>71</strong></p><figure class="card">  <figcaption><strong>71</strong></figcaption>  <pre class="codeblock">
+Positions:  64                                 71                                 78   
+Wildtype:   D    P    V    A    R    T    S    <span class="mut">P</span>    L    Q    T    P    A    A    P    
+Mutant:     D    P    V    A    R    T    S    <span class="mut">S</span>    L    Q    T    P    A    A    P    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>AKT3</td><td>0.00%</td><td>90.96%</td><td>+90.96%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>AKT1</td><td>0.00%</td><td>90.82%</td><td>+90.82%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>AKT2</td><td>0.00%</td><td>90.11%</td><td>+90.11%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted MS detects BCL2 pS71 in P71S cells (not WT) and decreases with AKT pathway inhibition (direction to be measured).</li><li>AKT1/2/3 kinase assays phosphorylate S71 peptide more than WT P71 peptide; S71A abrogates signal.</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Isogenic B-cell lymphoma lines with BCL2 WT vs P71S</li></ul><h4>Assays</h4><ul><li>Targeted phosphoproteomics for pS71 and pS70</li><li>Apoptosis assays under stress</li><li>AKT vs MNK perturbation dependency tests</li></ul><h4>Controls and confounders</h4><ul><li>Control BCL2 abundance/localization</li><li>Include S70 perturbation arm</li><li>Confirm pathway engagement (pAKT substrates, p-eIF4E)</li></ul><h4>Feasibility notes</h4><p class='muted'>If no pS71 antibody, use targeted MS.</p></details><details class='details' open><summary>Limitations</summary><ul><li>Predicted kinase recognition; phosphorylation must be measured.</li><li>Attribution between S71 (AKT) vs S70 (MNK) requires epistasis.</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>BCL2</span><span class='chip'>AKT1</span><span class='chip'>AKT2</span><span class='chip'>AKT3</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;lymph node&#x27; and cell_type == &#x27;B cell&#x27; and disease == &#x27;follicular lymphoma&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;lymph node&#x27; and cell_type == &#x27;B cell&#x27; and disease == &#x27;normal&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>BCL2</td><td>−1.019</td><td>−1.072</td><td>−86.4</td><td>1.69 &times; 10<sup>&minus;4</sup></td><td>6.76 &times; 10<sup>&minus;4</sup></td></tr><tr><td>AKT3</td><td>−0.787</td><td>−0.980</td><td>−113.4</td><td>5.61 &times; 10<sup>&minus;3</sup></td><td>1.12 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><div class='barrier'>Non-significant (p ≥ 0.05)</div><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>AKT1</td><td>−0.045</td><td>−0.172</td><td>−8.7</td><td>7.27 &times; 10<sup>&minus;2</sup></td><td>9.70 &times; 10<sup>&minus;2</sup></td></tr><tr><td>AKT2</td><td>−0.045</td><td>−0.117</td><td>−4.7</td><td>1.35 &times; 10<sup>&minus;1</sup></td><td>1.35 &times; 10<sup>&minus;1</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><p>Tissue=lymph node</p><p>Cell type=B cell</p><p>Disease=follicular lymphoma vs normal</p><p>Genes tested=BCL2, AKT1, AKT2, AKT3</p><h5>Observed</h5><p>BCL2 logFC -1.02 (q=6.8e-4); AKT3 logFC -0.79 (q=0.011); AKT1/AKT2 small decreases (q=0.097/0.135)</p><p><strong>Verdict:</strong> UNINFORMATIVE</p><p><strong>Confidence:</strong> low</p></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC5729530/' target='_blank' rel='noopener'>Anti-apoptotic BCL-2 family members in development</a></p><p class='muted'>Review of BCL-2 family apoptosis control.</p><p class='muted' style='margin-top:6px'>ID: <code>Opferman2018CDD</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://aacrjournals.org/clincancerres/article/13/24/7254/194467/BCL-2-Family-Proteins-Critical-Checkpoints-of' target='_blank' rel='noopener'>BCL-2 Family Proteins: Critical Checkpoints of Apoptotic Cell Death</a></p><p class='muted'>BCL-2 family as survival checkpoints in cancer.</p><p class='muted' style='margin-top:6px'>ID: <code>Walensky2007CCR</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://academic.oup.com/jncimono/article/2000/28/30/888421' target='_blank' rel='noopener'>Regulation of Bcl2 Phosphorylation and Potential Significance for Apoptosis</a></p><p class='muted'>Discusses Ser70 region regulation.</p><p class='muted' style='margin-top:6px'>ID: <code>Haldar2000JNCIMonographs</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://www.spandidos-publications.com/10.3892/or.2017.5830' target='_blank' rel='noopener'>Glycochenodeoxycholate induces Bcl-2 phosphorylation at Ser70 via ERK1/2</a></p><p class='muted'>ERK1/2-linked BCL-2 Ser70 phosphorylation.</p><p class='muted' style='margin-top:6px'>ID: <code>Du2017OncolRep</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://bibliome.ai/GRCh38/variant/18-63318456-G-A' target='_blank' rel='noopener'>BCL2 c.211C&gt;T (p.P71S) variant aggregation</a></p><p class='muted' style='margin-top:6px'>ID: <code>BibliomeAI_BCL2_P71S</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

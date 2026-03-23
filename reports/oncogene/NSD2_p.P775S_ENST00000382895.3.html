@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NSD2 p.P775S</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>NSD2 p.P775S</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>NSD2</td></tr><tr><td>Mutation (CDS)</td><td>c.2323C&gt;T</td></tr><tr><td>Mutation (AA)</td><td>p.P775S</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure</strong></figcaption><p class='muted'>No structure could be resolved for this report.</p></figure><div class='card'><p>NSD2 P775S (ENST00000382895) introduces a serine at residue 775, generating a de novo S/T phospho-acceptor in a local motif and lying outside the catalytic SET domain based on canonical maps [<a href="#ref-6" class="ref-link" title="NSD2 (nuclear receptor binding SET domain protein 2) gene dossier">6</a>, <a href="#ref-7" class="ref-link" title="PHD finger 3 in NSD2 (InterPro entry CD15654)">7</a>]. In silico phosphosite screening around the variant detected a central S at 775 with solvent accessibility (RSA ≥ 0.1), indicating phosphorylation is structurally permissible [<a href="#ref-9" class="ref-link" title="Internal in silico PTM analysis for NSD2 P775S">9</a>]. Kinase-specificity analysis on the 15-mer window predicted substantial gain in S/T-kinase recognition for TRPM6 and TRPM7 in the mutant relative to wildtype [<a href="#ref-9" class="ref-link" title="Internal in silico PTM analysis for NSD2 P775S">9</a>]. While NSD2 dysregulation is well linked to myeloma and other cancers, no direct clinical reports specific to P775S were identified in this survey [<a href="#ref-1" class="ref-link" title="NSD2 Links Dimethylation of Histone H3 at Lysine 36 to Oncogenic Transformation">1</a>, <a href="#ref-3" class="ref-link" title="NSD2 as a Promising Target in Hematological Disorders">3</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>NSD2 P775S creates a de novo TRPM7/TRPM6-recognized S775 phosphosite that rewires NSD2 chromatin-association to modulate H3K36me2-driven oncogenic transcription in t(4;14) myeloma</h3><p>NSD2 P775S introduces a novel solvent-accessible serine at center_pos 775 (S775) within the 15-mer HASNPSNSRPSKGKM, creating a de novo phospho-acceptor motif not present in the wildtype window [<a href="#ref-9" class="ref-link" title="Internal in silico PTM analysis for NSD2 P775S">9</a>]. Kinase-specificity modeling predicts a strong gain of TRPM6 and TRPM7 recognition at S775 (direction=gain for both), implying mutation-driven rewiring of which kinases can productively target this site rather than an observed phosphorylation change [<a href="#ref-9" class="ref-link" title="Internal in silico PTM analysis for NSD2 P775S">9</a>]. Because NSD2-driven H3K36me2 supports oncogenic transcriptional programs and epigenome reprogramming in t(4;14)+ myeloma, including antagonism with PRC2/EZH2 occupancy, S775 phosphorylation (to be empirically measured) could act as a regulatory switch for NSD2 chromatin engagement or complex interactions that tune these epigenetic outputs [<a href="#ref-1" class="ref-link" title="NSD2 Links Dimethylation of Histone H3 at Lysine 36 to Oncogenic Transformation">1</a>, <a href="#ref-2" class="ref-link" title="Histone Methyltransferase MMSET/NSD2 Alters EZH2 Binding and Reprograms the Epigenome in t(4;14)+ Myeloma">2</a>, <a href="#ref-3" class="ref-link" title="NSD2 as a Promising Target in Hematological Disorders">3</a>]. The resulting testable prediction is that TRPM7/TRPM6 activity becomes a new upstream dependency for NSD2 chromatin function and downstream growth phenotypes specifically in the P775S context [<a href="#ref-3" class="ref-link" title="NSD2 as a Promising Target in Hematological Disorders">3</a>, <a href="#ref-9" class="ref-link" title="Internal in silico PTM analysis for NSD2 P775S">9</a>].</p><h4>Disease context</h4><ul><li>t(4;14)+ multiple myeloma (explicit NSD2 dependency context) [<a href="#ref-2" class="ref-link" title="Histone Methyltransferase MMSET/NSD2 Alters EZH2 Binding and Reprograms the Epigenome in t(4;14)+ Myeloma">2</a>, <a href="#ref-3" class="ref-link" title="NSD2 as a Promising Target in Hematological Disorders">3</a>]</li><li>Hematologic malignancies with NSD2 dysregulation (broader context) [<a href="#ref-3" class="ref-link" title="NSD2 as a Promising Target in Hematological Disorders">3</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>775</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 775 (S)</p><p class='muted'>Position: <strong>775</strong></p><figure class="card">  <figcaption><strong>775</strong></figcaption>  <pre class="codeblock">
+Positions:  768                                775                                782  
+Wildtype:   H    A    S    N    P    S    N    <span class="mut">P</span>    R    P    S    K    G    K    M    
+Mutant:     H    A    S    N    P    S    N    <span class="mut">S</span>    R    P    S    K    G    K    M    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>TRPM7</td><td>0.00%</td><td>80.11%</td><td>+80.11%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>TRPM6</td><td>0.00%</td><td>74.10%</td><td>+74.10%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Direct phospho readout: targeted MS (PRM/SRM) detecting phosphorylation at NSD2 S775 (and absence in WT P775) in cells expressing NSD2 P775S, with TRPM7/TRPM6 perturbation shifting S775 phospho-occupancy (direction to be empirically determined) [<a href="#ref-9" class="ref-link" title="Internal in silico PTM analysis for NSD2 P775S">9</a>].</li><li>Dependency/discriminating readout: TRPM7 (and/or TRPM6) inhibition or knockout selectively reduces P775S-driven NSD2 chromatin association (e.g., salt-extraction fractionation or NSD2 ChIP/CUT&amp;RUN occupancy), while having weaker effects on NSD2-WT under matched expression [<a href="#ref-9" class="ref-link" title="Internal in silico PTM analysis for NSD2 P775S">9</a>].</li><li>Downstream epigenetic readout: P775S cells show TRPM7/TRPM6-dependent changes in global or locus-specific H3K36me2 and reciprocal PRC2/EZH2 occupancy/H3K27me3 patterns (direction to be empirically determined), consistent with NSD2–PRC2 antagonism in myeloma models [<a href="#ref-2" class="ref-link" title="Histone Methyltransferase MMSET/NSD2 Alters EZH2 Binding and Reprograms the Epigenome in t(4;14)+ Myeloma">2</a>].</li><li>Phenotypic readout: P775S confers a TRPM7/TRPM6-dependent proliferation/survival advantage in t(4;14)+ myeloma-relevant cell systems, and this dependency is abolished by an S775A substitution in cis (epistasis) [<a href="#ref-3" class="ref-link" title="NSD2 as a Promising Target in Hematological Disorders">3</a>, <a href="#ref-9" class="ref-link" title="Internal in silico PTM analysis for NSD2 P775S">9</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>t(4;14)+ myeloma cell line backgrounds with NSD2 dependence (engineer NSD2 P775S knock-in or isogenic addback) [<a href="#ref-2" class="ref-link" title="Histone Methyltransferase MMSET/NSD2 Alters EZH2 Binding and Reprograms the Epigenome in t(4;14)+ Myeloma">2</a>, <a href="#ref-3" class="ref-link" title="NSD2 as a Promising Target in Hematological Disorders">3</a>]</li><li>NSD2-null or NSD2-depleted rescue system expressing NSD2-WT vs NSD2-P775S vs NSD2-P775S/S775A vs NSD2-P775S/S775E (or S775D) [<a href="#ref-9" class="ref-link" title="Internal in silico PTM analysis for NSD2 P775S">9</a>]</li></ul><h4>Assays</h4><ul><li>Targeted phosphoproteomics for NSD2 pS775 (develop PRM assay around the S775 peptide) with kinase perturbations (TRPM7/TRPM6 inhibition/CRISPR) to test whether these kinases write the site in cells [<a href="#ref-9" class="ref-link" title="Internal in silico PTM analysis for NSD2 P775S">9</a>].</li><li>Chromatin engagement: subcellular fractionation (chromatin-bound vs soluble NSD2), and NSD2 CUT&amp;RUN/ChIP-seq comparing WT vs P775S and testing TRPM7/TRPM6 dependence [<a href="#ref-1" class="ref-link" title="NSD2 Links Dimethylation of Histone H3 at Lysine 36 to Oncogenic Transformation">1</a>, <a href="#ref-9" class="ref-link" title="Internal in silico PTM analysis for NSD2 P775S">9</a>].</li><li>Epigenetic outputs: western/ELISA and/or ChIP-seq for H3K36me2 and EZH2/H3K27me3 to connect site/kinase perturbations to the established NSD2–PRC2 antagonism axis [<a href="#ref-2" class="ref-link" title="Histone Methyltransferase MMSET/NSD2 Alters EZH2 Binding and Reprograms the Epigenome in t(4;14)+ Myeloma">2</a>].</li><li>Phenotype: competitive growth assays and apoptosis markers under TRPM7/TRPM6 perturbation across isogenic NSD2 constructs, with S775A as site-causality test and S775E as phosphomimetic rescue test [<a href="#ref-9" class="ref-link" title="Internal in silico PTM analysis for NSD2 P775S">9</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for NSD2 protein abundance/stability across constructs (P775S vs WT) to ensure phenotypes are not due to expression artifacts [<a href="#ref-4" class="ref-link" title="An Activating Mutation of the NSD2 Histone Methyltransferase Drives Oncogenesis">4</a>].</li><li>Use kinase-dead TRPM7 rescue (or selective inhibitors with orthogonal genetic validation) to attribute effects to kinase activity rather than channel/ion homeostasis functions [<a href="#ref-9" class="ref-link" title="Internal in silico PTM analysis for NSD2 P775S">9</a>].</li><li>Include catalytically impaired NSD2 (SET-dead) control to confirm that downstream chromatin effects remain linked to NSD2 methyltransferase function even if regulated by S775 phosphorylation [<a href="#ref-1" class="ref-link" title="NSD2 Links Dimethylation of Histone H3 at Lysine 36 to Oncogenic Transformation">1</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>Because S775 is a de novo site, antibody availability is uncertain; targeted MS is the most direct initial phospho readout, followed by generation of a custom pS775 antibody once the modified peptide is confirmed [<a href="#ref-9" class="ref-link" title="Internal in silico PTM analysis for NSD2 P775S">9</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>TRPM6/TRPM7 involvement is currently based on predicted specificity rewiring at S775 rather than demonstrated NSD2 phosphorylation by these kinases in cells, so kinase→site directionality must be established experimentally [<a href="#ref-9" class="ref-link" title="Internal in silico PTM analysis for NSD2 P775S">9</a>].</li><li>P775S lies outside the SET domain, so functional impact likely depends on regulatory interactions/chromatin engagement rather than direct catalytic activation, which may be context-dependent across cell types [<a href="#ref-3" class="ref-link" title="NSD2 as a Promising Target in Hematological Disorders">3</a>, <a href="#ref-6" class="ref-link" title="NSD2 (nuclear receptor binding SET domain protein 2) gene dossier">6</a>].</li><li>No clinical reports specific to NSD2 P775S were identified in the provided survey, so disease relevance is inferred from NSD2 pathway importance rather than mutation recurrence evidence [<a href="#ref-3" class="ref-link" title="NSD2 as a Promising Target in Hematological Disorders">3</a>, <a href="#ref-9" class="ref-link" title="Internal in silico PTM analysis for NSD2 P775S">9</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>NSD2</span><span class='chip'>TRPM7</span><span class='chip'>TRPM6</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;bone marrow&#x27; and cell_type == &#x27;plasma cell&#x27; and disease == &#x27;plasma cell myeloma&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;bone marrow&#x27; and cell_type == &#x27;plasma cell&#x27; and disease == &#x27;normal&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>NSD2</td><td>+0.078</td><td>0.179</td><td>21.2</td><td>3.00 &times; 10<sup>&minus;2</sup></td><td>9.01 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><div class='barrier'>Non-significant (p ≥ 0.05)</div><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>TRPM7</td><td>+0.009</td><td>0.026</td><td>2.6</td><td>2.32 &times; 10<sup>&minus;1</sup></td><td>3.48 &times; 10<sup>&minus;1</sup></td></tr><tr><td>TRPM6</td><td>−0.001</td><td>−0.014</td><td>−1.1</td><td>4.71 &times; 10<sup>&minus;1</sup></td><td>4.71 &times; 10<sup>&minus;1</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><p>bone marrow plasma cells, plasma cell myeloma vs normal (primary data only)</p><h5>Mechanistic expectations</h5><p>hypothesis is PTM/mutation-centric (NSD2 P775S creates TRPM6/7-recognized S775 phosphosite), not requiring mRNA shifts of TRPM6/7; NSD2 activity/programs are implicated in t(4;14)+ myeloma and could coincide with higher NSD2 expression</p><h5>Observed results</h5><ul><li>NSD2: modest increase in myeloma (logFC +0.078; effect size 0.179; q=0.090)</li><li>TRPM7: near-zero change (logFC +0.009; q=0.348)</li><li>TRPM6: no change (logFC −0.0005; q=0.471)</li><li>WHSC1/MMSET symbols were not present as features (NSD2 analyzed)</li></ul><h5>Alignment assessment</h5><ul><li>NSD2 upregulation in malignant plasma cells is modest but passes the non-trivial effect-size + q threshold (d≈0.18, q≈0.09), consistent with known NSD2-driven programs in myeloma</li><li>Lack of TRPM6/7 mRNA change neither supports nor contradicts a kinase-recognition gain at a phosphorylation site (PTM-level mechanism)</li><li>No genotype or phospho-site information in Census prevents testing the P775S-specific TRPM6/7 dependency</li></ul><h5>Conclusion</h5><ul><li>VERDICT = UNINFORMATIVE</li><li>mRNA data show modest NSD2 up in myeloma (context-consistent), but provide no direct evidence for the mutation-specific TRPM6/7 phosphorylation dependency; confidence = low–medium</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://www.cell.com/molecular-cell/fulltext/S1097-2765(11)00813-6' target='_blank' rel='noopener'>NSD2 Links Dimethylation of Histone H3 at Lysine 36 to Oncogenic Transformation</a></p><p class='muted'>Molecular study connecting NSD2-catalyzed H3K36me2 to oncogenic transcriptional programs and cellular transformation.</p><p class='muted' style='margin-top:6px'>ID: <code>MolecularCell2011NSD2</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1004566' target='_blank' rel='noopener'>Histone Methyltransferase MMSET/NSD2 Alters EZH2 Binding and Reprograms the Epigenome in t(4;14)+ Myeloma</a></p><p class='muted'>Shows NSD2 overexpression in t(4;14) myeloma drives genome-wide H3K36me2 increases and antagonizes PRC2/EZH2.</p><p class='muted' style='margin-top:6px'>ID: <code>Popovic2014PLoSGenetics</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC9569587/' target='_blank' rel='noopener'>NSD2 as a Promising Target in Hematological Disorders</a></p><p class='muted'>Review of NSD2 biology and its roles in hematologic malignancies; discusses targeting strategies and disease associations.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC9569587</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC6358490/' target='_blank' rel='noopener'>An Activating Mutation of the NSD2 Histone Methyltransferase Drives Oncogenesis</a></p><p class='muted'>Characterizes the NSD2 E1099K activating mutation; mutant cells show elevated H3K36me2 and oncogenic phenotypes.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC6358490</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC4861420/' target='_blank' rel='noopener'>A PWWP Domain of Histone-Lysine N-Methyltransferase NSD2 Preferentially Binds H3K36me2 Nucleosomes</a></p><p class='muted'>Demonstrates the PWWP domain of NSD2 preferentially binds H3K36me2-marked nucleosomes.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC4861420</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://atlasgeneticsoncology.org/gene/42809/nsd2-(nuclear-receptor-binding-set-domain-protein-2-)' target='_blank' rel='noopener'>NSD2 (nuclear receptor binding SET domain protein 2) gene dossier</a></p><p class='muted'>Gene-centric resource summarizing NSD2 isoforms, domains, and disease associations including multiple myeloma.</p><p class='muted' style='margin-top:6px'>ID: <code>AtlasGeneticsNSD2</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://www.ebi.ac.uk/interpro/entry/cdd/CD15654/' target='_blank' rel='noopener'>PHD finger 3 in NSD2 (InterPro entry CD15654)</a></p><p class='muted'>Domain annotation indicating PHD finger regions within NSD2 and their approximate locations.</p><p class='muted' style='margin-top:6px'>ID: <code>InterProCD15654</code></p></article><article class='card' id='ref-8'><p><strong>[8]</strong> <a href='https://www.mdpi.com/2227-9059/13/11/2749' target='_blank' rel='noopener'>NSD Family-Mediated H3K36 Methylation in Human Cancer</a></p><p class='muted'>Review of NSD family enzymes in cancer; discusses NSD2-driven H3K36me2 and downstream transcriptional effects.</p><p class='muted' style='margin-top:6px'>ID: <code>MDPI2024NSDfamily</code></p></article><article class='card' id='ref-9'><p><strong>[9]</strong> <a href='N/A' target='_blank' rel='noopener'>Internal in silico PTM analysis for NSD2 P775S</a></p><p class='muted'>29-mer windows (ENST00000382895; P775S) analyzed for phosphosite changes; detected gain of central S at 775, RSA ≥0.1 in ±3 window; ST-kinase specificity increase for TRPM6/TRPM7.</p><p class='muted' style='margin-top:6px'>ID: <code>InternalAnalysis2026</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

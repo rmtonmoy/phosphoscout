@@ -1,0 +1,148 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MYC p.P75S</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>MYC p.P75S</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>MYC</td></tr><tr><td>Mutation (CDS)</td><td>c.223C&gt;T</td></tr><tr><td>Mutation (AA)</td><td>p.P75S</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=P01106' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/P01106' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>MYC p.P75S (ENST00000377970, human) resides in the N‑terminal transactivation domain near the canonical T58/S62 phospho-degron and an adjacent S/T cluster that modulates stability via ERK/CDK–GSK3 and SCF‑FBW7 pathways [<a href="#ref-2" class="ref-link" title="MYC proto-oncogene protein (P01106) — UniProtKB entry">2</a>, <a href="#ref-3" class="ref-link" title="Phosphorylation Regulates c-Myc’s Oncogenic Activity in the Mammary Gland">3</a>]. Within the analyzed 29‑mer window, multiple experimentally supported phosphosites are annotated nearby (S73, S77, S79, S82), indicating a local phosphorylation hotspot [<a href="#ref-4" class="ref-link" title="PhosphoSitePlus: MYC (human) PTM annotations">4</a>, <a href="#ref-5" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites Across Eukaryotic Species">5</a>]. Public sequencing portals list MYC p.P75S in tumor datasets but without curated clinical interpretation, and no peer‑reviewed mutation‑specific reports were identified [<a href="#ref-6" class="ref-link" title="Patient BLGSP-71-19-00122 (study: mbn_sfu_2023) — cBioPortal (listing includes MYC P75S)">6</a>]. Given the local phosphosite density and high solvent accessibility, introducing a serine at position 75 places a new S within a phosphorylation cluster that could modulate kinase recognition and MYC turnover pathways [<a href="#ref-2" class="ref-link" title="MYC proto-oncogene protein (P01106) — UniProtKB entry">2</a>, <a href="#ref-3" class="ref-link" title="Phosphorylation Regulates c-Myc’s Oncogenic Activity in the Mammary Gland">3</a>, <a href="#ref-7" class="ref-link" title="Internal computational PTM-context and kinase specificity analysis for MYC p.P75S (29‑mer window)">7</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>MYC P75S creates a new S75 phosphocluster node with predicted CHEK1/MK2/TBK1 recognition gain that shifts MYC-driven stress-response wiring in AML</h3><p>MYC P75S introduces a new phospho-acceptor at S75 (center_pos 75) within the N-terminal phosphorylation hotspot adjacent to the canonical T58/S62 degron that governs MYC stability and oncogenic outputs [<a href="#ref-2" class="ref-link" title="MYC proto-oncogene protein (P01106) — UniProtKB entry">2</a>, <a href="#ref-3" class="ref-link" title="Phosphorylation Regulates c-Myc’s Oncogenic Activity in the Mammary Gland">3</a>, <a href="#ref-4" class="ref-link" title="PhosphoSitePlus: MYC (human) PTM annotations">4</a>]. Kinase–substrate models predict strong specificity gains for stress/inflammatory and checkpoint-linked kinases (e.g., CHEK1 gain, MAPKAPK2/3 gain, TBK1 gain) toward the newly created S75 window, while the same mutation predicts loss of ATR and PKC-family recognition at nearby known S77 (center_pos 77) and loss of EIF2AK4/MAP4K5 recognition at S79 (center_pos 79), implying rewired competition/order within this phosphocluster rather than a single-site effect [<a href="#ref-2" class="ref-link" title="MYC proto-oncogene protein (P01106) — UniProtKB entry">2</a>, <a href="#ref-5" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites Across Eukaryotic Species">5</a>]. In MYC-oncogenic contexts, altered kinase access to the N-terminus is predicted to change the balance between degron-linked turnover and stress-adaptive MYC programs (directionality of phosphorylation at S75/S77/S79 must be measured), potentially promoting survival under replication/innate stress [<a href="#ref-1" class="ref-link" title="MYC: connecting selective transcriptional control to global RNA production">1</a>, <a href="#ref-2" class="ref-link" title="MYC proto-oncogene protein (P01106) — UniProtKB entry">2</a>, <a href="#ref-3" class="ref-link" title="Phosphorylation Regulates c-Myc’s Oncogenic Activity in the Mammary Gland">3</a>]. This is mechanistically relevant to AML where IKBKE/TBK1 activity supports an MYC-dependent survival axis and TBK1-targeting can downregulate MYC programs, suggesting that a P75S-enabled TBK1-recognition node could modulate dependency on this pathway and influence therapeutic response [<a href="#ref-8" class="ref-link" title="The kinases IKBKE and TBK1 regulate MYC-dependent survival pathways through YB-1 in AML and are targets for therapy">8</a>].</p><h4>Disease context</h4><ul><li>Acute myeloid leukemia (AML) [<a href="#ref-8" class="ref-link" title="The kinases IKBKE and TBK1 regulate MYC-dependent survival pathways through YB-1 in AML and are targets for therapy">8</a>]</li><li>MYC-driven solid tumors (inference) [<a href="#ref-1" class="ref-link" title="MYC: connecting selective transcriptional control to global RNA production">1</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>75</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 75 (S)</p><p class='muted'>Position: <strong>75</strong></p><figure class="card">  <figcaption><strong>75</strong></figcaption>  <pre class="codeblock">
+Positions:  68                                 75                                 82   
+Wildtype:   F    E    L    L    P    T    P    <span class="mut">P</span>    L    S    P    S    R    R    S    
+Mutant:     F    E    L    L    P    T    P    <span class="mut">S</span>    L    S    P    S    R    R    S    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>CHEK1</td><td>0.00%</td><td>85.47%</td><td>+85.47%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>MAPKAPK3</td><td>0.00%</td><td>84.36%</td><td>+84.36%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>MAPKAPK2</td><td>0.00%</td><td>83.11%</td><td>+83.11%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>TBK1</td><td>0.00%</td><td>77.34%</td><td>+77.34%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><div class='card' style='margin:10px 0'><h4><strong>77</strong></h4><p class='muted'>Known phosphosite at position 77 in the EPSD database</p><p class='muted'>Position: <strong>77</strong></p><figure class="card">  <figcaption><strong>77</strong></figcaption>  <pre class="codeblock">
+Positions:  70                       75                                           84   
+Wildtype:   L    L    P    T    P    <span class="mut">P</span>    L    S    P    S    R    R    S    G    L    
+Mutant:     L    L    P    T    P    <span class="mut">S</span>    L    S    P    S    R    R    S    G    L    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>ATR</td><td>88.86%</td><td>0.76%</td><td>−88.10%</td><td><span style='color:#dc2626;font-weight:700'>loss</span></td></tr><tr><td>PRKCD</td><td>68.20%</td><td>4.76%</td><td>−63.44%</td><td><span style='color:#dc2626;font-weight:700'>loss</span></td></tr></tbody></table></div></div><div class='card' style='margin:10px 0'><h4><strong>79</strong></h4><p class='muted'>Known phosphosite at position 79 in the EPSD database</p><p class='muted'>Position: <strong>79</strong></p><figure class="card">  <figcaption><strong>79</strong></figcaption>  <pre class="codeblock">
+Positions:  72             75                                                     86   
+Wildtype:   P    T    P    <span class="mut">P</span>    L    S    P    S    R    R    S    G    L    C    S    
+Mutant:     P    T    P    <span class="mut">S</span>    L    S    P    S    R    R    S    G    L    C    S    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>EIF2AK4</td><td>65.35%</td><td>16.98%</td><td>−48.36%</td><td><span style='color:#dc2626;font-weight:700'>loss</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (PRM/SRM) on MYC immunoprecipitates detects a phosphorylation signal at the new S75 site in P75S-expressing cells that is absent in WT MYC controls (direction/stoichiometry to be empirically determined) [<a href="#ref-2" class="ref-link" title="MYC proto-oncogene protein (P01106) — UniProtKB entry">2</a>].</li><li>Perturbing TBK1/IKBKE or p38→MK2 signaling (genetic knockdown or selective inhibitors) shifts the S75 phospho-occupancy and/or the local cluster pattern (S75 vs S77/S79 occupancy balance) in P75S more strongly than in WT, consistent with the predicted kinase specificity gains at S75 and losses at S77/S79 [<a href="#ref-5" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites Across Eukaryotic Species">5</a>].</li><li>Compared with WT MYC, P75S shows a measurable change in MYC turnover kinetics (cycloheximide chase) and altered sensitivity of MYC protein abundance to TBK1/IKBKE inhibition, providing a mechanism-discriminating dependency shift tied to the predicted TBK1 gain at S75 (direction to be tested) [<a href="#ref-3" class="ref-link" title="Phosphorylation Regulates c-Myc’s Oncogenic Activity in the Mammary Gland">3</a>, <a href="#ref-8" class="ref-link" title="The kinases IKBKE and TBK1 regulate MYC-dependent survival pathways through YB-1 in AML and are targets for therapy">8</a>].</li><li>In AML models with active TBK1/IKBKE signaling, P75S expression increases relative survival/viability under TBK1/IKBKE pathway modulation compared with WT MYC, consistent with rewired MYC–TBK1 coupling (discriminating phenotype) [<a href="#ref-8" class="ref-link" title="The kinases IKBKE and TBK1 regulate MYC-dependent survival pathways through YB-1 in AML and are targets for therapy">8</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>AML cell lines with MYC dependence and measurable TBK1/IKBKE activity (e.g., MOLM-13, MV4-11) [<a href="#ref-8" class="ref-link" title="The kinases IKBKE and TBK1 regulate MYC-dependent survival pathways through YB-1 in AML and are targets for therapy">8</a>]</li><li>Isogenic cells expressing WT MYC vs MYC P75S from the same promoter (lentiviral or CRISPR knock-in) [<a href="#ref-1" class="ref-link" title="MYC: connecting selective transcriptional control to global RNA production">1</a>]</li></ul><h4>Assays</h4><ul><li>Site-resolved phospho-mapping of MYC N-terminus by targeted LC–MS/MS to quantify pS75, pS77, pS79 (and optionally pT58/pS62 for context) [<a href="#ref-3" class="ref-link" title="Phosphorylation Regulates c-Myc’s Oncogenic Activity in the Mammary Gland">3</a>, <a href="#ref-4" class="ref-link" title="PhosphoSitePlus: MYC (human) PTM annotations">4</a>].</li><li>Causal site perturbation: create MYC P75A (non-phosphorylatable) and MYC P75D/E (phosphomimetic surrogate) on the P75S background, and measure MYC half-life and transcriptional output (e.g., canonical MYC target gene expression panels) [<a href="#ref-1" class="ref-link" title="MYC: connecting selective transcriptional control to global RNA production">1</a>, <a href="#ref-2" class="ref-link" title="MYC proto-oncogene protein (P01106) — UniProtKB entry">2</a>].</li><li>Kinase perturbation: TBK1/IKBKE knockdown (CRISPRi/siRNA) and/or pharmacologic inhibition; parallel p38→MK2 inhibition to test MAPKAPK2/3 linkage; measure effects on pS75 occupancy and MYC stability [<a href="#ref-8" class="ref-link" title="The kinases IKBKE and TBK1 regulate MYC-dependent survival pathways through YB-1 in AML and are targets for therapy">8</a>].</li><li>Epistasis/rescue: if TBK1 inhibition reduces a P75S-specific phenotype (e.g., survival), test whether introducing phosphomimetic at 75 (P75D/E) rescues the phenotype despite TBK1 inhibition, and whether P75A abrogates it even when TBK1 is active (ties kinase→site→phenotype) [<a href="#ref-3" class="ref-link" title="Phosphorylation Regulates c-Myc’s Oncogenic Activity in the Mammary Gland">3</a>, <a href="#ref-8" class="ref-link" title="The kinases IKBKE and TBK1 regulate MYC-dependent survival pathways through YB-1 in AML and are targets for therapy">8</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for MYC expression level and subcellular localization across constructs to avoid confounding stability readouts [<a href="#ref-1" class="ref-link" title="MYC: connecting selective transcriptional control to global RNA production">1</a>].</li><li>Use kinase perturbation controls (inactive analogs/orthogonal inhibitors; multiple sgRNAs/siRNAs) to address off-target effects in TBK1/IKBKE and p38/MK2 pathways [<a href="#ref-8" class="ref-link" title="The kinases IKBKE and TBK1 regulate MYC-dependent survival pathways through YB-1 in AML and are targets for therapy">8</a>].</li><li>Include WT MYC and a known phosphodegron-perturbing MYC mutant as benchmarking comparators for turnover and tumor-relevant phenotypes [<a href="#ref-3" class="ref-link" title="Phosphorylation Regulates c-Myc’s Oncogenic Activity in the Mammary Gland">3</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>Because S75 is mutation-created, phospho-specific antibodies are unlikely to exist; MS-based site-occupancy is the most direct readout, and site-directed mutants (P75A, P75D/E) enable clean causal tests of the new node independent of global MYC changes [<a href="#ref-2" class="ref-link" title="MYC proto-oncogene protein (P01106) — UniProtKB entry">2</a>, <a href="#ref-4" class="ref-link" title="PhosphoSitePlus: MYC (human) PTM annotations">4</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>Kinase events represent predicted specificity rewiring, not confirmed phosphorylation changes; actual pS75/pS77/pS79 occupancy and direction must be measured by MS or phospho-specific reagents [<a href="#ref-5" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites Across Eukaryotic Species">5</a>].</li><li>The TBK1–MYC connection in AML can be indirect via transcriptional regulation through YB-1, so demonstrating direct TBK1 phosphorylation of MYC at S75 requires in vitro kinase assays and/or analog-sensitive kinase approaches [<a href="#ref-8" class="ref-link" title="The kinases IKBKE and TBK1 regulate MYC-dependent survival pathways through YB-1 in AML and are targets for therapy">8</a>].</li><li>No peer-reviewed mutation-specific functional data for MYC P75S was provided, so disease relevance remains provisional until genotype-linked phenotypes are demonstrated [<a href="#ref-6" class="ref-link" title="Patient BLGSP-71-19-00122 (study: mbn_sfu_2023) — cBioPortal (listing includes MYC P75S)">6</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><p class='muted'>No differential-expression table was returned for this run.</p></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://www.nature.com/articles/nrc3984' target='_blank' rel='noopener'>MYC: connecting selective transcriptional control to global RNA production</a></p><p class='muted'>Review outlining MYC’s roles in selective transcriptional control and global RNA production; discusses oncogenic MYC functions and pathways.</p><p class='muted' style='margin-top:6px'>ID: <code>Kress2015NatRevCancer</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://www.uniprot.org/uniprotkb/P01106/entry' target='_blank' rel='noopener'>MYC proto-oncogene protein (P01106) — UniProtKB entry</a></p><p class='muted'>Curated protein entry for human MYC including function, domains, and PTMs; notes multisite phosphorylation in the N‑terminus and effects on stability.</p><p class='muted' style='margin-top:6px'>ID: <code>UniProtP01106</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://aacrjournals.org/cancerres/article/71/3/925/575277/Phosphorylation-Regulates-c-Myc-s-Oncogenic' target='_blank' rel='noopener'>Phosphorylation Regulates c-Myc’s Oncogenic Activity in the Mammary Gland</a></p><p class='muted'>In vivo mouse study demonstrating that T58/S62 phosphorylation status controls MYC stability, apoptosis, genomic instability, and tumorigenesis.</p><p class='muted' style='margin-top:6px'>ID: <code>Wang2011CancerRes</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='http://www.phosphosite.org/uniprotAccAction?id=P01106' target='_blank' rel='noopener'>PhosphoSitePlus: MYC (human) PTM annotations</a></p><p class='muted'>Comprehensive catalog of experimentally observed MYC phosphorylation sites, including clustering in the N‑terminal region.</p><p class='muted' style='margin-top:6px'>ID: <code>PhosphoSitePlusP01106</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://academic.oup.com/gpb/article/23/3/qzaf057/8171679' target='_blank' rel='noopener'>EPSD 2.0: An Updated Database of Protein Phosphorylation Sites Across Eukaryotic Species</a></p><p class='muted'>Database resource aggregating experimentally identified phosphosites across eukaryotes, used here to corroborate MYC local phosphosites.</p><p class='muted' style='margin-top:6px'>ID: <code>EPSD2.0Lin2024GPB</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://www.cbioportal.org/patient?studyId=mbn_sfu_2023&amp;caseId=BLGSP-71-19-00122' target='_blank' rel='noopener'>Patient BLGSP-71-19-00122 (study: mbn_sfu_2023) — cBioPortal (listing includes MYC P75S)</a></p><p class='muted'>Tumor sequencing portal entry listing MYC P75S among variants for a specific patient; no curated clinical significance provided.</p><p class='muted' style='margin-top:6px'>ID: <code>cBioPortalBLGSP2023</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='N/A' target='_blank' rel='noopener'>Internal computational PTM-context and kinase specificity analysis for MYC p.P75S (29‑mer window)</a></p><p class='muted'>Tool-based differential phosphosite and kinase specificity analysis using 29‑mer→15‑mer windows around MYC p.P75S identified accessibility and thresholded kinase changes at nearby phosphosite windows.</p><p class='muted' style='margin-top:6px'>ID: <code>ThisWork2026</code></p></article><article class='card' id='ref-8'><p><strong>[8]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/' target='_blank' rel='noopener'>The kinases IKBKE and TBK1 regulate MYC-dependent survival pathways through YB-1 in AML and are targets for therapy</a></p><p class='muted' style='margin-top:6px'>ID: <code>BloodAdvIKBKE_TBK1_MYC_AML</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

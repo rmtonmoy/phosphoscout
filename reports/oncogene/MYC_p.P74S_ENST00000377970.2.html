@@ -1,0 +1,144 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MYC p.P74S</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>MYC p.P74S</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>MYC</td></tr><tr><td>Mutation (CDS)</td><td>c.220C&gt;T</td></tr><tr><td>Mutation (AA)</td><td>p.P74S</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=P01106' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/P01106' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>MYC p.P74S (c.220C&gt;T) is a missense change in the N‑terminal transactivation region; it is cataloged as a somatic MYC variant in OncoKB and has been reported in aggressive B‑cell lymphomas, including a pediatric relapsed/refractory case where MYC p.P74S was detected and interpreted as activating [<a href="#ref-1" class="ref-link" title="Somatic MYC P74S | OncoKB">1</a>, <a href="#ref-2" class="ref-link" title="Childhood and Adolescent Relapsed/Refractory Aggressive B-Cell Lymphomas With t(8;14) and BCL2 Expression, Burkitt Lymphoma Versus Diffuse Large B-Cell Lymphoma: A Diagnostic Challenge">2</a>]. The local P74 region harbors multiple experimentally observed phosphosites (T73, S77, S79) in human MYC per EPSD/EPSD 2.0 [<a href="#ref-3" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">3</a>, <a href="#ref-4" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites in Eukaryotes">4</a>]. AlphaFold-based solvent accessibility indicates these phosphosite windows are solvent-exposed, supporting the potential for regulatory phosphorylation in this region [<a href="#ref-9" class="ref-link" title="AlphaFold Protein Structure Database: massively expanding structural coverage of protein-sequence space with high-accuracy models">9</a>]. In this analysis, we observed substantial kinase-specificity shifts involving CDKs and MAPKs at S/T-centered windows and a gain of an S-centered site at 74 [<a href="#ref-10" class="ref-link" title="In-silico PTM windowing, solvent-accessibility, and kinase-specificity analysis for MYC p.P74S (this work)">10</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>MYC P74S creates a new S74 motif predicted to gain CDK9/CDK7 and ERK (MAPK1) specificity, shifting MYC transactivation output in aggressive B‑cell lymphoma</h3><p>MYC P74S in the N‑terminal transactivation region is reported in relapsed/refractory aggressive B‑cell lymphoma and interpreted as activating [<a href="#ref-2" class="ref-link" title="Childhood and Adolescent Relapsed/Refractory Aggressive B-Cell Lymphomas With t(8;14) and BCL2 Expression, Burkitt Lymphoma Versus Diffuse Large B-Cell Lymphoma: A Diagnostic Challenge">2</a>]. The substitution introduces a new phospho-acceptor at S74 (center_pos=74) with predicted kinase–substrate specificity gains for CDK7, CDK9, and MAPK1 (ERK2), suggesting a rewiring toward transcriptional CDKs and ERK at this new site rather than the wild-type sequence [<a href="#ref-10" class="ref-link" title="In-silico PTM windowing, solvent-accessibility, and kinase-specificity analysis for MYC p.P74S (this work)">10</a>]. Because CDK7 and CDK9 are core transcriptional regulators (TFIIH/CTD-kinase and P-TEFb, respectively), this rewiring is predicted to couple MYC’s N-terminus more tightly to transcription initiation/elongation control, increasing MYC-dependent gene-expression programs that support lymphoma cell fitness (prediction; requires site-level phospho readout to establish directionality) [<a href="#ref-5" class="ref-link" title="MYC: a multipurpose oncogene with prognostic and therapeutic roles">5</a>]. In parallel, the nearby known phosphosite T73 (center_pos=73) shows predicted loss of CDK2 and MAPK1 specificity with gain of CAMKK1/2 specificity, implying that P74S may re-partition kinase engagement across adjacent regulatory phospho-windows to favor a distinct signaling integration state in MYC (prediction; requires phosphoproteomics validation) [<a href="#ref-10" class="ref-link" title="In-silico PTM windowing, solvent-accessibility, and kinase-specificity analysis for MYC p.P74S (this work)">10</a>].</p><h4>Disease context</h4><ul><li>Relapsed/refractory aggressive B‑cell lymphoma (including Burkitt-like/DLBCL diagnostic spectrum) [<a href="#ref-2" class="ref-link" title="Childhood and Adolescent Relapsed/Refractory Aggressive B-Cell Lymphomas With t(8;14) and BCL2 Expression, Burkitt Lymphoma Versus Diffuse Large B-Cell Lymphoma: A Diagnostic Challenge">2</a>]</li><li>MYC-driven cancers broadly (inference) [<a href="#ref-5" class="ref-link" title="MYC: a multipurpose oncogene with prognostic and therapeutic roles">5</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>74</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 74 (S)</p><p class='muted'>Position: <strong>74</strong></p><figure class="card">  <figcaption><strong>74</strong></figcaption>  <pre class="codeblock">
+Positions:  67                                 74                                 81   
+Wildtype:   K    F    E    L    L    P    T    <span class="mut">P</span>    P    L    S    P    S    R    R    
+Mutant:     K    F    E    L    L    P    T    <span class="mut">S</span>    P    L    S    P    S    R    R    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>MAPK1</td><td>0.00%</td><td>97.02%</td><td>+97.02%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>CDK7</td><td>0.00%</td><td>96.44%</td><td>+96.44%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>CDK9</td><td>0.00%</td><td>93.69%</td><td>+93.69%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><div class='card' style='margin:10px 0'><h4><strong>73</strong></h4><p class='muted'>Known phosphosite at position 73 in the EPSD database</p><p class='muted'>Position: <strong>73</strong></p><figure class="card">  <figcaption><strong>73</strong></figcaption>  <pre class="codeblock">
+Positions:  66                                      74                            80   
+Wildtype:   K    K    F    E    L    L    P    T    <span class="mut">P</span>    P    L    S    P    S    R    
+Mutant:     K    K    F    E    L    L    P    T    <span class="mut">S</span>    P    L    S    P    S    R    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>MAPK1</td><td>94.07%</td><td>0.05%</td><td>−94.02%</td><td><span style='color:#dc2626;font-weight:700'>loss</span></td></tr><tr><td>CDK2</td><td>88.41%</td><td>0.05%</td><td>−88.36%</td><td><span style='color:#dc2626;font-weight:700'>loss</span></td></tr><tr><td>CAMKK2</td><td>19.50%</td><td>83.74%</td><td>+64.24%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (PRM/SRM) detects phosphorylation at the newly created MYC S74 site in P74S-expressing cells, whereas the WT peptide cannot carry pS74 (site-existence readout) [<a href="#ref-10" class="ref-link" title="In-silico PTM windowing, solvent-accessibility, and kinase-specificity analysis for MYC p.P74S (this work)">10</a>].</li><li>Kinase perturbation produces a discriminating shift: CDK9 inhibition/depletion (and separately CDK7) reduces the pS74 signal and preferentially suppresses MYC-dependent transcriptional outputs in P74S relative to WT MYC (prediction requiring both pS74 quantification and transcript/protein markers) [<a href="#ref-5" class="ref-link" title="MYC: a multipurpose oncogene with prognostic and therapeutic roles">5</a>, <a href="#ref-10" class="ref-link" title="In-silico PTM windowing, solvent-accessibility, and kinase-specificity analysis for MYC p.P74S (this work)">10</a>].</li><li>Compared with WT MYC, the relative kinase-association profile around residues 73–74 shifts such that MAPK1 engagement at the S74 window is increased while MAPK1 engagement at the T73 window is decreased (prediction testable by peptide-kinase assays or proximity/interaction readouts) [<a href="#ref-10" class="ref-link" title="In-silico PTM windowing, solvent-accessibility, and kinase-specificity analysis for MYC p.P74S (this work)">10</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>B-cell lymphoma cell lines with high MYC dependence (e.g., DLBCL/Burkitt-lymphoma lines) engineered to express MYC WT vs MYC P74S from the same promoter (isogenic) [<a href="#ref-5" class="ref-link" title="MYC: a multipurpose oncogene with prognostic and therapeutic roles">5</a>].</li><li>If available, patient-derived xenograft/organoid from aggressive B-cell lymphoma with MYC alterations (context alignment) [<a href="#ref-2" class="ref-link" title="Childhood and Adolescent Relapsed/Refractory Aggressive B-Cell Lymphomas With t(8;14) and BCL2 Expression, Burkitt Lymphoma Versus Diffuse Large B-Cell Lymphoma: A Diagnostic Challenge">2</a>].</li></ul><h4>Assays</h4><ul><li>Generate MYC variants: WT, P74S, and phosphosite controls S74A (non-phosphorylatable) and S74D/E (phosphomimetic proxy), expressed at matched levels; confirm via immunoblot/targeted MS [<a href="#ref-10" class="ref-link" title="In-silico PTM windowing, solvent-accessibility, and kinase-specificity analysis for MYC p.P74S (this work)">10</a>].</li><li>Phospho readout: targeted phosphoproteomics for MYC pS74 peptide (and pT73 peptide) across variants ± CDK7/CDK9 inhibitors or CRISPRi/siRNA knockdown (establishes whether predicted specificity gains translate into kinase-dependent phosphorylation in cells) [<a href="#ref-10" class="ref-link" title="In-silico PTM windowing, solvent-accessibility, and kinase-specificity analysis for MYC p.P74S (this work)">10</a>].</li><li>Phenotype readouts: proliferation/viability and apoptosis in lymphoma cells comparing P74S vs WT and rescue by S74A (epistasis: if P74S phenotype depends on S74, S74A should suppress it) [<a href="#ref-5" class="ref-link" title="MYC: a multipurpose oncogene with prognostic and therapeutic roles">5</a>].</li><li>Dependency epistasis: test whether CDK9 (and/or CDK7) perturbation phenocopies S74A in the P74S background and whether phosphomimetic S74D/E partially rescues the effect of CDK9/CDK7 perturbation on phenotype/transcription (site↔kinase↔phenotype linkage) [<a href="#ref-10" class="ref-link" title="In-silico PTM windowing, solvent-accessibility, and kinase-specificity analysis for MYC p.P74S (this work)">10</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for MYC protein abundance and turnover (match expression; check stability), since altered levels could confound transcription/phenotype readouts [<a href="#ref-5" class="ref-link" title="MYC: a multipurpose oncogene with prognostic and therapeutic roles">5</a>].</li><li>Include kinase-perturbation specificity controls (use orthogonal approaches: inhibitor + genetic knockdown; confirm on-target pathway markers) to avoid attributing off-target effects to S74 regulation [<a href="#ref-5" class="ref-link" title="MYC: a multipurpose oncogene with prognostic and therapeutic roles">5</a>].</li><li>Quantify both pS74 and pT73 to distinguish &#x27;new-site&#x27; effects from broader local rewiring across the 73–74 window (discriminating control) [<a href="#ref-10" class="ref-link" title="In-silico PTM windowing, solvent-accessibility, and kinase-specificity analysis for MYC p.P74S (this work)">10</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>A key practical requirement is development or MS-based measurement of a pS74 MYC peptide because commercial phospho-specific antibodies for this novel site may not exist; MS-based PRM is the most direct first-line readout [<a href="#ref-10" class="ref-link" title="In-silico PTM windowing, solvent-accessibility, and kinase-specificity analysis for MYC p.P74S (this work)">10</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>Kinase-events are predicted specificity changes, not measured phosphorylation; the direction and magnitude of pS74/pT73 in cells must be empirically established by phospho readouts [<a href="#ref-10" class="ref-link" title="In-silico PTM windowing, solvent-accessibility, and kinase-specificity analysis for MYC p.P74S (this work)">10</a>].</li><li>The provided literature links MYC P74S to aggressive B-cell lymphoma but does not define a phosphorylation-based mechanism at residues 73–74; this hypothesis is therefore mechanistically novel but requires foundational validation [<a href="#ref-2" class="ref-link" title="Childhood and Adolescent Relapsed/Refractory Aggressive B-Cell Lymphomas With t(8;14) and BCL2 Expression, Burkitt Lymphoma Versus Diffuse Large B-Cell Lymphoma: A Diagnostic Challenge">2</a>, <a href="#ref-10" class="ref-link" title="In-silico PTM windowing, solvent-accessibility, and kinase-specificity analysis for MYC p.P74S (this work)">10</a>].</li><li>CDK7/CDK9/MAPK1 may influence MYC outputs indirectly; epistasis with S74A/S74D(E) is critical to attribute causality to the new site rather than global transcription/ERK effects [<a href="#ref-5" class="ref-link" title="MYC: a multipurpose oncogene with prognostic and therapeutic roles">5</a>, <a href="#ref-10" class="ref-link" title="In-silico PTM windowing, solvent-accessibility, and kinase-specificity analysis for MYC p.P74S (this work)">10</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>CDK9</span><span class='chip'>CDK7</span><span class='chip'>MYC</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;lymph node&#x27; and disease == &#x27;diffuse large B-cell lymphoma&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;lymph node&#x27; and disease == &#x27;normal&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>CDK9</td><td>+0.334</td><td>0.809</td><td>60.4</td><td>1.05 &times; 10<sup>&minus;2</sup></td><td>3.16 &times; 10<sup>&minus;2</sup></td></tr><tr><td>MYC</td><td>+0.180</td><td>0.265</td><td>28.5</td><td>2.23 &times; 10<sup>&minus;2</sup></td><td>3.35 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><div class='barrier'>Non-significant (p ≥ 0.05)</div><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>CDK7</td><td>+0.006</td><td>0.019</td><td>2.2</td><td>2.69 &times; 10<sup>&minus;1</sup></td><td>2.69 &times; 10<sup>&minus;1</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><p>human lymph node, diffuse large B-cell lymphoma (DLBCL) vs normal; genes tested: CDK9, CDK7, MYC</p><h5>Mechanistic expectations</h5><p>if MYC P74S increases reliance on CDK9/CDK7-mediated transcriptional elongation in malignant B cells, we might see higher CDK9 and possibly MYC transcripts in disease vs normal; CDK7 direction less certain</p><h5>Observed results (tissue+disease fallback; ln(CPTT+1) scale)</h5><ul><li>CDK9 ↑ (logFC +0.334, d=0.81, q=0.0316)</li><li>MYC ↑ (logFC +0.180, d=0.265, q=0.0335)</li><li>CDK7 ~no change (logFC +0.006, q=0.269)</li></ul><h5>Additional check (B cell–specific, follicular lymphoma vs normal B cells)</h5><p>small negative shifts for CDK9/CDK7/MYC with q≈0.162 (did not meet non-trivial + FDR thresholds); DLBCL lacked labeled &#x27;B cell&#x27; slice (malignant cells labeled as &#x27;malignant cell&#x27;)</p><h5>Alignment assessment</h5><p>Strong upregulation of CDK9 and moderate upregulation of MYC in DLBCL vs normal within lymph node support increased CDK9-driven transcriptional programs; lack of CDK7 change does not contradict the mechanism; FL B-cell slice was uninformative</p><h5>Conclusion</h5><p>SUPPORTS — Census data support increased CDK9 (and MYC) expression in aggressive B-cell lymphoma context; confidence: medium (tissue+disease fallback used; PTM-centric mechanism so mRNA is a proxy).</p></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://www.oncokb.org/gene/MYC/P74S' target='_blank' rel='noopener'>Somatic MYC P74S | OncoKB</a></p><p class='muted'>OncoKB listing for MYC p.P74S as a somatic variant in cancer; provides gene-level oncogenic context for MYC.</p><p class='muted' style='margin-top:6px'>ID: <code>OncoKB_MYC_P74S</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC11340240/' target='_blank' rel='noopener'>Childhood and Adolescent Relapsed/Refractory Aggressive B-Cell Lymphomas With t(8;14) and BCL2 Expression, Burkitt Lymphoma Versus Diffuse Large B-Cell Lymphoma: A Diagnostic Challenge</a></p><p class='muted'>Two pediatric/AYA aggressive B‑cell lymphoma cases with IGH::MYC; targeted NGS identified activating MYC N‑terminal variants including p.P74S detected in the relapsed/refractory sample.</p><p class='muted' style='margin-top:6px'>ID: <code>ElDana2024PediatrDevPathol</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://academic.oup.com/bib/article-abstract/22/1/298/5686325' target='_blank' rel='noopener'>EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes</a></p><p class='muted'>Describes the EPSD database integrating experimentally identified phosphorylation sites across eukaryotes, including human MYC.</p><p class='muted' style='margin-top:6px'>ID: <code>Lin2021BriefBioinf</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/40581078/' target='_blank' rel='noopener'>EPSD 2.0: An Updated Database of Protein Phosphorylation Sites in Eukaryotes</a></p><p class='muted'>Update to EPSD with expanded experimentally identified phosphorylation sites and annotations.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID40581078</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC8351444/' target='_blank' rel='noopener'>MYC: a multipurpose oncogene with prognostic and therapeutic roles</a></p><p class='muted'>Review of MYC functions in cancer biology and clinical relevance.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC8351444</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC166200/' target='_blank' rel='noopener'>A global transcriptional regulatory role for c-Myc in Burkitt&#x27;s lymphoma cells</a></p><p class='muted'>Foundational work on c‑Myc as a global regulator in Burkitt lymphoma cells.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC166200</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC3077809/' target='_blank' rel='noopener'>Phosphorylation regulates c-Myc&#x27;s oncogenic activity in the nucleus</a></p><p class='muted'>Details regulation of c‑Myc by phosphorylation at T58 and S62 and its impact on oncogenic activity/stability.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC3077809</code></p></article><article class='card' id='ref-8'><p><strong>[8]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC316970/' target='_blank' rel='noopener'>Multiple Ras-dependent phosphorylation pathways regulate Myc protein stability</a></p><p class='muted'>Shows Ras/MAPK-dependent phosphorylation pathways (including S62/T58) that regulate Myc stability.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC316970</code></p></article><article class='card' id='ref-9'><p><strong>[9]</strong> <a href='https://academic.oup.com/nar/article/50/D1/D439/6430488' target='_blank' rel='noopener'>AlphaFold Protein Structure Database: massively expanding structural coverage of protein-sequence space with high-accuracy models</a></p><p class='muted'>AlphaFold DB resource underlying structure-based inferences such as solvent accessibility.</p><p class='muted' style='margin-top:6px'>ID: <code>Varadi2022NAR</code></p></article><article class='card' id='ref-10'><p><strong>[10]</strong> <a href='https://example.org/analysis/MYC_P74S_internal' target='_blank' rel='noopener'>In-silico PTM windowing, solvent-accessibility, and kinase-specificity analysis for MYC p.P74S (this work)</a></p><p class='muted'>Internal computational analysis pipeline integrating mutation-centered windows, EPSD-backed evidence filtering, AlphaFold/DSSP RSA, and kinase-specificity scoring.</p><p class='muted' style='margin-top:6px'>ID: <code>ThisWork2026</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PIK3CA p.L1036S</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>PIK3CA p.L1036S</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>PIK3CA</td></tr><tr><td>Mutation (CDS)</td><td>c.3107T&gt;C</td></tr><tr><td>Mutation (AA)</td><td>p.L1036S</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=P42336' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/P42336' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>PIK3CA p.L1036S lies in the exon 20/kinase-domain region of p110α [<a href="#ref-1" class="ref-link" title="PIK3CA (P42336) UniProtKB entry">1</a>, <a href="#ref-6" class="ref-link" title="Helical and kinase domain mutations of PIK3CA, and their association with hormone receptor expression in breast cancer">6</a>]. Phosphosite analysis identified a new central S at position 1036 (gain-of-site) and a nearby known site at Y1038 from EPSD; both windows are solvent-accessible by RSA criteria, supporting potential phosphorylation in this region [<a href="#ref-8" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">8</a>]. Exon 20 (kinase-domain) alterations are a recognized hotspot class in PIK3CA-driven oncogenesis [<a href="#ref-4" class="ref-link" title="Cancer-Associated PIK3CA Mutations in Overgrowth Disorders">4</a>, <a href="#ref-6" class="ref-link" title="Helical and kinase domain mutations of PIK3CA, and their association with hormone receptor expression in breast cancer">6</a>]. Within the S1036-centered window, kinase-specificity scoring indicated substantial increases for proximal serine/threonine kinases ACVR2A, BMPR1A, and GRK2 in the mutant relative to wildtype (internal analysis).</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>PIK3CA L1036S creates a novel S1036 motif that rewires predicted BMP/TGF-β-family receptor kinase (ACVR2A/BMPR1A) specificity, potentially coupling PI3K activity to SMAD-dependent growth programs in PIK3CA-driven breast cancer</h3><p>PIK3CA L1036S introduces a new phospho-acceptor at S1036 in the kinase-domain/exon-20 region of p110α [<a href="#ref-1" class="ref-link" title="PIK3CA (P42336) UniProtKB entry">1</a>, <a href="#ref-6" class="ref-link" title="Helical and kinase domain mutations of PIK3CA, and their association with hormone receptor expression in breast cancer">6</a>]. The new S1036-centered 15mer shows predicted gain of kinase-substrate specificity for ACVR2A and BMPR1A (direction=gain), implying that BMP/TGF-β-family receptor kinases could more readily recognize this newly created motif compared with wildtype (a specificity rewiring prediction, not a measured phosphorylation change) [<a href="#ref-8" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">8</a>]. If S1036 becomes phosphorylated in cells, it could act as a regulatory “integration node” that alters PI3K catalytic output (e.g., PIP2→PIP3) and downstream AKT/mTOR pathway signaling, thereby modulating growth or drug response in PIK3CA-mutant cancers such as breast cancer [<a href="#ref-2" class="ref-link" title="The PI3K/Akt/mTOR pathway as a major signaling axis in cancer">2</a>, <a href="#ref-3" class="ref-link" title="PI3K gain of function mutants phosphorylate PIP2 to PIP3 (Reactome)">3</a>, <a href="#ref-6" class="ref-link" title="Helical and kinase domain mutations of PIK3CA, and their association with hormone receptor expression in breast cancer">6</a>]. This would represent a mechanistically distinct layer from canonical exon-20 activating substitutions by adding a BMP/TGF-β receptor-kinase–dependent regulatory input onto p110α’s kinase domain [<a href="#ref-4" class="ref-link" title="Cancer-Associated PIK3CA Mutations in Overgrowth Disorders">4</a>, <a href="#ref-6" class="ref-link" title="Helical and kinase domain mutations of PIK3CA, and their association with hormone receptor expression in breast cancer">6</a>].</p><h4>Disease context</h4><ul><li>Breast cancer with exon 20/kinase-domain PIK3CA mutations (supported) [<a href="#ref-6" class="ref-link" title="Helical and kinase domain mutations of PIK3CA, and their association with hormone receptor expression in breast cancer">6</a>]</li><li>PIK3CA-related overgrowth spectrum (PROS) (supported) [<a href="#ref-4" class="ref-link" title="Cancer-Associated PIK3CA Mutations in Overgrowth Disorders">4</a>, <a href="#ref-5" class="ref-link" title="PIK3CA gene - MedlinePlus Genetics">5</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>1036</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 1036 (S)</p><p class='muted'>Position: <strong>1036</strong></p><figure class="card">  <figcaption><strong>1036</strong></figcaption>  <pre class="codeblock">
+Positions:  1029                               1036                               1043 
+Wildtype:   D    K    T    E    Q    E    A    <span class="mut">L</span>    E    Y    F    M    K    Q    M    
+Mutant:     D    K    T    E    Q    E    A    <span class="mut">S</span>    E    Y    F    M    K    Q    M    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>ACVR2A</td><td>0.00%</td><td>68.52%</td><td>+68.52%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>BMPR1A</td><td>0.00%</td><td>64.71%</td><td>+64.71%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (PRM/SRM) or a custom phospho-specific antibody detects phosphorylation on PIK3CA S1036 in L1036S-expressing cells, with the directionality (increase vs decrease vs context-dependent) tested across BMP/TGF-β ligand stimulation vs baseline (phospho readout required to validate the prediction) [<a href="#ref-8" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">8</a>].</li><li>Perturbing BMP/TGF-β-family receptor kinase activity (e.g., ACVR2A/BMPR1A knockdown or pharmacologic inhibition) selectively changes PIK3CA S1036 phosphorylation signal and correspondingly shifts PI3K pathway biomarkers (e.g., PIP3 abundance and/or p-AKT, p-S6) more in L1036S than wildtype (mechanism-discriminating dependency shift) [<a href="#ref-2" class="ref-link" title="The PI3K/Akt/mTOR pathway as a major signaling axis in cancer">2</a>, <a href="#ref-3" class="ref-link" title="PI3K gain of function mutants phosphorylate PIP2 to PIP3 (Reactome)">3</a>].</li><li>In isogenic breast epithelial/cancer models, L1036S shows a distinct growth or survival response to BMP/TGF-β pathway perturbation compared with canonical PI3K pathway inhibition alone, consistent with added receptor-kinase–coupled regulation at S1036 (phenotype readout; direction to be empirically determined) [<a href="#ref-2" class="ref-link" title="The PI3K/Akt/mTOR pathway as a major signaling axis in cancer">2</a>, <a href="#ref-6" class="ref-link" title="Helical and kinase domain mutations of PIK3CA, and their association with hormone receptor expression in breast cancer">6</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Isogenic human breast epithelial line or PIK3CA-mutant breast cancer line engineered to express PIK3CA WT vs L1036S from the same locus (knock-in or cDNA addback with endogenous suppression) [<a href="#ref-6" class="ref-link" title="Helical and kinase domain mutations of PIK3CA, and their association with hormone receptor expression in breast cancer">6</a>].</li><li>Orthogonal model in a PROS-relevant cell type (e.g., endothelial or mesenchymal progenitor) for developmental/overgrowth readouts (optional extension) [<a href="#ref-4" class="ref-link" title="Cancer-Associated PIK3CA Mutations in Overgrowth Disorders">4</a>, <a href="#ref-5" class="ref-link" title="PIK3CA gene - MedlinePlus Genetics">5</a>].</li></ul><h4>Assays</h4><ul><li>Site causality: generate S1036A (phospho-null) and S1036D/E (phosphomimetic) in the L1036S background to test whether the new site is necessary/sufficient for phenotypes (growth, signaling) [<a href="#ref-1" class="ref-link" title="PIK3CA (P42336) UniProtKB entry">1</a>].</li><li>Kinase dependency: ACVR2A and BMPR1A perturbation (CRISPRi/siRNA or selective inhibitors where available) followed by measurement of S1036 phospho-occupancy (PRM) and PI3K pathway outputs (PIP3 ELISA/mass spec; immunoblot p-AKT/p-S6) [<a href="#ref-2" class="ref-link" title="The PI3K/Akt/mTOR pathway as a major signaling axis in cancer">2</a>, <a href="#ref-3" class="ref-link" title="PI3K gain of function mutants phosphorylate PIP2 to PIP3 (Reactome)">3</a>].</li><li>Epistasis/rescue: if ACVR2A/BMPR1A perturbation alters L1036S phenotypes, test rescue by expressing phosphomimetic S1036D/E (should bypass upstream kinase dependence if S1036 phosphorylation is the key mediator), and conversely test that S1036A blocks any ligand/kinase-dependent phenotype in L1036S cells (discriminates site-mediated regulation vs generic PI3K activation) [<a href="#ref-2" class="ref-link" title="The PI3K/Akt/mTOR pathway as a major signaling axis in cancer">2</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Include WT PIK3CA and a canonical exon-20 activating control (e.g., H1047R) to distinguish &#x27;new phosphosite regulation&#x27; from generic PIK3CA activation effects [<a href="#ref-6" class="ref-link" title="Helical and kinase domain mutations of PIK3CA, and their association with hormone receptor expression in breast cancer">6</a>].</li><li>Confirm equal p110α protein abundance/localization across constructs to avoid confounding from stability/expression differences when interpreting signaling outputs [<a href="#ref-1" class="ref-link" title="PIK3CA (P42336) UniProtKB entry">1</a>].</li><li>Because kinase-events are specificity predictions, do not infer phosphorylation direction without direct S1036 phospho-occupancy measurement under matched conditions [<a href="#ref-8" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">8</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>S1036 is a mutation-created site, so antibody availability is unlikely; targeted MS with a synthetic phosphopeptide standard is the most direct initial readout for S1036 occupancy and enables quantitative testing of kinase perturbations [<a href="#ref-8" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">8</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>ACVR2A/BMPR1A are typically receptor kinases; whether they directly phosphorylate cytosolic PIK3CA vs act via downstream kinases is uncertain and must be tested biochemically (direct kinase assay with recombinant proteins and S1036 peptide/protein) [<a href="#ref-8" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">8</a>].</li><li>The hypothesis hinges on phosphorylation of a newly created site (S1036); if S1036 is not measurably phosphorylated in relevant cells/conditions, the proposed mechanism will not hold despite predicted specificity gain [<a href="#ref-8" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">8</a>].</li><li>Available provided literature does not describe L1036S specifically, so disease linkage is by exon-20/kinase-domain class association rather than mutation-specific clinical evidence [<a href="#ref-4" class="ref-link" title="Cancer-Associated PIK3CA Mutations in Overgrowth Disorders">4</a>, <a href="#ref-6" class="ref-link" title="Helical and kinase domain mutations of PIK3CA, and their association with hormone receptor expression in breast cancer">6</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>PIK3CA</span><span class='chip'>ACVR2A</span><span class='chip'>BMPR1A</span><span class='chip'>ADRBK1</span><span class='chip'>GRK2</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;breast&#x27; and cell_type == &#x27;luminal epithelial cell of mammary gland&#x27; and disease == &#x27;invasive ductal breast carcinoma&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;breast&#x27; and cell_type == &#x27;luminal epithelial cell of mammary gland&#x27; and disease == &#x27;normal&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>PIK3CA</td><td>−0.133</td><td>−0.310</td><td>−53.1</td><td>1.20 &times; 10<sup>&minus;2</sup></td><td>1.98 &times; 10<sup>&minus;2</sup></td></tr><tr><td>BMPR1A</td><td>−0.102</td><td>−0.215</td><td>−37.9</td><td>1.68 &times; 10<sup>&minus;2</sup></td><td>1.98 &times; 10<sup>&minus;2</sup></td></tr><tr><td>ACVR2A</td><td>−0.052</td><td>−0.173</td><td>−32.2</td><td>1.98 &times; 10<sup>&minus;2</sup></td><td>1.98 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><div class='barrier'>Non-significant (p ≥ 0.05)</div><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>GRK2</td><td>−0.028</td><td>−0.089</td><td>−10.5</td><td>6.06 &times; 10<sup>&minus;2</sup></td><td>6.06 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><p>human breast, luminal epithelial cell of mammary gland; invasive ductal breast carcinoma vs normal; only primary data</p><h5>Mechanistic expectations</h5><ul><li>Hypothesis is PTM-specific (PIK3CA L1036S creates an S1036 motif preferred by ACVR2A/BMPR1A)</li><li>If this coupling drives growth, a naive mRNA expectation could be maintained or higher expression of PIK3CA and/or ACVR2A/BMPR1A in cancer cells; however mRNA changes are not required for a PTM mechanism</li></ul><h5>Observed results</h5><ul><li>PIK3CA: logFC -0.133, d -0.310, q 0.020 (lower in cancer)</li><li>BMPR1A: logFC -0.102, d -0.215, q 0.020 (lower in cancer)</li><li>ACVR2A: logFC -0.052, d -0.173, q 0.020 (lower in cancer)</li><li>GRK2 (alias of ADRBK1): logFC -0.028, d -0.089, q 0.061 (minimal)</li></ul><h5>Alignment assessment</h5><ul><li>No co-upregulation of the proposed players in tumor luminal cells; instead, PIK3CA and BMP/TGF-β receptors show modest but significant downregulation</li><li>Because the mechanism hinges on mutation-driven phosphorylation specificity (post-translational), these mRNA reductions do not directly refute the hypothesis</li><li>The dataset does not stratify by PIK3CA L1036S status, so mutation-specific effects cannot be resolved</li></ul><h5>Conclusion</h5><ul><li>VERDICT = UNINFORMATIVE</li><li>Expression patterns do not provide supportive co-dysregulation for the proposed coupling, but PTM-centric nature and lack of mutation stratification prevent a contradiction call</li><li>Confidence = low (PTM-only mechanism; no variant-level resolution)</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://www.uniprot.org/uniprotkb/P42336/entry' target='_blank' rel='noopener'>PIK3CA (P42336) UniProtKB entry</a></p><p class='muted'>Reviewed UniProt entry describing p110α (PIK3CA) function, domains, and pathway annotations.</p><p class='muted' style='margin-top:6px'>ID: <code>UniProtP42336</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC4086482/' target='_blank' rel='noopener'>The PI3K/Akt/mTOR pathway as a major signaling axis in cancer</a></p><p class='muted'>Review of PI3K/AKT/mTOR pathway biology and oncogenic relevance.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC4086482</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://reactome.org/content/detail/R-HSA-2394007' target='_blank' rel='noopener'>PI3K gain of function mutants phosphorylate PIP2 to PIP3 (Reactome)</a></p><p class='muted'>Pathway module describing PI3K catalytic activity and effects of gain-of-function mutants.</p><p class='muted' style='margin-top:6px'>ID: <code>ReactomeR-HSA-2394007</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC6185869/' target='_blank' rel='noopener'>Cancer-Associated PIK3CA Mutations in Overgrowth Disorders</a></p><p class='muted'>Review linking somatic and mosaic PIK3CA mutations to cancers and PROS overgrowth disorders.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC6185869</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://medlineplus.gov/genetics/gene/pik3ca/' target='_blank' rel='noopener'>PIK3CA gene - MedlinePlus Genetics</a></p><p class='muted'>Consumer-level summary of PIK3CA gene function and associated conditions including PROS.</p><p class='muted' style='margin-top:6px'>ID: <code>MedlinePlusPIK3CA</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC6676675/' target='_blank' rel='noopener'>Helical and kinase domain mutations of PIK3CA, and their association with hormone receptor expression in breast cancer</a></p><p class='muted'>Study/review of exon 9 (helical) and exon 20 (kinase) PIK3CA mutations and their clinical correlates.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC6676675</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://cancer.sanger.ac.uk/cosmic3d/protein/PIK3CA' target='_blank' rel='noopener'>COSMIC-3D: PIK3CA</a></p><p class='muted'>COSMIC-3D resource for structural context and somatic mutation mapping in PIK3CA.</p><p class='muted' style='margin-top:6px'>ID: <code>COSMIC3DPIK3CA</code></p></article><article class='card' id='ref-8'><p><strong>[8]</strong> <a href='https://academic.oup.com/bib/article-abstract/22/1/298/5686325' target='_blank' rel='noopener'>EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes</a></p><p class='muted'>Describes the EPSD phosphorylation site database used for phosphosite evidence reference.</p><p class='muted' style='margin-top:6px'>ID: <code>Lin2020BriefBioinform</code></p></article><article class='card' id='ref-9'><p><strong>[9]</strong> <a href='https://onlinelibrary.wiley.com/doi/pdf/10.1002/9780470555293.app14' target='_blank' rel='noopener'>Tumor Associated Mutations in PIK3CA (COSMIC-related overview)</a></p><p class='muted'>Appendix summarizing tumor-associated PIK3CA variants, including non-hotspot alterations.</p><p class='muted' style='margin-top:6px'>ID: <code>WileyCOSMICAppendixPIK3CA</code></p></article><article class='card' id='ref-10'><p><strong>[10]</strong> <a href='https://www.ncbi.nlm.nih.gov/medgen/1634456' target='_blank' rel='noopener'>PIK3CA Exon 20 Mutation (MedGen C4687626)</a></p><p class='muted'>MedGen concept page summarizing clinical literature regarding exon 20 PIK3CA mutations.</p><p class='muted' style='margin-top:6px'>ID: <code>MedGenC4687626</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

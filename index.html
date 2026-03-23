@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mutation Reports Viewer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+
+:root {
+  --bg: #f1f5f9; --card: #ffffff; --text: #0f172a; --muted: #64748b;
+  --primary: #2563eb; --primary-light: #3b82f6; --accent: #0ea5e9;
+  --danger: #ef4444; --warning: #f59e0b; --success: #10b981;
+  --border: #e2e8f0; --shadow: 0 1px 3px rgba(0,0,0,.06), 0 4px 12px rgba(0,0,0,.04);
+  --radius: 14px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--bg); color: var(--text); font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif; line-height: 1.6; }
+a { color: var(--primary); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+header {
+  background: linear-gradient(135deg, #1e3a5f 0%, #2563eb 50%, #0ea5e9 100%);
+  color: white; padding: 32px 0; position: relative; overflow: hidden;
+}
+header::after {
+  content: ''; position: absolute; inset: 0;
+  background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+header .container { position: relative; z-index: 1; }
+header h1 { font-size: 2rem; font-weight: 800; letter-spacing: -0.03em; }
+header .subtitle { opacity: 0.85; margin-top: 4px; font-size: 1rem; }
+.badge {
+  display: inline-block; padding: 2px 10px; border-radius: 999px;
+  font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em;
+}
+.badge-IDG { background: #dbeafe; color: #1d4ed8; }
+.badge-oncogene { background: #fce7f3; color: #be185d; }
+
+main { padding: 28px 0 60px; }
+.search-bar {
+  margin: 0 0 24px; display: flex; gap: 12px; align-items: center;
+}
+.search-bar input {
+  flex: 1; padding: 12px 18px; border: 1px solid var(--border); border-radius: 10px;
+  font-size: 1rem; background: var(--card); outline: none; transition: border .15s;
+}
+.search-bar input:focus { border-color: var(--primary); box-shadow: 0 0 0 3px rgba(37,99,235,.12); }
+.stats { font-size: .9rem; color: var(--muted); white-space: nowrap; }
+.gene-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 16px;
+}
+.gene-card {
+  display: flex; flex-direction: column; background: var(--card);
+  border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 18px 20px; text-decoration: none !important; color: var(--text);
+  transition: transform .12s, box-shadow .12s; box-shadow: var(--shadow);
+}
+.gene-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 24px rgba(0,0,0,.09);
+  border-color: var(--primary-light);
+}
+.card-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
+.card-top h3 { font-size: 1.2rem; font-weight: 800; letter-spacing: -.02em; }
+.summary { font-size: .88rem; color: var(--muted); margin-bottom: 10px; flex: 1; }
+.card-meta { display: flex; gap: 14px; font-size: .82rem; margin-bottom: 4px; }
+.meta-item { display: flex; align-items: center; gap: 4px; }
+.struct-yes { color: var(--success); }
+.struct-no { color: var(--muted); }
+.positions { font-size: .78rem; color: var(--muted); font-family: 'SF Mono', 'Fira Code', monospace; }
+</style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <h1>🧬 Mutation Reports Viewer</h1>
+    <p class="subtitle">71 genes · 125 mutation reports · AlphaFold 3D structures</p>
+  </div>
+</header>
+<main>
+  <div class="container">
+    <div class="search-bar">
+      <input type="text" id="q" placeholder="Search genes …" autocomplete="off">
+      <span class="stats">71 genes</span>
+    </div>
+    <div class="gene-grid" id="grid">
+        <a href="gene/ALPK2/index.html" class="gene-card" data-gene="alpk2">
+          <div class="card-top">
+            <h3>ALPK2</h3>
+            <div class="badges"><span class="badge badge-IDG">IDG</span></div>
+          </div>
+          <p class="summary">ALPK2 is involved in cellular signaling and stress response mechanisms.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>3</strong> mutations</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 136, 825, 1698</div>
+        </a>
+        <a href="gene/ARNT/index.html" class="gene-card" data-gene="arnt">
+          <div class="card-top">
+            <h3>ARNT</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">ARNT is a transcription factor that mediates responses to hypoxia and xenobiotics.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 94</div>
+        </a>
+        <a href="gene/BCL2/index.html" class="gene-card" data-gene="bcl2">
+          <div class="card-top">
+            <h3>BCL2</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">BCL2 regulates apoptosis by inhibiting programmed cell death.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>4</strong> mutations</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 43, 45, 59, 71</div>
+        </a>
+        <a href="gene/BCL6/index.html" class="gene-card" data-gene="bcl6">
+          <div class="card-top">
+            <h3>BCL6</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">BCL6 is a transcriptional repressor involved in B cell development and immune response.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 389</div>
+        </a>
+        <a href="gene/BCORL1/index.html" class="gene-card" data-gene="bcorl1">
+          <div class="card-top">
+            <h3>BCORL1</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">BCORL1 functions as a transcriptional corepressor in various biological processes.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 562</div>
+        </a>
+        <a href="gene/BRAF/index.html" class="gene-card" data-gene="braf">
+          <div class="card-top">
+            <h3>BRAF</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">BRAF is a kinase that plays a key role in the MAPK signaling pathway.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>2</strong> mutations</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 334, 367</div>
+        </a>
+        <a href="gene/CBL/index.html" class="gene-card" data-gene="cbl">
+          <div class="card-top">
+            <h3>CBL</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">CBL is an E3 ubiquitin ligase involved in receptor signaling and downregulation.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 416</div>
+        </a>
+        <a href="gene/CCND1/index.html" class="gene-card" data-gene="ccnd1">
+          <div class="card-top">
+            <h3>CCND1</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">CCND1 encodes cyclin D1, which regulates the cell cycle progression from G1 to S phase.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 18</div>
+        </a>
+        <a href="gene/CREBBP/index.html" class="gene-card" data-gene="crebbp">
+          <div class="card-top">
+            <h3>CREBBP</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">CREBBP is a co-activator that regulates transcription and is involved in cell growth and differentiation.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>2</strong> mutations</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 259, 1483</div>
+        </a>
+        <a href="gene/CRTC1/index.html" class="gene-card" data-gene="crtc1">
+          <div class="card-top">
+            <h3>CRTC1</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">CRTC1 is a transcriptional co-activator that regulates gene expression in response to cellular signaling.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 389</div>
+        </a>
+        <a href="gene/CTNNB1/index.html" class="gene-card" data-gene="ctnnb1">
+          <div class="card-top">
+            <h3>CTNNB1</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">CTNNB1 encodes beta-catenin, a key component in the Wnt signaling pathway and cell adhesion.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>5</strong> mutations</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 33, 35, 36, 43, 45</div>
+        </a>
+        <a href="gene/DGCR8/index.html" class="gene-card" data-gene="dgcr8">
+          <div class="card-top">
+            <h3>DGCR8</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">DGCR8 is essential for microRNA biogenesis, playing a role in gene regulation and development.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 9</div>
+        </a>
+        <a href="gene/EEF2K/index.html" class="gene-card" data-gene="eef2k">
+          <div class="card-top">
+            <h3>EEF2K</h3>
+            <div class="badges"><span class="badge badge-IDG">IDG</span></div>
+          </div>
+          <p class="summary">EEF2K regulates protein synthesis by phosphorylating elongation factor 2.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 411</div>
+        </a>
+        <a href="gene/EGFR/index.html" class="gene-card" data-gene="egfr">
+          <div class="card-top">
+            <h3>EGFR</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">EGFR encodes a receptor that, when activated, promotes cell proliferation and survival.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>3</strong> mutations</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 47, 694, 1118</div>
+        </a>
+        <a href="gene/EPAS1/index.html" class="gene-card" data-gene="epas1">
+          <div class="card-top">
+            <h3>EPAS1</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">EPAS1 encodes HIF-2α, a transcription factor that regulates responses to hypoxia.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 374</div>
+        </a>
+        <a href="gene/ERBB2/index.html" class="gene-card" data-gene="erbb2">
+          <div class="card-top">
+            <h3>ERBB2</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">ERBB2 encodes a receptor involved in cell growth and differentiation, often implicated in cancer.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 1056</div>
+        </a>
+        <a href="gene/ETV5/index.html" class="gene-card" data-gene="etv5">
+          <div class="card-top">
+            <h3>ETV5</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">ETV5 is a transcription factor that regulates gene expression during development and in cancer.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>2</strong> mutations</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 177, 231</div>
+        </a>
+        <a href="gene/EZH2/index.html" class="gene-card" data-gene="ezh2">
+          <div class="card-top">
+            <h3>EZH2</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">EZH2 is a histone methyltransferase that regulates gene expression and is involved in epigenetic silencing.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 219</div>
+        </a>
+        <a href="gene/FCRL4/index.html" class="gene-card" data-gene="fcrl4">
+          <div class="card-top">
+            <h3>FCRL4</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">FCRL4 is involved in immune regulation and is expressed in certain immune cells.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 430</div>
+        </a>
+        <a href="gene/FGFR2/index.html" class="gene-card" data-gene="fgfr2">
+          <div class="card-top">
+            <h3>FGFR2</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">FGFR2 encodes a receptor that regulates cell growth, differentiation, and tissue repair.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>2</strong> mutations</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 101, 254</div>
+        </a>
+        <a href="gene/FLT3/index.html" class="gene-card" data-gene="flt3">
+          <div class="card-top">
+            <h3>FLT3</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">FLT3 encodes a receptor tyrosine kinase important for hematopoiesis and is often mutated in leukemia.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 835</div>
+        </a>
+        <a href="gene/FOXO1/index.html" class="gene-card" data-gene="foxo1">
+          <div class="card-top">
+            <h3>FOXO1</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">FOXO1 is a transcription factor that regulates genes involved in cell cycle, apoptosis, and stress resistance.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 26</div>
+        </a>
+        <a href="gene/GATA3/index.html" class="gene-card" data-gene="gata3">
+          <div class="card-top">
+            <h3>GATA3</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">GATA3 is a transcription factor crucial for T cell development and function.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 207</div>
+        </a>
+        <a href="gene/GNAS/index.html" class="gene-card" data-gene="gnas">
+          <div class="card-top">
+            <h3>GNAS</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">GNAS encodes a G protein involved in signaling pathways that regulate hormone responses.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 467</div>
+        </a>
+        <a href="gene/HIP1/index.html" class="gene-card" data-gene="hip1">
+          <div class="card-top">
+            <h3>HIP1</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">HIP1 is involved in clathrin-mediated endocytosis and may play a role in cancer.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 35</div>
+        </a>
+        <a href="gene/HOXD11/index.html" class="gene-card" data-gene="hoxd11">
+          <div class="card-top">
+            <h3>HOXD11</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">HOXD11 is a transcription factor that regulates limb development and patterning.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 82</div>
+        </a>
+        <a href="gene/KAT6A/index.html" class="gene-card" data-gene="kat6a">
+          <div class="card-top">
+            <h3>KAT6A</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">KAT6A is a histone acetyltransferase involved in transcriptional regulation and development.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>3</strong> mutations</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 134, 1316, 1549</div>
+        </a>
+        <a href="gene/KDM6A/index.html" class="gene-card" data-gene="kdm6a">
+          <div class="card-top">
+            <h3>KDM6A</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">KDM6A is a histone demethylase that regulates gene expression and is involved in development.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 724</div>
+        </a>
+        <a href="gene/KDR/index.html" class="gene-card" data-gene="kdr">
+          <div class="card-top">
+            <h3>KDR</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">KDR encodes a receptor for VEGF, playing a key role in angiogenesis.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>2</strong> mutations</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 594, 793</div>
+        </a>
+        <a href="gene/KIT/index.html" class="gene-card" data-gene="kit">
+          <div class="card-top">
+            <h3>KIT</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">KIT encodes a receptor tyrosine kinase important for hematopoiesis and cell signaling.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>2</strong> mutations</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 820, 822</div>
+        </a>
+        <a href="gene/KNSTRN/index.html" class="gene-card" data-gene="knstrn">
+          <div class="card-top">
+            <h3>KNSTRN</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">KNSTRN is involved in kinetochore assembly and is essential for proper chromosome segregation.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 28</div>
+        </a>
+        <a href="gene/LEF1/index.html" class="gene-card" data-gene="lef1">
+          <div class="card-top">
+            <h3>LEF1</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">LEF1 is a transcription factor that mediates Wnt signaling and regulates developmental processes.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 249</div>
+        </a>
+        <a href="gene/LMTK2/index.html" class="gene-card" data-gene="lmtk2">
+          <div class="card-top">
+            <h3>LMTK2</h3>
+            <div class="badges"><span class="badge badge-IDG">IDG</span></div>
+          </div>
+          <p class="summary">LMTK2 plays a role in cell signaling and cytoskeletal organization.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>3</strong> mutations</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 513, 693, 886</div>
+        </a>
+        <a href="gene/MAP3K1/index.html" class="gene-card" data-gene="map3k1">
+          <div class="card-top">
+            <h3>MAP3K1</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">MAP3K1 is a kinase that activates MAPK signaling pathways, influencing cell proliferation and differentiation.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 255</div>
+        </a>
+        <a href="gene/MAP3K10/index.html" class="gene-card" data-gene="map3k10">
+          <div class="card-top">
+            <h3>MAP3K10</h3>
+            <div class="badges"><span class="badge badge-IDG">IDG</span></div>
+          </div>
+          <p class="summary">MAP3K10 is a kinase that activates MAPK signaling pathways involved in stress responses.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>2</strong> mutations</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 508, 779</div>
+        </a>
+        <a href="gene/MAST2/index.html" class="gene-card" data-gene="mast2">
+          <div class="card-top">
+            <h3>MAST2</h3>
+            <div class="badges"><span class="badge badge-IDG">IDG</span></div>
+          </div>
+          <p class="summary">MAST2 is implicated in neuronal development and synaptic function.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 1463</div>
+        </a>
+        <a href="gene/MAST3/index.html" class="gene-card" data-gene="mast3">
+          <div class="card-top">
+            <h3>MAST3</h3>
+            <div class="badges"><span class="badge badge-IDG">IDG</span></div>
+          </div>
+          <p class="summary">MAST3 is involved in the regulation of microtubule dynamics and cellular signaling.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 861</div>
+        </a>
+        <a href="gene/MAST4/index.html" class="gene-card" data-gene="mast4">
+          <div class="card-top">
+            <h3>MAST4</h3>
+            <div class="badges"><span class="badge badge-IDG">IDG</span></div>
+          </div>
+          <p class="summary">MAST4 is associated with cell cycle regulation and cellular differentiation.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 1293</div>
+        </a>
+        <a href="gene/MECOM/index.html" class="gene-card" data-gene="mecom">
+          <div class="card-top">
+            <h3>MECOM</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">MECOM regulates gene expression involved in hematopoiesis and development.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 588</div>
+        </a>
+        <a href="gene/MUC4/index.html" class="gene-card" data-gene="muc4">
+          <div class="card-top">
+            <h3>MUC4</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">MUC4 provides a protective barrier in epithelial tissues and is involved in cell signaling.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 1054</div>
+        </a>
+        <a href="gene/MYC/index.html" class="gene-card" data-gene="myc">
+          <div class="card-top">
+            <h3>MYC</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">MYC regulates cell growth, proliferation, and metabolism, acting as a key oncogene.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>7</strong> mutations</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 59, 74, 75, 78, 186</div>
+        </a>
+        <a href="gene/MYCN/index.html" class="gene-card" data-gene="mycn">
+          <div class="card-top">
+            <h3>MYCN</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">MYCN is a transcription factor that promotes cell proliferation and is often amplified in neuroblastoma.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>3</strong> mutations</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 44, 60, 364</div>
+        </a>
+        <a href="gene/NEK9/index.html" class="gene-card" data-gene="nek9">
+          <div class="card-top">
+            <h3>NEK9</h3>
+            <div class="badges"><span class="badge badge-IDG">IDG</span></div>
+          </div>
+          <p class="summary">NEK9 is crucial for proper mitotic spindle assembly and chromosome segregation.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 755</div>
+        </a>
+        <a href="gene/NFE2L2/index.html" class="gene-card" data-gene="nfe2l2">
+          <div class="card-top">
+            <h3>NFE2L2</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">NFE2L2 regulates antioxidant response and cellular defense against oxidative stress.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>3</strong> mutations</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 27, 29, 81</div>
+        </a>
+        <a href="gene/NSD2/index.html" class="gene-card" data-gene="nsd2">
+          <div class="card-top">
+            <h3>NSD2</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">NSD2 is involved in histone methylation, influencing gene expression and chromatin structure.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 775</div>
+        </a>
+        <a href="gene/NUAK2/index.html" class="gene-card" data-gene="nuak2">
+          <div class="card-top">
+            <h3>NUAK2</h3>
+            <div class="badges"><span class="badge badge-IDG">IDG</span></div>
+          </div>
+          <p class="summary">NUAK2 is a kinase that regulates cellular energy homeostasis and stress responses.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 373</div>
+        </a>
+        <a href="gene/PAK5/index.html" class="gene-card" data-gene="pak5">
+          <div class="card-top">
+            <h3>PAK5</h3>
+            <div class="badges"><span class="badge badge-IDG">IDG</span></div>
+          </div>
+          <p class="summary">PAK5 is involved in cytoskeletal dynamics and cell motility.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>2</strong> mutations</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 27, 364</div>
+        </a>
+        <a href="gene/PDGFRB/index.html" class="gene-card" data-gene="pdgfrb">
+          <div class="card-top">
+            <h3>PDGFRB</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">PDGFRB is a receptor that mediates cell growth and division in response to platelet-derived growth factor.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 1001</div>
+        </a>
+        <a href="gene/PIK3C2B/index.html" class="gene-card" data-gene="pik3c2b">
+          <div class="card-top">
+            <h3>PIK3C2B</h3>
+            <div class="badges"><span class="badge badge-IDG">IDG</span></div>
+          </div>
+          <p class="summary">PIK3C2B is a lipid kinase that plays a role in endocytosis and membrane trafficking.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 140</div>
+        </a>
+        <a href="gene/PIK3CA/index.html" class="gene-card" data-gene="pik3ca">
+          <div class="card-top">
+            <h3>PIK3CA</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">PIK3CA encodes a subunit of PI3-kinase, crucial for cell growth and survival signaling pathways.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>4</strong> mutations</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 345, 539, 1025, 1036</div>
+        </a>
+        <a href="gene/PIM1/index.html" class="gene-card" data-gene="pim1">
+          <div class="card-top">
+            <h3>PIM1</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">PIM1 is a serine/threonine kinase that promotes cell survival and proliferation.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>2</strong> mutations</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 16, 21</div>
+        </a>
+        <a href="gene/PLAG1/index.html" class="gene-card" data-gene="plag1">
+          <div class="card-top">
+            <h3>PLAG1</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">PLAG1 is a transcription factor involved in regulating growth and development, particularly in tumors.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 28</div>
+        </a>
+        <a href="gene/RET/index.html" class="gene-card" data-gene="ret">
+          <div class="card-top">
+            <h3>RET</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">RET encodes a receptor tyrosine kinase essential for neuronal development and signaling.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>2</strong> mutations</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 680, 691</div>
+        </a>
+        <a href="gene/RUNX1T1/index.html" class="gene-card" data-gene="runx1t1">
+          <div class="card-top">
+            <h3>RUNX1T1</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">RUNX1T1 is involved in hematopoiesis and is associated with certain leukemias.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 112</div>
+        </a>
+        <a href="gene/SCYL3/index.html" class="gene-card" data-gene="scyl3">
+          <div class="card-top">
+            <h3>SCYL3</h3>
+            <div class="badges"><span class="badge badge-IDG">IDG</span></div>
+          </div>
+          <p class="summary">SCYL3 is involved in intracellular trafficking and endosomal sorting.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 472</div>
+        </a>
+        <a href="gene/SMO/index.html" class="gene-card" data-gene="smo">
+          <div class="card-top">
+            <h3>SMO</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">SMO is a key component of the Hedgehog signaling pathway, regulating embryonic development.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 647</div>
+        </a>
+        <a href="gene/SRPK3/index.html" class="gene-card" data-gene="srpk3">
+          <div class="card-top">
+            <h3>SRPK3</h3>
+            <div class="badges"><span class="badge badge-IDG">IDG</span></div>
+          </div>
+          <p class="summary">SRPK3 regulates alternative splicing of pre-mRNA by phosphorylating serine/arginine-rich proteins.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 41</div>
+        </a>
+        <a href="gene/SRSF2/index.html" class="gene-card" data-gene="srsf2">
+          <div class="card-top">
+            <h3>SRSF2</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">SRSF2 is involved in pre-mRNA splicing and regulation of gene expression.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 57</div>
+        </a>
+        <a href="gene/STAT3/index.html" class="gene-card" data-gene="stat3">
+          <div class="card-top">
+            <h3>STAT3</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">STAT3 is a transcription factor activated by cytokines, playing a role in immune response and cell growth.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 661</div>
+        </a>
+        <a href="gene/STK33/index.html" class="gene-card" data-gene="stk33">
+          <div class="card-top">
+            <h3>STK33</h3>
+            <div class="badges"><span class="badge badge-IDG">IDG</span></div>
+          </div>
+          <p class="summary">STK33 is a kinase involved in cell survival and stress response pathways.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 56</div>
+        </a>
+        <a href="gene/TAOK2/index.html" class="gene-card" data-gene="taok2">
+          <div class="card-top">
+            <h3>TAOK2</h3>
+            <div class="badges"><span class="badge badge-IDG">IDG</span></div>
+          </div>
+          <p class="summary">TAOK2 is implicated in neuronal development and response to stress signals.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 927</div>
+        </a>
+        <a href="gene/TBX3/index.html" class="gene-card" data-gene="tbx3">
+          <div class="card-top">
+            <h3>TBX3</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">TBX3 is a transcription factor crucial for limb and heart development.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 373</div>
+        </a>
+        <a href="gene/TCF3/index.html" class="gene-card" data-gene="tcf3">
+          <div class="card-top">
+            <h3>TCF3</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">TCF3 is a transcription factor involved in B-cell development and regulation of gene expression.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>2</strong> mutations</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 431, 539</div>
+        </a>
+        <a href="gene/TESK1/index.html" class="gene-card" data-gene="tesk1">
+          <div class="card-top">
+            <h3>TESK1</h3>
+            <div class="badges"><span class="badge badge-IDG">IDG</span></div>
+          </div>
+          <p class="summary">TESK1 is involved in cytoskeletal organization and cell migration.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 441</div>
+        </a>
+        <a href="gene/TMSB4X/index.html" class="gene-card" data-gene="tmsb4x">
+          <div class="card-top">
+            <h3>TMSB4X</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">TMSB4X is involved in actin polymerization and cellular motility.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 35</div>
+        </a>
+        <a href="gene/TP53/index.html" class="gene-card" data-gene="tp53">
+          <div class="card-top">
+            <h3>TP53</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">TP53 encodes a tumor suppressor protein that regulates the cell cycle and prevents cancer.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>14</strong> mutations</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 85, 113, 168, 176, 177, 178 … +8</div>
+        </a>
+        <a href="gene/TRIM24/index.html" class="gene-card" data-gene="trim24">
+          <div class="card-top">
+            <h3>TRIM24</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">TRIM24 is involved in transcriptional regulation and chromatin remodeling, impacting cell growth.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 439</div>
+        </a>
+        <a href="gene/TTBK2/index.html" class="gene-card" data-gene="ttbk2">
+          <div class="card-top">
+            <h3>TTBK2</h3>
+            <div class="badges"><span class="badge badge-IDG">IDG</span></div>
+          </div>
+          <p class="summary">TTBK2 is essential for cilia formation and function in cells.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 1181</div>
+        </a>
+        <a href="gene/VRK3/index.html" class="gene-card" data-gene="vrk3">
+          <div class="card-top">
+            <h3>VRK3</h3>
+            <div class="badges"><span class="badge badge-IDG">IDG</span></div>
+          </div>
+          <p class="summary">VRK3 is a kinase that regulates cell proliferation and stress response.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>2</strong> mutations</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 127, 129</div>
+        </a>
+        <a href="gene/WNK2/index.html" class="gene-card" data-gene="wnk2">
+          <div class="card-top">
+            <h3>WNK2</h3>
+            <div class="badges"><span class="badge badge-IDG">IDG</span></div>
+          </div>
+          <p class="summary">WNK2 is involved in ion transport regulation and blood pressure control.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>2</strong> mutations</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 865, 2052</div>
+        </a>
+        <a href="gene/WWTR1/index.html" class="gene-card" data-gene="wwtr1">
+          <div class="card-top">
+            <h3>WWTR1</h3>
+            <div class="badges"><span class="badge badge-oncogene">oncogene</span></div>
+          </div>
+          <p class="summary">WWTR1 is a transcriptional co-activator involved in the Hippo signaling pathway, regulating cell growth.</p>
+          <div class="card-meta">
+            <span class="meta-item"><strong>1</strong> mutation</span>
+            <span class="meta-item struct-yes">✓ structure</span>
+          </div>
+          <div class="positions">pos: 79</div>
+        </a>
+    </div>
+  </div>
+</main>
+<script>
+document.getElementById('q').addEventListener('input', function() {
+  const q = this.value.toLowerCase();
+  document.querySelectorAll('.gene-card').forEach(c => {
+    c.style.display = c.dataset.gene.includes(q) ? '' : 'none';
+  });
+});
+</script>
+</body>
+</html>

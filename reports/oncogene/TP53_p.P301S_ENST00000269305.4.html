@@ -1,0 +1,136 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TP53 p.P301S</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>TP53 p.P301S</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>TP53</td></tr><tr><td>Mutation (CDS)</td><td>c.901C&gt;T</td></tr><tr><td>Mutation (AA)</td><td>p.P301S</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=P04637' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/P04637' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>TP53 p.P301S (ENST00000269305) substitutes proline with serine within a regulatory region that contains documented phosphosites at S303 and T304 in curated phosphorylation resources and literature [<a href="#ref-4" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation across eukaryotes">4</a>, <a href="#ref-5" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites Across Eukaryotic Species">5</a>, <a href="#ref-6" class="ref-link" title="Tumor suppressive role for kinases phosphorylating p53 in DNA damage response (review)">6</a>]. p53 functions as a genome guardian coordinating DNA damage response, cell-cycle arrest, and apoptosis, so PTM rewiring near this region could modulate transcriptional programs [<a href="#ref-1" class="ref-link" title="Tumor-Suppressor Functions of the TP53 Pathway">1</a>, <a href="#ref-2" class="ref-link" title="The Cell-Cycle Arrest and Apoptotic Functions of p53 in Tumor Suppression">2</a>]. The introduced serine at 301 lies adjacent to known sites and within solvent-accessible segments identified in this analysis, supporting potential impact on local phosphorylation dynamics [<a href="#ref-4" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation across eukaryotes">4</a>, <a href="#ref-6" class="ref-link" title="Tumor suppressive role for kinases phosphorylating p53 in DNA damage response (review)">6</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>TP53 P301S creates a predicted AAK1-recognized pSer301 motif and may dampen DNA-damage p53 signaling via endocytic pathway rewiring and altered C-terminal phosphorylation crosstalk</h3><p>TP53 P301S introduces a new phospho-acceptor at Ser301 (center_pos=301) with a predicted gain of AAK1 kinase motif specificity at this site (AAK1 gain), while also producing a predicted loss of STK16 motif specificity at the nearby established Ser303 phosphosite (center_pos=303; STK16 loss) [<a href="#ref-4" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation across eukaryotes">4</a>, <a href="#ref-5" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites Across Eukaryotic Species">5</a>, <a href="#ref-6" class="ref-link" title="Tumor suppressive role for kinases phosphorylating p53 in DNA damage response (review)">6</a>]. This local specificity rewiring is hypothesized to alter the composition/timing of p53 C-terminal phosphorylation in the 301–304 region (phospho-direction at S301/S303 is a testable prediction, not an observed fact), shifting p53’s DNA-damage response transcriptional programs that control cell-cycle arrest and apoptosis [<a href="#ref-1" class="ref-link" title="Tumor-Suppressor Functions of the TP53 Pathway">1</a>, <a href="#ref-2" class="ref-link" title="The Cell-Cycle Arrest and Apoptotic Functions of p53 in Tumor Suppression">2</a>, <a href="#ref-6" class="ref-link" title="Tumor suppressive role for kinases phosphorylating p53 in DNA damage response (review)">6</a>]. Mechanistically, AAK1’s established role in clathrin-mediated endocytosis via AP2 phosphorylation provides a plausible coupling point whereby a new AAK1–p53 interaction could link membrane trafficking/endocytic signaling state to p53 activation dynamics under stress [<a href="#ref-9" class="ref-link" title="Temporal Ordering in Endocytic Clathrin-Coated Vesicle Formation via AP2 Phosphorylation">9</a>, <a href="#ref-10" class="ref-link" title="WNT Activates the AAK1 Kinase to Promote Clathrin-Mediated Endocytosis of LRP6 and Establish a Negative Feedback Loop">10</a>]. In tumors where p53 tumor-suppressor outputs are rate-limiting, this PTM rewiring could reduce effective p53-mediated arrest/apoptosis after genotoxic stress, promoting survival and accumulation of DNA damage (to be tested in relevant cancer models) [<a href="#ref-1" class="ref-link" title="Tumor-Suppressor Functions of the TP53 Pathway">1</a>, <a href="#ref-2" class="ref-link" title="The Cell-Cycle Arrest and Apoptotic Functions of p53 in Tumor Suppression">2</a>].</p><h4>Disease context</h4><ul><li>Cancer (broad TP53-driven tumor suppression contexts) [<a href="#ref-1" class="ref-link" title="Tumor-Suppressor Functions of the TP53 Pathway">1</a>, <a href="#ref-2" class="ref-link" title="The Cell-Cycle Arrest and Apoptotic Functions of p53 in Tumor Suppression">2</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>301</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 301 (S)</p><p class='muted'>Position: <strong>301</strong></p><figure class="card">  <figcaption><strong>301</strong></figcaption>  <pre class="codeblock">
+Positions:  294                                301                                308  
+Wildtype:   E    P    H    H    E    L    P    <span class="mut">P</span>    G    S    T    K    R    A    L    
+Mutant:     E    P    H    H    E    L    P    <span class="mut">S</span>    G    S    T    K    R    A    L    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>AAK1</td><td>0.00%</td><td>60.78%</td><td>+60.78%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><div class='card' style='margin:10px 0'><h4><strong>303</strong></h4><p class='muted'>Known phosphosite at position 303 in the EPSD database</p><p class='muted'>Position: <strong>303</strong></p><figure class="card">  <figcaption><strong>303</strong></figcaption>  <pre class="codeblock">
+Positions:  296                      301                                          310  
+Wildtype:   H    H    E    L    P    <span class="mut">P</span>    G    S    T    K    R    A    L    P    N    
+Mutant:     H    H    E    L    P    <span class="mut">S</span>    G    S    T    K    R    A    L    P    N    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>STK16</td><td>61.10%</td><td>30.56%</td><td>−30.54%</td><td><span style='color:#dc2626;font-weight:700'>loss</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (PRM/SRM) or immuno-enrichment MS detects a mutation-dependent phosphopeptide at p53 Ser301 (center_pos=301) specifically in TP53 P301S cells; directionality (increase vs decrease) is determined empirically under basal and DNA-damage conditions (e.g., doxorubicin/IR) [<a href="#ref-6" class="ref-link" title="Tumor suppressive role for kinases phosphorylating p53 in DNA damage response (review)">6</a>].</li><li>Quantitative phosphoproteomics of the established Ser303 site (center_pos=303) shows a mutation-dependent shift in Ser303 phosphorylation dynamics and/or kinase-association consistent with predicted STK16 motif specificity loss (directionality to be measured, not assumed) [<a href="#ref-4" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation across eukaryotes">4</a>].</li><li>AAK1 perturbation (CRISPR knockdown or selective inhibition) selectively reduces the Ser301 phospho-signal in TP53 P301S cells relative to WT TP53 cells (mechanism-discriminating dependency on the new motif) [<a href="#ref-9" class="ref-link" title="Temporal Ordering in Endocytic Clathrin-Coated Vesicle Formation via AP2 Phosphorylation">9</a>, <a href="#ref-10" class="ref-link" title="WNT Activates the AAK1 Kinase to Promote Clathrin-Mediated Endocytosis of LRP6 and Establish a Negative Feedback Loop">10</a>].</li><li>Under genotoxic stress, TP53 P301S cells show weaker induction of canonical p53 functional outputs (e.g., reduced G1 arrest and reduced apoptosis markers) compared with WT TP53, with rescue toward WT upon blocking the Ser301 site (S301A) or inhibiting AAK1 (epistasis consistent with S301 being the causal node) [<a href="#ref-1" class="ref-link" title="Tumor-Suppressor Functions of the TP53 Pathway">1</a>, <a href="#ref-2" class="ref-link" title="The Cell-Cycle Arrest and Apoptotic Functions of p53 in Tumor Suppression">2</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Isogenic human cell line with endogenous TP53 edited to P301S vs WT (e.g., A549 or H1299 complemented with WT/P301S TP53), tested under DNA damage conditions [<a href="#ref-1" class="ref-link" title="Tumor-Suppressor Functions of the TP53 Pathway">1</a>].</li><li>Cancer-relevant epithelial models where p53 DNA-damage outputs are measurable (cell-cycle arrest/apoptosis assays) [<a href="#ref-2" class="ref-link" title="The Cell-Cycle Arrest and Apoptotic Functions of p53 in Tumor Suppression">2</a>].</li></ul><h4>Assays</h4><ul><li>Generate TP53 constructs/edits: WT, P301S, P301A (phospho-null), and P301D/E (phosphomimetic proxy), plus S303A to test crosstalk; confirm expression/stability [<a href="#ref-6" class="ref-link" title="Tumor suppressive role for kinases phosphorylating p53 in DNA damage response (review)">6</a>].</li><li>Phospho-readouts: targeted LC–MS/MS for pSer301 and pSer303 peptides (primary), plus global phosphoproteomics to detect broader rewiring [<a href="#ref-4" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation across eukaryotes">4</a>, <a href="#ref-6" class="ref-link" title="Tumor suppressive role for kinases phosphorylating p53 in DNA damage response (review)">6</a>].</li><li>Kinase dependency: AAK1 inhibition/CRISPRi and (separately) STK16 knockdown/overexpression; measure effects on pSer301/pSer303 signals and p53 transcriptional activity reporters (e.g., p21 promoter reporter) under DNA damage [<a href="#ref-1" class="ref-link" title="Tumor-Suppressor Functions of the TP53 Pathway">1</a>, <a href="#ref-9" class="ref-link" title="Temporal Ordering in Endocytic Clathrin-Coated Vesicle Formation via AP2 Phosphorylation">9</a>].</li><li>Epistasis/rescue: test whether AAK1 inhibition phenocopies S301A in P301S background and whether phosphomimetic P301D/E blunts the effect of AAK1 inhibition on downstream phenotypes (supports causality at the site) [<a href="#ref-1" class="ref-link" title="Tumor-Suppressor Functions of the TP53 Pathway">1</a>, <a href="#ref-10" class="ref-link" title="WNT Activates the AAK1 Kinase to Promote Clathrin-Mediated Endocytosis of LRP6 and Establish a Negative Feedback Loop">10</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for p53 protein abundance and nuclear localization to distinguish PTM effects from stability/transport effects [<a href="#ref-1" class="ref-link" title="Tumor-Suppressor Functions of the TP53 Pathway">1</a>].</li><li>Include kinase-dead AAK1 rescue vs WT AAK1 rescue after AAK1 knockdown to confirm kinase-activity dependence rather than scaffolding [<a href="#ref-9" class="ref-link" title="Temporal Ordering in Endocytic Clathrin-Coated Vesicle Formation via AP2 Phosphorylation">9</a>].</li><li>Use multiple DNA-damage modalities (IR vs doxorubicin) to ensure the phenotype is not agent-specific [<a href="#ref-2" class="ref-link" title="The Cell-Cycle Arrest and Apoptotic Functions of p53 in Tumor Suppression">2</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>Because pSer301 is novel, MS-based detection is likely more feasible than antibody generation initially; peptide standards can validate site assignment and quantify directionality [<a href="#ref-6" class="ref-link" title="Tumor suppressive role for kinases phosphorylating p53 in DNA damage response (review)">6</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>AAK1→p53 phosphorylation at Ser301 is inferred from predicted motif specificity gain and AAK1 biology, not from direct prior evidence that AAK1 phosphorylates p53 [<a href="#ref-6" class="ref-link" title="Tumor suppressive role for kinases phosphorylating p53 in DNA damage response (review)">6</a>, <a href="#ref-9" class="ref-link" title="Temporal Ordering in Endocytic Clathrin-Coated Vesicle Formation via AP2 Phosphorylation">9</a>].</li><li>STK16 loss at Ser303 is a specificity prediction without established STK16–p53 linkage in the provided literature; the STK16 component may represent indirect rewiring or alternative kinase competition to be empirically resolved [<a href="#ref-4" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation across eukaryotes">4</a>].</li><li>No mutation-specific literature for TP53 P301S was provided, so the hypothesis is intentionally framed as novel and requires primary validation at the phosphosite level [<a href="#ref-6" class="ref-link" title="Tumor suppressive role for kinases phosphorylating p53 in DNA damage response (review)">6</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC4852799/' target='_blank' rel='noopener'>Tumor-Suppressor Functions of the TP53 Pathway</a></p><p class='muted'>Comprehensive review of p53 pathway functions in cell-cycle arrest, apoptosis, senescence, and DNA repair; highlights breadth of p53 target genes.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC4852799</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC4772082/' target='_blank' rel='noopener'>The Cell-Cycle Arrest and Apoptotic Functions of p53 in Tumor Suppression</a></p><p class='muted'>Review emphasizing p53-mediated cell-cycle arrest and apoptosis as central mechanisms of tumor suppression.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC4772082</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://p53.fr/tp53-information/tp53-knowledge-center/26-knowledge-center/28-p53-pathways' target='_blank' rel='noopener'>TP53 pathways - The TP53 Website (p53.fr)</a></p><p class='muted'>Resource summarizing p53 pathways and outcomes (cell cycle arrest, DNA repair, apoptosis).</p><p class='muted' style='margin-top:6px'>ID: <code>TP53Website</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://academic.oup.com/bib/article/22/1/298/5686325' target='_blank' rel='noopener'>EPSD: a well-annotated data resource of protein phosphorylation across eukaryotes</a></p><p class='muted'>Describes the EPSD database aggregating experimentally identified phosphorylation sites across eukaryotes.</p><p class='muted' style='margin-top:6px'>ID: <code>EPSD2021BiB</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/40581078/' target='_blank' rel='noopener'>EPSD 2.0: An Updated Database of Protein Phosphorylation Sites Across Eukaryotic Species</a></p><p class='muted'>Updated EPSD database (2.0) expanding coverage of experimentally identified phosphorylation sites.</p><p class='muted' style='margin-top:6px'>ID: <code>EPSD2_2024GPB</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC6215896/' target='_blank' rel='noopener'>Tumor suppressive role for kinases phosphorylating p53 in DNA damage response (review)</a></p><p class='muted'>Review of kinases regulating p53 via phosphorylation; includes reports of phosphorylation at Thr304 among other sites.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC6215896</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://link.springer.com/article/10.1186/s13041-015-0145-7' target='_blank' rel='noopener'>Leucine-Rich Repeat Kinase 2 (LRRK2) phosphorylates p53 and modulates its function</a></p><p class='muted'>Reports LRRK2-mediated phosphorylation of p53 including evidence for Thr304 in cellular contexts.</p><p class='muted' style='margin-top:6px'>ID: <code>MolBrain2015_LRRK2_p53</code></p></article><article class='card' id='ref-8'><p><strong>[8]</strong> <a href='https://cancer.sanger.ac.uk/cosmic3d/protein/TP53' target='_blank' rel='noopener'>COSMIC-3D: TP53 protein page</a></p><p class='muted'>COSMIC-3D resource for TP53 structures and annotations in cancer.</p><p class='muted' style='margin-top:6px'>ID: <code>COSMIC3D_TP53</code></p></article><article class='card' id='ref-9'><p><strong>[9]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/' target='_blank' rel='noopener'>Temporal Ordering in Endocytic Clathrin-Coated Vesicle Formation via AP2 Phosphorylation</a></p><p class='muted' style='margin-top:6px'>ID: <code>DevCell_AP2_Ordering</code></p></article><article class='card' id='ref-10'><p><strong>[10]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/' target='_blank' rel='noopener'>WNT Activates the AAK1 Kinase to Promote Clathrin-Mediated Endocytosis of LRP6 and Establish a Negative Feedback Loop</a></p><p class='muted' style='margin-top:6px'>ID: <code>CellRep_WNT_AAK1</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WNK2 p.P865S</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>WNK2 p.P865S</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>WNK2</td></tr><tr><td>Mutation (CDS)</td><td>c.2593C&gt;T</td></tr><tr><td>Mutation (AA)</td><td>p.P865S</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=Q9Y3S1' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/Q9Y3S1' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>WNK2 p.P865S (ENST00000297954) replaces proline with serine at residue 865; this variant is cataloged in proteome/variant resources without established pathogenic classification [<a href="#ref-6" class="ref-link" title="CanProVar 2.0: Human Cancer Proteome Variation Database – WNK2 entry">6</a>, <a href="#ref-7" class="ref-link" title="Aggregated variant list including WNK2 p.P865S (PMID:31764169 dataset)">7</a>]. Within the mutation-centered window, our analysis detected a gain of a central serine phosphoacceptor in a solvent-accessible region (15-mer AVKLPHPSGAPLAMP), enabling kinase evaluation [<a href="#ref-10" class="ref-link" title="Internal computational phosphosite and kinase-specificity analysis for WNK2 p.P865S">10</a>]. Kinase-scoring on this window indicated increased specificity toward PBK for the mutant relative to wild type [<a href="#ref-10" class="ref-link" title="Internal computational phosphosite and kinase-specificity analysis for WNK2 p.P865S">10</a>]. Mechanistically, WNK2’s established regulation of the MEK1–ERK1/2 axis provides relevant pathway context for potential phosphorylation-mediated effects [<a href="#ref-2" class="ref-link" title="Protein kinase WNK2 inhibits cell proliferation by negatively modulating the activation of MEK1/ERK1/2">2</a>, <a href="#ref-3" class="ref-link" title="WNK2 modulates MEK1 activity through the Rho GTPase pathway">3</a>, <a href="#ref-4" class="ref-link" title="An update regarding the role of WNK kinases in cancer">4</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>WNK2 P865S creates a PBK/TOPK-recognition phosphosite at S865 that rewires WNK2 regulation of MEK–ERK signaling in colorectal serrated neoplasia</h3><p>WNK2 P865S introduces a new solvent-accessible serine phosphoacceptor at position 865 and is predicted to increase PBK/TOPK kinase recognition (PBK specificity gain) for the S865-centered 15-mer compared to wild type [<a href="#ref-10" class="ref-link" title="Internal computational phosphosite and kinase-specificity analysis for WNK2 p.P865S">10</a>]. WNK2 negatively modulates MEK1–ERK1/2 signaling through regulation of MEK1 S298 control circuitry (via Rho/PAK1) and impacts proliferation, consistent with a tumor-suppressive role for WNK2 in MAPK output [<a href="#ref-2" class="ref-link" title="Protein kinase WNK2 inhibits cell proliferation by negatively modulating the activation of MEK1/ERK1/2">2</a>, <a href="#ref-3" class="ref-link" title="WNK2 modulates MEK1 activity through the Rho GTPase pathway">3</a>, <a href="#ref-4" class="ref-link" title="An update regarding the role of WNK kinases in cancer">4</a>]. PBK/TOPK is a MAPK-pathway-interacting kinase in cancer contexts (including ERK-linked feedback/activation models), making it plausible that PBK recognition of the newly created WNK2 S865 motif could functionally rewire WNK2’s ability to restrain MEK–ERK signaling in a serrated-pathway setting (phosphorylation at S865 is a directionality prediction requiring phospho-readouts) [<a href="#ref-5" class="ref-link" title="Germline mutations in WNK2 could be associated with serrated polyposis syndrome">5</a>, <a href="#ref-13" class="ref-link" title="PBK/TOPK: A Therapeutic Target Worthy of Attention">13</a>, <a href="#ref-14" class="ref-link" title="PBK/TOPK: An effective drug target with diverse therapeutic potential">14</a>].</p><h4>Disease context</h4><ul><li>Serrated polyposis syndrome / serrated colorectal neoplasia (supported) [<a href="#ref-5" class="ref-link" title="Germline mutations in WNK2 could be associated with serrated polyposis syndrome">5</a>]</li><li>Colorectal cancer (inference via PBK/MAPK biology in colon cancer) [<a href="#ref-13" class="ref-link" title="PBK/TOPK: A Therapeutic Target Worthy of Attention">13</a>, <a href="#ref-14" class="ref-link" title="PBK/TOPK: An effective drug target with diverse therapeutic potential">14</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>865</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 865 (S)</p><p class='muted'>Position: <strong>865</strong></p><figure class="card">  <figcaption><strong>865</strong></figcaption>  <pre class="codeblock">
+Positions:  858                                865                                872  
+Wildtype:   A    V    K    L    P    H    P    <span class="mut">P</span>    G    A    P    L    A    M    P    
+Mutant:     A    V    K    L    P    H    P    <span class="mut">S</span>    G    A    P    L    A    M    P    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>PBK</td><td>0.00%</td><td>68.57%</td><td>+68.57%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (PRM/SRM) detects a phosphopeptide containing WNK2 pS865 in P865S-expressing cells but not in WT WNK2 cells (site identity readout; phosphorylation presence/direction to be empirically established) [<a href="#ref-10" class="ref-link" title="Internal computational phosphosite and kinase-specificity analysis for WNK2 p.P865S">10</a>].</li><li>PBK perturbation (e.g., TOPK inhibitor or PBK knockdown) selectively reduces the WNK2 pS865 signal in P865S cells compared with WT (mechanism-discriminating kinase-dependency readout; directionality requires phospho quantification) [<a href="#ref-10" class="ref-link" title="Internal computational phosphosite and kinase-specificity analysis for WNK2 p.P865S">10</a>, <a href="#ref-13" class="ref-link" title="PBK/TOPK: A Therapeutic Target Worthy of Attention">13</a>].</li><li>Compared with WT WNK2 re-expression, P865S re-expression shows diminished ability to restrain MAPK output (e.g., higher pERK and/or altered MEK1 S298 phosphorylation dynamics), and this difference is reduced/abolished by PBK inhibition (epistasis readout linking PBK→S865→MEK–ERK) [<a href="#ref-2" class="ref-link" title="Protein kinase WNK2 inhibits cell proliferation by negatively modulating the activation of MEK1/ERK1/2">2</a>, <a href="#ref-3" class="ref-link" title="WNK2 modulates MEK1 activity through the Rho GTPase pathway">3</a>, <a href="#ref-13" class="ref-link" title="PBK/TOPK: A Therapeutic Target Worthy of Attention">13</a>].</li><li>A site-perturbation series at residue 865 (P865S vs S865A vs S865D/E) shifts the PBK-dependence of downstream proliferation/colony formation phenotypes, discriminating a phosphorylation-mediated mechanism from a purely structural proline-to-serine effect [<a href="#ref-2" class="ref-link" title="Protein kinase WNK2 inhibits cell proliferation by negatively modulating the activation of MEK1/ERK1/2">2</a>, <a href="#ref-10" class="ref-link" title="Internal computational phosphosite and kinase-specificity analysis for WNK2 p.P865S">10</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Colorectal epithelial/organoid models relevant to serrated lesions (patient-derived serrated polyp organoids if available) [<a href="#ref-5" class="ref-link" title="Germline mutations in WNK2 could be associated with serrated polyposis syndrome">5</a>]</li><li>Engineered colon cancer cell lines with controllable WNK2 expression (WT vs P865S) for MAPK readouts [<a href="#ref-2" class="ref-link" title="Protein kinase WNK2 inhibits cell proliferation by negatively modulating the activation of MEK1/ERK1/2">2</a>]</li></ul><h4>Assays</h4><ul><li>Generate isogenic constructs: WNK2-WT, WNK2-P865S, WNK2-S865A, and WNK2-S865D/E and express at matched levels (site perturbation causality test) [<a href="#ref-10" class="ref-link" title="Internal computational phosphosite and kinase-specificity analysis for WNK2 p.P865S">10</a>].</li><li>Quantify WNK2 pS865 by targeted MS (preferred) or develop/validate a phospho-S865 antibody using peptide competition (phospho readout requirement) [<a href="#ref-10" class="ref-link" title="Internal computational phosphosite and kinase-specificity analysis for WNK2 p.P865S">10</a>].</li><li>Kinase perturbation: PBK/TOPK inhibition (small molecule) and orthogonal PBK CRISPRi/siRNA; read out WNK2 pS865 and MAPK outputs (pERK, MEK1 pS298) (dependency test) [<a href="#ref-3" class="ref-link" title="WNK2 modulates MEK1 activity through the Rho GTPase pathway">3</a>, <a href="#ref-13" class="ref-link" title="PBK/TOPK: A Therapeutic Target Worthy of Attention">13</a>].</li><li>Epistasis/rescue: test whether PBK inhibition or PBK knockout specifically restores ERK restraint/proliferation control for WNK2-P865S toward WT-like behavior; conversely, PBK overexpression should preferentially accentuate the phenotype in P865S but not S865A (rescue logic tying kinase→site→phenotype) [<a href="#ref-2" class="ref-link" title="Protein kinase WNK2 inhibits cell proliferation by negatively modulating the activation of MEK1/ERK1/2">2</a>, <a href="#ref-13" class="ref-link" title="PBK/TOPK: A Therapeutic Target Worthy of Attention">13</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for altered WNK2 abundance/localization by immunoblotting and cellular fractionation, to separate phosphorylation effects from expression/stability changes [<a href="#ref-2" class="ref-link" title="Protein kinase WNK2 inhibits cell proliferation by negatively modulating the activation of MEK1/ERK1/2">2</a>].</li><li>Use a kinase-dead PBK control (or inhibitor-resistant PBK rescue if feasible) to attribute effects to PBK catalytic activity rather than scaffolding [<a href="#ref-13" class="ref-link" title="PBK/TOPK: A Therapeutic Target Worthy of Attention">13</a>].</li><li>Because PBK specificity gain is a prediction, include unbiased phosphoproteomics around the WNK2 C-terminus to detect alternative kinase usage or secondary sites that could confound interpretation [<a href="#ref-10" class="ref-link" title="Internal computational phosphosite and kinase-specificity analysis for WNK2 p.P865S">10</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>Because no other kinase events were reported for this window, the cleanest falsification test is whether PBK perturbation changes the presence/stoichiometry of pS865 and whether that change explains MAPK/proliferation phenotypes in an S865-dependent manner [<a href="#ref-2" class="ref-link" title="Protein kinase WNK2 inhibits cell proliferation by negatively modulating the activation of MEK1/ERK1/2">2</a>, <a href="#ref-10" class="ref-link" title="Internal computational phosphosite and kinase-specificity analysis for WNK2 p.P865S">10</a>, <a href="#ref-13" class="ref-link" title="PBK/TOPK: A Therapeutic Target Worthy of Attention">13</a>].</p></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>WNK2</span><span class='chip'>PBK</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;colon&#x27; and cell_type == &#x27;intestinal crypt stem cell of colon&#x27; and disease == &#x27;colon sessile serrated adenoma/polyp&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;colon&#x27; and cell_type == &#x27;intestinal crypt stem cell of colon&#x27; and disease == &#x27;normal&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>WNK2</td><td>+0.235</td><td>0.390</td><td>4.0</td><td>9.41 &times; 10<sup>&minus;5</sup></td><td>1.88 &times; 10<sup>&minus;4</sup></td></tr></tbody></table></div><div class='barrier'>Non-significant (p ≥ 0.05)</div><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>PBK</td><td>+0.014</td><td>0.133</td><td>1.0</td><td>3.80 &times; 10<sup>&minus;1</sup></td><td>3.80 &times; 10<sup>&minus;1</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><ul><li>Homo sapiens</li><li>colon</li><li>intestinal crypt stem cell</li><li>colon sessile serrated adenoma/polyp vs normal</li><li>genes: WNK2, PBK</li></ul><h5>Mechanistic expectations</h5><p>WNK2 P865S creates a PBK/TOPK site causing PBK-dependent phosphorylation at S865 and attenuated WNK2 restraint on MEK–ERK; PTM-centric mechanism, so mRNA shifts are not required but, if present, could include ↑PBK and/or ↓WNK2 in lesions</p><h5>Observed results</h5><ul><li>WNK2 ↑ in disease (logFC +0.235; d 0.390; q 1.88e-4)</li><li>PBK ~no change (logFC +0.014; d 0.133; q 0.380)</li></ul><h5>Alignment assessment</h5><p>No clear mRNA signature of PBK engagement (PBK not upregulated); WNK2 is up, not down—could reflect compensation but does not provide pathway-direction evidence; given the PTM-specific hypothesis and limited diseased cell-type coverage, scRNA data do not directly test S865 phosphorylation or MEK–ERK output here</p><h5>Conclusion</h5><ul><li>VERDICT = UNINFORMATIVE</li><li>Confidence = low (PTM-specific mechanism; only one epithelial stem-cell slice available; no direct MAPK readouts).</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC1237149/' target='_blank' rel='noopener'>WNK lies upstream of kinases involved in regulation of ion transporters (Biochem J commentary)</a></p><p class='muted'>Biochemical Journal commentary summarizing WNK family biology; WNK1/4 activation of SPAK/OSR1 and regulation of ion transporters such as NCC/NKCC.</p><p class='muted' style='margin-top:6px'>ID: <code>Gamba2005BiochemJ</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/?term=Protein+kinase+WNK2+inhibits+cell+proliferation+by+negatively+modulating+the+activation+of+MEK1%2FERK1%2F2' target='_blank' rel='noopener'>Protein kinase WNK2 inhibits cell proliferation by negatively modulating the activation of MEK1/ERK1/2</a></p><p class='muted'>Demonstrates that WNK2 restrains ERK1/2 signaling, with kinase-dead WNK2 affecting MEK1 S298 and cell-cycle progression; supports tumor-suppressor role.</p><p class='muted' style='margin-top:6px'>ID: <code>Moniz2007Oncogene</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/18593598/' target='_blank' rel='noopener'>WNK2 modulates MEK1 activity through the Rho GTPase pathway</a></p><p class='muted'>Shows WNK2 influences RhoA/Rac1 balance to control PAK1-mediated MEK1 S298 phosphorylation, regulating ERK1/2 activation.</p><p class='muted' style='margin-top:6px'>ID: <code>Moniz2008CellSignal</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://www.nature.com/articles/s41419-022-05249-y' target='_blank' rel='noopener'>An update regarding the role of WNK kinases in cancer</a></p><p class='muted'>Review discussing roles of WNK kinases (including WNK2) in cancer, emphasizing negative regulation of ERK/MAPK signaling and tumor-suppressive aspects.</p><p class='muted' style='margin-top:6px'>ID: <code>CellDeathDis2022WNKReview</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://jmg.bmj.com/content/60/6/557' target='_blank' rel='noopener'>Germline mutations in WNK2 could be associated with serrated polyposis syndrome</a></p><p class='muted'>Clinical genetics study proposing associations between germline WNK2 variants and serrated polyposis syndrome; functional data suggest MAPK pathway impact.</p><p class='muted' style='margin-top:6px'>ID: <code>JMG2023WNK2SerratedPolyposis</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://lilab.life.sjtu.edu.cn/canprovar2/inforprotein.php?id=WNK2' target='_blank' rel='noopener'>CanProVar 2.0: Human Cancer Proteome Variation Database – WNK2 entry</a></p><p class='muted'>Aggregates protein variants observed in cancer proteomics; lists WNK2 P865S among cataloged variants (includes dbSNP/1000 Genomes annotations).</p><p class='muted' style='margin-top:6px'>ID: <code>CanProVar2</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://bibliome.ai/hg19/publication/31764169' target='_blank' rel='noopener'>Aggregated variant list including WNK2 p.P865S (PMID:31764169 dataset)</a></p><p class='muted'>Publication-level variant aggregation listing multiple gene variants; WNK2 p.P865S appears among cataloged entries without specific interpretation.</p><p class='muted' style='margin-top:6px'>ID: <code>Bibliome31764169</code></p></article><article class='card' id='ref-8'><p><strong>[8]</strong> <a href='https://www.genecards.org/cgi-bin/carddisp.pl?gene=WNK2' target='_blank' rel='noopener'>WNK2 Gene – GeneCards</a></p><p class='muted'>General gene overview noting WNK2 as a protein-coding gene implicated in electrolyte homeostasis and signaling; associations to cancer noted.</p><p class='muted' style='margin-top:6px'>ID: <code>GeneCardsWNK2</code></p></article><article class='card' id='ref-9'><p><strong>[9]</strong> <a href='https://maayanlab.cloud/Harmonizome/gene/WNK2' target='_blank' rel='noopener'>WNK2 Gene – Harmonizome (Ma’ayan Lab)</a></p><p class='muted'>Aggregated functional associations; notes links between WNK2 expression changes and ERK–MAPK activity in some cancers.</p><p class='muted' style='margin-top:6px'>ID: <code>HarmonizomeWNK2</code></p></article><article class='card' id='ref-10'><p><strong>[10]</strong> <a href='N/A' target='_blank' rel='noopener'>Internal computational phosphosite and kinase-specificity analysis for WNK2 p.P865S</a></p><p class='muted'>Pipeline steps: mutation-centric 29-mer extraction (ENST00000297954), differential phosphosite window detection, AlphaFold/DSSP RSA check (±10), and kinase specificity scoring on solvent-accessible 15-mers.</p><p class='muted' style='margin-top:6px'>ID: <code>ThisWork2026</code></p></article><article class='card' id='ref-11'><p><strong>[11]</strong> <a href='https://depmap.org/portal/gene/WNK2' target='_blank' rel='noopener'>WNK2 – DepMap Gene Summary</a></p><p class='muted'>Gene summary and dependency data context for WNK2 in cancer cell lines.</p><p class='muted' style='margin-top:6px'>ID: <code>DepMapWNK2</code></p></article><article class='card' id='ref-12'><p><strong>[12]</strong> <a href='https://diseases.jensenlab.org/Entity?documents=10&amp;type1=9606&amp;id1=ENSP00000297954&amp;type2=-26&amp;id2=DOID:0070161' target='_blank' rel='noopener'>DISEASES: WNK2 – JensenLab</a></p><p class='muted'>Text-mined knowledge linking WNK2 to MAPK pathway components and related processes.</p><p class='muted' style='margin-top:6px'>ID: <code>JensenDISEASESWNK2</code></p></article><article class='card' id='ref-13'><p><strong>[13]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC7916869/' target='_blank' rel='noopener'>PBK/TOPK: A Therapeutic Target Worthy of Attention</a></p><p class='muted' style='margin-top:6px'>ID: <code>PMC7916869</code></p></article><article class='card' id='ref-14'><p><strong>[14]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/34066486/' target='_blank' rel='noopener'>PBK/TOPK: An effective drug target with diverse therapeutic potential</a></p><p class='muted' style='margin-top:6px'>ID: <code>PMID34066486</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

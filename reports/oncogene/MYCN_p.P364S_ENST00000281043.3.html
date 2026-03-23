@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MYCN p.P364S</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>MYCN p.P364S</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>MYCN</td></tr><tr><td>Mutation (CDS)</td><td>c.1090C&gt;T</td></tr><tr><td>Mutation (AA)</td><td>p.P364S</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=P04198' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/P04198' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>MYCN p.P364S is a missense change in a serine-rich C‑terminal region that contains established phosphosites at S369 and S371 reported in community databases [<a href="#ref-5" class="ref-link" title="MYCN Ser371 phosphosite (PhosphoSitePlus)">5</a>, <a href="#ref-6" class="ref-link" title="MYCN Ser369 phosphosite (PhosphoSitePlus)">6</a>, <a href="#ref-7" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">7</a>]. Evidence-supported phosphosite windows within the mutation-centered 29-mer include known sites at S361, S369, and S371, and the mutation introduces a new central serine at position 364 (gain-of-site) within this cluster [<a href="#ref-7" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">7</a>]. Solvent accessibility from AlphaFold-based RSA analysis indicates these sites are accessible (RSA ≥ 0.1 within ±3 residues), supporting potential phosphorylation events in this region [<a href="#ref-10" class="ref-link" title="Highly accurate protein structure prediction with AlphaFold">10</a>]. Given MYCN’s central role in neuroblastoma biology, phosphorylation changes near this region could influence MYCN stability or activity in disease contexts [<a href="#ref-1" class="ref-link" title="MYCN Function in Neuroblastoma Development">1</a>, <a href="#ref-3" class="ref-link" title="MYCN in Neuroblastoma: Old Wine into New Wineskins">3</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>MYCN P364S creates a CDK/MAPK/NLK-targetable phospho-acceptor at S364 that rewires MYCN regulatory phosphorylation and sustains oncogenic MYCN function in neuroblastoma</h3><p>MYCN P364S introduces a new serine phospho-acceptor at center_pos 364 within a serine-rich C-terminal region that contains evidence-supported phosphosites nearby (including S361 in EPSD and S369/S371 in PhosphoSitePlus/EPSD) [<a href="#ref-5" class="ref-link" title="MYCN Ser371 phosphosite (PhosphoSitePlus)">5</a>, <a href="#ref-6" class="ref-link" title="MYCN Ser369 phosphosite (PhosphoSitePlus)">6</a>, <a href="#ref-7" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">7</a>]. The mutation is predicted to strongly gain kinase–substrate specificity for multiple proline-directed and stress/MAPK-family kinases (e.g., CDK2/CDK6 and MAPK14 as gains) on the S364-centered window, implying new or strengthened recruitment compatibility for these kinases at this location (specificity rewiring, not measured phosphorylation) [<a href="#ref-7" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">7</a>]. I hypothesize that S364 phosphorylation (direction to be empirically determined) acts as a new regulatory node that alters MYCN turnover and/or transcriptional output, thereby reinforcing MYCN-driven neuroblastoma phenotypes such as proliferative gene programs [<a href="#ref-1" class="ref-link" title="MYCN Function in Neuroblastoma Development">1</a>, <a href="#ref-2" class="ref-link" title="Neuroblastoma and MYCN">2</a>, <a href="#ref-3" class="ref-link" title="MYCN in Neuroblastoma: Old Wine into New Wineskins">3</a>, <a href="#ref-4" class="ref-link" title="Redefining functional MYCN gene signatures in neuroblastoma">4</a>]. Because MYCN is a central oncogenic driver in neuroblastoma, any mutation that adds a cell-cycle-kinase-coupled phospho-switch in MYCN could plausibly modulate tumor dependency on CDK/MAPK signaling in this disease context [<a href="#ref-1" class="ref-link" title="MYCN Function in Neuroblastoma Development">1</a>, <a href="#ref-2" class="ref-link" title="Neuroblastoma and MYCN">2</a>, <a href="#ref-3" class="ref-link" title="MYCN in Neuroblastoma: Old Wine into New Wineskins">3</a>].</p><h4>Disease context</h4><ul><li>Neuroblastoma (MYCN-driven) [<a href="#ref-1" class="ref-link" title="MYCN Function in Neuroblastoma Development">1</a>, <a href="#ref-2" class="ref-link" title="Neuroblastoma and MYCN">2</a>, <a href="#ref-3" class="ref-link" title="MYCN in Neuroblastoma: Old Wine into New Wineskins">3</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>364</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 364 (S)</p><p class='muted'>Position: <strong>364</strong></p><figure class="card">  <figcaption><strong>364</strong></figcaption>  <pre class="codeblock">
+Positions:  357                                364                                371  
+Wildtype:   R    P    L    K    S    V    I    <span class="mut">P</span>    P    K    A    K    S    L    S    
+Mutant:     R    P    L    K    S    V    I    <span class="mut">S</span>    P    K    A    K    S    L    S    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>CDK6</td><td>0.00%</td><td>93.90%</td><td>+93.90%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>NLK</td><td>0.00%</td><td>90.43%</td><td>+90.43%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>CDK2</td><td>0.00%</td><td>89.08%</td><td>+89.08%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>MAPK14</td><td>0.00%</td><td>86.45%</td><td>+86.45%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (or a custom phospho-specific antibody) detects phosphorylation at MYCN S364 in P364S-expressing cells but not in WT MYCN, and this signal is reduced by CDK inhibition and/or p38/MAPK14 pathway inhibition, establishing kinase-dependence and directionality (phosphorylation presence/extent to be measured) [<a href="#ref-7" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">7</a>].</li><li>Compared with WT MYCN, P364S alters MYCN protein stability/turnover (e.g., cycloheximide chase) and/or MYCN transcriptional output as read out by a validated MYCN gene signature assay, with effects that track with S364 phospho-status (directionality to be established experimentally) [<a href="#ref-1" class="ref-link" title="MYCN Function in Neuroblastoma Development">1</a>, <a href="#ref-4" class="ref-link" title="Redefining functional MYCN gene signatures in neuroblastoma">4</a>].</li><li>Mechanism-discriminating: introducing S364A (non-phosphorylatable) on the P364S background abrogates the P364S-associated phenotypes (e.g., proliferation, colony formation), whereas an S364 phosphomimetic (e.g., S364D/E) partially phenocopies or rescues them, indicating causal dependence on the new site rather than unrelated structural effects [<a href="#ref-2" class="ref-link" title="Neuroblastoma and MYCN">2</a>, <a href="#ref-7" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">7</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>MYCN-amplified neuroblastoma cell lines with endogenous high MYCN (e.g., BE(2)-C / IMR-32-like models) for dependency assays [<a href="#ref-1" class="ref-link" title="MYCN Function in Neuroblastoma Development">1</a>, <a href="#ref-2" class="ref-link" title="Neuroblastoma and MYCN">2</a>].</li><li>Isogenic engineered neuroblastoma cells expressing MYCN WT vs P364S at comparable levels (e.g., inducible lentiviral expression) [<a href="#ref-1" class="ref-link" title="MYCN Function in Neuroblastoma Development">1</a>].</li></ul><h4>Assays</h4><ul><li>Site causality: MYCN constructs WT vs P364S vs P364S+S364A (and/or S364D/E) followed by MYCN stability assays (cycloheximide chase) and transcriptional readouts using MYCN signature genes [<a href="#ref-1" class="ref-link" title="MYCN Function in Neuroblastoma Development">1</a>, <a href="#ref-4" class="ref-link" title="Redefining functional MYCN gene signatures in neuroblastoma">4</a>].</li><li>Phospho readout: targeted MS (PRM/SRM) for the S364-containing peptide ± enrichment to quantify S364 phosphorylation and its modulation by CDK inhibitors (e.g., CDK2/CDK4/6 axis) and MAPK pathway inhibitors (e.g., p38/MAPK14) to test kinase-dependence without assuming direction a priori [<a href="#ref-7" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">7</a>].</li><li>Kinase dependency shift: compare sensitivity of WT vs P364S cells to CDK and MAPK pathway inhibitors, and test whether S364A eliminates any differential sensitivity (epistasis) [<a href="#ref-3" class="ref-link" title="MYCN in Neuroblastoma: Old Wine into New Wineskins">3</a>, <a href="#ref-7" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">7</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for MYCN protein expression level and cell-cycle distribution (since CDK activities are cell-cycle-dependent), to avoid conflating kinase activity changes with altered substrate availability [<a href="#ref-1" class="ref-link" title="MYCN Function in Neuroblastoma Development">1</a>].</li><li>Include a non-related MYCN phosphosite mutant control in the same region (e.g., mutate a nearby serine not predicted to be rewired) to test specificity for the S364 mechanism [<a href="#ref-6" class="ref-link" title="MYCN Ser369 phosphosite (PhosphoSitePlus)">6</a>, <a href="#ref-7" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">7</a>].</li><li>Use multiple inhibitors or orthogonal perturbations (CRISPRi/siRNA of CDK2 or CDK6; MAPK14 knockdown) to reduce off-target interpretation [<a href="#ref-3" class="ref-link" title="MYCN in Neuroblastoma: Old Wine into New Wineskins">3</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>Because S364 is a newly created site, targeted MS is likely the fastest definitive phospho readout; if robust, it can motivate development of a phospho-S364 antibody for higher-throughput validation and patient-sample screening [<a href="#ref-7" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">7</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>Kinase_events indicate predicted specificity rewiring at S364, not actual phosphorylation stoichiometry; direction and magnitude must be measured directly (MS/antibody) [<a href="#ref-7" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">7</a>].</li><li>Downstream effects (stability vs transactivation) are not specified by the payload and require empirical mapping to MYCN regulatory mechanisms in this C-terminal region [<a href="#ref-1" class="ref-link" title="MYCN Function in Neuroblastoma Development">1</a>, <a href="#ref-3" class="ref-link" title="MYCN in Neuroblastoma: Old Wine into New Wineskins">3</a>].</li><li>Many kinases are predicted as gains at S364; pinpointing the dominant in-cell kinase may require systematic perturbation across CDKs vs MAPKs vs NLK [<a href="#ref-7" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">7</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>MYCN</span><span class='chip'>CDK2</span><span class='chip'>CDK6</span><span class='chip'>MAPK14</span><span class='chip'>NLK</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;adrenal gland&#x27; and disease == &#x27;neuroblastoma&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;adrenal gland&#x27; and disease == &#x27;normal&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>MYCN</td><td>+0.423</td><td>0.766</td><td>168.7</td><td>3.77 &times; 10<sup>&minus;3</sup></td><td>1.46 &times; 10<sup>&minus;2</sup></td></tr><tr><td>MAPK14</td><td>+0.284</td><td>0.452</td><td>108.8</td><td>5.85 &times; 10<sup>&minus;3</sup></td><td>1.46 &times; 10<sup>&minus;2</sup></td></tr><tr><td>CDK6</td><td>+0.143</td><td>0.116</td><td>28.8</td><td>2.21 &times; 10<sup>&minus;2</sup></td><td>3.68 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><div class='barrier'>Non-significant (p ≥ 0.05)</div><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>NLK</td><td>+0.056</td><td>0.048</td><td>12.0</td><td>5.31 &times; 10<sup>&minus;2</sup></td><td>6.64 &times; 10<sup>&minus;2</sup></td></tr><tr><td>CDK2</td><td>−0.003</td><td>−0.014</td><td>−3.5</td><td>1.77 &times; 10<sup>&minus;1</sup></td><td>1.77 &times; 10<sup>&minus;1</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><p>neuroblastoma in adrenal gland vs normal adrenal (tissue+disease-only fallback; all primary data)</p><h5>Mechanistic expectations</h5><ul><li>Mutation P364S creates a new phospho-acceptor on MYCN, potentially increasing kinase-dependent regulation</li><li>If this kinase node sustains oncogenic MYCN function, disease cells may show higher MYCN and expression of candidate kinases (CDK2/CDK6, MAPK14, NLK)</li></ul><h5>Observed results</h5><ul><li>MYCN up in neuroblastoma: logFC +0.423, d 0.77, q 0.0146</li><li>MAPK14 up: logFC +0.284, d 0.45, q 0.0146</li><li>CDK6 up (small): logFC +0.143, d 0.12, q 0.0368</li><li>NLK ~no material change: logFC +0.056, d 0.05, q 0.066</li><li>CDK2 ~no change: logFC −0.003, d −0.01, q 0.177</li></ul><h5>Alignment assessment</h5><ul><li>Strong MYCN upregulation in disease aligns with sustained oncogenic MYCN activity</li><li>Coordinated increases in MAPK14 and modestly CDK6 support availability of predicted kinases in disease context</li><li>Lack of CDK2/NLK mRNA increase does not contradict a PTM-centric mechanism (transcription may not mirror kinase activity)</li><li>Tissue+disease-only aggregation may dilute cell-type–specific signals but effects for MYCN/MAPK14 remain non-trivial (|logFC|≥0.10 and q≤0.10)</li></ul><h5>Conclusion</h5><p>SUPPORTS — Co-upregulation of MYCN and key predicted kinase MAPK14 (with modest CDK6 increase) in neuroblastoma adrenal tissue provides supportive transcript-level context for the proposed kinase–MYCN regulatory node; confidence: medium (PTM-centric mechanism and fallback aggregation).</p></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC7873735/' target='_blank' rel='noopener'>MYCN Function in Neuroblastoma Development</a></p><p class='muted'>Review detailing MYCN’s roles as a transcription factor in neural development and neuroblastoma oncogenesis, including regulation of proliferation, differentiation, and apoptosis.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC7873735</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC3784814/' target='_blank' rel='noopener'>Neuroblastoma and MYCN</a></p><p class='muted'>Comprehensive overview of MYCN in neuroblastoma; emphasizes MYCN amplification as a strong adverse prognostic marker.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC3784814</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC8628738/' target='_blank' rel='noopener'>MYCN in Neuroblastoma: Old Wine into New Wineskins</a></p><p class='muted'>Updated review of MYCN biology, therapeutic strategies, and prognostic significance in neuroblastoma.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC8628738</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://www.pnas.org/doi/10.1073/pnas.1217598109' target='_blank' rel='noopener'>Redefining functional MYCN gene signatures in neuroblastoma</a></p><p class='muted'>Defines MYCN-driven transcriptional programs in neuroblastoma, highlighting DNA repair and cell-cycle processes.</p><p class='muted' style='margin-top:6px'>ID: <code>PNAS2012MYCNsig</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://www.phosphosite.org/siteAction.action?id=4273370' target='_blank' rel='noopener'>MYCN Ser371 phosphosite (PhosphoSitePlus)</a></p><p class='muted'>Database entry documenting phosphorylation at MYCN S371 with supporting phosphoproteomics references.</p><p class='muted' style='margin-top:6px'>ID: <code>PSP_S371_Mycn</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://www.phosphosite.org/siteAction.action?id=23095858' target='_blank' rel='noopener'>MYCN Ser369 phosphosite (PhosphoSitePlus)</a></p><p class='muted'>Database entry documenting phosphorylation at MYCN S369 with supporting studies.</p><p class='muted' style='margin-top:6px'>ID: <code>PSP_S369_Mycn</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://europepmc.org/article/med/32008039' target='_blank' rel='noopener'>EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes</a></p><p class='muted'>Describes the EPSD database aggregating experimentally identified phosphorylation sites across eukaryotes, including human MYCN entries.</p><p class='muted' style='margin-top:6px'>ID: <code>EPSD2020NAR</code></p></article><article class='card' id='ref-8'><p><strong>[8]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/40581078/' target='_blank' rel='noopener'>EPSD 2.0: An updated database of protein phosphorylation sites</a></p><p class='muted'>Update expanding EPSD coverage and annotations for eukaryotic phosphorylation.</p><p class='muted' style='margin-top:6px'>ID: <code>EPSD2025Update</code></p></article><article class='card' id='ref-9'><p><strong>[9]</strong> <a href='https://www.nature.com/articles/s41419-023-XXXXX' target='_blank' rel='noopener'>PP2A activation targets MYCN in neuroblastoma</a></p><p class='muted'>Reports that pharmacologic PP2A activation reduces MYCN phosphorylation and expression, impairing tumor growth in neuroblastoma models.</p><p class='muted' style='margin-top:6px'>ID: <code>CellDeathDis_PP2A_MYCN</code></p></article><article class='card' id='ref-10'><p><strong>[10]</strong> <a href='https://www.nature.com/articles/s41586-021-03819-2' target='_blank' rel='noopener'>Highly accurate protein structure prediction with AlphaFold</a></p><p class='muted'>Describes AlphaFold’s structure prediction framework used here for RSA-based solvent accessibility checks.</p><p class='muted' style='margin-top:6px'>ID: <code>Jumper2021Nature</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

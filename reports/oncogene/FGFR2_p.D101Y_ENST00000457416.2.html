@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FGFR2 p.D101Y</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>FGFR2 p.D101Y</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>FGFR2</td></tr><tr><td>Mutation (CDS)</td><td>c.301G&gt;T</td></tr><tr><td>Mutation (AA)</td><td>p.D101Y</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=P21802' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/P21802' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>FGFR2 p.D101Y (ENST00000457416; c.301G&gt;T) resides in the extracellular region and has been reported in endometrial cancer cohorts [<a href="#ref-3" class="ref-link" title="FGFR2 D101Y | OncoKB">3</a>, <a href="#ref-4" class="ref-link" title="Functional Distinctions of Endometrial Cancer-Associated Mutations in the Fibroblast Growth Factor Receptor 2 Gene">4</a>]. FGFR2 is a receptor tyrosine kinase in the FGF/FGFR pathway that signals via MAPK/PI3K to control proliferation and development [<a href="#ref-1" class="ref-link" title="Fibroblast Growth Factor Receptors (FGFRs): Structures and Small Molecule Inhibitors">1</a>, <a href="#ref-2" class="ref-link" title="Molecular Pathways: Fibroblast Growth Factor Signaling: A New Therapeutic Opportunity in Cancer">2</a>]. Within the 29-mer centered on D101, our analysis identified an evidence-supported phosphosite window centered at the newly created Y101 that is solvent-accessible (RSA ≥ 0.1 in central ±3).</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>FGFR2 D101Y creates an extracellular phosphotyrosine-like docking motif that rewires DDR1/TNK1 substrate recognition and promotes invasive signaling in endometrial cancer</h3><p>FGFR2 D101Y introduces a new tyrosine at position 101 (Y101) in the extracellular region, creating a solvent-accessible candidate phosphosite whose local sequence context shows predicted kinase–substrate specificity gains for DDR1 and TNK1 (gain vs wildtype at Y101) [<a href="#ref-3" class="ref-link" title="FGFR2 D101Y | OncoKB">3</a>]. This predicted rewiring could enable aberrant tyrosine-phosphorylation-dependent protein docking or receptor crosstalk at/near the FGFR2 ectodomain, thereby potentiating downstream FGF/FGFR pathway output through MAPK and PI3K–AKT programs that support malignant phenotypes [<a href="#ref-1" class="ref-link" title="Fibroblast Growth Factor Receptors (FGFRs): Structures and Small Molecule Inhibitors">1</a>, <a href="#ref-2" class="ref-link" title="Molecular Pathways: Fibroblast Growth Factor Signaling: A New Therapeutic Opportunity in Cancer">2</a>]. In endometrial cancer where FGFR2 D101Y is observed, this mechanism would be expected to bias tumors toward increased invasiveness and growth-factor pathway dependency, contingent on whether Y101 becomes phosphorylated in situ (to be tested by site-level phospho readouts) [<a href="#ref-3" class="ref-link" title="FGFR2 D101Y | OncoKB">3</a>, <a href="#ref-4" class="ref-link" title="Functional Distinctions of Endometrial Cancer-Associated Mutations in the Fibroblast Growth Factor Receptor 2 Gene">4</a>].</p><h4>Disease context</h4><ul><li>Endometrial cancer (gene/mutation reported) [<a href="#ref-3" class="ref-link" title="FGFR2 D101Y | OncoKB">3</a>, <a href="#ref-4" class="ref-link" title="Functional Distinctions of Endometrial Cancer-Associated Mutations in the Fibroblast Growth Factor Receptor 2 Gene">4</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>101</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 101 (Y)</p><p class='muted'>Position: <strong>101</strong></p><figure class="card">  <figcaption><strong>101</strong></figcaption>  <pre class="codeblock">
+Positions:  94                                 101                                108  
+Wildtype:   I    K    G    A    T    P    R    <span class="mut">D</span>    S    G    L    Y    A    C    T    
+Mutant:     I    K    G    A    T    P    R    <span class="mut">Y</span>    S    G    L    Y    A    C    T    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>TNK1</td><td>0.00%</td><td>97.90%</td><td>+97.90%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>DDR1</td><td>0.00%</td><td>90.54%</td><td>+90.54%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (or immuno-enrichment followed by MS) detects a mutant-specific phosphotyrosine signal at FGFR2 Y101 in cells expressing FGFR2 D101Y compared with FGFR2 WT (directionality/stoichiometry to be empirically determined) [<a href="#ref-3" class="ref-link" title="FGFR2 D101Y | OncoKB">3</a>].</li><li>Relative to WT, FGFR2 D101Y shows increased physical association of DDR1 and/or TNK1 with FGFR2 (e.g., co-IP or proximity labeling), consistent with a new Y101-centered kinase-recognition/docking opportunity (association dependence on Y101 to be tested with Y101F reversion) [<a href="#ref-3" class="ref-link" title="FGFR2 D101Y | OncoKB">3</a>].</li><li>Mechanism-discriminating dependency shift: DDR1 or TNK1 perturbation (CRISPR/siRNA or selective inhibitors where available) preferentially reduces downstream FGFR pathway readouts (e.g., pERK, pAKT) and invasion/migration phenotypes in D101Y vs WT FGFR2 backgrounds, conditional on Y101 being intact [<a href="#ref-1" class="ref-link" title="Fibroblast Growth Factor Receptors (FGFRs): Structures and Small Molecule Inhibitors">1</a>, <a href="#ref-2" class="ref-link" title="Molecular Pathways: Fibroblast Growth Factor Signaling: A New Therapeutic Opportunity in Cancer">2</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Endometrial cancer cell line engineered to express FGFR2 WT vs D101Y at matched levels (isogenic knock-in or cDNA addback) [<a href="#ref-4" class="ref-link" title="Functional Distinctions of Endometrial Cancer-Associated Mutations in the Fibroblast Growth Factor Receptor 2 Gene">4</a>].</li><li>HEK293 or Ba/F3 reconstitution for clean signaling comparisons of FGFR2 WT vs D101Y (with FGF stimulation) [<a href="#ref-1" class="ref-link" title="Fibroblast Growth Factor Receptors (FGFRs): Structures and Small Molecule Inhibitors">1</a>].</li></ul><h4>Assays</h4><ul><li>Site-level phospho readout: FGFR2 immunoprecipitation followed by anti-phosphotyrosine blotting plus targeted MS to localize phosphorylation to Y101 (and quantify occupancy) [<a href="#ref-3" class="ref-link" title="FGFR2 D101Y | OncoKB">3</a>].</li><li>Causal site perturbation: compare D101Y vs D101Y+Y101F (or D101 revert) for Y101 phosphorylation signal, DDR1/TNK1 association, and downstream pathway markers (pERK, pAKT) [<a href="#ref-1" class="ref-link" title="Fibroblast Growth Factor Receptors (FGFRs): Structures and Small Molecule Inhibitors">1</a>, <a href="#ref-2" class="ref-link" title="Molecular Pathways: Fibroblast Growth Factor Signaling: A New Therapeutic Opportunity in Cancer">2</a>].</li><li>Kinase perturbation: DDR1 and TNK1 knockdown/knockout (separately and combined) or pharmacologic inhibition to test whether D101Y-driven phenotypes and signaling require these kinases more than WT [<a href="#ref-2" class="ref-link" title="Molecular Pathways: Fibroblast Growth Factor Signaling: A New Therapeutic Opportunity in Cancer">2</a>].</li><li>Epistasis/rescue: if DDR1/TNK1 inhibition suppresses D101Y phenotypes, test rescue by expressing kinase-active vs kinase-dead DDR1/TNK1, and test whether rescue fails when Y101 is removed (Y101F), establishing a Y101↔DDR1/TNK1↔phenotype chain [<a href="#ref-3" class="ref-link" title="FGFR2 D101Y | OncoKB">3</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for receptor surface expression/trafficking and ligand binding differences between WT and D101Y (flow cytometry for surface FGFR2; ligand binding assays), since ectodomain mutations can alter these properties independently of phosphorylation [<a href="#ref-1" class="ref-link" title="Fibroblast Growth Factor Receptors (FGFRs): Structures and Small Molecule Inhibitors">1</a>].</li><li>Include catalytically inactive FGFR2 controls (kinase-dead) to separate effects of FGFR2 intrinsic kinase activity from putative DDR1/TNK1-mediated phosphorylation/docking at Y101 [<a href="#ref-1" class="ref-link" title="Fibroblast Growth Factor Receptors (FGFRs): Structures and Small Molecule Inhibitors">1</a>].</li><li>Because Y101 is extracellular, verify subcellular topology and rule out artifactual intracellular exposure (cell-surface biotinylation/protease protection) before interpreting any Y101 phosphorylation signal [<a href="#ref-1" class="ref-link" title="Fibroblast Growth Factor Receptors (FGFRs): Structures and Small Molecule Inhibitors">1</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>Key feasibility risk is whether Y101 can be phosphorylated in vivo given ectodomain localization; targeted MS on FGFR2 IP material is the most direct way to validate whether the predicted specificity gains for DDR1/TNK1 translate into measurable Y101 phosphorylation under any cellular condition [<a href="#ref-1" class="ref-link" title="Fibroblast Growth Factor Receptors (FGFRs): Structures and Small Molecule Inhibitors">1</a>, <a href="#ref-3" class="ref-link" title="FGFR2 D101Y | OncoKB">3</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>The impacted site is in the extracellular region, which may preclude phosphorylation by cytosolic tyrosine kinases despite solvent accessibility, making the core phospho-event uncertain until directly measured [<a href="#ref-1" class="ref-link" title="Fibroblast Growth Factor Receptors (FGFRs): Structures and Small Molecule Inhibitors">1</a>].</li><li>Provided literature does not establish DDR1 or TNK1 as physiological kinases for FGFR2 ectodomain sites, so kinase attribution is based on predicted specificity rewiring and requires direct validation [<a href="#ref-3" class="ref-link" title="FGFR2 D101Y | OncoKB">3</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><p class='muted'>No differential-expression table was returned for this run.</p></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC6627960/' target='_blank' rel='noopener'>Fibroblast Growth Factor Receptors (FGFRs): Structures and Small Molecule Inhibitors</a></p><p class='muted'>Comprehensive review of FGFR structure, signaling, and drug development; outlines extracellular Ig-like domains and intracellular kinase activation.</p><p class='muted' style='margin-top:6px'>ID: <code>Dai2019CellsReview</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://aacrjournals.org/clincancerres/article/18/7/1855/77827/Molecular-Pathways-Fibroblast-Growth-Factor' target='_blank' rel='noopener'>Molecular Pathways: Fibroblast Growth Factor Signaling: A New Therapeutic Opportunity in Cancer</a></p><p class='muted'>Review describing oncogenic roles of FGF/FGFR signaling and therapeutic targeting in cancer.</p><p class='muted' style='margin-top:6px'>ID: <code>Turner2012CCR</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://www.oncokb.org/gene/FGFR2/D101Y' target='_blank' rel='noopener'>FGFR2 D101Y | OncoKB</a></p><p class='muted'>Clinical knowledgebase entry noting FGFR2 D101Y in the extracellular domain with occurrence in endometrial cancer (citing PMID:18552176).</p><p class='muted' style='margin-top:6px'>ID: <code>OncoKBFgfr2D101Y</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://www.mdpi.com/2073-4409/12/18/2227' target='_blank' rel='noopener'>Functional Distinctions of Endometrial Cancer-Associated Mutations in the Fibroblast Growth Factor Receptor 2 Gene</a></p><p class='muted'>Experimental analysis of endometrial cancer-associated FGFR2 mutations (including extracellular-domain substitutions) and their functional properties.</p><p class='muted' style='margin-top:6px'>ID: <code>Cells2023FGFR2_Endometrial</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://jnccn.org/view/journals/jnccn/22/1/article-e240010.pdf' target='_blank' rel='noopener'>Highlights of the NCCN Oncology Research Program</a></p><p class='muted'>NCCN highlights document listing FGFR2 mutations (including D101Y) among alterations of interest in oncology contexts.</p><p class='muted' style='margin-top:6px'>ID: <code>NCCN2024JNCCNHighlights</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://www.mdpi.com/2073-4409/10/5/1201' target='_blank' rel='noopener'>FGFRs and Noncanonical Signaling</a></p><p class='muted'>Review of FGFR biology including historical discovery and broader signaling features beyond classical pathways.</p><p class='muted' style='margin-top:6px'>ID: <code>Cells2021FGFR_Noncanonical</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

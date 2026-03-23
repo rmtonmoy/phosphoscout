@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MAST3 p.G861S</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>MAST3 p.G861S</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>MAST3</td></tr><tr><td>Mutation (CDS)</td><td>c.2581G&gt;A</td></tr><tr><td>Mutation (AA)</td><td>p.G861S</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=O60307' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/O60307' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>MAST3 p.G861S (ENST00000262811) lies in the C‑terminal region outside the catalytic serine/threonine kinase (STK) domain; the variant has been cataloged in mutation resources but without established clinical significance [<a href="#ref-9" class="ref-link" title="MOKCa-3D Mutation Summary: MAST3 G861S">9</a>, <a href="#ref-10" class="ref-link" title="Supplementary WES recurrent gene list for neuroblastoma (includes MAST3 G861S)">10</a>]. MAST3 regulates ARPP‑16 and PP2A signaling in neurons, and kinase‑domain variants have been associated with developmental and epileptic encephalopathy (DEE108) [<a href="#ref-1" class="ref-link" title="ARPP-16 Is a Striatal-Enriched Inhibitor of Protein Phosphatase 2A Regulated by Microtubule-Associated Serine/Threonine Kinase 3 (MAST3)">1</a>, <a href="#ref-2" class="ref-link" title="Reciprocal regulation of ARPP-16 by PKA and MAST3 kinases provides a cAMP-regulated switch in protein phosphatase 2A inhibition">2</a>, <a href="#ref-5" class="ref-link" title="DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 108 (DEE108); MAST3">5</a>, <a href="#ref-6" class="ref-link" title="Pathogenic MAST3 variants in the STK domain are associated with epilepsy">6</a>]. Within the analyzed 29‑mer region, EPSD catalogs a phosphosite at Ser854, and the G861S substitution introduces a serine at 861 that could create an additional S/T phosphorylation site relevant for kinase targeting [<a href="#ref-8" class="ref-link" title="EPSD: Eukaryotic Phosphorylation Site Database">8</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>MAST3 G861S creates a stress-responsive phospho-switch at S861 that recruits ISR kinases (EIF2AK2/EIF2AK4 gain) and indirectly potentiates MAST3–ARPP-16–PP2A signaling in excitatory neurons, promoting DEE phenotypes</h3><p>The G861S substitution in the MAST3 C-terminus creates a new solvent-accessible phospho-acceptor at center_pos S861 and is predicted to rewire kinase–substrate specificity with gains for EIF2AK2 (PKR) and EIF2AK4 (GCN2) at this site (direction=gain), enabling stress-coupled phosphorylation of MAST3 at S861 under ISR-activating conditions (prediction to be validated by phospho readouts) [<a href="#ref-3" class="ref-link" title="MAST3 - Microtubule-associated serine/threonine-protein kinase 3 (Human)">3</a>]. This new S861 phospho-switch is hypothesized to allosterically modulate MAST3’s functional output toward its neuronal substrate ARPP-16, strengthening the MAST3→ARPP-16 axis that inhibits PP2A in striatal/cortical neurons (directionality to be tested experimentally) [<a href="#ref-1" class="ref-link" title="ARPP-16 Is a Striatal-Enriched Inhibitor of Protein Phosphatase 2A Regulated by Microtubule-Associated Serine/Threonine Kinase 3 (MAST3)">1</a>, <a href="#ref-2" class="ref-link" title="Reciprocal regulation of ARPP-16 by PKA and MAST3 kinases provides a cAMP-regulated switch in protein phosphatase 2A inhibition">2</a>]. Because pathogenic MAST3 variants with apparent gain-of-function effects on ARPP-16 phosphorylation are linked to developmental and epileptic encephalopathy, ISR-coupled recruitment of EIF2AK2/EIF2AK4 to the new S861 site provides a mechanistic route by which cellular stress could exacerbate MAST3-driven PP2A inhibition and contribute to seizure phenotypes in excitatory neurons (to be tested) [<a href="#ref-5" class="ref-link" title="DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 108 (DEE108); MAST3">5</a>, <a href="#ref-6" class="ref-link" title="Pathogenic MAST3 variants in the STK domain are associated with epilepsy">6</a>].</p><h4>Disease context</h4><ul><li>Developmental and epileptic encephalopathy 108 (MAST3-related epilepsy) [<a href="#ref-5" class="ref-link" title="DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 108 (DEE108); MAST3">5</a>, <a href="#ref-6" class="ref-link" title="Pathogenic MAST3 variants in the STK domain are associated with epilepsy">6</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>861</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 861 (S)</p><p class='muted'>Position: <strong>861</strong></p><figure class="card">  <figcaption><strong>861</strong></figcaption>  <pre class="codeblock">
+Positions:  854                                861                                868  
+Wildtype:   T    P    R    P    L    D    A    <span class="mut">G</span>    R    G    R    R    L    G    G    
+Mutant:     T    P    R    P    L    D    A    <span class="mut">S</span>    R    G    R    R    L    G    G    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>EIF2AK2</td><td>0.00%</td><td>80.05%</td><td>+80.05%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>EIF2AK4</td><td>0.00%</td><td>71.96%</td><td>+71.96%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (or a custom phospho-peptide assay) detects phosphorylation on the mutant-created site S861 in MAST3 G861S but not in MAST3 WT under matched conditions, with site occupancy modulated by ISR-like stimuli (e.g., dsRNA mimic for EIF2AK2 activation or amino-acid limitation for EIF2AK4 activation) as a testable prediction of the predicted kinase specificity gains (directionality/condition dependence to be measured) [<a href="#ref-3" class="ref-link" title="MAST3 - Microtubule-associated serine/threonine-protein kinase 3 (Human)">3</a>].</li><li>Perturbing EIF2AK2 or EIF2AK4 (genetic knockdown/KO or kinase-dead complementation) reduces S861 phosphorylation signal in G861S cells relative to controls, distinguishing a direct EIF2AK2/EIF2AK4 dependence from alternative gained kinases in the event list (discriminating readout) [<a href="#ref-3" class="ref-link" title="MAST3 - Microtubule-associated serine/threonine-protein kinase 3 (Human)">3</a>].</li><li>Relative to WT MAST3, the G861S variant shows altered ARPP-16 phosphorylation and/or altered PP2A activity in neurons, and these downstream changes are sensitive to S861 site disruption (S861A) (direction and magnitude to be empirically determined) [<a href="#ref-1" class="ref-link" title="ARPP-16 Is a Striatal-Enriched Inhibitor of Protein Phosphatase 2A Regulated by Microtubule-Associated Serine/Threonine Kinase 3 (MAST3)">1</a>, <a href="#ref-2" class="ref-link" title="Reciprocal regulation of ARPP-16 by PKA and MAST3 kinases provides a cAMP-regulated switch in protein phosphatase 2A inhibition">2</a>].</li><li>In excitatory neuron models, G861S expression increases hyperexcitability phenotypes (e.g., increased firing rate/bursting), and this phenotype is reduced by S861A or by EIF2AK2/EIF2AK4 perturbation (mechanism-discriminating epistasis) [<a href="#ref-5" class="ref-link" title="DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 108 (DEE108); MAST3">5</a>, <a href="#ref-6" class="ref-link" title="Pathogenic MAST3 variants in the STK domain are associated with epilepsy">6</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Human iPSC-derived excitatory cortical neurons with CRISPR knock-in of MAST3 G861S vs isogenic WT [<a href="#ref-6" class="ref-link" title="Pathogenic MAST3 variants in the STK domain are associated with epilepsy">6</a>].</li><li>HEK293T or neuronal cell line reconstitution system co-expressing MAST3 (WT vs G861S) and ARPP-16 for biochemical assays [<a href="#ref-1" class="ref-link" title="ARPP-16 Is a Striatal-Enriched Inhibitor of Protein Phosphatase 2A Regulated by Microtubule-Associated Serine/Threonine Kinase 3 (MAST3)">1</a>, <a href="#ref-6" class="ref-link" title="Pathogenic MAST3 variants in the STK domain are associated with epilepsy">6</a>].</li></ul><h4>Assays</h4><ul><li>Site-level phospho readout: PRM/SRM targeted MS for the S861-containing tryptic peptide (WT vs G861S), ideally across ISR-stimulus time courses (tests whether predicted gain creates condition-coupled phosphorylation) [<a href="#ref-3" class="ref-link" title="MAST3 - Microtubule-associated serine/threonine-protein kinase 3 (Human)">3</a>].</li><li>Site perturbation: generate MAST3 G861S/S861A (phospho-null) and optionally S861D/E (phosphomimetic proxy) to test causality of the new site for downstream signaling [<a href="#ref-3" class="ref-link" title="MAST3 - Microtubule-associated serine/threonine-protein kinase 3 (Human)">3</a>].</li><li>Kinase perturbation: EIF2AK2 and EIF2AK4 CRISPRi/siRNA or selective inhibitor where available, followed by S861 phospho readout and downstream ARPP-16 phosphorylation/PP2A activity assays (dependency testing) [<a href="#ref-1" class="ref-link" title="ARPP-16 Is a Striatal-Enriched Inhibitor of Protein Phosphatase 2A Regulated by Microtubule-Associated Serine/Threonine Kinase 3 (MAST3)">1</a>, <a href="#ref-3" class="ref-link" title="MAST3 - Microtubule-associated serine/threonine-protein kinase 3 (Human)">3</a>].</li><li>Downstream biochemistry: quantify ARPP-16 phosphorylation and PP2A activity (or PP2A substrate dephosphorylation signatures) in WT vs G861S, and test rescue by S861A and by EIF2AK2/EIF2AK4 perturbation (epistasis) [<a href="#ref-1" class="ref-link" title="ARPP-16 Is a Striatal-Enriched Inhibitor of Protein Phosphatase 2A Regulated by Microtubule-Associated Serine/Threonine Kinase 3 (MAST3)">1</a>, <a href="#ref-2" class="ref-link" title="Reciprocal regulation of ARPP-16 by PKA and MAST3 kinases provides a cAMP-regulated switch in protein phosphatase 2A inhibition">2</a>].</li><li>Phenotype: multielectrode array (MEA) or patch clamp to measure neuronal excitability; test whether S861A and EIF2AK2/EIF2AK4 perturbation rescues G861S-associated hyperexcitability (rescue logic) [<a href="#ref-5" class="ref-link" title="DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 108 (DEE108); MAST3">5</a>, <a href="#ref-6" class="ref-link" title="Pathogenic MAST3 variants in the STK domain are associated with epilepsy">6</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for MAST3 protein abundance/localization differences across constructs (WT vs G861S vs G861S/S861A), since altered expression can confound signaling readouts [<a href="#ref-6" class="ref-link" title="Pathogenic MAST3 variants in the STK domain are associated with epilepsy">6</a>].</li><li>Include kinase-perturbation controls that do not broadly suppress translation/stress responses to avoid indirect effects on MAST3 levels (interpretation guardrail) [<a href="#ref-3" class="ref-link" title="MAST3 - Microtubule-associated serine/threonine-protein kinase 3 (Human)">3</a>].</li><li>Use isogenic backgrounds and matched differentiation batches for neuronal assays to minimize variability in excitability phenotypes [<a href="#ref-6" class="ref-link" title="Pathogenic MAST3 variants in the STK domain are associated with epilepsy">6</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>Because S861 is mutation-created, phospho-specific antibodies may not exist; targeted MS provides the most direct and specific S861 readout for validating the predicted kinase specificity gains and for mapping condition dependence [<a href="#ref-3" class="ref-link" title="MAST3 - Microtubule-associated serine/threonine-protein kinase 3 (Human)">3</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>The kinase events indicate predicted specificity rewiring at S861 but do not establish that EIF2AK2/EIF2AK4 phosphorylate MAST3 in cells or in neurons; direct phospho mapping is required [<a href="#ref-3" class="ref-link" title="MAST3 - Microtubule-associated serine/threonine-protein kinase 3 (Human)">3</a>].</li><li>The hypothesis assumes that phosphorylation at the distal C-terminus can regulate MAST3’s functional output toward ARPP-16/PP2A, which is not yet demonstrated for this region and must be tested via S861A/D epistasis [<a href="#ref-1" class="ref-link" title="ARPP-16 Is a Striatal-Enriched Inhibitor of Protein Phosphatase 2A Regulated by Microtubule-Associated Serine/Threonine Kinase 3 (MAST3)">1</a>, <a href="#ref-2" class="ref-link" title="Reciprocal regulation of ARPP-16 by PKA and MAST3 kinases provides a cAMP-regulated switch in protein phosphatase 2A inhibition">2</a>].</li><li>DEE108 evidence is strongest for kinase-domain variants; applying the same disease mechanism logic to a C-terminal phospho-switch is an inference requiring functional validation in neuronal systems [<a href="#ref-5" class="ref-link" title="DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 108 (DEE108); MAST3">5</a>, <a href="#ref-6" class="ref-link" title="Pathogenic MAST3 variants in the STK domain are associated with epilepsy">6</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>MAST3</span><span class='chip'>EIF2AK2</span><span class='chip'>EIF2AK4</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;brain&#x27; and cell_type == &#x27;pyramidal neuron&#x27; and disease == &#x27;epilepsy&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;brain&#x27; and cell_type == &#x27;pyramidal neuron&#x27; and disease == &#x27;normal&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>MAST3</td><td>+0.451</td><td>2.057</td><td>47.2</td><td>1.35 &times; 10<sup>&minus;2</sup></td><td>4.05 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><div class='barrier'>Non-significant (p ≥ 0.05)</div><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>EIF2AK4</td><td>−0.042</td><td>−0.086</td><td>−6.8</td><td>9.30 &times; 10<sup>&minus;2</sup></td><td>1.39 &times; 10<sup>&minus;1</sup></td></tr><tr><td>EIF2AK2</td><td>−0.007</td><td>−0.015</td><td>−1.1</td><td>4.67 &times; 10<sup>&minus;1</sup></td><td>4.67 &times; 10<sup>&minus;1</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><ul><li>Tissue=brain</li><li>Cell type=pyramidal neuron (excitatory)</li><li>Comparison=epilepsy vs normal</li><li>Cells: epilepsy n=5,393; normal n=112,643</li><li>Genes tested=[MAST3, EIF2AK2, EIF2AK4]</li></ul><h5>Mechanistic expectations</h5><ul><li>Hypothesis posits ISR (EIF2AK2/EIF2AK4)-responsive phospho-switch in MAST3 leading to gain-of-function toward ARPP-16/PP2A inhibition in excitatory neurons</li><li>mRNA predictions are indirect: increased MAST3 and/or ISR kinase transcripts in disease neurons would be supportive but not required (PTM-driven mechanism)</li></ul><h5>Observed results</h5><ul><li>MAST3 up in epilepsy pyramidal neurons: logFC=+0.451 (~1.57×), effect_size=2.06, q=0.0405</li><li>EIF2AK2 ~no change: logFC=-0.0066, effect_size=-0.015, q=0.467</li><li>EIF2AK4 slight, non-significant decrease: logFC=-0.042, effect_size=-0.086, q=0.139</li></ul><h5>Alignment assessment</h5><ul><li>Strong, significant upregulation of MAST3 in the exact disease-relevant excitatory neuron context supports a gain-of-function axis consistent with the hypothesis</li><li>Lack of ISR kinase mRNA upregulation does not contradict, as ISR activity is often PTM-driven and context-/stimulus-dependent</li><li>No evidence of opposing transcriptional patterns for the hypothesized drivers</li></ul><h5>Conclusion</h5><ul><li>VERDICT = SUPPORTS (partial): robust MAST3 increase in epilepsy excitatory neurons aligns with a pro-activity model; ISR kinase transcripts are uninformative here</li><li>Confidence: medium (good cell-type match and strong MAST3 signal, but mechanism is PTM-centric and disease label is broad ‘epilepsy’ rather than DEE)</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC5354324/' target='_blank' rel='noopener'>ARPP-16 Is a Striatal-Enriched Inhibitor of Protein Phosphatase 2A Regulated by Microtubule-Associated Serine/Threonine Kinase 3 (MAST3)</a></p><p class='muted'>Demonstrates that MAST3 phosphorylates ARPP‑16 at Ser46 to inhibit PP2A in striatal neurons; outlines neuronal signaling roles.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC5354324</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC5515580/' target='_blank' rel='noopener'>Reciprocal regulation of ARPP-16 by PKA and MAST3 kinases provides a cAMP-regulated switch in protein phosphatase 2A inhibition</a></p><p class='muted'>Shows antagonistic regulation between PKA and MAST3 on ARPP‑16 producing a switch-like control of PP2A activity.</p><p class='muted' style='margin-top:6px'>ID: <code>Musante2017eLife</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://www.uniprot.org/uniprotkb/O60307/entry' target='_blank' rel='noopener'>MAST3 - Microtubule-associated serine/threonine-protein kinase 3 (Human)</a></p><p class='muted'>UniProt entry describing MAST3 function, domain architecture, neuronal relevance, and notes on epileptic encephalopathy association.</p><p class='muted' style='margin-top:6px'>ID: <code>UniProtO60307</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://www.ncbi.nlm.nih.gov/gene/23031' target='_blank' rel='noopener'>MAST3 microtubule associated serine/threonine kinase 3 [Homo sapiens]</a></p><p class='muted'>NCBI Gene summary noting serine/threonine kinase activity and roles in cytoskeleton organization and signaling.</p><p class='muted' style='margin-top:6px'>ID: <code>NCBIGeneMAST3</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://omim.org/entry/620115' target='_blank' rel='noopener'>DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 108 (DEE108); MAST3</a></p><p class='muted'>Catalogs MAST3 as a gene for DEE108 with de novo variants reported in affected individuals.</p><p class='muted' style='margin-top:6px'>ID: <code>OMIM620115</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://onlinelibrary.wiley.com/doi/abs/10.1002/ana.26147' target='_blank' rel='noopener'>Pathogenic MAST3 variants in the STK domain are associated with epilepsy</a></p><p class='muted'>Reports multiple de novo MAST3 kinase-domain variants associated with developmental and epileptic encephalopathy.</p><p class='muted' style='margin-top:6px'>ID: <code>Spinelli2021AnnNeurol</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://www.frontiersin.org/journals/molecular-neuroscience/articles/10.3389/fnmol.2021.775479/full' target='_blank' rel='noopener'>The Role of Microtubule Associated Serine/Threonine Kinase 3 (MAST3) in Neurodevelopmental Disorders</a></p><p class='muted'>Summarizes MAST3 expression in brain development and association of de novo variants with neurodevelopmental phenotypes.</p><p class='muted' style='margin-top:6px'>ID: <code>Frontiers2021FNM</code></p></article><article class='card' id='ref-8'><p><strong>[8]</strong> <a href='https://epsd.biocuckoo.cn/' target='_blank' rel='noopener'>EPSD: Eukaryotic Phosphorylation Site Database</a></p><p class='muted'>Comprehensive database of experimentally identified phosphorylation sites across eukaryotes.</p><p class='muted' style='margin-top:6px'>ID: <code>EPSDDatabase</code></p></article><article class='card' id='ref-9'><p><strong>[9]</strong> <a href='https://bioinformaticslab.sussex.ac.uk/MOKCa-3D/mutationLevel/MAST3/1792214' target='_blank' rel='noopener'>MOKCa-3D Mutation Summary: MAST3 G861S</a></p><p class='muted'>Catalog entry noting MAST3 p.G861S position in UniProt sequence.</p><p class='muted' style='margin-top:6px'>ID: <code>MOKCa3D_MAST3_G861S</code></p></article><article class='card' id='ref-10'><p><strong>[10]</strong> <a href='https://www.biorxiv.org/content/biorxiv/early/2024/01/07/2024.01.07.574538/DC3/embed/media-3.xlsx?download=true' target='_blank' rel='noopener'>Supplementary WES recurrent gene list for neuroblastoma (includes MAST3 G861S)</a></p><p class='muted'>Supplementary dataset listing sequence variants across tumors; reports MAST3 G861S among SNVs.</p><p class='muted' style='margin-top:6px'>ID: <code>Zhang2024bioRxiv</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

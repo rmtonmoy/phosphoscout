@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EPAS1 p.F374Y</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>EPAS1 p.F374Y</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>EPAS1</td></tr><tr><td>Mutation (CDS)</td><td>c.1121T&gt;A</td></tr><tr><td>Mutation (AA)</td><td>p.F374Y</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=resolved' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/resolved' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>EPAS1 (HIF-2α) p.F374Y (c.1121T&gt;A) has been reported as a germline gain-of-function variant associated with congenital polycythemia and PPGL predisposition, mechanistically linked to reduced VHL binding, decreased ubiquitination, and increased HIF-2α stability [<a href="#ref-1" class="ref-link" title="A Novel EPAS1/HIF2A germline mutation in a Congenital Polycythemia with Paraganglioma">1</a>]. EPAS1 regulates the hypoxia response and EPO expression, providing a biological context linking this variant to erythrocytosis and tumorigenesis [<a href="#ref-2" class="ref-link" title="Updated perspective of EPAS1 and the role in pulmonary and systemic disease">2</a>, <a href="#ref-3" class="ref-link" title="Functional significance of germline EPAS1 variants">3</a>, <a href="#ref-4" class="ref-link" title="Comprehensive in silico and functional studies for EPAS1/HIF-2α in oxygen-sensing and disease">4</a>]. Within the mutation-centered 29-mer, we identified a gain of a central Y phosphosite at position 374 that is solvent-accessible; kinase-specificity scoring indicates strong tyrosine kinase preferences (notably multiple Src-family kinases) for the mutant Y-centered window (computational analysis here).</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>EPAS1 F374Y creates a novel Y374 Src-family/ABL kinase docking-phosphosite that further amplifies HIF-2α gain-of-function in PPGL/polycythemia beyond reduced VHL binding</h3><p>EPAS1 (HIF-2α) F374Y introduces a new, solvent-accessible phospho-acceptor at center_pos Y374 that rewires predicted kinase–substrate specificity from none (WT F374) to strong tyrosine-kinase preference, including SRC (gain), LYN (gain), HCK (gain), and ABL (gain) at the Y374-centered window [<a href="#ref-1" class="ref-link" title="A Novel EPAS1/HIF2A germline mutation in a Congenital Polycythemia with Paraganglioma">1</a>]. Because EPAS1 F374Y is already a gain-of-function allele via reduced VHL binding and decreased ubiquitination leading to increased HIF-2α stability, Y374 phosphorylation (to be tested) could provide an additional, parallel post-translational mechanism that further stabilizes HIF-2α and/or enhances its transcriptional activity (to be tested) in hypoxia-response gene programs such as EPO regulation [<a href="#ref-1" class="ref-link" title="A Novel EPAS1/HIF2A germline mutation in a Congenital Polycythemia with Paraganglioma">1</a>, <a href="#ref-2" class="ref-link" title="Updated perspective of EPAS1 and the role in pulmonary and systemic disease">2</a>]. This combined mechanism would be expected to intensify erythrocytosis and contribute to PPGL predisposition in EPAS1-variant carriers by strengthening HIF-2α-driven hypoxia signaling outputs (to be tested) [<a href="#ref-1" class="ref-link" title="A Novel EPAS1/HIF2A germline mutation in a Congenital Polycythemia with Paraganglioma">1</a>, <a href="#ref-3" class="ref-link" title="Functional significance of germline EPAS1 variants">3</a>, <a href="#ref-4" class="ref-link" title="Comprehensive in silico and functional studies for EPAS1/HIF-2α in oxygen-sensing and disease">4</a>].</p><h4>Disease context</h4><ul><li>Congenital polycythemia/erythrocytosis (EPAS1 germline gain-of-function context) [<a href="#ref-1" class="ref-link" title="A Novel EPAS1/HIF2A germline mutation in a Congenital Polycythemia with Paraganglioma">1</a>, <a href="#ref-3" class="ref-link" title="Functional significance of germline EPAS1 variants">3</a>, <a href="#ref-4" class="ref-link" title="Comprehensive in silico and functional studies for EPAS1/HIF-2α in oxygen-sensing and disease">4</a>]</li><li>Paraganglioma/pheochromocytoma (PPGL) predisposition with EPAS1 variants including F374Y [<a href="#ref-1" class="ref-link" title="A Novel EPAS1/HIF2A germline mutation in a Congenital Polycythemia with Paraganglioma">1</a>, <a href="#ref-3" class="ref-link" title="Functional significance of germline EPAS1 variants">3</a>, <a href="#ref-4" class="ref-link" title="Comprehensive in silico and functional studies for EPAS1/HIF-2α in oxygen-sensing and disease">4</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>374</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 374 (Y)</p><p class='muted'>Position: <strong>374</strong></p><figure class="card">  <figcaption><strong>374</strong></figcaption>  <pre class="codeblock">
+Positions:  367                                374                                381  
+Wildtype:   L    M    A    M    N    S    I    <span class="mut">F</span>    D    S    S    G    K    G    A    
+Mutant:     L    M    A    M    N    S    I    <span class="mut">Y</span>    D    S    S    G    K    G    A    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>ABL</td><td>0.00%</td><td>94.95%</td><td>+94.95%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>HCK</td><td>0.00%</td><td>92.93%</td><td>+92.93%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>SRC</td><td>0.00%</td><td>91.92%</td><td>+91.92%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>LYN</td><td>0.00%</td><td>87.15%</td><td>+87.15%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (PRM/SRM) detects a phosphotyrosine peptide spanning EPAS1 Y374 in F374Y-expressing cells, while the corresponding WT (F374) peptide cannot be phosphorylated at that position (site-level readout; directionality: presence/absence of pY374) [<a href="#ref-1" class="ref-link" title="A Novel EPAS1/HIF2A germline mutation in a Congenital Polycythemia with Paraganglioma">1</a>].</li><li>In vitro kinase assays using recombinant EPAS1 fragment containing the mutant 15-mer show phosphorylation of Y374 by Src-family kinase (e.g., SRC or LYN) and/or ABL, consistent with predicted specificity gains (direct mechanism test; does not assume in-cell phosphorylation without measurement) [<a href="#ref-1" class="ref-link" title="A Novel EPAS1/HIF2A germline mutation in a Congenital Polycythemia with Paraganglioma">1</a>].</li><li>Compared to EPAS1 F374Y, an EPAS1 Y374F ‘phospho-null revertant’ (preserving the local sequence but removing the acceptor) reduces HIF-2α transcriptional output (e.g., HRE-luciferase and/or EPO mRNA) and/or reduces EPAS1 protein stability, indicating that the new phosphosite causally contributes beyond the known VHL-binding defect (discriminating readout vs the baseline VHL mechanism) [<a href="#ref-1" class="ref-link" title="A Novel EPAS1/HIF2A germline mutation in a Congenital Polycythemia with Paraganglioma">1</a>, <a href="#ref-2" class="ref-link" title="Updated perspective of EPAS1 and the role in pulmonary and systemic disease">2</a>].</li><li>SRC-family inhibition or ABL inhibition shifts the pY374 signal (measured directly) and produces a larger functional decrease in HIF-2α output in F374Y than in Y374F, demonstrating kinase-dependency specific to the created site (dependency-shift discriminant) [<a href="#ref-1" class="ref-link" title="A Novel EPAS1/HIF2A germline mutation in a Congenital Polycythemia with Paraganglioma">1</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>HEK293 or Hep3B cells engineered to express EPAS1 WT vs F374Y vs Y374F (matched expression) for biochemical assays [<a href="#ref-1" class="ref-link" title="A Novel EPAS1/HIF2A germline mutation in a Congenital Polycythemia with Paraganglioma">1</a>].</li><li>PPGL-relevant cellular models (e.g., pheochromocytoma/paraganglioma-derived lines where feasible) expressing EPAS1 variants for phenotypic assays (migration/survival under hypoxia) [<a href="#ref-3" class="ref-link" title="Functional significance of germline EPAS1 variants">3</a>, <a href="#ref-4" class="ref-link" title="Comprehensive in silico and functional studies for EPAS1/HIF-2α in oxygen-sensing and disease">4</a>].</li></ul><h4>Assays</h4><ul><li>Site-specific phospho readout: targeted LC–MS/MS for the Y374-containing peptide with phosphotyrosine enrichment; optionally generate a custom anti-pY374 antibody for immunoblot/IP validation [<a href="#ref-1" class="ref-link" title="A Novel EPAS1/HIF2A germline mutation in a Congenital Polycythemia with Paraganglioma">1</a>].</li><li>Kinase causality: treat with SRC-family inhibitor (e.g., dasatinib-class) and/or ABL inhibitor (e.g., imatinib-class) and measure pY374 by MS plus EPAS1 half-life (cycloheximide chase) and ubiquitination (IP-ubiquitin) without assuming directionality a priori [<a href="#ref-1" class="ref-link" title="A Novel EPAS1/HIF2A germline mutation in a Congenital Polycythemia with Paraganglioma">1</a>].</li><li>Epistasis/rescue: compare EPAS1 F374Y vs EPAS1 Y374F under matched conditions ± kinase inhibitors; if pY374 mediates the effect, inhibitor sensitivity should collapse in the Y374F background while baseline VHL-binding defect remains (mechanism-discriminating) [<a href="#ref-1" class="ref-link" title="A Novel EPAS1/HIF2A germline mutation in a Congenital Polycythemia with Paraganglioma">1</a>].</li><li>Downstream output: HRE-luciferase reporter, qPCR for canonical HIF-2α targets including EPO where appropriate, and assessment under normoxia vs hypoxia to test amplification of hypoxia signaling (phenotype linkage) [<a href="#ref-2" class="ref-link" title="Updated perspective of EPAS1 and the role in pulmonary and systemic disease">2</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for EPAS1 expression level and nuclear localization across constructs (WT/F374Y/Y374F) to avoid artifacts in stability/transcription assays [<a href="#ref-1" class="ref-link" title="A Novel EPAS1/HIF2A germline mutation in a Congenital Polycythemia with Paraganglioma">1</a>].</li><li>Include a VHL-binding/ubiquitination assay arm to separate the known VHL-pathway effect of F374Y from the added Y374 phosphorylation contribution (epistasis logic) [<a href="#ref-1" class="ref-link" title="A Novel EPAS1/HIF2A germline mutation in a Congenital Polycythemia with Paraganglioma">1</a>].</li><li>Kinase inhibitors are pleiotropic; therefore, require direct pY374 measurement to interpret functional changes as site-mediated rather than off-target effects [<a href="#ref-1" class="ref-link" title="A Novel EPAS1/HIF2A germline mutation in a Congenital Polycythemia with Paraganglioma">1</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>Key feasibility dependency is a robust pY374 readout; targeted MS with phosphotyrosine enrichment is the most direct first-line approach before investing in custom antibodies [<a href="#ref-1" class="ref-link" title="A Novel EPAS1/HIF2A germline mutation in a Congenital Polycythemia with Paraganglioma">1</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>Kinase events reflect predicted specificity rewiring at Y374 and do not by themselves establish that Y374 is phosphorylated in vivo or identify the dominant kinase in a given cell type; direct pY374 measurement is required [<a href="#ref-1" class="ref-link" title="A Novel EPAS1/HIF2A germline mutation in a Congenital Polycythemia with Paraganglioma">1</a>].</li><li>Provided literature establishes VHL-binding/ubiquitination defects for F374Y but does not describe Y374 phosphorylation; the phosphorylation-amplification component is therefore novel and requires full experimental validation [<a href="#ref-1" class="ref-link" title="A Novel EPAS1/HIF2A germline mutation in a Congenital Polycythemia with Paraganglioma">1</a>].</li><li>PubMed expansion attempts were rate-limited/unsuccessful during this run, so kinase→EPAS1-specific phosphorylation precedent was not added beyond the provided sources; the hypothesis is grounded primarily in the mutation-specific disease mechanism plus the kinase rewiring signal [<a href="#ref-1" class="ref-link" title="A Novel EPAS1/HIF2A germline mutation in a Congenital Polycythemia with Paraganglioma">1</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><p class='muted'>No differential-expression table was returned for this run.</p></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC3570726/' target='_blank' rel='noopener'>A Novel EPAS1/HIF2A germline mutation in a Congenital Polycythemia with Paraganglioma</a></p><p class='muted'>Reports germline HIF2A p.F374Y associated with congenital polycythemia and PPGL predisposition; functional assays show reduced VHL binding, decreased ubiquitination, and increased HIF-2α stability (gain-of-function).</p><p class='muted' style='margin-top:6px'>ID: <code>Lorenzo2013JMolMed</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://www.frontiersin.org/journals/cell-and-developmental-biology/articles/10.3389/fcell.2023.1125723/full' target='_blank' rel='noopener'>Updated perspective of EPAS1 and the role in pulmonary and systemic disease</a></p><p class='muted'>Review of EPAS1 (HIF-2α) biology: heterodimerization with ARNT, hypoxia response, roles in erythropoiesis and vascular biology; discusses disease relevance.</p><p class='muted' style='margin-top:6px'>ID: <code>Frontiers2023EPAS1Review</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://erc.bioscientifica.com/downloadpdf/journals/erc/28/2/ERC-20-0280.pdf' target='_blank' rel='noopener'>Functional significance of germline EPAS1 variants</a></p><p class='muted'>Review of germline EPAS1 variants, their functional impact, and clinical phenotypes including erythrocytosis and PPGL predisposition.</p><p class='muted' style='margin-top:6px'>ID: <code>ERC2021EPAS1Variants</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://haematologica.org/article/view/haematol.2022.281698' target='_blank' rel='noopener'>Comprehensive in silico and functional studies for EPAS1/HIF-2α in oxygen-sensing and disease</a></p><p class='muted'>Discusses EPAS1’s role in oxygen sensing and disease associations including PPGL and erythrocytosis; integrates computational and functional data.</p><p class='muted' style='margin-top:6px'>ID: <code>Haematologica2022EPAS1</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

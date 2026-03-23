@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TP53 p.F113S</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>TP53 p.F113S</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>TP53</td></tr><tr><td>Mutation (CDS)</td><td>c.338T&gt;C</td></tr><tr><td>Mutation (AA)</td><td>p.F113S</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure</strong></figcaption><p class='muted'>No structure could be resolved for this report.</p></figure><div class='card'><p>TP53 p.F113S (ENST00000269305.4; c.338T&gt;C) is reported as Pathogenic in ClinVar and is annotated as likely oncogenic by OncoKB [<a href="#ref-1" class="ref-link" title="VCV000823709.6 TP53 variant p.Phe113Ser (c.338T&gt;C) - ClinVar">1</a>, <a href="#ref-2" class="ref-link" title="Somatic TP53 F113S | OncoKB">2</a>]. p53 functions as a stress-responsive transcription factor whose activity is modulated by site-specific phosphorylation, motivating evaluation of phosphorylation context for variants in regions harboring S/T residues [<a href="#ref-3" class="ref-link" title="Unraveling the Guardian: p53&#x27;s Multifaceted Role in the DNA Damage Response">3</a>, <a href="#ref-4" class="ref-link" title="p53: The Multifaceted Roles of Covalent Modifications in Cancer">4</a>]. Within the 29-mer surrounding F113, evidence-supported phosphosite windows were detected centered at S106 and S116, and the mutation creates a central S113 phospho-acceptor; all sites passed solvent-accessibility checks, supporting potential impact on kinase recognition [<a href="#ref-4" class="ref-link" title="p53: The Multifaceted Roles of Covalent Modifications in Cancer">4</a>]. Kinase-scoring indicated substantial increases in S/T-kinase preferences at the S113-centered window (e.g., AKT1/2/3, TBK1, MTOR, RAF1, multiple PKCs) and a significant change for GAK at the S116-centered window (computational assessment).</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>TP53 F113S creates a novel S113 site with predicted AKT/TBK1/MTOR/RAF1 specificity gains, potentially biasing p53 regulation toward pro-survival signaling in colorectal cancer</h3><p>TP53 F113S creates a new serine phospho-acceptor at center_pos S113 and is predicted to rewire kinase–substrate specificity at the S113-centered window with strong gains for AKT1/2/3, TBK1, MTOR, and RAF1 (preference changes, not measured phosphorylation) [<a href="#ref-4" class="ref-link" title="p53: The Multifaceted Roles of Covalent Modifications in Cancer">4</a>]. Because p53 activity is regulated by site-specific covalent modifications, including phosphorylation-dependent tuning of its stress-responsive transcriptional output, the new S113 motif could create a conditional node where pro-survival kinases (AKT/MTOR/RAF1 and TBK1-associated signaling) more readily engage mutant p53 than WT p53, shifting the balance of p53 pathway responses under growth-factor or innate-stress inputs [<a href="#ref-3" class="ref-link" title="Unraveling the Guardian: p53&#x27;s Multifaceted Role in the DNA Damage Response">3</a>, <a href="#ref-4" class="ref-link" title="p53: The Multifaceted Roles of Covalent Modifications in Cancer">4</a>]. In colorectal cancer, where TP53 F113S has been reported as likely oncogenic/pathogenic, this specificity rewiring could contribute to reduced effectiveness of p53-mediated cell-cycle arrest/apoptosis after stress by favoring kinase-dependent modulation of p53 function at/near the DNA-binding domain core [<a href="#ref-1" class="ref-link" title="VCV000823709.6 TP53 variant p.Phe113Ser (c.338T&gt;C) - ClinVar">1</a>, <a href="#ref-2" class="ref-link" title="Somatic TP53 F113S | OncoKB">2</a>, <a href="#ref-3" class="ref-link" title="Unraveling the Guardian: p53&#x27;s Multifaceted Role in the DNA Damage Response">3</a>].</p><h4>Disease context</h4><ul><li>Colorectal cancer (explicitly reported for TP53 F113S) [<a href="#ref-2" class="ref-link" title="Somatic TP53 F113S | OncoKB">2</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>113</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 113 (S)</p><p class='muted'>Position: <strong>113</strong></p><figure class="card">  <figcaption><strong>113</strong></figcaption>  <pre class="codeblock">
+Positions:  106                                113                                120  
+Wildtype:   S    Y    G    F    R    L    G    <span class="mut">F</span>    L    H    S    G    T    A    K    
+Mutant:     S    Y    G    F    R    L    G    <span class="mut">S</span>    L    H    S    G    T    A    K    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>MTOR</td><td>0.00%</td><td>84.66%</td><td>+84.66%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>RAF1</td><td>0.00%</td><td>83.65%</td><td>+83.65%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>TBK1</td><td>0.00%</td><td>83.30%</td><td>+83.30%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>AKT3</td><td>0.00%</td><td>72.59%</td><td>+72.59%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>AKT2</td><td>0.00%</td><td>66.89%</td><td>+66.89%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>AKT1</td><td>0.00%</td><td>66.78%</td><td>+66.78%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (PRM/SRM) or phospho-enrichment MS detects a phosphorylation event on p53 at S113 in TP53 F113S-expressing cells but not in TP53 WT, establishing that the created site can be modified in cells (direction/stoichiometry to be quantified) [<a href="#ref-4" class="ref-link" title="p53: The Multifaceted Roles of Covalent Modifications in Cancer">4</a>].</li><li>In vitro kinase assays with purified p53 DNA-binding-domain fragments show higher incorporation of phosphate onto the F113S protein than WT specifically at S113 when incubated with AKT1 (and/or TBK1/RAF1), consistent with predicted specificity gains at the S113 window (directness to be established by mapping the phosphosite) [<a href="#ref-4" class="ref-link" title="p53: The Multifaceted Roles of Covalent Modifications in Cancer">4</a>].</li><li>Mechanism-discriminating dependency: pharmacologic or genetic inhibition of AKT (or TBK1) selectively shifts stress-induced p53 transcriptional output (e.g., p21/CDKN1A induction and apoptosis markers) in F113S vs WT backgrounds, and this selectivity is lost when S113 is ablated (S113A) in the F113S construct, supporting an S113-dependent kinase engagement mechanism rather than a generic TP53 loss-of-function effect [<a href="#ref-3" class="ref-link" title="Unraveling the Guardian: p53&#x27;s Multifaceted Role in the DNA Damage Response">3</a>, <a href="#ref-4" class="ref-link" title="p53: The Multifaceted Roles of Covalent Modifications in Cancer">4</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Isogenic colorectal cancer cell line with endogenous TP53 knocked out and reconstituted with TP53 WT vs TP53 F113S (lentiviral or safe-harbor knock-in) [<a href="#ref-2" class="ref-link" title="Somatic TP53 F113S | OncoKB">2</a>].</li><li>Matched pair of constructs: TP53 F113S vs TP53 F113S/S113A (phospho-null) (or S113D/E phosphomimetic as an exploratory tool), to test site causality [<a href="#ref-4" class="ref-link" title="p53: The Multifaceted Roles of Covalent Modifications in Cancer">4</a>].</li></ul><h4>Assays</h4><ul><li>Site-level readout: targeted MS to quantify pS113; optionally develop/validate a pS113 antibody using peptide competition if feasible (S113 region peptides) [<a href="#ref-4" class="ref-link" title="p53: The Multifaceted Roles of Covalent Modifications in Cancer">4</a>].</li><li>Kinase perturbation: AKT inhibitor (e.g., MK-2206) and/or TBK1 inhibitor (e.g., BX795-like tool compounds) plus orthogonal CRISPRi/siRNA to confirm on-target effects and test dependency shifts (measure pS113 and p53 transcriptional outputs) [<a href="#ref-3" class="ref-link" title="Unraveling the Guardian: p53&#x27;s Multifaceted Role in the DNA Damage Response">3</a>].</li><li>Epistasis/rescue: compare phenotypes (DNA-damage-induced growth arrest, apoptosis, clonogenic survival) across TP53 WT, F113S, and F113S/S113A under ± kinase inhibition; the hypothesis predicts that S113A should blunt any F113S-selective sensitivity/rescue attributable to the implicated kinase(s) [<a href="#ref-3" class="ref-link" title="Unraveling the Guardian: p53&#x27;s Multifaceted Role in the DNA Damage Response">3</a>, <a href="#ref-4" class="ref-link" title="p53: The Multifaceted Roles of Covalent Modifications in Cancer">4</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for p53 protein abundance/stability (total p53 Western) to ensure phospho readouts reflect modification changes rather than expression differences [<a href="#ref-3" class="ref-link" title="Unraveling the Guardian: p53&#x27;s Multifaceted Role in the DNA Damage Response">3</a>].</li><li>Include DNA-damage stimuli (e.g., doxorubicin/IR) and growth-factor/innate-stress conditions to probe context dependence, since phosphorylation-based regulation can be stimulus-specific [<a href="#ref-3" class="ref-link" title="Unraveling the Guardian: p53&#x27;s Multifaceted Role in the DNA Damage Response">3</a>, <a href="#ref-4" class="ref-link" title="p53: The Multifaceted Roles of Covalent Modifications in Cancer">4</a>].</li><li>Use phosphosite mapping (MS/MS localization scoring) to confirm S113 site assignment and rule out nearby serines (e.g., S116) as the measured phosphopeptide driver [<a href="#ref-4" class="ref-link" title="p53: The Multifaceted Roles of Covalent Modifications in Cancer">4</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>A key feasibility risk is absence of a commercial pS113 reagent; targeted MS with synthetic heavy peptides is the most direct way to validate whether S113 is phosphorylated and whether kinase perturbations modulate that signal in an S113-dependent manner [<a href="#ref-4" class="ref-link" title="p53: The Multifaceted Roles of Covalent Modifications in Cancer">4</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>Kinase-event signals represent predicted specificity changes, not observed phosphorylation changes; experimental phosphosite mapping is required to establish whether S113 is phosphorylated in cells and by which kinase(s) [<a href="#ref-4" class="ref-link" title="p53: The Multifaceted Roles of Covalent Modifications in Cancer">4</a>].</li><li>The provided literature is general regarding p53 covalent modification biology and does not describe S113 specifically, so site-specific functional consequences are currently inference pending validation [<a href="#ref-3" class="ref-link" title="Unraveling the Guardian: p53&#x27;s Multifaceted Role in the DNA Damage Response">3</a>, <a href="#ref-4" class="ref-link" title="p53: The Multifaceted Roles of Covalent Modifications in Cancer">4</a>].</li><li>The mechanism focuses on S113; the separate S116/GAK event may represent an additional layer of regulation but is not required for this hypothesis and remains unintegrated here due to limited direct pathway grounding in the provided sources [<a href="#ref-4" class="ref-link" title="p53: The Multifaceted Roles of Covalent Modifications in Cancer">4</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>TP53</span><span class='chip'>AKT1</span><span class='chip'>AKT2</span><span class='chip'>AKT3</span><span class='chip'>TBK1</span><span class='chip'>MTOR</span><span class='chip'>RAF1</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;colon&#x27; and cell_type in [&#x27;colonocyte&#x27;,&#x27;early colonocyte&#x27;,&#x27;gut absorptive cell&#x27;,&#x27;intestinal epithelial cell&#x27;,&#x27;transit amplifying cell&#x27;,&#x27;intestinal crypt stem cell of colon&#x27;,&#x27;intestinal crypt stem cell&#x27;,&#x27;colon goblet cell&#x27;,&#x27;secretory cell&#x27;,&#x27;BEST4+ colonocyte&#x27;,&#x27;BEST4+ enterocyte&#x27;] and disease == &#x27;colorectal cancer&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;colon&#x27; and cell_type in [&#x27;colonocyte&#x27;,&#x27;early colonocyte&#x27;,&#x27;gut absorptive cell&#x27;,&#x27;intestinal epithelial cell&#x27;,&#x27;transit amplifying cell&#x27;,&#x27;intestinal crypt stem cell of colon&#x27;,&#x27;intestinal crypt stem cell&#x27;,&#x27;colon goblet cell&#x27;,&#x27;secretory cell&#x27;,&#x27;BEST4+ colonocyte&#x27;,&#x27;BEST4+ enterocyte&#x27;] and disease == &#x27;normal&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>AKT2</td><td>+0.036</td><td>0.096</td><td>8.8</td><td>7.17 &times; 10<sup>&minus;2</sup></td><td>1.69 &times; 10<sup>&minus;1</sup></td></tr><tr><td>AKT1</td><td>+0.030</td><td>0.076</td><td>7.3</td><td>8.63 &times; 10<sup>&minus;2</sup></td><td>1.69 &times; 10<sup>&minus;1</sup></td></tr><tr><td>TP53</td><td>+0.024</td><td>0.063</td><td>6.2</td><td>1.02 &times; 10<sup>&minus;1</sup></td><td>1.69 &times; 10<sup>&minus;1</sup></td></tr><tr><td>AKT3</td><td>−0.006</td><td>−0.060</td><td>−8.5</td><td>7.49 &times; 10<sup>&minus;2</sup></td><td>1.69 &times; 10<sup>&minus;1</sup></td></tr><tr><td>MTOR</td><td>−0.015</td><td>−0.049</td><td>−5.2</td><td>1.21 &times; 10<sup>&minus;1</sup></td><td>1.69 &times; 10<sup>&minus;1</sup></td></tr><tr><td>TBK1</td><td>+0.005</td><td>0.016</td><td>1.6</td><td>3.48 &times; 10<sup>&minus;1</sup></td><td>4.06 &times; 10<sup>&minus;1</sup></td></tr><tr><td>RAF1</td><td>+0.001</td><td>0.002</td><td>0.2</td><td>9.01 &times; 10<sup>&minus;1</sup></td><td>9.01 &times; 10<sup>&minus;1</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><ul><li>Human colon epithelial lineage cells (colonocyte/early/gut absorptive/intestinal epithelial/transit-amplifying/crypt stem/goblet/secretory/BEST4+ subsets)</li><li>Comparison: colorectal cancer vs normal (primary-data only)</li><li>Genes: TP53, AKT1/2/3, TBK1, MTOR, RAF1</li></ul><h5>Mechanistic expectations</h5><ul><li>Hypothesis is post-translational: TP53 F113S introduces S113 phospho-acceptor with predicted AKT/TBK1/MTOR/RAF1 gains → pro-survival p53 modulation under signaling inputs</li><li>No explicit prediction for mRNA up/down of TP53 or kinases; any coordinated mRNA upregulation of pro-survival kinases in tumor epithelium would be weak supportive context, but not required</li></ul><h5>Observed results</h5><ul><li>AKT2: logFC +0.036, d 0.096, q 0.169</li><li>AKT1: logFC +0.030, d 0.076, q 0.169</li><li>TP53: logFC +0.024, d 0.063, q 0.169</li><li>AKT3: logFC −0.006, d −0.060, q 0.169</li><li>MTOR: logFC −0.015, d −0.049, q 0.169</li><li>TBK1: logFC +0.005, d 0.016, q 0.406</li><li>RAF1: logFC +0.001, d 0.002, q 0.901</li></ul><h5>Alignment assessment</h5><ul><li>Effects are tiny with q &gt; 0.10 for all genes; no non-trivial, statistically supported shifts</li><li>Slight AKT1/2 upward trends are minimal and not significant; MTOR/AKT3 trends are near-zero/slightly negative; RAF1 and TBK1 ~ no change</li><li>Given the PTM-centric mechanism, mRNA changes are not required and these results neither support nor refute the mechanism</li></ul><h5>Conclusion</h5><ul><li>VERDICT = UNINFORMATIVE</li><li>Single-cell mRNA in colon epithelium shows only minimal, non-significant shifts for hypothesized kinases/TP53</li><li>Data do not provide transcript-level support or contradiction for an S113 PTM-mediated p53 rewiring mechanism</li><li>Confidence: low (PTM-specific hypothesis; small effects; aggregated epithelial subtypes).</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://www.ncbi.nlm.nih.gov/clinvar/variation/VCV000823709' target='_blank' rel='noopener'>VCV000823709.6 TP53 variant p.Phe113Ser (c.338T&gt;C) - ClinVar</a></p><p class='muted'>ClinVar record for TP53 p.F113S (c.338T&gt;C) including clinical significance (Pathogenic), review status, and phenotype links.</p><p class='muted' style='margin-top:6px'>ID: <code>ClinVarVCV823709</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://www.oncokb.org/gene/TP53/F113S' target='_blank' rel='noopener'>Somatic TP53 F113S | OncoKB</a></p><p class='muted'>OncoKB annotation describing TP53 as a key tumor suppressor and classifying F113S as likely oncogenic.</p><p class='muted' style='margin-top:6px'>ID: <code>OncoKB_TP53_F113S</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC11641486/' target='_blank' rel='noopener'>Unraveling the Guardian: p53&#x27;s Multifaceted Role in the DNA Damage Response</a></p><p class='muted'>Review summarizing p53&#x27;s roles as a transcription factor regulating cell-cycle arrest, DNA repair, apoptosis, and broader stress responses.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC11641486</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC11677429/' target='_blank' rel='noopener'>p53: The Multifaceted Roles of Covalent Modifications in Cancer</a></p><p class='muted'>Comprehensive review of p53 post-translational modifications, including serine/threonine phosphorylation, and their impact on p53 function.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC11677429</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://www.pnas.org/doi/10.1073/pnas.2021456118' target='_blank' rel='noopener'>A phosphorylation-dependent switch in the disordered p53 transactivation domain</a></p><p class='muted'>PNAS study showing how site-specific phosphorylation in the p53 N-terminal transactivation domain modulates activation states.</p><p class='muted' style='margin-top:6px'>ID: <code>PNAS2021_TADswitch</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/31828600/' target='_blank' rel='noopener'>Update on Li-Fraumeni syndrome</a></p><p class='muted'>Review of Li-Fraumeni syndrome describing tumor spectrum, inheritance, and surveillance strategies associated with germline TP53 mutations.</p><p class='muted' style='margin-top:6px'>ID: <code>DerPathologe2019LFSUpdate</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://core.ac.uk/download/pdf/82499739.pdf' target='_blank' rel='noopener'>Identification of two serine residues important for p53 DNA binding</a></p><p class='muted'>Experimental mutagenesis examining roles of serine residues including S116 and S127 in p53 DNA binding and stability.</p><p class='muted' style='margin-top:6px'>ID: <code>CorePDF_S116S127_DNA_Binding</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

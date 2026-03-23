@@ -1,0 +1,132 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TP53 p.H178Y</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>TP53 p.H178Y</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>TP53</td></tr><tr><td>Mutation (CDS)</td><td>c.532C&gt;T</td></tr><tr><td>Mutation (AA)</td><td>p.H178Y</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=P04637' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/P04637' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>TP53 p.H178Y (c.532C&gt;T) lies within the DNA-binding domain region of p53, a key tumor suppressor regulating apoptosis and cell-cycle checkpoints [<a href="#ref-1" class="ref-link" title="Tumor-Suppressor Functions of the TP53 Pathway">1</a>, <a href="#ref-3" class="ref-link" title="TP53 P53 P04637 — COSMIC-3D protein view">3</a>, <a href="#ref-8" class="ref-link" title="The TP53 Database (NCI)">8</a>]. Within the local 29-mer, the variant creates a central Tyr at position 178 that is solvent-accessible and adjacent to known phosphorylation sites at Ser183 and Ser185; Ser183 is reported as an Aurora B phosphorylation site affecting p53 function [<a href="#ref-4" class="ref-link" title="Aurora B Interacts with NIR-p53, Leading to p53 Phosphorylation in Cells (includes Ser183 site)">4</a>, <a href="#ref-5" class="ref-link" title="Phosphorylation Control of p53 DNA-Binding Cooperativity">5</a>]. Kinase-specificity analysis indicates a gain of a Y-centered site at 178 with a substantial increase for FLT3 (WT 0.0 → MUT 93.78 percentile), while nearby S-centered sites (Ser183, Ser185) show no substantial specificity changes under tool thresholds [<a href="#ref-9" class="ref-link" title="Proximity-based kinase specificity change analysis (internal tool)">9</a>]. Large-scale functional datasets classify H178Y as functionally normal/WT-like in transactivation screens, suggesting limited impact on canonical p53 function despite local PTM changes [<a href="#ref-6" class="ref-link" title="Supplementary Table S1 – TP53 variant functional classification (AJHG 2021)">6</a>, <a href="#ref-7" class="ref-link" title="Mutational processes shape the landscape of TP53 mutations in human cancer">7</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>TP53 H178Y creates a novel p53 Tyr178 motif predicted to gain FLT3 recognition, potentially rewiring p53 regulation in FLT3-driven AML</h3><p>TP53 H178Y introduces a new solvent-accessible phospho-acceptor at Y178 (center_pos=178) within the p53 DNA-binding domain, generating a motif predicted to gain FLT3 kinase substrate recognition (gain event: FLT3 WT 0.0 → MUT 93.78) [<a href="#ref-9" class="ref-link" title="Proximity-based kinase specificity change analysis (internal tool)">9</a>]. This predicted specificity rewiring could enable aberrant tyrosine phosphorylation of p53 at Y178 (directionality and occupancy must be measured), altering p53 post-translational regulation and thereby tuning p53-mediated checkpoint/apoptosis outputs without necessarily disrupting canonical transactivation capacity (consistent with WT-like behavior in transactivation screens) [<a href="#ref-5" class="ref-link" title="Phosphorylation Control of p53 DNA-Binding Cooperativity">5</a>, <a href="#ref-6" class="ref-link" title="Supplementary Table S1 – TP53 variant functional classification (AJHG 2021)">6</a>]. In a disease context where FLT3 signaling is oncogenically activated and drives STAT5/PI3K/MAPK programs, such an acquired FLT3→p53 wiring could provide a route to dampen p53 tumor-suppressive responses in FLT3-driven AML (to be tested via phospho- and functional readouts) [<a href="#ref-1" class="ref-link" title="Tumor-Suppressor Functions of the TP53 Pathway">1</a>, <a href="#ref-10" class="ref-link" title="Impact of FLT3 mutation on its intracellular localization and implications for anti-leukemia strategy">10</a>].</p><h4>Disease context</h4><ul><li>Acute myeloid leukemia with FLT3 activation (e.g., FLT3-ITD/FLT3-TKD) [<a href="#ref-10" class="ref-link" title="Impact of FLT3 mutation on its intracellular localization and implications for anti-leukemia strategy">10</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>178</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 178 (Y)</p><p class='muted'>Position: <strong>178</strong></p><figure class="card">  <figcaption><strong>178</strong></figcaption>  <pre class="codeblock">
+Positions:  171                                178                                185  
+Wildtype:   E    V    V    R    R    C    P    <span class="mut">H</span>    H    E    R    C    S    D    S    
+Mutant:     E    V    V    R    R    C    P    <span class="mut">Y</span>    H    E    R    C    S    D    S    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>FLT3</td><td>0.00%</td><td>93.78%</td><td>+93.78%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Phospho-tyrosine signal on p53 consistent with modification at Y178 is increased in TP53 H178Y (vs TP53 WT) specifically when FLT3 is active, as measured by targeted phosphoproteomics (PRM/SRM for the Y178-containing peptide) and/or anti-pTyr p53 IP-western (site localization by MS) [<a href="#ref-9" class="ref-link" title="Proximity-based kinase specificity change analysis (internal tool)">9</a>].</li><li>FLT3 perturbation (pharmacologic FLT3 inhibitor or FLT3 knockdown) selectively reduces the Y178-linked p53 phospho-tyrosine signal in H178Y cells, with minimal effect on other p53 PTMs not predicted to be rewired here, providing a mechanism-discriminating dependency readout [<a href="#ref-9" class="ref-link" title="Proximity-based kinase specificity change analysis (internal tool)">9</a>, <a href="#ref-10" class="ref-link" title="Impact of FLT3 mutation on its intracellular localization and implications for anti-leukemia strategy">10</a>].</li><li>Compared with TP53 WT, TP53 H178Y shows a selective shift in p53 functional outputs under FLT3 activation (e.g., reduced induction of p53-mediated apoptosis/cell-cycle arrest markers after DNA damage), and this shift is reversed by blocking FLT3 or by eliminating the Y178 phospho-acceptor (Y178F), consistent with a PTM-mediated tuning mechanism rather than a DNA-binding loss-of-function mechanism [<a href="#ref-1" class="ref-link" title="Tumor-Suppressor Functions of the TP53 Pathway">1</a>, <a href="#ref-6" class="ref-link" title="Supplementary Table S1 – TP53 variant functional classification (AJHG 2021)">6</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Isogenic AML cell line pair engineered to express TP53 WT vs TP53 H178Y in a FLT3-activated background (FLT3-ITD or FLT3 ligand stimulation as appropriate) [<a href="#ref-10" class="ref-link" title="Impact of FLT3 mutation on its intracellular localization and implications for anti-leukemia strategy">10</a>]</li><li>p53-null background (e.g., TP53-null cell line) reconstituted with TP53 WT, H178Y, and H178Y+Y178F to isolate site causality [<a href="#ref-1" class="ref-link" title="Tumor-Suppressor Functions of the TP53 Pathway">1</a>]</li></ul><h4>Assays</h4><ul><li>Targeted phosphoproteomics to quantify the Y178-containing p53 phosphopeptide (and confirm site localization) under ±FLT3 inhibition [<a href="#ref-9" class="ref-link" title="Proximity-based kinase specificity change analysis (internal tool)">9</a>]</li><li>In vitro kinase assay with recombinant FLT3 kinase domain and p53 WT vs H178Y peptides/protein to test direct phosphorylation capacity at Y178 (site confirmation by MS) [<a href="#ref-9" class="ref-link" title="Proximity-based kinase specificity change analysis (internal tool)">9</a>]</li><li>Functional p53 output assays under DNA damage (e.g., apoptosis/cell-cycle arrest markers) comparing WT vs H178Y ±FLT3 inhibition and ±Y178F rescue [<a href="#ref-1" class="ref-link" title="Tumor-Suppressor Functions of the TP53 Pathway">1</a>]</li></ul><h4>Controls and confounders</h4><ul><li>Control for overall p53 abundance/stability to ensure phospho readouts reflect modification changes rather than protein level changes [<a href="#ref-1" class="ref-link" title="Tumor-Suppressor Functions of the TP53 Pathway">1</a>]</li><li>Include kinase-dead FLT3 or a structurally distinct FLT3 inhibitor to reduce off-target concerns in dependency claims [<a href="#ref-10" class="ref-link" title="Impact of FLT3 mutation on its intracellular localization and implications for anti-leukemia strategy">10</a>]</li><li>Confirm that any observed p53 output differences are not explained by general TP53 loss-of-function by re-running a transactivation reporter panel (expected to be near-WT based on prior classification) [<a href="#ref-6" class="ref-link" title="Supplementary Table S1 – TP53 variant functional classification (AJHG 2021)">6</a>]</li></ul><h4>Feasibility notes</h4><p class='muted'>Key technical risk is availability of a pY178-specific antibody; targeted MS is the most direct phospho readout for this novel site [<a href="#ref-9" class="ref-link" title="Proximity-based kinase specificity change analysis (internal tool)">9</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>Only one significant kinase event (FLT3 gain) is available in the payload, so pathway inference relies heavily on contextual plausibility rather than convergent multi-site kinase rewiring [<a href="#ref-9" class="ref-link" title="Proximity-based kinase specificity change analysis (internal tool)">9</a>].</li><li>The kinase-event reflects predicted substrate recognition, not confirmed phosphorylation; direct MS-based site localization is required before functional interpretation [<a href="#ref-9" class="ref-link" title="Proximity-based kinase specificity change analysis (internal tool)">9</a>].</li><li>Provided literature does not yet establish a known p53 Y178 phosphorylation biology, so the hypothesis hinges on de novo site creation plus disease-context kinase activity rather than prior site-specific precedent [<a href="#ref-6" class="ref-link" title="Supplementary Table S1 – TP53 variant functional classification (AJHG 2021)">6</a>, <a href="#ref-9" class="ref-link" title="Proximity-based kinase specificity change analysis (internal tool)">9</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC4852799/' target='_blank' rel='noopener'>Tumor-Suppressor Functions of the TP53 Pathway</a></p><p class='muted'>Review of TP53/p53 functions in apoptosis, cell-cycle arrest, senescence, DNA repair, and metabolism; broad tumor suppressor roles.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC4852799</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://perspectivesinmedicine.cshlp.org/content/6/3/a026104.full.pdf' target='_blank' rel='noopener'>The Cell-Cycle Arrest and Apoptotic Functions of p53 in Tumor Suppression</a></p><p class='muted'>Perspective on how p53 mediates cell-cycle arrest and apoptosis and their roles in tumor suppression.</p><p class='muted' style='margin-top:6px'>ID: <code>Vousden2016CSHLPersp</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://cancer.sanger.ac.uk/cosmic3d/protein/TP53' target='_blank' rel='noopener'>TP53 P53 P04637 — COSMIC-3D protein view</a></p><p class='muted'>COSMIC-3D resource summarizing TP53 structural coverage and mapping of somatic mutations onto structures.</p><p class='muted' style='margin-top:6px'>ID: <code>COSMIC3DTP53</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC3023519/' target='_blank' rel='noopener'>Aurora B Interacts with NIR-p53, Leading to p53 Phosphorylation in Cells (includes Ser183 site)</a></p><p class='muted'>Reports Aurora B–mediated phosphorylation of p53 at Ser183 (and other sites) with functional impact; identified by MS.</p><p class='muted' style='margin-top:6px'>ID: <code>Kawabe2011Oncogene</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://aacrjournals.org/cancerres/article/80/23/5231/646079/Phosphorylation-Control-of-p53-DNA-Binding' target='_blank' rel='noopener'>Phosphorylation Control of p53 DNA-Binding Cooperativity</a></p><p class='muted'>Discusses how phosphorylation, including sites like Ser183, modulates p53 DNA-binding cooperativity and activity.</p><p class='muted' style='margin-top:6px'>ID: <code>CancerRes2020PhosphoCoop</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://www.cell.com/cms/10.1016/j.ajhg.2021.11.001/attachment/77b83e4f-33f3-4ff4-9dd9-4d3ca8b554f3/mmc2' target='_blank' rel='noopener'>Supplementary Table S1 – TP53 variant functional classification (AJHG 2021)</a></p><p class='muted'>High-throughput functional assays reporting classifications; entry notes H178Y as functionally normal in transactivation.</p><p class='muted' style='margin-top:6px'>ID: <code>AJHG2021TP53FuncMMC2</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/30224644/' target='_blank' rel='noopener'>Mutational processes shape the landscape of TP53 mutations in human cancer</a></p><p class='muted'>Large-scale functional and genomic analyses of TP53 mutations across cancers; provides functional impact context for many variants.</p><p class='muted' style='margin-top:6px'>ID: <code>Giacomelli2018NatGenet</code></p></article><article class='card' id='ref-8'><p><strong>[8]</strong> <a href='https://tp53.cancer.gov/' target='_blank' rel='noopener'>The TP53 Database (NCI)</a></p><p class='muted'>Curated database of TP53 variants, domains, and annotations, supporting domain localization and clinical contexts.</p><p class='muted' style='margin-top:6px'>ID: <code>NCI_TP53Database</code></p></article><article class='card' id='ref-9'><p><strong>[9]</strong> <a href='internal' target='_blank' rel='noopener'>Proximity-based kinase specificity change analysis (internal tool)</a></p><p class='muted'>Computational analysis comparing kinase specificity between WT and mutant 15-mer windows; Y-kinase mode uses percentile thresholds (50↔85), ST-kinase mode uses probability thresholds (0.40↔0.60).</p><p class='muted' style='margin-top:6px'>ID: <code>ProximityKinaseTool2026</code></p></article><article class='card' id='ref-10'><p><strong>[10]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/' target='_blank' rel='noopener'>Impact of FLT3 mutation on its intracellular localization and implications for anti-leukemia strategy</a></p><p class='muted' style='margin-top:6px'>ID: <code>AnnHematol_FLT3LocalizationReview_2024</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

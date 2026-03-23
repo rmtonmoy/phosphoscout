@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FLT3 p.D835Y</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>FLT3 p.D835Y</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>FLT3</td></tr><tr><td>Mutation (CDS)</td><td>c.2503G&gt;T</td></tr><tr><td>Mutation (AA)</td><td>p.D835Y</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure</strong></figcaption><p class='muted'>No structure could be resolved for this report.</p></figure><div class='card'><p>FLT3 p.D835Y (ENST00000241453) is a recurrent activation-loop TKD mutation in AML and other hematologic malignancies [<a href="#ref-5" class="ref-link" title="FLT3 activating mutations display differential sensitivity to tyrosine kinase inhibitors">5</a>, <a href="#ref-6" class="ref-link" title="FLT3 tyrosine kinase domain mutations are biologically distinct from FLT3-ITDs in AML">6</a>]. TKD mutations including D835Y can influence FLT3 inhibitor sensitivity and show variable prognostic impact compared with ITD lesions [<a href="#ref-4" class="ref-link" title="FLT3-TKD in the prognosis of patients with acute myeloid leukemia">4</a>, <a href="#ref-5" class="ref-link" title="FLT3 activating mutations display differential sensitivity to tyrosine kinase inhibitors">5</a>]. In our activation-loop segment analysis, the D→Y substitution creates a new central tyrosine at position 835 and the region is solvent-accessible with nearby evidence-supported phosphosite windows at S840 and Y842 (details below) [<a href="#ref-3" class="ref-link" title="FMS-like Tyrosine Kinase 3/FLT3: From Basic Science to Clinical Applications">3</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>FLT3 D835Y creates a novel Y835 docking/phospho-switch that rewires TNK1 recognition, shifting FLT3-TKD signaling output and therapy response in AML</h3><p>FLT3 D835Y is an activation-loop TKD mutation in AML that introduces a new tyrosine at position 835 within the kinase domain activation loop [<a href="#ref-3" class="ref-link" title="FMS-like Tyrosine Kinase 3/FLT3: From Basic Science to Clinical Applications">3</a>, <a href="#ref-5" class="ref-link" title="FLT3 activating mutations display differential sensitivity to tyrosine kinase inhibitors">5</a>, <a href="#ref-6" class="ref-link" title="FLT3 tyrosine kinase domain mutations are biologically distinct from FLT3-ITDs in AML">6</a>]. The mutation creates an evidence-supported, solvent-accessible phospho-acceptor Y835 (center_pos=835) and is predicted to cause a strong gain in TNK1 kinase–substrate motif compatibility at this site (TNK1 confidence 0.00→87.81; direction=gain), implying potential specificity rewiring toward TNK1-mediated recognition of the activation loop region rather than a proven change in phosphorylation level [<a href="#ref-3" class="ref-link" title="FMS-like Tyrosine Kinase 3/FLT3: From Basic Science to Clinical Applications">3</a>]. This predicted TNK1–Y835 rewiring could tune FLT3 downstream pathway engagement (STAT5 vs RAS/MAPK vs PI3K/AKT outputs) and thereby contribute to the distinct biology and variable inhibitor sensitivity/prognosis observed for FLT3-TKD (including D835) AML relative to FLT3-ITD AML [<a href="#ref-1" class="ref-link" title="The roles of FLT3 in hematopoiesis and leukemia">1</a>, <a href="#ref-2" class="ref-link" title="An overview on the role of FLT3-tyrosine kinase receptor in acute myeloid leukemia">2</a>, <a href="#ref-3" class="ref-link" title="FMS-like Tyrosine Kinase 3/FLT3: From Basic Science to Clinical Applications">3</a>, <a href="#ref-4" class="ref-link" title="FLT3-TKD in the prognosis of patients with acute myeloid leukemia">4</a>, <a href="#ref-5" class="ref-link" title="FLT3 activating mutations display differential sensitivity to tyrosine kinase inhibitors">5</a>, <a href="#ref-6" class="ref-link" title="FLT3 tyrosine kinase domain mutations are biologically distinct from FLT3-ITDs in AML">6</a>].</p><h4>Disease context</h4><ul><li>Acute myeloid leukemia (FLT3-TKD AML) [<a href="#ref-2" class="ref-link" title="An overview on the role of FLT3-tyrosine kinase receptor in acute myeloid leukemia">2</a>, <a href="#ref-3" class="ref-link" title="FMS-like Tyrosine Kinase 3/FLT3: From Basic Science to Clinical Applications">3</a>, <a href="#ref-6" class="ref-link" title="FLT3 tyrosine kinase domain mutations are biologically distinct from FLT3-ITDs in AML">6</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>835</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 835 (Y)</p><p class='muted'>Position: <strong>835</strong></p><figure class="card">  <figcaption><strong>835</strong></figcaption>  <pre class="codeblock">
+Positions:  828                                835                                842  
+Wildtype:   C    D    F    G    L    A    R    <span class="mut">D</span>    I    M    S    D    S    N    Y    
+Mutant:     C    D    F    G    L    A    R    <span class="mut">Y</span>    I    M    S    D    S    N    Y    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>TNK1</td><td>0.00%</td><td>87.81%</td><td>+87.81%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (or a custom phospho-Y835 antibody, if feasible) detects a Y835 phosphopeptide in FLT3 D835Y-expressing cells but not in FLT3-WT controls, establishing whether the new acceptor is measurably phosphorylated in cells (directionality to be empirically determined) [<a href="#ref-3" class="ref-link" title="FMS-like Tyrosine Kinase 3/FLT3: From Basic Science to Clinical Applications">3</a>].</li><li>TNK1 perturbation (CRISPR knockout or siRNA; plus orthogonal kinase inhibition if a suitable tool compound is available) selectively alters Y835-site phospho-occupancy and/or FLT3 activation-loop phosphopeptide patterns in D835Y versus WT, consistent with the predicted TNK1 motif gain being functionally engaged (mechanism-discriminating dependency test) [<a href="#ref-3" class="ref-link" title="FMS-like Tyrosine Kinase 3/FLT3: From Basic Science to Clinical Applications">3</a>].</li><li>Compared with WT, D835Y cells show a shifted balance among downstream pathway markers (e.g., pSTAT5 vs pERK vs pAKT) that is partially normalized by disrupting Y835 phosphorylation capacity (Y835F) or by TNK1 loss-of-function, supporting a site↔kinase↔pathway epistasis chain (directionality to be inferred from readouts) [<a href="#ref-1" class="ref-link" title="The roles of FLT3 in hematopoiesis and leukemia">1</a>, <a href="#ref-2" class="ref-link" title="An overview on the role of FLT3-tyrosine kinase receptor in acute myeloid leukemia">2</a>, <a href="#ref-6" class="ref-link" title="FLT3 tyrosine kinase domain mutations are biologically distinct from FLT3-ITDs in AML">6</a>].</li><li>Drug-response phenotype: the impact of TNK1 perturbation on sensitivity to clinically relevant FLT3 inhibitors differs between D835Y and WT backgrounds, consistent with TKD-specific signaling rewiring contributing to variable inhibitor sensitivity in FLT3-TKD AML (mechanism-discriminating therapeutic interaction) [<a href="#ref-3" class="ref-link" title="FMS-like Tyrosine Kinase 3/FLT3: From Basic Science to Clinical Applications">3</a>, <a href="#ref-5" class="ref-link" title="FLT3 activating mutations display differential sensitivity to tyrosine kinase inhibitors">5</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Ba/F3 cells engineered to express FLT3-WT vs FLT3-D835Y (standard FLT3 transformation system) [<a href="#ref-3" class="ref-link" title="FMS-like Tyrosine Kinase 3/FLT3: From Basic Science to Clinical Applications">3</a>].</li><li>FLT3-mutant AML cell line models (or patient-derived AML blasts) harboring FLT3-TKD D835 substitutions, with matched FLT3-WT comparator if available [<a href="#ref-2" class="ref-link" title="An overview on the role of FLT3-tyrosine kinase receptor in acute myeloid leukemia">2</a>, <a href="#ref-3" class="ref-link" title="FMS-like Tyrosine Kinase 3/FLT3: From Basic Science to Clinical Applications">3</a>].</li></ul><h4>Assays</h4><ul><li>Site causality: generate FLT3-D835Y/Y835F (non-phosphorylatable) and optionally FLT3-D835Y/Y835E (phosphomimetic proxy) constructs; assess growth, survival, and signaling outputs vs FLT3-D835Y [<a href="#ref-3" class="ref-link" title="FMS-like Tyrosine Kinase 3/FLT3: From Basic Science to Clinical Applications">3</a>].</li><li>Kinase causality: TNK1 CRISPR knockout/knockdown in FLT3-D835Y vs FLT3-WT backgrounds; measure Y835 phosphopeptide (targeted MS) and downstream pSTAT5/pERK/pAKT [<a href="#ref-1" class="ref-link" title="The roles of FLT3 in hematopoiesis and leukemia">1</a>, <a href="#ref-2" class="ref-link" title="An overview on the role of FLT3-tyrosine kinase receptor in acute myeloid leukemia">2</a>, <a href="#ref-3" class="ref-link" title="FMS-like Tyrosine Kinase 3/FLT3: From Basic Science to Clinical Applications">3</a>].</li><li>Epistasis/rescue: test whether Y835F blunts any TNK1-dependency phenotypes (TNK1 KO effect reduced/absent in Y835F background), and whether re-expression of TNK1 rescues them in D835Y but not Y835F cells, tying TNK1→Y835→phenotype causally [<a href="#ref-3" class="ref-link" title="FMS-like Tyrosine Kinase 3/FLT3: From Basic Science to Clinical Applications">3</a>].</li><li>Therapeutic interaction: dose–response to representative FLT3 inhibitors in isogenic pairs (D835Y vs D835Y/Y835F; ±TNK1 KO) to test whether the TNK1–Y835 axis modulates TKD-associated drug response [<a href="#ref-3" class="ref-link" title="FMS-like Tyrosine Kinase 3/FLT3: From Basic Science to Clinical Applications">3</a>, <a href="#ref-5" class="ref-link" title="FLT3 activating mutations display differential sensitivity to tyrosine kinase inhibitors">5</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for FLT3 expression level and surface localization across constructs to ensure phenotypes are not due to altered abundance/trafficking [<a href="#ref-3" class="ref-link" title="FMS-like Tyrosine Kinase 3/FLT3: From Basic Science to Clinical Applications">3</a>].</li><li>Include kinase-dead FLT3 controls to distinguish direct FLT3 autophosphorylation-driven effects from trans-kinase effects on Y835 occupancy [<a href="#ref-3" class="ref-link" title="FMS-like Tyrosine Kinase 3/FLT3: From Basic Science to Clinical Applications">3</a>].</li><li>Because kinase-events are specificity predictions, interpret Y835 phosphorylation direction only from direct phospho readouts (targeted MS/antibody), not from motif scores alone [<a href="#ref-3" class="ref-link" title="FMS-like Tyrosine Kinase 3/FLT3: From Basic Science to Clinical Applications">3</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>Y835 is in the activation loop and may be challenging for antibody development; targeted MS with synthetic heavy phosphopeptide standards provides a practical primary readout for site occupancy and TNK1 dependency [<a href="#ref-3" class="ref-link" title="FMS-like Tyrosine Kinase 3/FLT3: From Basic Science to Clinical Applications">3</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>Only one impacted site and one significant kinase event (TNK1 gain) were provided, limiting triangulation across multiple sites/kinases [<a href="#ref-3" class="ref-link" title="FMS-like Tyrosine Kinase 3/FLT3: From Basic Science to Clinical Applications">3</a>].</li><li>The payload provides predicted kinase–substrate specificity rewiring, not measured phosphorylation; Y835 phosphorylation and TNK1 engagement must be empirically established [<a href="#ref-3" class="ref-link" title="FMS-like Tyrosine Kinase 3/FLT3: From Basic Science to Clinical Applications">3</a>].</li><li>Direct literature support for TNK1 as a FLT3 regulatory kinase in AML is not included in the provided sources, so the TNK1 link remains a model-driven, test-first element [<a href="#ref-3" class="ref-link" title="FMS-like Tyrosine Kinase 3/FLT3: From Basic Science to Clinical Applications">3</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><p class='muted'>No differential-expression table was returned for this run.</p><details class='details' open><summary>Interpretation</summary><h5>Context</h5><p>human bone marrow AML vs normal, focusing on myeloid precursors (myelocyte, hematopoietic multipotent progenitor)</p><h5>Mechanistic expectations</h5><p>FLT3 D835Y may increase FLT3/TNK1 pathway activity; if reflected at mRNA level, AML cells could show higher FLT3 and potentially TNK1 in relevant precursors</p><h5>Observed results</h5><p>No valid differential-expression result—all AML-vs-normal comparisons returned no_data_found due to “Subset too small after min_genes precheck,” with 0 analyzable AML primary-data cells; tissue+disease-only fallback also failed</p><h5>Alignment assessment</h5><p>No transcriptional evidence available to evaluate FLT3/TNK1 co-dysregulation in AML marrow within primary-data constraints</p><h5>Conclusion</h5><p>UNINFORMATIVE (confidence: low; PTM-centric mechanism and missing analyzable AML primary-data context).</p></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://ashpublications.org/blood/article/100/5/1532/106333/The-roles-of-FLT3-in-hematopoiesis-and-leukemia' target='_blank' rel='noopener'>The roles of FLT3 in hematopoiesis and leukemia</a></p><p class='muted'>Review describing FLT3 biology, ligand activation, and downstream signaling (STAT5, RAS/MAPK, PI3K/AKT) in hematopoiesis and leukemia.</p><p class='muted' style='margin-top:6px'>ID: <code>Gilliland2002Blood</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC4419636/' target='_blank' rel='noopener'>An overview on the role of FLT3-tyrosine kinase receptor in acute myeloid leukemia</a></p><p class='muted'>Comprehensive overview of FLT3 structure, signaling, and the prevalence/impact of ITD and TKD mutations in AML.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC4419636</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://journals.physiology.org/doi/full/10.1152/physrev.00029.2018' target='_blank' rel='noopener'>FMS-like Tyrosine Kinase 3/FLT3: From Basic Science to Clinical Applications</a></p><p class='muted'>Review covering FLT3 structure/function, mutation spectrum (ITD/TKD), and clinical translation of FLT3 targeting.</p><p class='muted' style='margin-top:6px'>ID: <code>PhysRev2018</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://www.frontiersin.org/articles/10.3389/fonc.2023.1086846/full' target='_blank' rel='noopener'>FLT3-TKD in the prognosis of patients with acute myeloid leukemia</a></p><p class='muted'>Meta-analysis/systematic review indicating variable prognostic effects of FLT3-TKD mutations on AML outcomes.</p><p class='muted' style='margin-top:6px'>ID: <code>Frontiers2023FLT3TKD</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC5355235/' target='_blank' rel='noopener'>FLT3 activating mutations display differential sensitivity to tyrosine kinase inhibitors</a></p><p class='muted'>Review summarizing FLT3 activating mutations; notes D835Y as a frequent TKD substitution and discusses inhibitor sensitivity profiles.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC5355235</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://ashpublications.org/blood/article/110/4/1262/23157/FLT3-tyrosine-kinase-domain-mutations-are' target='_blank' rel='noopener'>FLT3 tyrosine kinase domain mutations are biologically distinct from FLT3-ITDs in AML</a></p><p class='muted'>Study of FLT3-TKD mutations (including D835) in AML, highlighting biological features distinct from ITD lesions.</p><p class='muted' style='margin-top:6px'>ID: <code>Blood2007TKD</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://www.sciencedirect.com/science/article/pii/S0006497120557686' target='_blank' rel='noopener'>Activating mutation of D835 within the activation loop of FLT3 in human hematologic malignancies</a></p><p class='muted'>Report describing activating D835 mutations (including D835Y) in hematologic cancers and their functional relevance.</p><p class='muted' style='margin-top:6px'>ID: <code>ActivationLoopD835Study</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

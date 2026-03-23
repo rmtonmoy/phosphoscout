@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MYC p.A59T</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>MYC p.A59T</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>MYC</td></tr><tr><td>Mutation (CDS)</td><td>c.175G&gt;A</td></tr><tr><td>Mutation (AA)</td><td>p.A59T</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure</strong></figcaption><p class='muted'>No structure could be resolved for this report.</p></figure><div class='card'><p>MYC p.A59T lies within Myc Box I adjacent to the canonical Thr58/Ser62 regulatory cluster where priming phosphorylation on Ser62 (e.g., by ERK) enables GSK3-mediated Thr58 phosphorylation to form an FBXW7 phosphodegron that controls MYC stability [<a href="#ref-5" class="ref-link" title="Phosphorylation by glycogen synthase kinase-3 controls c-Myc proteolysis and subnuclear localization">5</a>, <a href="#ref-6" class="ref-link" title="Hierarchical phosphorylation at N-terminal transformation-sensitive sites in c-Myc protein is regulated by mitogens and in mitosis">6</a>, <a href="#ref-7" class="ref-link" title="FBXW7 and the Hallmarks of Cancer: Underlying Mechanisms and Clinical Significance">7</a>]. MYC functions as a master oncogenic transcription factor that amplifies growth and metabolic programs in cancer [<a href="#ref-1" class="ref-link" title="The MYC transcription factor network: balancing metabolism, proliferation and oncogenesis">1</a>, <a href="#ref-2" class="ref-link" title="MYC, Metabolism, and Cancer">2</a>]. Within the analyzed 29-mer, one evidence-supported phosphosite window (positions 52–66) shows a gain of a central Thr at position 59 with adequate solvent accessibility, indicating potential phosphorylation feasibility at this site. Given the proximity to the Thr58/Ser62 regulatory module, the region is highly relevant to phosphorylation-mediated control of MYC stability and function [<a href="#ref-5" class="ref-link" title="Phosphorylation by glycogen synthase kinase-3 controls c-Myc proteolysis and subnuclear localization">5</a>, <a href="#ref-6" class="ref-link" title="Hierarchical phosphorylation at N-terminal transformation-sensitive sites in c-Myc protein is regulated by mitogens and in mitosis">6</a>, <a href="#ref-7" class="ref-link" title="FBXW7 and the Hallmarks of Cancer: Underlying Mechanisms and Clinical Significance">7</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>MYC A59T creates a new Thr59 phospho-acceptor that rewires GSK3B recognition in Myc Box I, generating a competing phosphodegron-like signal that perturbs FBXW7-mediated MYC turnover in cancer</h3><p>MYC A59T introduces a new phospho-acceptor at center_pos 59 (Thr59) within Myc Box I adjacent to the canonical Ser62/Thr58 stability module that governs MYC proteolysis and transformation-related signaling outputs [<a href="#ref-5" class="ref-link" title="Phosphorylation by glycogen synthase kinase-3 controls c-Myc proteolysis and subnuclear localization">5</a>, <a href="#ref-6" class="ref-link" title="Hierarchical phosphorylation at N-terminal transformation-sensitive sites in c-Myc protein is regulated by mitogens and in mitosis">6</a>]. In the impacted Thr59-centered window, kinase specificity is predicted to be gained for GSK3B (gain), MAPK1/ERK2 (gain), and CDK9 (gain), implying phosphorylation-site recognition rewiring rather than measured phosphorylation abundance [<a href="#ref-5" class="ref-link" title="Phosphorylation by glycogen synthase kinase-3 controls c-Myc proteolysis and subnuclear localization">5</a>, <a href="#ref-6" class="ref-link" title="Hierarchical phosphorylation at N-terminal transformation-sensitive sites in c-Myc protein is regulated by mitogens and in mitosis">6</a>]. Because GSK3-mediated phosphorylation in this region is a key step in forming an FBXW7-recognized degron controlling MYC stability, a newly introduced GSK3B-targetable Thr59 could create a competing or alternative phosphodegron-like cue that alters FBXW7 engagement and MYC turnover dynamics (direction to be tested by phospho and half-life readouts) [<a href="#ref-5" class="ref-link" title="Phosphorylation by glycogen synthase kinase-3 controls c-Myc proteolysis and subnuclear localization">5</a>, <a href="#ref-7" class="ref-link" title="FBXW7 and the Hallmarks of Cancer: Underlying Mechanisms and Clinical Significance">7</a>]. This mechanism is disease-relevant in MYC-driven cancers where modest shifts in MYC stability can amplify MYC transcriptional programs that promote proliferation and metabolic reprogramming [<a href="#ref-1" class="ref-link" title="The MYC transcription factor network: balancing metabolism, proliferation and oncogenesis">1</a>].</p><h4>Disease context</h4><ul><li>Cancer (MYC-driven oncogenesis across tumor types) [<a href="#ref-1" class="ref-link" title="The MYC transcription factor network: balancing metabolism, proliferation and oncogenesis">1</a>]</li><li>Tumors with FBXW7 pathway disruption affecting MYC degradation (broad cancer relevance) [<a href="#ref-7" class="ref-link" title="FBXW7 and the Hallmarks of Cancer: Underlying Mechanisms and Clinical Significance">7</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>59</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 59 (T)</p><p class='muted'>Position: <strong>59</strong></p><figure class="card">  <figcaption><strong>59</strong></figcaption>  <pre class="codeblock">
+Positions:  52                                 59                                 66   
+Wildtype:   Q    S    E    L    Q    P    P    <span class="mut">A</span>    P    S    E    D    I    W    K    
+Mutant:     Q    S    E    L    Q    P    P    <span class="mut">T</span>    P    S    E    D    I    W    K    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>GSK3B</td><td>0.00%</td><td>85.91%</td><td>+85.91%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>MAPK1</td><td>0.00%</td><td>68.60%</td><td>+68.60%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>CDK9</td><td>0.00%</td><td>63.98%</td><td>+63.98%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics detects a Thr59-phosphopeptide in MYC A59T but not WT; ERK activation or GSK3 activity conditions modulate Thr59 occupancy (to be measured) [<a href="#ref-5" class="ref-link" title="Phosphorylation by glycogen synthase kinase-3 controls c-Myc proteolysis and subnuclear localization">5</a>, <a href="#ref-6" class="ref-link" title="Hierarchical phosphorylation at N-terminal transformation-sensitive sites in c-Myc protein is regulated by mitogens and in mitosis">6</a>].</li><li>GSK3 inhibition or GSK3B knockdown reduces the Thr59 phospho-signal specifically in A59T [<a href="#ref-5" class="ref-link" title="Phosphorylation by glycogen synthase kinase-3 controls c-Myc proteolysis and subnuclear localization">5</a>].</li><li>Compared with WT MYC, A59T shows altered MYC protein half-life and/or altered FBXW7 co-IP; direction depends on whether Thr59 acts as a competing or enhancing degron cue [<a href="#ref-7" class="ref-link" title="FBXW7 and the Hallmarks of Cancer: Underlying Mechanisms and Clinical Significance">7</a>].</li><li>A59T shifts MYC-dependent transcriptional output and proliferation/metabolic phenotypes, with epistasis to FBXW7 levels/activity [<a href="#ref-1" class="ref-link" title="The MYC transcription factor network: balancing metabolism, proliferation and oncogenesis">1</a>, <a href="#ref-7" class="ref-link" title="FBXW7 and the Hallmarks of Cancer: Underlying Mechanisms and Clinical Significance">7</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Isogenic human cell lines expressing MYC WT vs MYC A59T from the same promoter (inducible) [<a href="#ref-1" class="ref-link" title="The MYC transcription factor network: balancing metabolism, proliferation and oncogenesis">1</a>]</li><li>FBXW7-proficient vs FBXW7-depleted lines to test degron-dependency [<a href="#ref-7" class="ref-link" title="FBXW7 and the Hallmarks of Cancer: Underlying Mechanisms and Clinical Significance">7</a>]</li></ul><h4>Assays</h4><ul><li>Targeted MS for pThr59; parallel pSer62/pThr58 quantification [<a href="#ref-5" class="ref-link" title="Phosphorylation by glycogen synthase kinase-3 controls c-Myc proteolysis and subnuclear localization">5</a>, <a href="#ref-6" class="ref-link" title="Hierarchical phosphorylation at N-terminal transformation-sensitive sites in c-Myc protein is regulated by mitogens and in mitosis">6</a>]</li><li>Kinase dependency: GSK3 inhibition/CRISPRi-GSK3B and MEK/ERK inhibition; measure pThr59 and MYC half-life</li><li>Site causality: MYC A59T/T59A and A59T/T59E variants; FBXW7 binding/ubiquitination assays</li><li>Epistasis/rescue with FBXW7 modulation and proteasome targeting</li></ul><h4>Controls and confounders</h4><ul><li>Equalize MYC expression across constructs</li><li>Monitor canonical pSer62/pThr58 to separate Thr59 effects</li><li>Use multiple GSK3 inhibitors and genetic perturbations</li></ul><h4>Feasibility notes</h4><p class='muted'>pThr59 antibody may not exist; targeted MS is preferred.</p></details><details class='details' open><summary>Limitations</summary><ul><li>Predicted kinase-recognition gains at Thr59 are not direct phosphorylation measurements.</li><li>No mutation-specific prior literature for MYC A59T; disease context broad.</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>MYC</span><span class='chip'>GSK3B</span><span class='chip'>MAPK1</span><span class='chip'>CDK9</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;lung&#x27; and cell_type == &#x27;pulmonary alveolar type 2 cell&#x27; and disease == &#x27;lung adenocarcinoma&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;lung&#x27; and cell_type == &#x27;pulmonary alveolar type 2 cell&#x27; and disease == &#x27;normal&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>GSK3B</td><td>−0.325</td><td>−0.483</td><td>−106.3</td><td>5.99 &times; 10<sup>&minus;3</sup></td><td>2.08 &times; 10<sup>&minus;2</sup></td></tr><tr><td>MAPK1</td><td>−0.257</td><td>−0.395</td><td>−61.3</td><td>1.04 &times; 10<sup>&minus;2</sup></td><td>2.08 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><div class='barrier'>Non-significant (p ≥ 0.05)</div><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>MYC</td><td>+0.060</td><td>0.130</td><td>12.5</td><td>5.10 &times; 10<sup>&minus;2</sup></td><td>6.80 &times; 10<sup>&minus;2</sup></td></tr><tr><td>CDK9</td><td>−0.022</td><td>−0.071</td><td>−8.4</td><td>7.53 &times; 10<sup>&minus;2</sup></td><td>7.53 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><p>Human lung adenocarcinoma vs normal in pulmonary alveolar type 2 (AT2) cells; cross-checked broader lung epithelial slice and colon colonocytes for generalizability</p><h5>Mechanistic expectations</h5><p>MYC A59T rewires phospho-degron control → sustained MYC activity; transcriptome-level expectation is indirect, but hypothesis posits possible MYC and cooperating kinase (e.g., GSK3B, MAPK/MAPK1, CDK9) elevation in tumors</p><h5>Observed results (primary AT2 LUAD)</h5><ul><li>MYC: +0.060 LFC, d=+0.130, q=0.068 (borderline, small)</li><li>GSK3B: −0.325 LFC, d=−0.483, q=0.021 (lower in tumor)</li><li>MAPK1: −0.257 LFC, d=−0.395, q=0.021 (lower in tumor)</li><li>CDK9: −0.022 LFC, d=−0.071, q=0.075 (small, not sig)</li></ul><h5>Cross-checks</h5><ul><li>Lung epithelial (broader): GSK3B down (d≈−0.60, q≈0.035), CDK9 down (d≈−0.26, q≈0.046), MYC slightly down (q≈0.073)</li><li>Colon colonocytes (CRC): MYC up (LFC≈+0.205, d≈+0.505) with q≈0.101 (near but above 0.10); other kinases minimal/NS</li></ul><h5>Alignment assessment</h5><ul><li>Lung (disease-relevant, AT2 cell-of-origin) shows significant downregulation of cooperating kinases and only a small, borderline MYC increase → does not provide the predicted elevation pattern</li><li>Colon shows a moderate MYC increase but FDR narrowly &gt;0.10 and kinases not coherently elevated</li><li>Given the PTM-centric mechanism, mRNA shifts may be weak/variable; current scRNA signals are mixed and not coherently supportive</li></ul><h5>Conclusion</h5><ul><li>VERDICT = UNINFORMATIVE</li><li>The PTM-driven hypothesis does not require mRNA upregulation, and observed expression changes are inconsistent across tissues with no strong, coordinated elevation of MYC and cooperating kinases in disease; modest MYC up in CRC is near-threshold but insufficient for support; lung data show weak-to-moderate decreases in kinases, arguing against a simple “elevated expression” pattern.</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC7358075/' target='_blank' rel='noopener'>The MYC transcription factor network: balancing metabolism, proliferation and oncogenesis</a></p><p class='muted'>Comprehensive review of the MYC/MAX/MLX network and roles in growth, metabolism, and cancer.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC7358075</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://aacrjournals.org/cancerdiscovery/article/5/10/1024/4488/MYC-Metabolism-and-CancerMYC-Metabolism-and-Cancer' target='_blank' rel='noopener'>MYC, Metabolism, and Cancer</a></p><p class='muted'>Review of MYC-driven metabolic changes and implications for tumor growth.</p><p class='muted' style='margin-top:6px'>ID: <code>Stine2015CancerDiscovery</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://atlasgeneticsoncology.org/gene/27/myc-(myc-proto-oncogene-bhlh-transcription-factor)' target='_blank' rel='noopener'>MYC (MYC proto-oncogene, bHLH transcription factor) - Atlas of Genetics and Cytogenetics in Oncology and Haematology</a></p><p class='muted'>Gene-level overview of MYC functions, protein features, and disease relevance.</p><p class='muted' style='margin-top:6px'>ID: <code>AtlasGeneticsOncologyMYC</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://www.nature.com/articles/s41467-022-32368-z' target='_blank' rel='noopener'>MYC sensitises cells to apoptosis by driving energetic demand</a></p><p class='muted'>Demonstrates how MYC elevates energetic demand and can enhance apoptotic susceptibility.</p><p class='muted' style='margin-top:6px'>ID: <code>Paiva2022NatCommun</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/?term=Phosphorylation%20by%20glycogen%20synthase%20kinase-3%20controls%20c-myc%20proteolysis%20and%20subnuclear%20localization' target='_blank' rel='noopener'>Phosphorylation by glycogen synthase kinase-3 controls c-Myc proteolysis and subnuclear localization</a></p><p class='muted'>Identifies GSK3 as the Thr58 kinase and links Thr58 phosphorylation to c-Myc ubiquitination and proteolysis.</p><p class='muted' style='margin-top:6px'>ID: <code>Gregory2003JBC</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/?term=Hierarchical%20phosphorylation%20at%20N-terminal%20transformation-sensitive%20sites%20in%20c-Myc%20protein%20is%20regulated%20by%20mitogens%20and%20in%20mitosis' target='_blank' rel='noopener'>Hierarchical phosphorylation at N-terminal transformation-sensitive sites in c-Myc protein is regulated by mitogens and in mitosis</a></p><p class='muted'>Describes Ser62 priming and subsequent Thr58 phosphorylation and their regulation by mitogenic signals.</p><p class='muted' style='margin-top:6px'>ID: <code>Sears2000MCB</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC9063462/' target='_blank' rel='noopener'>FBXW7 and the Hallmarks of Cancer: Underlying Mechanisms and Clinical Significance</a></p><p class='muted'>Reviews FBXW7 as a tumor suppressor; MYC degradation depends on phosphorylation at Thr58/Ser62.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC9063462</code></p></article><article class='card' id='ref-8'><p><strong>[8]</strong> <a href='https://link.springer.com/article/10.1186/s12943-018-0857-2' target='_blank' rel='noopener'>FBXW7: a critical tumor suppressor of human cancers</a></p><p class='muted'>Overview of FBXW7 substrates and phosphodegron requirements, including c-Myc.</p><p class='muted' style='margin-top:6px'>ID: <code>Wang2018MolCancerFBXW7</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

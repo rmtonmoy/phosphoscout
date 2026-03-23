@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KNSTRN p.P28S</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>KNSTRN p.P28S</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>KNSTRN</td></tr><tr><td>Mutation (CDS)</td><td>c.82C&gt;T</td></tr><tr><td>Mutation (AA)</td><td>p.P28S</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=Q9Y448' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/Q9Y448' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>KNSTRN encodes the kinastrin/SKAP subunit of the Astrin–SKAP kinetochore complex that supports end-on microtubule attachments and mitotic progression [<a href="#ref-1" class="ref-link" title="KNSTRN kinastrin gene (Homo sapiens) - Gene">1</a>, <a href="#ref-2" class="ref-link" title="KNSTRN Gene - GeneCards">2</a>, <a href="#ref-3" class="ref-link" title="The Astrin–SKAP complex reduces friction at the kinetochore to maintain attachments">3</a>]. UV-signature hotspot mutations in KNSTRN are recurrent in cutaneous SCC and melanoma; N‑terminal variants (e.g., p.Ser24Phe) disrupt sister chromatid cohesion and increase aneuploidy, and Pro28Ser has also been shown to perturb chromosome segregation in keratinocytes [<a href="#ref-4" class="ref-link" title="Recurrent point mutations in the kinetochore gene KNSTRN in cutaneous squamous cell carcinoma">4</a>, <a href="#ref-5" class="ref-link" title="Mutations in the Kinetochore Gene KNSTRN in Basal Cell Carcinoma">5</a>]. In this ENST00000249776-based analysis of P28S, we detect an evidence-supported gain of a solvent-accessible S-centered phosphosite at position 28 with substantial predicted increases in S/T-kinase recognition (notably CDKs and MAPKs) on the mutant peptide [<a href="#ref-6" class="ref-link" title="Internal computational phosphosite and kinase-specificity analysis (this study)">6</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>KNSTRN P28S creates a proline-directed S28 site that rewires predicted CDK1/MAPK14 (p38) recognition to destabilize Astrin–SKAP–mediated kinetochore attachments, promoting aneuploidy in UV-driven cutaneous SCC</h3><p>KNSTRN P28S introduces a new solvent-accessible phospho-acceptor at S28 (center_pos=28) in the N-terminus of kinastrin/SKAP (wildtype window ECDSHPLPPSYRKFL → mutant ECDSHPLSPSYRKFL), creating an S-P context consistent with proline-directed kinase targeting [<a href="#ref-6" class="ref-link" title="Internal computational phosphosite and kinase-specificity analysis (this study)">6</a>]. Kinase-specificity models predict a strong gain of recognition for CDK1 and MAPK14 (p38) (and also ATR) at this new S28 site, representing potential phosphorylation-network rewiring rather than measured phosphorylation changes [<a href="#ref-6" class="ref-link" title="Internal computational phosphosite and kinase-specificity analysis (this study)">6</a>]. Because KNSTRN functions within the Astrin–SKAP kinetochore complex to stabilize end-on microtubule attachments and support mitotic progression, S28-directed phosphorylation by these kinases is predicted to perturb Astrin–SKAP kinetochore function and elevate chromosome segregation errors [<a href="#ref-1" class="ref-link" title="KNSTRN kinastrin gene (Homo sapiens) - Gene">1</a>, <a href="#ref-3" class="ref-link" title="The Astrin–SKAP complex reduces friction at the kinetochore to maintain attachments">3</a>]. This provides a mechanistic route from the recurrent UV-signature hotspot P28S to cohesion/segregation defects and aneuploidy reported in keratinocytes and to cutaneous SCC pathogenesis where KNSTRN P28S is recurrent [<a href="#ref-4" class="ref-link" title="Recurrent point mutations in the kinetochore gene KNSTRN in cutaneous squamous cell carcinoma">4</a>].</p><h4>Disease context</h4><ul><li>Cutaneous squamous cell carcinoma (UV-driven) [<a href="#ref-4" class="ref-link" title="Recurrent point mutations in the kinetochore gene KNSTRN in cutaneous squamous cell carcinoma">4</a>]</li><li>Basal cell carcinoma (UV-associated; KNSTRN mutated) [<a href="#ref-5" class="ref-link" title="Mutations in the Kinetochore Gene KNSTRN in Basal Cell Carcinoma">5</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>28</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 28 (S)</p><p class='muted'>Position: <strong>28</strong></p><figure class="card">  <figcaption><strong>28</strong></figcaption>  <pre class="codeblock">
+Positions:  21                                 28                                 35   
+Wildtype:   E    C    D    S    H    P    L    <span class="mut">P</span>    P    S    Y    R    K    F    L    
+Mutant:     E    C    D    S    H    P    L    <span class="mut">S</span>    P    S    Y    R    K    F    L    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>MAPK14</td><td>0.00%</td><td>94.30%</td><td>+94.30%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>CDK1</td><td>0.00%</td><td>83.74%</td><td>+83.74%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>ATR</td><td>0.00%</td><td>63.73%</td><td>+63.73%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (PRM/SRM) on KNSTRN N-terminal peptides detects phosphorylation at the new S28 site in P28S-expressing cells but not in WT, and the directionality (increase vs no-change) is explicitly measured rather than assumed from kinase specificity scores [<a href="#ref-6" class="ref-link" title="Internal computational phosphosite and kinase-specificity analysis (this study)">6</a>].</li><li>In synchronized mitotic cells, chemical inhibition or depletion of CDK1 (and/or MAPK14) produces a larger reduction in KNSTRN-pS28 signal in P28S than in WT backgrounds, consistent with the predicted gain of kinase recognition at S28 (dependency-shift, not baseline abundance) [<a href="#ref-6" class="ref-link" title="Internal computational phosphosite and kinase-specificity analysis (this study)">6</a>].</li><li>P28S cells show increased kinetochore-microtubule attachment defects (e.g., cold-stable microtubule assay reduction, increased lagging chromosomes) relative to WT, and this phenotype is reduced by abolishing the S28 phospho-acceptor (P28S+S28A) or by reducing the implicated kinase activity (mechanism-discriminating epistasis) [<a href="#ref-3" class="ref-link" title="The Astrin–SKAP complex reduces friction at the kinetochore to maintain attachments">3</a>, <a href="#ref-4" class="ref-link" title="Recurrent point mutations in the kinetochore gene KNSTRN in cutaneous squamous cell carcinoma">4</a>, <a href="#ref-6" class="ref-link" title="Internal computational phosphosite and kinase-specificity analysis (this study)">6</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Immortalized human keratinocytes engineered with isogenic KNSTRN WT vs P28S knock-in [<a href="#ref-4" class="ref-link" title="Recurrent point mutations in the kinetochore gene KNSTRN in cutaneous squamous cell carcinoma">4</a>].</li><li>Cutaneous SCC cell lines with CRISPR knock-in or doxycycline-inducible KNSTRN constructs (WT, P28S, P28S+S28A, P28S+S28D/E) [<a href="#ref-4" class="ref-link" title="Recurrent point mutations in the kinetochore gene KNSTRN in cutaneous squamous cell carcinoma">4</a>].</li></ul><h4>Assays</h4><ul><li>Quantify KNSTRN S28 phosphorylation by targeted MS (PRM) and/or develop a phospho-specific antibody to pS28 (site-validated by S28A loss) [<a href="#ref-6" class="ref-link" title="Internal computational phosphosite and kinase-specificity analysis (this study)">6</a>].</li><li>Kinase perturbation: CDK1 inhibition/depletion and MAPK14 (p38) inhibition/depletion followed by pS28 readout to test predicted kinase-site coupling (specificity rewiring) [<a href="#ref-6" class="ref-link" title="Internal computational phosphosite and kinase-specificity analysis (this study)">6</a>].</li><li>Mitotic fidelity readouts: live-cell imaging of chromosome segregation, micronuclei counts, and kinetochore-microtubule attachment stability assays to connect site/kinase perturbations to phenotype [<a href="#ref-3" class="ref-link" title="The Astrin–SKAP complex reduces friction at the kinetochore to maintain attachments">3</a>, <a href="#ref-4" class="ref-link" title="Recurrent point mutations in the kinetochore gene KNSTRN in cutaneous squamous cell carcinoma">4</a>].</li><li>Epistasis/rescue: compare P28S vs P28S+S28A (phospho-dead) and P28S+S28D/E (phosphomimetic) to test whether S28 modification state is necessary/sufficient for the segregation phenotype; test whether kinase inhibition loses effect in the S28A background (site↔kinase↔phenotype linkage) [<a href="#ref-4" class="ref-link" title="Recurrent point mutations in the kinetochore gene KNSTRN in cutaneous squamous cell carcinoma">4</a>, <a href="#ref-6" class="ref-link" title="Internal computational phosphosite and kinase-specificity analysis (this study)">6</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for expression level and localization of KNSTRN constructs (e.g., kinetochore localization) to ensure phenotypes are not due to misexpression or mislocalization [<a href="#ref-1" class="ref-link" title="KNSTRN kinastrin gene (Homo sapiens) - Gene">1</a>, <a href="#ref-3" class="ref-link" title="The Astrin–SKAP complex reduces friction at the kinetochore to maintain attachments">3</a>].</li><li>Cell-cycle synchronization controls (mitotic index) because CDK1/MAPK14 activities vary across the cell cycle and could confound pS28 measurements [<a href="#ref-6" class="ref-link" title="Internal computational phosphosite and kinase-specificity analysis (this study)">6</a>].</li><li>Include a nearby-site control peptide (same region lacking the phospho-acceptor) to validate pS28 site specificity in MS/antibody assays [<a href="#ref-6" class="ref-link" title="Internal computational phosphosite and kinase-specificity analysis (this study)">6</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>Because the key event is a de novo phosphosite created by the mutation (S28), the most direct feasibility path is MS-based detection/quantification of the S28-phosphopeptide plus S28A validation; this avoids reliance on pre-existing antibodies while directly testing the predicted specificity rewiring for CDK1/MAPK14/ATR [<a href="#ref-6" class="ref-link" title="Internal computational phosphosite and kinase-specificity analysis (this study)">6</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>Kinase events represent predicted recognition changes, so the existence and directionality of S28 phosphorylation must be empirically established (MS/antibody) before inferring functional consequences [<a href="#ref-6" class="ref-link" title="Internal computational phosphosite and kinase-specificity analysis (this study)">6</a>].</li><li>ATR’s predicted gain at S28 is included as a plausible contributor but may be indirect because ATR primarily signals in DNA damage/replication stress contexts; testing should prioritize CDK1/MAPK14 first due to stronger predicted gains and mitotic relevance [<a href="#ref-6" class="ref-link" title="Internal computational phosphosite and kinase-specificity analysis (this study)">6</a>].</li><li>The provided literature links P28S to aneuploidy in keratinocytes but does not specify phosphorylation at S28, so the phosphorylation-centric mechanism remains to be validated experimentally [<a href="#ref-4" class="ref-link" title="Recurrent point mutations in the kinetochore gene KNSTRN in cutaneous squamous cell carcinoma">4</a>, <a href="#ref-6" class="ref-link" title="Internal computational phosphosite and kinase-specificity analysis (this study)">6</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>KNSTRN</span><span class='chip'>CDK1</span><span class='chip'>MAPK14</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;skin of body&#x27; and disease == &#x27;squamous cell carcinoma&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;skin of body&#x27; and disease == &#x27;normal&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>CDK1</td><td>+0.036</td><td>0.115</td><td>12.0</td><td>5.28 &times; 10<sup>&minus;2</sup></td><td>1.59 &times; 10<sup>&minus;1</sup></td></tr><tr><td>MAPK14</td><td>−0.012</td><td>−0.038</td><td>−4.7</td><td>1.34 &times; 10<sup>&minus;1</sup></td><td>2.00 &times; 10<sup>&minus;1</sup></td></tr><tr><td>KNSTRN</td><td>+0.005</td><td>0.028</td><td>3.0</td><td>2.02 &times; 10<sup>&minus;1</sup></td><td>2.02 &times; 10<sup>&minus;1</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><p>UV-driven cutaneous squamous cell carcinoma; hypothesis centers on KNSTRN P28S creating an S–P motif recognized by CDK1/MAPK14 to perturb Astrin–SKAP and promote aneuploidy in keratinocytes</p><h5>Mechanistic expectations</h5><ul><li>PTM-centric mechanism; mRNA shifts not required</li><li>If transcriptomic correlates exist, they would most plausibly appear in SCC keratinocytes (e.g., altered KNSTRN, CDK1, MAPK14 expression)</li><li>Directional test (conservative): non-trivial, FDR-supported upregulation of CDK1/MAPK14 and/or KNSTRN in SCC keratinocytes vs normal keratinocytes</li></ul><h5>Observed results</h5><ul><li>Usable SCC cells in skin were almost exclusively T-cell subsets; no SCC keratinocyte coverage; normal skin has abundant keratinocytes</li><li>Fallback tissue+disease-only comparison (skin SCC n=15,324 vs normal n=653,403) likely dominated by immune/stromal cells</li><li>Gene-level: CDK1 logFC=+0.036, d=+0.115, q=0.159; MAPK14 logFC=−0.012, d=−0.038, q=0.200; KNSTRN logFC=+0.0048, d=+0.028, q=0.202</li><li>No gene meets a conservative non-trivial + FDR threshold (|logFC|≥0.10 or |d|≥0.10 with q≤0.10)</li></ul><h5>Alignment assessment</h5><ul><li>Lack of SCC keratinocyte data prevents testing the keratinocyte-centric hypothesis directly</li><li>Tissue-level aggregate dilutes any keratinocyte signal; small, non-significant changes are not interpretable</li><li>Results neither show coordinated upregulation nor significant directional effects for KNSTRN/CDK1/MAPK14</li></ul><h5>Conclusion</h5><ul><li>VERDICT = UNINFORMATIVE</li><li>Primary reason: PTM-centric mechanism plus absence of SCC keratinocyte coverage; fallback tissue-level context dominated by non-keratinocyte cells; no significant mRNA shifts detected</li><li>Confidence: low</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://www.ncbi.nlm.nih.gov/gene/90417' target='_blank' rel='noopener'>KNSTRN kinastrin gene (Homo sapiens) - Gene</a></p><p class='muted'>Gene record describing KNSTRN; kinetochore localization and roles in chromosome segregation; links to functional studies.</p><p class='muted' style='margin-top:6px'>ID: <code>NCBIGene90417</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://www.genecards.org/cgi-bin/carddisp.pl?gene=KNSTRN' target='_blank' rel='noopener'>KNSTRN Gene - GeneCards</a></p><p class='muted'>Gene summary indicating function in metaphase–anaphase transition, chromosome alignment, and segregation.</p><p class='muted' style='margin-top:6px'>ID: <code>GeneCardsKNSTRN</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://www.sciencedirect.com/science/article/pii/S0960982222006790' target='_blank' rel='noopener'>The Astrin–SKAP complex reduces friction at the kinetochore to maintain attachments</a></p><p class='muted'>Current Biology study detailing Astrin–SKAP complex roles at bioriented kinetochores in stabilizing attachments during mitosis.</p><p class='muted' style='margin-top:6px'>ID: <code>Miller2022CurrBiol</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC4324615/' target='_blank' rel='noopener'>Recurrent point mutations in the kinetochore gene KNSTRN in cutaneous squamous cell carcinoma</a></p><p class='muted'>Nature 2014 report identifying recurrent UV-signature KNSTRN mutations in cSCC and showing that N-terminal mutations (including S24F and P28S) disrupt cohesion and increase aneuploidy; P28S perturbs chromosome segregation in keratinocytes.</p><p class='muted' style='margin-top:6px'>ID: <code>Lee2014Nature</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC4747638/' target='_blank' rel='noopener'>Mutations in the Kinetochore Gene KNSTRN in Basal Cell Carcinoma</a></p><p class='muted'>Review/overview linking KNSTRN mutations with UV-associated skin cancers including BCC; summarizes functional impact of hotspot N-terminal mutations.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC4747638</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> Internal computational phosphosite and kinase-specificity analysis (this study)</p><p class='muted'>In silico detection of a gained S-centered phosphosite at position 28 (P28S) with solvent accessibility and substantial predicted increases in S/T-kinase specificity on the mutant peptide.</p><p class='muted' style='margin-top:6px'>ID: <code>InternalAnalysis2026</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

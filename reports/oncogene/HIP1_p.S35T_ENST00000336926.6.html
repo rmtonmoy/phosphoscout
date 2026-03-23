@@ -1,0 +1,132 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HIP1 p.S35T</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>HIP1 p.S35T</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>HIP1</td></tr><tr><td>Mutation (CDS)</td><td>c.104G&gt;C</td></tr><tr><td>Mutation (AA)</td><td>p.S35T</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=O00291' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/O00291' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>HIP1 p.S35T substitutes serine to threonine within the N-terminal ANTH/ENTH-region implicated in phosphoinositide binding and clathrin-mediated endocytosis [<a href="#ref-1" class="ref-link" title="HIP1 - Huntingtin-interacting protein 1 - Homo sapiens (Human)">1</a>, <a href="#ref-2" class="ref-link" title="HIP1 functions in clathrin-mediated endocytosis through binding to clathrin and adaptor protein 2">2</a>, <a href="#ref-3" class="ref-link" title="Actin Binding by Hip1 (Huntingtin-interacting Protein 1) and Hip1R Is Regulated by Clathrin Light Chain">3</a>]. Ser35 is annotated as an experimentally identified phosphorylation site in the EPSD database, indicating established PTM at this position in the wild type protein [<a href="#ref-6" class="ref-link" title="EPSD 2.0: An updated database of protein phosphorylation sites in eukaryotes">6</a>]. No mutation-specific clinical reports were identified during initial searches; thus, analyses focus on local PTM context within the endocytic adaptor domain [<a href="#ref-1" class="ref-link" title="HIP1 - Huntingtin-interacting protein 1 - Homo sapiens (Human)">1</a>, <a href="#ref-5" class="ref-link" title="Huntingtin-Interacting Protein 1; HIP1">5</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>HIP1 S35T rewires predicted PKN3 recognition at the HIP1 S35 phosphosite, altering HIP1-driven endocytic trafficking programs that support PI3K–PKN3-dependent prostate cancer growth .</h3><p>HIP1 S35T occurs at an evidence-supported HIP1 phosphosite (center_pos=35) within the N-terminal endocytic adaptor region involved in clathrin-mediated endocytosis [<a href="#ref-1" class="ref-link" title="HIP1 - Huntingtin-interacting protein 1 - Homo sapiens (Human)">1</a>, <a href="#ref-2" class="ref-link" title="HIP1 functions in clathrin-mediated endocytosis through binding to clathrin and adaptor protein 2">2</a>, <a href="#ref-6" class="ref-link" title="EPSD 2.0: An updated database of protein phosphorylation sites in eukaryotes">6</a>]. The mutation is predicted to cause a strong loss of PKN3 substrate-recognition confidence for the HIP1 S35-centered motif (PKN3 direction=loss), implying kinase–substrate specificity rewiring rather than an observed change in phosphorylation level [<a href="#ref-8" class="ref-link" title="PKN3 is required for malignant prostate cell growth downstream of activated PI 3-kinase">8</a>]. Because PKN3 functions downstream of PI3K and is required for malignant prostate cell growth, loss of PKN3 recognition at HIP1 S35 is hypothesized to shift the coupling between PI3K–PKN3 signaling and HIP1-mediated endocytic trafficking, producing a measurable trafficking-dependent growth phenotype in prostate cancer contexts where PKN3 is functional [<a href="#ref-2" class="ref-link" title="HIP1 functions in clathrin-mediated endocytosis through binding to clathrin and adaptor protein 2">2</a>, <a href="#ref-8" class="ref-link" title="PKN3 is required for malignant prostate cell growth downstream of activated PI 3-kinase">8</a>].</p><h4>Disease context</h4><ul><li>Prostate cancer (PKN3 downstream of PI3K supports malignant prostate cell growth) [<a href="#ref-8" class="ref-link" title="PKN3 is required for malignant prostate cell growth downstream of activated PI 3-kinase">8</a>].</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>35</strong></h4><p class='muted'>Position 35 was a proven phosphosite (S) in the EPSD database before mutation</p><p class='muted'>Position: <strong>35</strong></p><figure class="card">  <figcaption><strong>35</strong></figcaption>  <pre class="codeblock">
+Positions:  28                                 35                                 42   
+Wildtype:   L    E    A    A    E    R    E    <span class="mut">S</span>    F    E    R    T    Q    T    V    
+Mutant:     L    E    A    A    E    R    E    <span class="mut">T</span>    F    E    R    T    Q    T    V    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>PKN3</td><td>62.28%</td><td>0.71%</td><td>−61.57%</td><td><span style='color:#dc2626;font-weight:700'>loss</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (PRM/SRM) over the HIP1 28–42 region detects a genotype-dependent change in phosphorylation occupancy at position 35 (S35 in WT vs T35 in mutant), establishing directionality rather than assuming it from kinase specificity predictions [<a href="#ref-6" class="ref-link" title="EPSD 2.0: An updated database of protein phosphorylation sites in eukaryotes">6</a>].</li><li>In vitro kinase assay using recombinant PKN3 and HIP1 N-terminal peptides (WT S35 vs mutant T35) shows reduced PKN3-mediated phosphorylation signal on the mutant peptide, consistent with predicted PKN3 recognition loss (discriminates PKN3-specific effects from general S→T tolerance) [<a href="#ref-8" class="ref-link" title="PKN3 is required for malignant prostate cell growth downstream of activated PI 3-kinase">8</a>].</li><li>In prostate cancer cell models, the phenotypic sensitivity to PKN3 perturbation (CRISPRi/siRNA or a validated PKN3-targeting modality) differs between HIP1-WT and HIP1-S35T backgrounds, consistent with a dependency shift in PI3K–PKN3 coupling to HIP1-linked trafficking (mechanism-discriminating) [<a href="#ref-2" class="ref-link" title="HIP1 functions in clathrin-mediated endocytosis through binding to clathrin and adaptor protein 2">2</a>, <a href="#ref-8" class="ref-link" title="PKN3 is required for malignant prostate cell growth downstream of activated PI 3-kinase">8</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Prostate cancer cell lines with active PI3K signaling where PKN3 has documented relevance (as in the PKN3 prostate growth study), engineered to express HIP1-WT vs HIP1-S35T at near-endogenous levels [<a href="#ref-8" class="ref-link" title="PKN3 is required for malignant prostate cell growth downstream of activated PI 3-kinase">8</a>].</li><li>Isogenic knock-in (HIP1 S35T) in a prostate epithelial tumor model to avoid overexpression artifacts in endocytosis assays [<a href="#ref-2" class="ref-link" title="HIP1 functions in clathrin-mediated endocytosis through binding to clathrin and adaptor protein 2">2</a>].</li></ul><h4>Assays</h4><ul><li>Site-level causality: HIP1 S35A (phospho-null) and HIP1 S35E (phosphomimetic) or T35E analog constructs (if interpretable) compared with HIP1-S35T to map phenotype to the site rather than other sequence effects [<a href="#ref-6" class="ref-link" title="EPSD 2.0: An updated database of protein phosphorylation sites in eukaryotes">6</a>].</li><li>Kinase dependency: acute PKN3 knockdown/CRISPRi and/or kinase-dead PKN3 rescue to test whether the HIP1-S35T phenotype is epistatic to PKN3 catalytic function [<a href="#ref-8" class="ref-link" title="PKN3 is required for malignant prostate cell growth downstream of activated PI 3-kinase">8</a>].</li><li>Trafficking readouts: clathrin-mediated endocytosis assays (e.g., transferrin uptake/recycling kinetics) plus HIP1 localization/interaction assays with clathrin/AP2 to connect the phosphosite to HIP1 endocytic function [<a href="#ref-2" class="ref-link" title="HIP1 functions in clathrin-mediated endocytosis through binding to clathrin and adaptor protein 2">2</a>].</li><li>Epistasis/rescue: (i) test whether phosphomimetic HIP1 at position 35 rescues trafficking/growth effects in HIP1-S35T cells; (ii) test whether enforced PKN3 activity (WT vs kinase-dead) rescues WT but not HIP1-S35T, supporting a lost-recognition model [<a href="#ref-8" class="ref-link" title="PKN3 is required for malignant prostate cell growth downstream of activated PI 3-kinase">8</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for HIP1 expression level and subcellular localization to ensure observed effects are not due to misexpression or gross mislocalization [<a href="#ref-1" class="ref-link" title="HIP1 - Huntingtin-interacting protein 1 - Homo sapiens (Human)">1</a>, <a href="#ref-2" class="ref-link" title="HIP1 functions in clathrin-mediated endocytosis through binding to clathrin and adaptor protein 2">2</a>].</li><li>Include a non-PKN3 kinase control in peptide kinase assays to show specificity rather than generic S/T phosphorylation differences [<a href="#ref-8" class="ref-link" title="PKN3 is required for malignant prostate cell growth downstream of activated PI 3-kinase">8</a>].</li><li>Measure PI3K pathway activity markers (e.g., PIP3/AKT pathway proxies) to distinguish upstream PI3K changes from downstream coupling to HIP1 trafficking [<a href="#ref-8" class="ref-link" title="PKN3 is required for malignant prostate cell growth downstream of activated PI 3-kinase">8</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>Because the kinase-event is a single predicted PKN3 loss at one site, the most direct validation is (a) site-resolved phosphoproteomics and (b) PKN3-dependent in vitro peptide phosphorylation, followed by (c) cellular epistasis linking PKN3 catalytic function to HIP1-S35-dependent trafficking and growth outputs [<a href="#ref-2" class="ref-link" title="HIP1 functions in clathrin-mediated endocytosis through binding to clathrin and adaptor protein 2">2</a>, <a href="#ref-6" class="ref-link" title="EPSD 2.0: An updated database of protein phosphorylation sites in eukaryotes">6</a>, <a href="#ref-8" class="ref-link" title="PKN3 is required for malignant prostate cell growth downstream of activated PI 3-kinase">8</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>Only one significant kinase-event (PKN3 loss) is available for this mutation, limiting pathway triangulation from multiple independent signals [<a href="#ref-8" class="ref-link" title="PKN3 is required for malignant prostate cell growth downstream of activated PI 3-kinase">8</a>].</li><li>No mutation-specific clinical or functional reports for HIP1 S35T were provided, so disease linkage is inferred through PKN3’s established prostate cancer role rather than direct patient genetics [<a href="#ref-8" class="ref-link" title="PKN3 is required for malignant prostate cell growth downstream of activated PI 3-kinase">8</a>].</li><li>The prediction concerns kinase recognition/specificity; phosphorylation direction at residue 35 must be empirically determined in the relevant cellular context [<a href="#ref-6" class="ref-link" title="EPSD 2.0: An updated database of protein phosphorylation sites in eukaryotes">6</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://www.uniprot.org/uniprotkb/O00291/entry' target='_blank' rel='noopener'>HIP1 - Huntingtin-interacting protein 1 - Homo sapiens (Human)</a></p><p class='muted'>Curated UniProt entry describing HIP1 domain architecture, interactions (clathrin/AP2), and functional roles in endocytosis; notes disease associations.</p><p class='muted' style='margin-top:6px'>ID: <code>UniProtO00291</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/11517213/' target='_blank' rel='noopener'>HIP1 functions in clathrin-mediated endocytosis through binding to clathrin and adaptor protein 2</a></p><p class='muted'>Experimental study demonstrating HIP1 colocalization with endocytic markers and direct roles in clathrin/AP2-mediated endocytosis.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID11517213</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC2583295/' target='_blank' rel='noopener'>Actin Binding by Hip1 (Huntingtin-interacting Protein 1) and Hip1R Is Regulated by Clathrin Light Chain</a></p><p class='muted'>Defines HIP1/HIP1R domain organization and shows regulation of actin binding by clathrin light chain, linking endocytosis to the cytoskeleton.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC2583295</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://www.ncbi.nlm.nih.gov/gene/3092' target='_blank' rel='noopener'>HIP1 gene — NCBI Gene (ID: 3092)</a></p><p class='muted'>Gene summary for HIP1, including interaction with huntingtin and functional roles in endocytosis and trafficking.</p><p class='muted' style='margin-top:6px'>ID: <code>NCBIGene3092</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://www.omim.org/entry/601767' target='_blank' rel='noopener'>Huntingtin-Interacting Protein 1; HIP1</a></p><p class='muted'>OMIM entry detailing HIP1 biology and associations with human disease contexts, including cancer relevance.</p><p class='muted' style='margin-top:6px'>ID: <code>OMIM601767</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/40581078/' target='_blank' rel='noopener'>EPSD 2.0: An updated database of protein phosphorylation sites in eukaryotes</a></p><p class='muted'>Describes the EPSD 2.0 resource curating experimentally supported phosphorylation sites; supports evidence for HIP1 S35 phosphorylation.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID40581078</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/14998932/' target='_blank' rel='noopener'>Huntingtin interacting protein 1 mutations lead to abnormal hematopoiesis in mice</a></p><p class='muted'>Reports that murine Hip1 mutations cause hematopoietic abnormalities, supporting roles for HIP1 in cellular homeostasis.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID14998932</code></p></article><article class='card' id='ref-8'><p><strong>[8]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/15282551/' target='_blank' rel='noopener'>PKN3 is required for malignant prostate cell growth downstream of activated PI 3-kinase</a></p><p class='muted' style='margin-top:6px'>ID: <code>PMID15282551</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

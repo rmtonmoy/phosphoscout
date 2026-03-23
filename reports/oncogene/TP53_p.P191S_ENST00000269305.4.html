@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TP53 p.P191S</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>TP53 p.P191S</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>TP53</td></tr><tr><td>Mutation (CDS)</td><td>c.571C&gt;T</td></tr><tr><td>Mutation (AA)</td><td>p.P191S</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=P04637' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/P04637' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>TP53 p.P191S lies in the DNA-binding domain and is curated as VAR_044987 (rs868590738) [<a href="#ref-1" class="ref-link" title="TP53 - UniProtKB P04637">1</a>, <a href="#ref-2" class="ref-link" title="p53 - InterPro">2</a>, <a href="#ref-4" class="ref-link" title="VAR_044987 TP53 P191S">4</a>]. It has been observed as a private missense event in a TCGA GBM case [<a href="#ref-5" class="ref-link" title="TCGA GBM case with TP53 P191S">5</a>]. P191S creates a new solvent-accessible serine at 191; kinase-scoring on the S191 window predicts gains for ATM, ATR, SMG1, and ULK1 versus wildtype [<a href="#ref-6" class="ref-link" title="EPSD 2.0 preprint">6</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>TP53 P191S creates an ATM ATR targetable S191 motif that may tune p53 DNA damage checkpoint signaling in GBM</h3><p>P191S creates a solvent accessible serine at 191 in the p53 DNA binding domain with predicted specificity gains for ATM ATR SMG1. ATM and ATR target SQ or TQ motifs in DNA damage signaling. A new S191 node could alter p53 outputs after damage and increase stress tolerance in GBM carrying TP53 P191S.</p><h4>Disease context</h4><ul><li>Glioblastoma GBM [<a href="#ref-5" class="ref-link" title="TCGA GBM case with TP53 P191S">5</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>191</strong></h4><p class='muted'>Mutation creates a new phosphosite at 191 (S)</p><p class='muted'>Position: <strong>191</strong></p><figure class="card">  <figcaption><strong>191</strong></figcaption>  <pre class="codeblock">
+Positions:  184                                191                                198  
+Wildtype:   D    S    D    G    L    A    P    <span class="mut">P</span>    Q    H    L    I    R    V    E    
+Mutant:     D    S    D    G    L    A    P    <span class="mut">S</span>    Q    H    L    I    R    V    E    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>ATM</td><td>0.00%</td><td>66.07%</td><td>+66.07%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>SMG1</td><td>0.00%</td><td>65.37%</td><td>+65.37%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>ATR</td><td>0.00%</td><td>61.19%</td><td>+61.19%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics detects inducible p53 S191 phosphorylation in TP53 P191S after DNA damage and reduction with ATM or ATR inhibition.</li><li>Relative to WT p53 TP53 P191S shows different survival after IR or temozolomide that depends on ATM or ATR if S191 is functional.</li><li>After damage TP53 P191S shifts p53 target gene induction versus WT and the shift is reduced by ATM or ATR inhibition.</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Isogenic GBM like models with WT TP53 versus TP53 P191S</li></ul><h4>Assays</h4><ul><li>S191A and S191D or E on P191S; DDR phenotypes and target induction.</li><li>ATM or ATR perturbation plus targeted MS for S191 and functional outputs.</li><li>Epistasis S191A suppresses any P191S specific phenotype; partial rescue by S191D or E under ATM or ATR inhibition.</li></ul><h4>Controls and confounders</h4><ul><li>Measure p53 stability localization DNA binding to separate phosphorylation tuning from DBD effects.</li><li>Use TP53 null and WT add back controls.</li><li>Require direct site level confirmation before attributing function to S191.</li></ul><h4>Feasibility notes</h4><p class='muted'>Targeted PRM or SRM is recommended to validate S191 and ATM or ATR dependence.</p></details><details class='details' open><summary>Limitations</summary><ul><li>No direct evidence yet for S191 phosphorylation or P191S function; prediction requires validation.</li><li>Prioritize ATM and ATR over ULK1 and SMG1 for mechanism tests.</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>TP53</span><span class='chip'>ATM</span><span class='chip'>ATR</span><span class='chip'>SMG1</span><span class='chip'>CDKN1A</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> brain and cell_type == oligodendrocyte precursor cell and disease == glioblastoma</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> brain and cell_type == oligodendrocyte precursor cell and disease == normal</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>ATR</td><td>+0.193</td><td>0.321</td><td>41.8</td><td>1.52 &times; 10<sup>&minus;2</sup></td><td>2.59 &times; 10<sup>&minus;2</sup></td></tr><tr><td>TP53</td><td>+0.112</td><td>0.405</td><td>41.0</td><td>1.55 &times; 10<sup>&minus;2</sup></td><td>2.59 &times; 10<sup>&minus;2</sup></td></tr><tr><td>SMG1</td><td>+0.184</td><td>0.308</td><td>40.9</td><td>1.55 &times; 10<sup>&minus;2</sup></td><td>2.59 &times; 10<sup>&minus;2</sup></td></tr><tr><td>CDKN1A</td><td>+0.044</td><td>0.348</td><td>27.4</td><td>2.32 &times; 10<sup>&minus;2</sup></td><td>2.90 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><div class='barrier'>Non-significant (p ≥ 0.05)</div><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>ATM</td><td>−0.004</td><td>−0.006</td><td>−0.9</td><td>5.32 &times; 10<sup>&minus;1</sup></td><td>5.32 &times; 10<sup>&minus;1</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><p>Context: brain OPCs; glioblastoma vs normal. Mechanistic expectations are stress and PTM dependent. Observed baseline mRNA does not test the mutation specific mechanism. Conclusion: Verdict: UNINFORMATIVE; Confidence: low.</p></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://www.uniprot.org/uniprotkb/P04637/entry' target='_blank' rel='noopener'>TP53 - UniProtKB P04637</a></p><p class='muted'>p53 functions and disease links.</p><p class='muted' style='margin-top:6px'>ID: <code>UniProtP04637</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://www.ebi.ac.uk/interpro/protein/reviewed/P04637' target='_blank' rel='noopener'>p53 - InterPro</a></p><p class='muted'>p53 structure and DNA-binding domain.</p><p class='muted' style='margin-top:6px'>ID: <code>InterProP04637</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://www.ncbi.nlm.nih.gov/books/NBK1311/' target='_blank' rel='noopener'>Li-Fraumeni Syndrome - GeneReviews</a></p><p class='muted'>Clinical review of Li-Fraumeni syndrome.</p><p class='muted' style='margin-top:6px'>ID: <code>LiFraumeniGeneReviews</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://web.expasy.org/variant_pages/VAR_044987.html' target='_blank' rel='noopener'>VAR_044987 TP53 P191S</a></p><p class='muted'>Variant page for TP53 P191S.</p><p class='muted' style='margin-top:6px'>ID: <code>UniProtVAR044987Expasy</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='http://www.cbioportal.org/patient?studyId=gbm_tcga_pub2013&amp;caseId=TCGA-06-5858' target='_blank' rel='noopener'>TCGA GBM case with TP53 P191S</a></p><p class='muted'>GBM case record with TP53 P191S.</p><p class='muted' style='margin-top:6px'>ID: <code>cBioPortalTCGA2013GBM</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://www.biorxiv.org/content/10.1101/2025.01.13.632887v1.full.pdf' target='_blank' rel='noopener'>EPSD 2.0 preprint</a></p><p class='muted'>Updated phosphorylation site database.</p><p class='muted' style='margin-top:6px'>ID: <code>EPSD2025bioRxiv</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://www.pnas.org/doi/10.1073/pnas.0705518104' target='_blank' rel='noopener'>ATM and ATR substrate analysis PNAS 2007</a></p><p class='muted' style='margin-top:6px'>ID: <code>PNASMatsuoka2007</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KAT6A p.G1549S</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>KAT6A p.G1549S</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>KAT6A</td></tr><tr><td>Mutation (CDS)</td><td>c.4645G&gt;A</td></tr><tr><td>Mutation (AA)</td><td>p.G1549S</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=resolved' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/resolved' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>KAT6A p.G1549S is a missense change in the C-terminal region of the protein; KAT6A variation is established as causative for Arboleda-Tham syndrome (ARTHS) with neurodevelopmental manifestations [<a href="#ref-2" class="ref-link" title="Entry - #616268 - ARBOLEDA-THAM SYNDROME; ARTHS">2</a>, <a href="#ref-3" class="ref-link" title="KAT6A mutations in Arboleda-Tham syndrome drive epigenetic regulation defects (review)">3</a>]. A recent web-posted conference resource suggests p.G1549S may be associated with relatively severe phenotypes, though detailed peer-reviewed evidence is limited [<a href="#ref-7" class="ref-link" title="CAGC/CCMG 2025 Posters Master List (includes KAT6A variants)">7</a>]. In our analysis, the variant creates a gain of an S/T phospho-acceptor at residue 1549 in a solvent-accessible context and shows substantial predicted increases in specificity for ST kinases including PLK1/2/3/4, IKBKE, and TTBK1 (central ±3 RSA ≥ 0.1; tool-threshold–passing changes) [analysis].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>KAT6A G1549S creates a PLK1/PLK4-recognized phospho-motif at S1549 that rewires cell-cycle–coupled control of KAT6A chromatin activity in neurodevelopmental disease (ARTHS)</h3><p>KAT6A G1549S creates a de novo, solvent-accessible phospho-acceptor at S1549 (center_pos=1549) in KAT6A [<a href="#ref-2" class="ref-link" title="Entry - #616268 - ARBOLEDA-THAM SYNDROME; ARTHS">2</a>, <a href="#ref-7" class="ref-link" title="CAGC/CCMG 2025 Posters Master List (includes KAT6A variants)">7</a>]. Kinase–substrate specificity models predict strong gains for PLK-family recognition at this new S1549 site (PLK1/2/3/4 all gain, with PLK1 and PLK4 highest-confidence gains), consistent with potential recruitment of mitotic/cell-cycle kinases to KAT6A in proliferating neural progenitors [<a href="#ref-2" class="ref-link" title="Entry - #616268 - ARBOLEDA-THAM SYNDROME; ARTHS">2</a>], analysis]. Because KAT6A is a chromatin acetyltransferase whose dosage/functional disruption causes Arboleda-Tham syndrome, aberrant cell-cycle–linked phosphorylation of KAT6A at S1549 is predicted to alter KAT6A complex activity and downstream epigenetic programs important for neural stem/progenitor development in ARTHS (directionality to be determined by phospho-readouts) [<a href="#ref-2" class="ref-link" title="Entry - #616268 - ARBOLEDA-THAM SYNDROME; ARTHS">2</a>, <a href="#ref-3" class="ref-link" title="KAT6A mutations in Arboleda-Tham syndrome drive epigenetic regulation defects (review)">3</a>].</p><h4>Disease context</h4><ul><li>Arboleda-Tham syndrome (KAT6A-related neurodevelopmental disorder) [<a href="#ref-2" class="ref-link" title="Entry - #616268 - ARBOLEDA-THAM SYNDROME; ARTHS">2</a>, <a href="#ref-3" class="ref-link" title="KAT6A mutations in Arboleda-Tham syndrome drive epigenetic regulation defects (review)">3</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>1549</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 1549 (S)</p><p class='muted'>Position: <strong>1549</strong></p><figure class="card">  <figcaption><strong>1549</strong></figcaption>  <pre class="codeblock">
+Positions:  1542                               1549                               1556 
+Wildtype:   S    Q    Q    V    V    D    S    <span class="mut">G</span>    F    S    D    L    G    S    I    
+Mutant:     S    Q    Q    V    V    D    S    <span class="mut">S</span>    F    S    D    L    G    S    I    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>PLK1</td><td>0.00%</td><td>80.76%</td><td>+80.76%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>PLK3</td><td>0.00%</td><td>76.41%</td><td>+76.41%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>PLK4</td><td>0.00%</td><td>72.50%</td><td>+72.50%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Phospho-readout: targeted PRM/SRM phosphoproteomics detects a phosphorylation event on the mutant-only peptide containing S1549 (and not in WT), with cell-cycle modulation (e.g., increased signal in mitotic-arrest conditions) testing whether the de novo site is used in cells [analysis].</li><li>Kinase-dependency readout: PLK1 and/or PLK4 perturbation (selective inhibitor or CRISPRi) reduces the S1549 phospho-peptide signal in G1549S cells, distinguishing PLK-mediated usage of S1549 from alternative gained kinases (e.g., IKBKE/TTBK1) [analysis].</li><li>Mechanism-discriminating chromatin output: compared with WT KAT6A, G1549S shows altered KAT6A chromatin engagement and/or acetylation output (e.g., changes in KAT6A occupancy or KAT6A-dependent histone acetyl marks) that is reversible by blocking S1549 phosphorylation (S1549A) but not by a catalytically dead KAT6A control, separating a phosphorylation-gated regulatory effect from simple loss-of-function [<a href="#ref-3" class="ref-link" title="KAT6A mutations in Arboleda-Tham syndrome drive epigenetic regulation defects (review)">3</a>].</li><li>Cellular phenotype: in neural progenitor models, G1549S shifts proliferation vs differentiation phenotypes in a manner that is epistatically suppressed by PLK1/PLK4 inhibition or by S1549A knock-in, linking kinase rewiring at S1549 to disease-relevant developmental outputs [<a href="#ref-2" class="ref-link" title="Entry - #616268 - ARBOLEDA-THAM SYNDROME; ARTHS">2</a>, <a href="#ref-3" class="ref-link" title="KAT6A mutations in Arboleda-Tham syndrome drive epigenetic regulation defects (review)">3</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Human iPSC-derived neural progenitor cells (NPCs) engineered to carry endogenous KAT6A G1549S (CRISPR knock-in) [<a href="#ref-3" class="ref-link" title="KAT6A mutations in Arboleda-Tham syndrome drive epigenetic regulation defects (review)">3</a>]</li><li>Isogenic WT vs G1549S KAT6A in a neuroprogenitor-like cell line for rapid biochemical assays (e.g., LUHMES progenitors or comparable) [<a href="#ref-3" class="ref-link" title="KAT6A mutations in Arboleda-Tham syndrome drive epigenetic regulation defects (review)">3</a>]</li></ul><h4>Assays</h4><ul><li>Targeted phosphoproteomics (PRM/SRM) for the S1549-containing peptide; optionally develop a custom phospho-S1549 antibody if feasible [analysis]</li><li>Kinase perturbation: PLK1 inhibitor (and PLK4 inhibitor if suitable) and/or PLK1/PLK4 CRISPRi/siRNA, followed by S1549 phospho-readout and cell phenotype assays [analysis]</li><li>Site perturbation: introduce S1549A (non-phosphorylatable) and S1549D/E (phosphomimetic proxy) on the G1549S background to test causality of the new site usage [analysis]</li><li>Epistasis/rescue: test whether S1549A abolishes PLK inhibitor sensitivity (or eliminates PLK-dependent changes in chromatin/phenotype), and whether reintroducing phosphomimetic S1549D/E restores the phenotype under PLK inhibition, supporting a PLK→S1549→KAT6A functional axis [analysis]</li><li>Chromatin output: ChIP-seq/CUT&amp;RUN for KAT6A complex occupancy and profiling of KAT6A-linked acetylation marks as proximal functional outputs relevant to ARTHS biology [<a href="#ref-3" class="ref-link" title="KAT6A mutations in Arboleda-Tham syndrome drive epigenetic regulation defects (review)">3</a>]</li></ul><h4>Controls and confounders</h4><ul><li>Cell-cycle state matching (synchronize or stratify by cell-cycle markers) to avoid conflating PLK activity changes with altered cell-cycle distribution [analysis]</li><li>Off-target inhibitor controls (use orthogonal genetic knockdown/CRISPRi for PLK1/PLK4) to confirm kinase specificity [analysis]</li><li>Include perturbations of alternative gained kinases (e.g., IKBKE) as discriminators if PLK perturbation does not affect S1549 phospho-signal [analysis]</li></ul><h4>Feasibility notes</h4><p class='muted'>Because the phosphosite is mutation-created, peptide-centric targeted MS is a direct and highly specific readout for site usage and kinase dependency, enabling clear separation of (i) site creation, (ii) kinase rewiring, and (iii) downstream chromatin/phenotype effects [analysis].</p></details><details class='details' open><summary>Limitations</summary><ul><li>Kinase events represent predicted specificity gains, not measured phosphorylation; direction and magnitude of S1549 phosphorylation must be empirically established [analysis].</li><li>Direct literature evidence that PLK kinases phosphorylate KAT6A specifically is not provided in the current source set, so PLK→KAT6A at S1549 remains a mechanistic prediction to validate biochemically [analysis].</li><li>ARTHS phenotypes are heterogeneous and KAT6A mutations can act via multiple mechanisms; this hypothesis focuses narrowly on a phosphorylation-gated regulatory mechanism enabled by G1549S [<a href="#ref-2" class="ref-link" title="Entry - #616268 - ARBOLEDA-THAM SYNDROME; ARTHS">2</a>, <a href="#ref-3" class="ref-link" title="KAT6A mutations in Arboleda-Tham syndrome drive epigenetic regulation defects (review)">3</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>KAT6A</span><span class='chip'>PLK1</span><span class='chip'>PLK4</span><span class='chip'>PLK3</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;brain&#x27; and cell_type == &#x27;radial glial cell&#x27; and disease == &#x27;glioblastoma&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;brain&#x27; and cell_type == &#x27;radial glial cell&#x27; and disease == &#x27;normal&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>KAT6A</td><td>−0.294</td><td>−0.477</td><td>−36.3</td><td>1.76 &times; 10<sup>&minus;2</sup></td><td>6.42 &times; 10<sup>&minus;2</sup></td></tr><tr><td>PLK1</td><td>−0.117</td><td>−0.223</td><td>−17.8</td><td>3.57 &times; 10<sup>&minus;2</sup></td><td>6.42 &times; 10<sup>&minus;2</sup></td></tr><tr><td>PLK4</td><td>−0.069</td><td>−0.201</td><td>−13.2</td><td>4.81 &times; 10<sup>&minus;2</sup></td><td>6.42 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><div class='barrier'>Non-significant (p ≥ 0.05)</div><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>PLK3</td><td>−0.028</td><td>−0.118</td><td>−7.8</td><td>8.14 &times; 10<sup>&minus;2</sup></td><td>8.14 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><ul><li>Proxy for proliferating neural progenitors: brain radial glial cells</li><li>Comparison: glioblastoma (n=3,586) vs normal (n=835,824), primary data only</li><li>Genes tested: KAT6A, PLK1, PLK4, PLK3</li></ul><h5>Mechanistic expectations</h5><ul><li>Hypothesis: KAT6A G1549S creates a PLK1/PLK4-recognized S1549 site, rewiring cell-cycle–coupled phosphorylation in proliferating neural progenitors (ARTHS)</li><li>PTM-centric mechanism; no explicit mRNA up/down expectation</li><li>If anything, proliferative contexts might show higher PLK transcripts, but this is not required by the hypothesis</li></ul><h5>Observed results (threshold for calling signal</h5><ul><li>|logFC|≥0.10 OR |d|≥0.10 AND q≤0.10):</li><li>KAT6A: logFC −0.294, d −0.477, q=0.064 → lower in glioblastoma RG</li><li>PLK1: logFC −0.117, d −0.223, q=0.064 → lower in glioblastoma RG</li><li>PLK4: logFC −0.069, d −0.201, q=0.064 → lower in glioblastoma RG (effect-size driven)</li><li>PLK3: logFC −0.028, d −0.118, q=0.081 → modest lower in glioblastoma RG (effect-size driven)</li></ul><h5>Alignment assessment</h5><ul><li>Coordinated downregulation of KAT6A and PLK1/4/3 in glioblastoma vs normal radial glia</li><li>However, the mechanism is post-translational and does not stipulate mRNA direction; ARTHS context is absent in Census; glioblastoma is only a proxy for proliferation</li><li>Thus these mRNA shifts neither directly support nor robustly contradict the PTM-based hypothesis</li></ul><h5>Conclusion</h5><ul><li>VERDICT: UNINFORMATIVE</li><li>The available single-cell mRNA data in this proxy context do not resolve the PLK–KAT6A phosphorylation mechanism for ARTHS</li><li>Confidence: low (PTM-only mechanism, proxy disease context, potential developmental vs tumor differences)</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://omim.org/entry/601408' target='_blank' rel='noopener'>Entry - *601408 - LYSINE ACETYLTRANSFERASE 6A; KAT6A</a></p><p class='muted'>OMIM entry describing KAT6A as a MYST-family histone acetyltransferase and component of chromatin-regulatory complexes.</p><p class='muted' style='margin-top:6px'>ID: <code>OMIM601408</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://omim.org/entry/616268' target='_blank' rel='noopener'>Entry - #616268 - ARBOLEDA-THAM SYNDROME; ARTHS</a></p><p class='muted'>OMIM syndrome entry linking heterozygous KAT6A variants to ARTHS with developmental delay and congenital anomalies.</p><p class='muted' style='margin-top:6px'>ID: <code>OMIM616268</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC10418288/' target='_blank' rel='noopener'>KAT6A mutations in Arboleda-Tham syndrome drive epigenetic regulation defects (review)</a></p><p class='muted'>Peer-reviewed review of KAT6A biology and ARTHS, discussing disrupted histone acetylation and gene-expression consequences of KAT6A variants.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC10418288</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/37861717/' target='_blank' rel='noopener'>KAT6A mutations in Arboleda-Tham syndrome drive epigenetic regulation defects</a></p><p class='muted'>PubMed record for a recent review on KAT6A in ARTHS and underlying epigenetic mechanisms.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID37861717</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://www.mdpi.com/2673-8856/5/2/21' target='_blank' rel='noopener'>Research Themes in KAT6A Syndrome: A Scoping Review</a></p><p class='muted'>Scoping review summarizing clinical and molecular research themes in KAT6A syndrome.</p><p class='muted' style='margin-top:6px'>ID: <code>MDPIKAT6AScopingReview</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://kat6a.org/about-kat6a/' target='_blank' rel='noopener'>About KAT6A Syndrome - KAT6 Foundation</a></p><p class='muted'>Patient advocacy overview of KAT6A syndrome clinical features and genetics.</p><p class='muted' style='margin-top:6px'>ID: <code>KAT6FoundationAbout</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://cagcccmg.com/wp-content/uploads/2025/10/20251004_PostersMasterList_Orals.pdf' target='_blank' rel='noopener'>CAGC/CCMG 2025 Posters Master List (includes KAT6A variants)</a></p><p class='muted'>Conference poster master list referencing KAT6A variants; includes a note that G1549S variants were associated with more severe phenotypes.</p><p class='muted' style='margin-top:6px'>ID: <code>CAGC2025Posters</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

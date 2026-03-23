@@ -1,0 +1,144 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TESK1 p.S441P</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>TESK1 p.S441P</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>TESK1</td></tr><tr><td>Mutation (CDS)</td><td>c.1321T&gt;C</td></tr><tr><td>Mutation (AA)</td><td>p.S441P</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=Q15569' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/Q15569' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>TESK1 S441P (ENST00000336395.5; UniProt Q15569) lies within a serine-rich region harboring experimentally supported phosphosites at S437, S440, and S441; the S441P substitution removes the central serine, consistent with a loss of the S441 phospho-acceptor, while nearby S437 and S440 remain as candidate sites [<a href="#ref-3" class="ref-link" title="TESK1 (Q15569) UniProtKB/Swiss-Prot entry">3</a>, <a href="#ref-5" class="ref-link" title="Eukaryotic Phosphorylation Site Database (EPSD)">5</a>]. AlphaFold-DSSP–based solvent accessibility indicates local exposure (RSA ≥ 0.1 within ±3 of the phospho-centers), supporting feasibility of phosphorylation at adjacent sites [<a href="#ref-6" class="ref-link" title="AlphaFold DB: TESK1 (Q15569)">6</a>]. TESK1 phosphorylates cofilin at Ser3 to regulate integrin-dependent stress fibers and focal adhesions, providing biological context for phospho-regulation in this region [<a href="#ref-1" class="ref-link" title="Cofilin phosphorylation by TESK1 and integrin-mediated actin reorganization; TESK1 acts independently of Rho-ROCK">1</a>, <a href="#ref-3" class="ref-link" title="TESK1 (Q15569) UniProtKB/Swiss-Prot entry">3</a>]. Computational kinase-specificity analysis identified multiple substantial shifts at adjacent S437 and S440 windows (e.g., gains for CDK7/9 and losses for MAPKAPK2/3), indicating altered local kinase engagement potential [<a href="#ref-7" class="ref-link" title="Internal proximity-based kinase specificity analysis for TESK1 S441P">7</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>TESK1 S441P rewires kinase engagement at TESK1 pS440 toward proline-directed CDKs/DYRKs, shifting TESK1’s integrin–focal-adhesion actin program and promoting metastatic cell behaviors in osteosarcoma</h3><p>TESK1 S441P removes the S441 phospho-acceptor and is predicted to strongly rewire kinase–substrate specificity in the adjacent known phosphosite window centered at S440 (TESK1 S440) [<a href="#ref-5" class="ref-link" title="Eukaryotic Phosphorylation Site Database (EPSD)">5</a>, <a href="#ref-7" class="ref-link" title="Internal proximity-based kinase specificity analysis for TESK1 S441P">7</a>]. Specifically, at center_pos 440 the mutant window shows predicted gains for proline-directed kinases including CDK7 and CDK9 and DYRK-family kinases, alongside predicted losses for stress-activated kinases including MAPKAPK2/3 and CAMK2B (specificity changes, not measured phosphorylation) [<a href="#ref-7" class="ref-link" title="Internal proximity-based kinase specificity analysis for TESK1 S441P">7</a>]. Because TESK1 is an integrin-responsive kinase that promotes stress fibers and focal adhesions via cofilin Ser3 phosphorylation, altered upstream kinase engagement at TESK1 S440 is hypothesized to change TESK1’s regulation/localization or protein interactions during adhesion, thereby perturbing integrin-dependent actin remodeling and enabling increased migration/invasion (direction of S440 phosphorylation must be empirically determined) [<a href="#ref-1" class="ref-link" title="Cofilin phosphorylation by TESK1 and integrin-mediated actin reorganization; TESK1 acts independently of Rho-ROCK">1</a>, <a href="#ref-4" class="ref-link" title="Actopaxin interacts with TESK1 to regulate cell spreading on fibronectin">4</a>]. This mechanism is disease-relevant in metastatic contexts where integrin/FAK/cofilin programs drive invasion, including osteosarcoma models that implicate TESK1/p-cofilin signaling in metastasis suppression by targeting the integrin/FAK/cofilin axis [<a href="#ref-1" class="ref-link" title="Cofilin phosphorylation by TESK1 and integrin-mediated actin reorganization; TESK1 acts independently of Rho-ROCK">1</a>].</p><h4>Disease context</h4><ul><li>Osteosarcoma metastasis (TESK1/cofilin axis in integrin/FAK-linked metastasis programs) [<a href="#ref-1" class="ref-link" title="Cofilin phosphorylation by TESK1 and integrin-mediated actin reorganization; TESK1 acts independently of Rho-ROCK">1</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>440</strong></h4><p class='muted'>Known phosphosite at position 440 in the [<a href="#ref-5" class="ref-link" title="Eukaryotic Phosphorylation Site Database (EPSD)">5</a>] database</p><p class='muted'>Position: <strong>440</strong></p><figure class="card">  <figcaption><strong>440</strong></figcaption>  <pre class="codeblock">
+Positions:  433                                     441                           447  
+Wildtype:   R    R    C    R    S    L    P    S    <span class="mut">S</span>    P    E    L    P    R    R    
+Mutant:     R    R    C    R    S    L    P    S    <span class="mut">P</span>    P    E    L    P    R    R    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>DYRK2</td><td>0.03%</td><td>96.05%</td><td>+96.01%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>CDK9</td><td>0.03%</td><td>86.31%</td><td>+86.27%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>CDK7</td><td>0.04%</td><td>82.03%</td><td>+82.00%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>MAPKAPK2</td><td>74.59%</td><td>3.09%</td><td>−71.49%</td><td><span style='color:#dc2626;font-weight:700'>loss</span></td></tr><tr><td>CAMK2B</td><td>74.01%</td><td>23.29%</td><td>−50.72%</td><td><span style='color:#dc2626;font-weight:700'>loss</span></td></tr></tbody></table></div></div><div class='card' style='margin:10px 0'><h4><strong>441</strong></h4><p class='muted'>Position 441 was a proven phosphosite (S) in the [<a href="#ref-5" class="ref-link" title="Eukaryotic Phosphorylation Site Database (EPSD)">5</a>] database before mutation</p><p class='muted'>Position: <strong>441</strong></p><figure class="card">  <figcaption><strong>441</strong></figcaption>  <pre class="codeblock">
+Positions:  434                                441                                448  
+Wildtype:   R    C    R    S    L    P    S    <span class="mut">S</span>    P    E    L    P    R    R    M    
+Mutant:     R    C    R    S    L    P    S    <span class="mut">P</span>    P    E    L    P    R    R    M    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>MAPK14</td><td>96.05%</td><td>0.00%</td><td>−96.05%</td><td><span style='color:#dc2626;font-weight:700'>loss</span></td></tr><tr><td>CDK9</td><td>95.35%</td><td>0.00%</td><td>−95.35%</td><td><span style='color:#dc2626;font-weight:700'>loss</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (PRM/SRM) detecting TESK1 pS440 peptide abundance will differ between TESK1-WT and TESK1-S441P under adhesion to fibronectin; directionality (increase vs decrease) is a testable prediction and must be measured experimentally rather than assumed [<a href="#ref-1" class="ref-link" title="Cofilin phosphorylation by TESK1 and integrin-mediated actin reorganization; TESK1 acts independently of Rho-ROCK">1</a>, <a href="#ref-7" class="ref-link" title="Internal proximity-based kinase specificity analysis for TESK1 S441P">7</a>].</li><li>Kinase-perturbation dependency shift: CDK7/CDK9 inhibition (pharmacologic or genetic) will preferentially alter the TESK1-S441P–dependent pS440 signal (and downstream adhesion phenotypes) relative to TESK1-WT, consistent with a predicted CDK7/CDK9 specificity gain at S440 [<a href="#ref-7" class="ref-link" title="Internal proximity-based kinase specificity analysis for TESK1 S441P">7</a>].</li><li>Discriminating pathway readout: compared with TESK1-WT, TESK1-S441P cells will show altered adhesion-induced cofilin Ser3 phosphorylation dynamics and corresponding stress fiber/focal adhesion assembly (phalloidin, paxillin/vinculin staining), with the direction contingent on measured TESK1 pS440 state [<a href="#ref-1" class="ref-link" title="Cofilin phosphorylation by TESK1 and integrin-mediated actin reorganization; TESK1 acts independently of Rho-ROCK">1</a>, <a href="#ref-4" class="ref-link" title="Actopaxin interacts with TESK1 to regulate cell spreading on fibronectin">4</a>].</li><li>Protein-interaction readout: co-immunoprecipitation will show altered TESK1–actopaxin association kinetics during fibronectin adhesion for TESK1-S441P versus TESK1-WT (and/or altered sensitivity of that association to CDK7/CDK9 perturbation), consistent with phosphorylation-dependent regulation of the complex [<a href="#ref-4" class="ref-link" title="Actopaxin interacts with TESK1 to regulate cell spreading on fibronectin">4</a>, <a href="#ref-7" class="ref-link" title="Internal proximity-based kinase specificity analysis for TESK1 S441P">7</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>HeLa or other adhesion/spreading-competent epithelial lines with TESK1 knockout followed by re-expression of TESK1-WT vs TESK1-S441P (to match classic TESK1 integrin assays) [<a href="#ref-1" class="ref-link" title="Cofilin phosphorylation by TESK1 and integrin-mediated actin reorganization; TESK1 acts independently of Rho-ROCK">1</a>].</li><li>Osteosarcoma cell lines used for migration/invasion and experimental metastasis assays (tail-vein lung colonization) with TESK1 editing to introduce S441P or cDNA add-back [<a href="#ref-1" class="ref-link" title="Cofilin phosphorylation by TESK1 and integrin-mediated actin reorganization; TESK1 acts independently of Rho-ROCK">1</a>].</li></ul><h4>Assays</h4><ul><li>Generate TESK1 site mutants at S440 (S440A and S440E/S440D) in both S441 (WT background) and S441P backgrounds to test whether S440 state is required/sufficient for phenotypes (site-level causality) [<a href="#ref-5" class="ref-link" title="Eukaryotic Phosphorylation Site Database (EPSD)">5</a>].</li><li>Quantify TESK1 pS440 by targeted MS; if feasible, develop/validate a phospho-specific antibody to pS440 (site-level phospho readout) [<a href="#ref-5" class="ref-link" title="Eukaryotic Phosphorylation Site Database (EPSD)">5</a>].</li><li>Kinase perturbation: inhibit or knock down CDK7 and/or CDK9 and test effects on TESK1 pS440 and on adhesion-induced p-cofilin(Ser3), focal adhesions, and migration/invasion (kinase-level dependency) [<a href="#ref-1" class="ref-link" title="Cofilin phosphorylation by TESK1 and integrin-mediated actin reorganization; TESK1 acts independently of Rho-ROCK">1</a>, <a href="#ref-7" class="ref-link" title="Internal proximity-based kinase specificity analysis for TESK1 S441P">7</a>].</li><li>Epistasis/rescue: (i) If S441P increases migration, test whether S440A abolishes the increase; (ii) test whether S440E restores the phenotype in the presence of CDK7/CDK9 inhibition if the mechanism is CDK-driven; (iii) test whether actopaxin C-terminus expression or actopaxin phosphomimetic mutants modify the S441P phenotype as predicted for a TESK1–actopaxin regulatory node [<a href="#ref-4" class="ref-link" title="Actopaxin interacts with TESK1 to regulate cell spreading on fibronectin">4</a>, <a href="#ref-7" class="ref-link" title="Internal proximity-based kinase specificity analysis for TESK1 S441P">7</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Confirm equal TESK1 protein abundance and subcellular localization between WT and S441P constructs to avoid interpreting expression artifacts as signaling rewiring [<a href="#ref-3" class="ref-link" title="TESK1 (Q15569) UniProtKB/Swiss-Prot entry">3</a>].</li><li>Use adhesion (fibronectin) vs suspension conditions as a controlled stimulus because TESK1/cofilin phosphorylation is adhesion-responsive [<a href="#ref-1" class="ref-link" title="Cofilin phosphorylation by TESK1 and integrin-mediated actin reorganization; TESK1 acts independently of Rho-ROCK">1</a>].</li><li>Include kinase-dead TESK1 control to ensure phenotypes map to TESK1 signaling rather than scaffolding effects [<a href="#ref-1" class="ref-link" title="Cofilin phosphorylation by TESK1 and integrin-mediated actin reorganization; TESK1 acts independently of Rho-ROCK">1</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>pS440 measurement is the key gating assay; without a validated pS440 antibody, targeted MS is the most direct approach, and it simultaneously resolves directionality (increase/decrease) that cannot be inferred solely from predicted kinase specificity changes [<a href="#ref-7" class="ref-link" title="Internal proximity-based kinase specificity analysis for TESK1 S441P">7</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>Kinase-events are predictions of specificity rewiring and do not establish the direction or magnitude of in-cell phosphorylation at S440; direct phospho-quantification is required [<a href="#ref-7" class="ref-link" title="Internal proximity-based kinase specificity analysis for TESK1 S441P">7</a>].</li><li>TESK1 S441P may affect additional non-phospho regulatory features (e.g., proline-rich binding motifs) not captured by kinase specificity predictions, so rescue/epistasis with S440 mutants is essential to attribute causality to the S440 phosphosite mechanism [<a href="#ref-3" class="ref-link" title="TESK1 (Q15569) UniProtKB/Swiss-Prot entry">3</a>, <a href="#ref-4" class="ref-link" title="Actopaxin interacts with TESK1 to regulate cell spreading on fibronectin">4</a>].</li><li>Disease linkage is anchored to integrin/adhesion–cofilin programs and a TESK1/p-cofilin axis in metastasis-related models, but TESK1 S441P itself is not yet mutation-validated clinically in osteosarcoma [<a href="#ref-1" class="ref-link" title="Cofilin phosphorylation by TESK1 and integrin-mediated actin reorganization; TESK1 acts independently of Rho-ROCK">1</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><p class='muted'>No differential-expression table was returned for this run.</p></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/11294912/' target='_blank' rel='noopener'>Cofilin phosphorylation by TESK1 and integrin-mediated actin reorganization; TESK1 acts independently of Rho-ROCK</a></p><p class='muted'>Demonstrates that TESK1 phosphorylates cofilin at Ser3, promotes stress fibers/focal adhesions, and functions downstream of integrins; not activated by Rho-ROCK/PAK signaling.</p><p class='muted' style='margin-top:6px'>ID: <code>Toshima2001MBoC</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/11418599/' target='_blank' rel='noopener'>Cofilin phosphorylation and actin reorganization activities of TESK2; comparison to TESK1</a></p><p class='muted'>Identifies TESK2 as a cofilin Ser3 kinase; both TESK1 and TESK2 induce stress fibers and focal adhesions, suggesting conserved TESK functions.</p><p class='muted' style='margin-top:6px'>ID: <code>Toshima2001JBC</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://www.uniprot.org/uniprotkb/Q15569/entry' target='_blank' rel='noopener'>TESK1 (Q15569) UniProtKB/Swiss-Prot entry</a></p><p class='muted'>Curated protein entry describing TESK1 function in cytoskeletal regulation, cofilin phosphorylation, and cellular localization/interaction notes.</p><p class='muted' style='margin-top:6px'>ID: <code>UniProtQ15569</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://www.sciencedirect.com/science/article/pii/S0021925820616180' target='_blank' rel='noopener'>Actopaxin interacts with TESK1 to regulate cell spreading on fibronectin</a></p><p class='muted'>Reports direct interaction between actopaxin (parvin) and TESK1 and its role in integrin-dependent spreading and cofilin phosphorylation.</p><p class='muted' style='margin-top:6px'>ID: <code>JBCActopaxinTESK1</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='http://epsd.biocuckoo.org/' target='_blank' rel='noopener'>Eukaryotic Phosphorylation Site Database (EPSD)</a></p><p class='muted'>Database of curated phosphorylation sites; entries indicate TESK1 S437, S440, and S441 as experimentally supported phosphosites.</p><p class='muted' style='margin-top:6px'>ID: <code>EPSD</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://alphafold.ebi.ac.uk/entry/Q15569' target='_blank' rel='noopener'>AlphaFold DB: TESK1 (Q15569)</a></p><p class='muted'>Structure prediction for TESK1 used to derive solvent accessibility (via DSSP) around positions 437–441.</p><p class='muted' style='margin-top:6px'>ID: <code>AlphaFoldQ15569</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='internal' target='_blank' rel='noopener'>Internal proximity-based kinase specificity analysis for TESK1 S441P</a></p><p class='muted'>Computational analysis comparing kinase preferences between wildtype and mutant 15-mers centered on evidence-backed phosphosites.</p><p class='muted' style='margin-top:6px'>ID: <code>ProxKinaseTool2026</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

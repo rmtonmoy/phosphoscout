@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NUAK2 p.S373L</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>NUAK2 p.S373L</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>NUAK2</td></tr><tr><td>Mutation (CDS)</td><td>c.1118C&gt;T</td></tr><tr><td>Mutation (AA)</td><td>p.S373L</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=Q9H093' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/Q9H093' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>NUAK2 S373L (ENST00000367157) affects a serine at position 373 within a solvent-accessible region; our phosphosite window analysis identifies an S-centered site at S373 with supporting evidence and predicts loss of a central S/T phospho-acceptor upon S373L. Kinase-specificity scoring on the S373-centered window indicates substantial loss of recognition by multiple serine/threonine kinases (e.g., AKT1/2/3, RPS6KA family, PKC isoforms). At the gene level, NUAK2 enforces YAP/TAZ output within the Hippo pathway in cancer [<a href="#ref-1" class="ref-link" title="A feed forward loop enforces YAP/TAZ signaling during tumorigenesis">1</a>], its overexpression associates with aggressive melanoma features and worse relapse-free survival [<a href="#ref-2" class="ref-link" title="AMP kinase-related kinase NUAK2 affects tumor growth, migration, and clinical outcome of human melanoma">2</a>], and germline loss-of-function can cause anencephaly [<a href="#ref-3" class="ref-link" title="A loss-of-function NUAK2 mutation in humans causes anencephaly due to impaired Hippo–YAP signaling">3</a>]. General gene function and pathway positioning as an AMPK-related kinase are summarized by NCBI Gene [<a href="#ref-4" class="ref-link" title="NUAK2 NUAK family kinase 2 [Homo sapiens] - Gene">4</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>NUAK2 S373L disrupts a multi-kinase regulatory phospho-node to shift Hippo–YAP/TAZ control in melanoma</h3><p>The NUAK2 S373L substitution removes the S373 phospho-acceptor and is predicted to cause loss of kinase-substrate recognition at the S373-centered window (center_pos=373), including AKT1/2/3 (loss), RPS6KA1/2 (RSK; loss), PRKCA/PRKCD (PKC; loss), and LATS2 (loss) [<a href="#ref-1" class="ref-link" title="A feed forward loop enforces YAP/TAZ signaling during tumorigenesis">1</a>, <a href="#ref-2" class="ref-link" title="AMP kinase-related kinase NUAK2 affects tumor growth, migration, and clinical outcome of human melanoma">2</a>, <a href="#ref-3" class="ref-link" title="A loss-of-function NUAK2 mutation in humans causes anencephaly due to impaired Hippo–YAP signaling">3</a>, <a href="#ref-4" class="ref-link" title="NUAK2 NUAK family kinase 2 [Homo sapiens] - Gene">4</a>]. I hypothesize that S373 functions as a regulatory phospho-node that normally integrates growth-factor inputs (AKT/RSK/PKC) into NUAK2’s role in enforcing Hippo pathway output, and that predicted loss of these kinase interactions rewires NUAK2’s regulation of YAP/TAZ transcriptional activity [<a href="#ref-1" class="ref-link" title="A feed forward loop enforces YAP/TAZ signaling during tumorigenesis">1</a>, <a href="#ref-4" class="ref-link" title="NUAK2 NUAK family kinase 2 [Homo sapiens] - Gene">4</a>]. In melanoma where NUAK2 promotes tumor growth and migration, S373L would therefore be expected to alter YAP/TAZ-driven programs that support aggressive phenotypes, with the directionality (increased vs decreased YAP/TAZ output) requiring direct phospho- and transcriptional readouts to resolve [<a href="#ref-1" class="ref-link" title="A feed forward loop enforces YAP/TAZ signaling during tumorigenesis">1</a>, <a href="#ref-2" class="ref-link" title="AMP kinase-related kinase NUAK2 affects tumor growth, migration, and clinical outcome of human melanoma">2</a>].</p><h4>Disease context</h4><ul><li>Melanoma (NUAK2-associated tumor growth/migration and clinical outcome) [<a href="#ref-2" class="ref-link" title="AMP kinase-related kinase NUAK2 affects tumor growth, migration, and clinical outcome of human melanoma">2</a>]</li><li>Hippo-pathway developmental disorder (anencephaly via impaired Hippo–YAP signaling) [<a href="#ref-3" class="ref-link" title="A loss-of-function NUAK2 mutation in humans causes anencephaly due to impaired Hippo–YAP signaling">3</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>373</strong></h4><p class='muted'>Position 373 was a proven phosphosite (S) in the EPSD database before mutation</p><p class='muted'>Position: <strong>373</strong></p><figure class="card">  <figcaption><strong>373</strong></figcaption>  <pre class="codeblock">
+Positions:  366                                373                                380  
+Wildtype:   P    G    L    E    R    Q    H    <span class="mut">S</span>    L    K    K    S    R    K    E    
+Mutant:     P    G    L    E    R    Q    H    <span class="mut">L</span>    L    K    K    S    R    K    E    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>PRKCD</td><td>92.47%</td><td>0.00%</td><td>−92.47%</td><td><span style='color:#dc2626;font-weight:700'>loss</span></td></tr><tr><td>RPS6KA2</td><td>91.61%</td><td>0.00%</td><td>−91.61%</td><td><span style='color:#dc2626;font-weight:700'>loss</span></td></tr><tr><td>AKT1</td><td>90.17%</td><td>0.00%</td><td>−90.17%</td><td><span style='color:#dc2626;font-weight:700'>loss</span></td></tr><tr><td>LATS2</td><td>85.21%</td><td>0.00%</td><td>−85.21%</td><td><span style='color:#dc2626;font-weight:700'>loss</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Phospho-S373 detected on WT NUAK2 but absent on S373L by targeted phosphoproteomics, confirming site loss.</li><li>YAP/TAZ output (TEAD-luciferase, target genes) altered in S373L vs WT cells, consistent with NUAK2’s role.</li><li>AKT/RSK/PKC stimulation shifts YAP/TAZ output in WT but shows blunted coupling in S373L, matching predicted kinase-recognition losses.</li><li>In melanoma models, NUAK2 S373L alters migration/invasion in a manner that tracks with YAP/TAZ readouts.</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Melanoma lines with NUAK2 dependence</li><li>Isogenic NUAK2 knockout reconstituted with WT vs S373L</li></ul><h4>Assays</h4><ul><li>Targeted phosphoproteomics for NUAK2 peptide spanning S373 (WT vs S373L).</li><li>TEAD-luciferase and YAP/TAZ localization/targets to quantify Hippo output.</li><li>WT vs S373A vs S373D/E comparisons; kinase inhibitor/siRNA tests for AKT/RSK/PKC dependencies; epistasis/rescue with YAP/TAZ modulation.</li></ul><h4>Controls and confounders</h4><ul><li>Normalize NUAK2 protein abundance/localization across variants.</li><li>Include kinase-dead NUAK2 control to parse catalytic vs scaffolding effects.</li><li>Do not infer phosphorylation direction without direct site and pathway readouts.</li></ul><h4>Feasibility notes</h4><p class='muted'>Site-level MS and standard Hippo assays are tractable with existing tools.</p></details><details class='details' open><summary>Limitations</summary><ul><li>Single impacted site; pathway inference hinges on S373.</li><li>Kinase events are predictions; phosphorylation changes must be measured.</li><li>Specific biochemical role of S373 not yet established.</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>NUAK2</span><span class='chip'>AKT1</span><span class='chip'>AKT2</span><span class='chip'>AKT3</span><span class='chip'>RPS6KA1</span><span class='chip'>RPS6KA2</span><span class='chip'>PRKCA</span><span class='chip'>PRKCD</span><span class='chip'>LATS2</span><span class='chip'>YAP1</span><span class='chip'>WWTR1</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;skin of body&#x27; and cell_type in [&#x27;malignant cell&#x27;,&#x27;melanocyte&#x27;,&#x27;melanocyte of skin&#x27;] and disease == &#x27;melanoma&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;skin of body&#x27; and cell_type in [&#x27;malignant cell&#x27;,&#x27;melanocyte&#x27;,&#x27;melanocyte of skin&#x27;] and disease == &#x27;normal&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>WWTR1</td><td>+0.420</td><td>0.754</td><td>55.3</td><td>1.15 &times; 10<sup>&minus;2</sup></td><td>4.47 &times; 10<sup>&minus;2</sup></td></tr><tr><td>YAP1</td><td>+0.137</td><td>0.371</td><td>27.0</td><td>2.35 &times; 10<sup>&minus;2</sup></td><td>4.47 &times; 10<sup>&minus;2</sup></td></tr><tr><td>AKT2</td><td>+0.137</td><td>0.335</td><td>24.4</td><td>2.61 &times; 10<sup>&minus;2</sup></td><td>4.47 &times; 10<sup>&minus;2</sup></td></tr><tr><td>AKT1</td><td>+0.115</td><td>0.324</td><td>23.6</td><td>2.69 &times; 10<sup>&minus;2</sup></td><td>4.47 &times; 10<sup>&minus;2</sup></td></tr><tr><td>PRKCD</td><td>+0.091</td><td>0.316</td><td>23.1</td><td>2.75 &times; 10<sup>&minus;2</sup></td><td>4.47 &times; 10<sup>&minus;2</sup></td></tr><tr><td>PRKCA</td><td>+0.086</td><td>0.298</td><td>21.8</td><td>2.92 &times; 10<sup>&minus;2</sup></td><td>4.47 &times; 10<sup>&minus;2</sup></td></tr><tr><td>AKT3</td><td>−0.118</td><td>−0.288</td><td>−20.6</td><td>3.09 &times; 10<sup>&minus;2</sup></td><td>4.47 &times; 10<sup>&minus;2</sup></td></tr><tr><td>RPS6KA2</td><td>−0.097</td><td>−0.275</td><td>−19.6</td><td>3.25 &times; 10<sup>&minus;2</sup></td><td>4.47 &times; 10<sup>&minus;2</sup></td></tr><tr><td>NUAK2</td><td>+0.022</td><td>0.198</td><td>14.5</td><td>4.38 &times; 10<sup>&minus;2</sup></td><td>5.35 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><div class='barrier'>Non-significant (p ≥ 0.05)</div><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>LATS2</td><td>+0.042</td><td>0.119</td><td>8.6</td><td>7.38 &times; 10<sup>&minus;2</sup></td><td>8.12 &times; 10<sup>&minus;2</sup></td></tr><tr><td>RPS6KA1</td><td>−0.002</td><td>−0.027</td><td>−1.9</td><td>3.05 &times; 10<sup>&minus;1</sup></td><td>3.05 &times; 10<sup>&minus;1</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><ul><li>human skin; melanoma (malignant tumor cells) vs normal melanocytes aggregated across related melanocytic labels</li><li>Genes tested: NUAK2, AKT1/2/3, RPS6KA1/2, PRKCA/D, LATS2, YAP1, WWTR1</li></ul><h5>Mechanistic expectations</h5><p>S373L removes a regulatory phospho-acceptor on NUAK2, disrupting AKT/RSK/PKC/LATS inputs and shifting Hippo control → predicted increase in YAP/TAZ-driven transcriptional output in melanoma; mRNA proxies could include higher YAP1/WWTR1 and coordinated shifts in upstream kinases</p><h5>Observed results (melanoma &gt; normal; effect sizes/logFC shown)</h5><ul><li>WWTR1/TAZ up (logFC +0.42, d 0.75, q 0.045)</li><li>YAP1 up (logFC +0.14, d 0.37, q 0.045)</li><li>AKT1 up (+0.11, d 0.32, q 0.045); AKT2 up (+0.14, d 0.34, q 0.045); AKT3 down (−0.12, d −0.29, q 0.045)</li><li>PRKCA up (+0.09, d 0.30, q 0.045); PRKCD up (+0.09, d 0.32, q 0.045)</li><li>RPS6KA2 down (−0.10, d −0.28, q 0.045); RPS6KA1 ~no change (q 0.31)</li><li>NUAK2 slight up (+0.02, d 0.20, q 0.054)</li><li>LATS2 slight up (+0.04, d 0.12, q 0.081)</li></ul><h5>Alignment assessment</h5><ul><li>Clear upregulation of YAP/TAZ transcripts in melanoma is consistent with heightened Hippo effector activity</li><li>Several upstream kinases (AKT1/2, PKC isoforms) are higher in melanoma, aligning with growth-factor input engagement, though RSK (RPS6KA2) is down and AKT3 is down</li><li>NUAK2 and LATS2 show only modest/borderline changes, and the mechanism is post-translational; mutation-specific (S373L) effects cannot be isolated here</li><li>Comparison aggregates malignant tumor cells vs normal melanocytes across related labels, introducing potential cell-state confounding</li></ul><h5>Conclusion</h5><p>Verdict = SUPPORTS (circumstantial). Coordinated increase of WWTR1/TAZ and YAP1 with concurrent shifts in AKT/PKC provides pattern-level support for a YAP/TAZ-tilted state in melanoma, consistent with the proposed NUAK2 phospho-node hypothesis; confidence low due to PTM-specific mechanism and lack of mutation stratification.</p></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC6115388/' target='_blank' rel='noopener'>A feed forward loop enforces YAP/TAZ signaling during tumorigenesis</a></p><p class='muted'>Identifies NUAK2 as a YAP/TAZ-induced kinase that inhibits LATS-mediated YAP/TAZ phosphorylation, forming a positive feed-forward loop that sustains YAP/TAZ signaling and promotes tumor growth; pharmacologic/Genetic inhibition of NUAK2 reduces tumor growth.</p><p class='muted' style='margin-top:6px'>ID: <code>Gill2018NatCommun</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC3081019/' target='_blank' rel='noopener'>AMP kinase-related kinase NUAK2 affects tumor growth, migration, and clinical outcome of human melanoma</a></p><p class='muted'>Shows NUAK2 amplification/overexpression in melanoma correlates with tumor thickness and poorer relapse-free survival; NUAK2 knockdown induces senescence, reduces proliferation/migration, and downregulates mTOR.</p><p class='muted' style='margin-top:6px'>ID: <code>Namiki2011PNAS</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/32845958/' target='_blank' rel='noopener'>A loss-of-function NUAK2 mutation in humans causes anencephaly due to impaired Hippo–YAP signaling</a></p><p class='muted'>Reports germline NUAK2 loss-of-function causing anencephaly, linking NUAK2 to human neurulation via Hippo–YAP signaling.</p><p class='muted' style='margin-top:6px'>ID: <code>Tan2020JEM</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://www.ncbi.nlm.nih.gov/gene/81788' target='_blank' rel='noopener'>NUAK2 NUAK family kinase 2 [Homo sapiens] - Gene</a></p><p class='muted'>Gene database entry summarizing NUAK2 as an AMPK-related serine/threonine kinase with roles in stress response and signaling.</p><p class='muted' style='margin-top:6px'>ID: <code>NCBIGeneNUAK2</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

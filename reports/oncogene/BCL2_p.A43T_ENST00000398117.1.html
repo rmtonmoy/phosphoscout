@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BCL2 p.A43T</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>BCL2 p.A43T</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>BCL2</td></tr><tr><td>Mutation (CDS)</td><td>c.127G&gt;A</td></tr><tr><td>Mutation (AA)</td><td>p.A43T</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=P10415' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/P10415' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>BCL2 p.A43T (Ala43Thr) lies in the N-terminal region that harbors regulatory phosphorylation sites (e.g., T56, T69, S70, T74, S87) implicated in modulating BCL-2 function [<a href="#ref-3" class="ref-link" title="Shedding Light on the Interaction of Human Anti-Apoptotic Bcl-2 with Ligands">3</a>, <a href="#ref-4" class="ref-link" title="Signal-induced site specific phosphorylation targets Bcl2">4</a>]. Public oncology knowledgebase curation reports that BCL2 A43T currently has unknown biological/clinical significance [<a href="#ref-5" class="ref-link" title="Somatic BCL2 A43T | OncoKB">5</a>]. Within the mutation-centered 29-mer, our analysis indicates a gain of a central threonine phospho-acceptor at position 43 in an evidence-supported window that is solvent-accessible by AlphaFold-based RSA assessment, suggesting potential creation of a novel phosphorylation site [<a href="#ref-8" class="ref-link" title="AlphaFold structure for human BCL2 (P10415)">8</a>]. Given BCL2’s role in lymphoid malignancy biology, phosphorylation changes in the N-terminus can impact therapeutic response pathways [<a href="#ref-6" class="ref-link" title="BCL2 mutations are associated with increased risk of transformation and shortened survival in follicular lymphoma">6</a>, <a href="#ref-7" class="ref-link" title="Hyperphosphorylation of BCL-2 family proteins underlies functional resistance to venetoclax in lymphoid malignancies">7</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>BCL2 A43T creates a novel T43 phosphosite that rewires stress-kinase docking (p38/JNK) to promote functional venetoclax resistance in follicular lymphoma</h3><p>BCL2 A43T introduces a new, solvent-exposed phospho-acceptor threonine at center_pos 43 (T43) in the BCL2 N-terminus [<a href="#ref-3" class="ref-link" title="Shedding Light on the Interaction of Human Anti-Apoptotic Bcl-2 with Ligands">3</a>, <a href="#ref-8" class="ref-link" title="AlphaFold structure for human BCL2 (P10415)">8</a>]. Kinase–substrate specificity modeling predicts gain of recognition at this new T43 site for stress kinases MAPK14/p38 (gain; 0.0→0.818) and MAPK8/JNK (gain; 0.0→0.759), implying a mutation-driven rewiring of which kinases can target BCL2 at T43 rather than a measured change in phosphorylation level [<a href="#ref-8" class="ref-link" title="AlphaFold structure for human BCL2 (P10415)">8</a>]. Because N-terminal phosphorylation is a known regulatory layer for BCL2 function [<a href="#ref-3" class="ref-link" title="Shedding Light on the Interaction of Human Anti-Apoptotic Bcl-2 with Ligands">3</a>, <a href="#ref-4" class="ref-link" title="Signal-induced site specific phosphorylation targets Bcl2">4</a>], the hypothesis is that stress signaling in lymphoma cells could be redirected onto the new T43 site, shifting the broader BCL2-family phosphorylation state in a way that decreases apoptotic priming and contributes to functional resistance to the BCL2 inhibitor venetoclax in lymphoid malignancies [<a href="#ref-6" class="ref-link" title="BCL2 mutations are associated with increased risk of transformation and shortened survival in follicular lymphoma">6</a>, <a href="#ref-7" class="ref-link" title="Hyperphosphorylation of BCL-2 family proteins underlies functional resistance to venetoclax in lymphoid malignancies">7</a>].</p><h4>Disease context</h4><ul><li>Follicular lymphoma (explicit gene–disease link) [<a href="#ref-6" class="ref-link" title="BCL2 mutations are associated with increased risk of transformation and shortened survival in follicular lymphoma">6</a>]</li><li>Lymphoid malignancies treated with venetoclax (explicit PTM–resistance link) [<a href="#ref-7" class="ref-link" title="Hyperphosphorylation of BCL-2 family proteins underlies functional resistance to venetoclax in lymphoid malignancies">7</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>43</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 43 (T)</p><p class='muted'>Position: <strong>43</strong></p><figure class="card">  <figcaption><strong>43</strong></figcaption>  <pre class="codeblock">
+Positions:  36                                 43                                 50   
+Wildtype:   G    A    A    P    P    G    A    <span class="mut">A</span>    P    A    P    G    I    F    S    
+Mutant:     G    A    A    P    P    G    A    <span class="mut">T</span>    P    A    P    G    I    F    S    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>MAPK14</td><td>0.00%</td><td>81.83%</td><td>+81.83%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>MAPK8</td><td>0.00%</td><td>75.92%</td><td>+75.92%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (PRM/SRM) detects phosphorylation at BCL2 T43 in A43T-expressing cells but not in WT BCL2 cells (site-level readout of the mutation-created acceptor) [<a href="#ref-8" class="ref-link" title="AlphaFold structure for human BCL2 (P10415)">8</a>].</li><li>In vitro kinase assays using recombinant BCL2 N-terminus peptides/proteins show higher MAPK14 and/or MAPK8 catalytic compatibility for the A43T (T43-containing) substrate than WT A43 (non-phospho-acceptor), consistent with predicted gain of kinase specificity (directionality to be empirically determined by incorporation rates) [<a href="#ref-8" class="ref-link" title="AlphaFold structure for human BCL2 (P10415)">8</a>].</li><li>MAPK14 (p38) or MAPK8 (JNK) inhibition reduces the T43 phospho-signal in A43T cells (if present), discriminating kinase attribution for the novel site versus phosphorylation driven by unrelated kinases (mechanism-discriminating dependency test) [<a href="#ref-8" class="ref-link" title="AlphaFold structure for human BCL2 (P10415)">8</a>].</li><li>Compared to WT BCL2, A43T cells show reduced venetoclax-induced mitochondrial apoptosis (e.g., reduced cytochrome c release and caspase-3/7 activation) that is reversed by MAPK14/MAPK8 pathway suppression, consistent with a stress-kinase–linked phosphorylation program contributing to functional venetoclax resistance (phenotype + dependency) [<a href="#ref-7" class="ref-link" title="Hyperphosphorylation of BCL-2 family proteins underlies functional resistance to venetoclax in lymphoid malignancies">7</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>B-cell lymphoma cell lines engineered to express BCL2 WT vs A43T at comparable levels (e.g., inducible cDNA with endogenous BCL2 suppressed) [<a href="#ref-6" class="ref-link" title="BCL2 mutations are associated with increased risk of transformation and shortened survival in follicular lymphoma">6</a>]</li><li>Follicular lymphoma–derived models or primary FL samples (when available) stratified by BCL2 mutation status for exploratory phosphoproteomics [<a href="#ref-6" class="ref-link" title="BCL2 mutations are associated with increased risk of transformation and shortened survival in follicular lymphoma">6</a>]</li></ul><h4>Assays</h4><ul><li>Site validation: targeted MS for BCL2 pT43 (PRM/SRM) and/or development of a phospho-specific pT43 antibody (if feasible) [<a href="#ref-8" class="ref-link" title="AlphaFold structure for human BCL2 (P10415)">8</a>].</li><li>Kinase dependency: pharmacologic inhibitors or CRISPR/siRNA perturbation of MAPK14 and MAPK8 followed by pT43 readout (do not assume baseline direction; measure) [<a href="#ref-8" class="ref-link" title="AlphaFold structure for human BCL2 (P10415)">8</a>].</li><li>Causality at the site: create BCL2 A43T/T43A (phospho-dead) and BCL2 A43T/T43E (phosphomimetic proxy) and test effects on venetoclax response and apoptotic priming [<a href="#ref-4" class="ref-link" title="Signal-induced site specific phosphorylation targets Bcl2">4</a>, <a href="#ref-7" class="ref-link" title="Hyperphosphorylation of BCL-2 family proteins underlies functional resistance to venetoclax in lymphoid malignancies">7</a>].</li><li>Epistasis/rescue: if A43T increases pT43 and venetoclax resistance, then (i) T43A should abrogate the phenotype, and (ii) MAPK14/MAPK8 inhibition should phenocopy T43A; if T43E maintains resistance even when MAPK14/MAPK8 are inhibited, that supports T43 phosphorylation as the functional mediator (rescue logic) [<a href="#ref-4" class="ref-link" title="Signal-induced site specific phosphorylation targets Bcl2">4</a>, <a href="#ref-7" class="ref-link" title="Hyperphosphorylation of BCL-2 family proteins underlies functional resistance to venetoclax in lymphoid malignancies">7</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for BCL2 protein abundance and subcellular localization, since changes in expression/localization can independently alter venetoclax response and confound PTM interpretations [<a href="#ref-1" class="ref-link" title="The Mitochondrial Pathway of Apoptosis Part II: The BCL-2 Protein Family">1</a>, <a href="#ref-2" class="ref-link" title="BCL-2 Family Proteins: Critical Checkpoints of Apoptotic Cell Death">2</a>].</li><li>Use kinase-inhibitor controls (inactive analogs; confirm pathway inhibition with canonical p38/JNK substrates) to ensure observed effects track with kinase blockade rather than off-target toxicity [<a href="#ref-7" class="ref-link" title="Hyperphosphorylation of BCL-2 family proteins underlies functional resistance to venetoclax in lymphoid malignancies">7</a>].</li><li>Include additional N-terminal phosphosites (e.g., S70) in phosphoproteomics panels to test whether T43 rewiring correlates with broader BCL2-family phosphorylation programs implicated in resistance (without presuming causality) [<a href="#ref-3" class="ref-link" title="Shedding Light on the Interaction of Human Anti-Apoptotic Bcl-2 with Ligands">3</a>, <a href="#ref-7" class="ref-link" title="Hyperphosphorylation of BCL-2 family proteins underlies functional resistance to venetoclax in lymphoid malignancies">7</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>Because T43 is mutation-created, phospho-specific antibody availability is uncertain; targeted MS is the most direct initial readout for establishing whether T43 is phosphorylated in cells and whether it is MAPK14/MAPK8-dependent [<a href="#ref-8" class="ref-link" title="AlphaFold structure for human BCL2 (P10415)">8</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>Kinase-events are predicted specificity changes, not measured phosphorylation; the existence and directionality of pT43 in cells must be empirically established [<a href="#ref-8" class="ref-link" title="AlphaFold structure for human BCL2 (P10415)">8</a>].</li><li>Provided literature links BCL2-family hyperphosphorylation to venetoclax resistance but does not specifically implicate a T43 site; downstream effect is therefore a mechanistic extension requiring validation [<a href="#ref-7" class="ref-link" title="Hyperphosphorylation of BCL-2 family proteins underlies functional resistance to venetoclax in lymphoid malignancies">7</a>].</li><li>BCL2 A43T clinical prevalence and co-mutation context are not specified here, which may affect real-world impact in follicular lymphoma [<a href="#ref-5" class="ref-link" title="Somatic BCL2 A43T | OncoKB">5</a>, <a href="#ref-6" class="ref-link" title="BCL2 mutations are associated with increased risk of transformation and shortened survival in follicular lymphoma">6</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>BCL2</span><span class='chip'>MAPK14</span><span class='chip'>MAPK8</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;lymph node&#x27; and cell_type == &#x27;B cell&#x27; and disease == &#x27;follicular lymphoma&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;lymph node&#x27; and cell_type == &#x27;B cell&#x27; and disease == &#x27;normal&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>BCL2</td><td>−1.019</td><td>−1.072</td><td>−86.4</td><td>1.69 &times; 10<sup>&minus;4</sup></td><td>5.07 &times; 10<sup>&minus;4</sup></td></tr><tr><td>MAPK8</td><td>−0.395</td><td>−0.599</td><td>−57.1</td><td>1.11 &times; 10<sup>&minus;2</sup></td><td>1.67 &times; 10<sup>&minus;2</sup></td></tr><tr><td>MAPK14</td><td>−0.203</td><td>−0.414</td><td>−25.5</td><td>2.49 &times; 10<sup>&minus;2</sup></td><td>2.49 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><ul><li>Tissue=lymph node</li><li>Cell type=B cell</li><li>Comparison=disease (follicular lymphoma) vs normal</li><li>Genes queried=BCL2, MAPK14, MAPK8</li><li>Only primary data</li></ul><h5>Mechanistic expectations</h5><ul><li>Hypothesis is PTM/mutation-specific (BCL2 A43T creating a T43 phosphosite for p38/JNK)</li><li>No explicit expectation for mRNA up/down of BCL2 or MAPK14/MAPK8; co-expression in relevant B cells would be permissive but not required</li></ul><h5>Observed results</h5><ul><li>BCL2: lower in FL vs normal (logFC≈-1.02, d≈-1.07, q≈5.1e-4)</li><li>MAPK8 (JNK1): lower (logFC≈-0.395, d≈-0.60, q≈0.0167)</li><li>MAPK14 (p38α): lower (logFC≈-0.203, d≈-0.41, q≈0.0249)</li></ul><h5>Alignment assessment</h5><ul><li>All three genes show decreased mRNA in FL B cells; this does not provide evidence for kinase–substrate rewiring at the transcript level</li><li>Because the mechanism hinges on a phosphorylation event from a specific BCL2 mutation, transcript changes are not required and decreases do not by themselves contradict the PTM-based model</li><li>Lack of mutation-stratified or venetoclax-exposed single-cell data limits relevance</li></ul><h5>Conclusion</h5><ul><li>VERDICT = UNINFORMATIVE</li><li>Data show coordinated downregulation of BCL2/MAPK14/MAPK8 in FL B cells vs normal, but this PTM/mutation-driven hypothesis cannot be validated or refuted from mRNA alone; mutation- and drug-stratified phospho- or single-cell datasets would be needed (confidence: low).</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC9248827/' target='_blank' rel='noopener'>The Mitochondrial Pathway of Apoptosis Part II: The BCL-2 Protein Family</a></p><p class='muted'>Comprehensive review of BCL-2 family roles in intrinsic apoptosis and mitochondrial outer membrane permeabilization.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC9248827</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://aacrjournals.org/clincancerres/article/13/24/7254/194467/BCL-2-Family-Proteins-Critical-Checkpoints-of' target='_blank' rel='noopener'>BCL-2 Family Proteins: Critical Checkpoints of Apoptotic Cell Death</a></p><p class='muted'>Seminal review detailing anti- and pro-apoptotic BCL-2 family interactions and BH domain biology.</p><p class='muted' style='margin-top:6px'>ID: <code>Walensky2007CCR</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://www.mdpi.com/1422-0067/20/4/860' target='_blank' rel='noopener'>Shedding Light on the Interaction of Human Anti-Apoptotic Bcl-2 with Ligands</a></p><p class='muted'>Review discussing BCL-2 structure–function features and N-terminal phosphorylation sites (T56, T69, S70, T74, S87).</p><p class='muted' style='margin-top:6px'>ID: <code>IJMS2019BCL2</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/12168105/' target='_blank' rel='noopener'>Signal-induced site specific phosphorylation targets Bcl2</a></p><p class='muted'>Experimental study on signal-induced, site-specific phosphorylation of BCL-2 and its functional consequences.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID12168105</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://www.oncokb.org/gene/BCL2/A43T' target='_blank' rel='noopener'>Somatic BCL2 A43T | OncoKB</a></p><p class='muted'>OncoKB entry noting that the BCL2 A43T variant has not been specifically reviewed and its significance is unknown.</p><p class='muted' style='margin-top:6px'>ID: <code>OncoKBBCL2A43T</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC4304111/' target='_blank' rel='noopener'>BCL2 mutations are associated with increased risk of transformation and shortened survival in follicular lymphoma</a></p><p class='muted'>Study linking BCL2 mutations to adverse clinical outcomes in follicular lymphoma, underscoring disease relevance.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC4304111</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://dm5migu4zj3pb.cloudfront.net/manuscripts/170000/170169/JCI170169.v3.pdf' target='_blank' rel='noopener'>Hyperphosphorylation of BCL-2 family proteins underlies functional resistance to venetoclax in lymphoid malignancies</a></p><p class='muted'>Reports that BCL-2 family hyperphosphorylation contributes to venetoclax resistance, highlighting therapeutic implications of phosphorylation state.</p><p class='muted' style='margin-top:6px'>ID: <code>JCI2024BCL2Hyperphosphorylation</code></p></article><article class='card' id='ref-8'><p><strong>[8]</strong> <a href='https://alphafold.ebi.ac.uk/entry/P10415' target='_blank' rel='noopener'>AlphaFold structure for human BCL2 (P10415)</a></p><p class='muted'>AlphaFold-predicted structure and per-residue confidence/solvent-accessibility proxies for BCL-2 used to assess local exposure.</p><p class='muted' style='margin-top:6px'>ID: <code>AlphaFoldP10415</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

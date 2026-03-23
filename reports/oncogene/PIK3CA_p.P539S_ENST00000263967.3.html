@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PIK3CA p.P539S</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>PIK3CA p.P539S</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>PIK3CA</td></tr><tr><td>Mutation (CDS)</td><td>c.1615C&gt;T</td></tr><tr><td>Mutation (AA)</td><td>p.P539S</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=P42336' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/P42336' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>PIK3CA p.P539S lies in the helical domain region of p110α; position 539 has been reported as mutated in cancers (e.g., P539R) and is proximal to canonical helical-domain hotspots [<a href="#ref-4" class="ref-link" title="Somatic PIK3CA P539R | OncoKB">4</a>, <a href="#ref-5" class="ref-link" title="Helical and kinase domain mutations of PIK3CA, and their associations">5</a>]. PIK3CA is a key oncogenic driver of the PI3K–AKT–mTOR pathway in multiple tumor types [<a href="#ref-1" class="ref-link" title="PIK3CA gene">1</a>, <a href="#ref-2" class="ref-link" title="PIK3CA mutations in breast cancer: reconciling findings">2</a>, <a href="#ref-3" class="ref-link" title="PIK3CA mutations in human solid tumors">3</a>]. Within the analyzed 29-mer, a known phosphosite at T544 is annotated in [<a href="#ref-9" class="ref-link" title="EPSD: Eukaryotic Phosphorylation Site Database">9</a>], and the P539S change introduces a serine at residue 539 within the same local region [<a href="#ref-9" class="ref-link" title="EPSD: Eukaryotic Phosphorylation Site Database">9</a>]. Both sites are solvent-accessible by AlphaFold/DSSP RSA criteria (central ±3 positions with RSA ≥0.1), supporting potential phosphorylation at these residues [<a href="#ref-9" class="ref-link" title="EPSD: Eukaryotic Phosphorylation Site Database">9</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>PIK3CA P539S creates a de novo S539 phospho-switch that rewires IKBKE/AURKA recognition to couple inflammatory/mitotic kinase activity to PI3K–AKT output in breast cancer</h3><p>PIK3CA P539S introduces a new, solvent-accessible serine at center_pos 539 and is predicted to create kinase–substrate specificity gains for IKBKE and AURKA (and CAMK2D) at this site (i.e., rewired recognition, not observed phosphorylation) [<a href="#ref-9" class="ref-link" title="EPSD: Eukaryotic Phosphorylation Site Database">9</a>]. IKBKE and AURKA are both reported to promote AKT pathway activation in cancer contexts (including via direct or mTOR-linked AKT phosphorylation), providing a plausible route by which an S539 phospho-switch could increase functional coupling of these kinases to PI3K–AKT signaling output (direction of pS539 is a testable prediction) [<a href="#ref-10" class="ref-link" title="IKBKE Protein Activates Akt Independent of Phosphatidylinositol 3-Kinase/PH Domain">10</a>, <a href="#ref-11" class="ref-link" title="Essential Roles of mTOR/Akt Pathway in Aurora-A Cell Transformation">11</a>]. Because PIK3CA helical-domain mutations are common oncogenic drivers in breast cancer and can increase PI3K pathway activity/membrane association, a new S539 kinase-recognition module could act as an additional activation/input node that supports growth/survival and potentially alters PI3K-pathway inhibitor sensitivity in PIK3CA-driven breast tumors [<a href="#ref-2" class="ref-link" title="PIK3CA mutations in breast cancer: reconciling findings">2</a>, <a href="#ref-5" class="ref-link" title="Helical and kinase domain mutations of PIK3CA, and their associations">5</a>, <a href="#ref-6" class="ref-link" title="Oncogenic mutations of PIK3CA lead to increased membrane association and activation">6</a>].</p><h4>Disease context</h4><ul><li>Breast cancer (PIK3CA-mutant subsets) [<a href="#ref-2" class="ref-link" title="PIK3CA mutations in breast cancer: reconciling findings">2</a>, <a href="#ref-3" class="ref-link" title="PIK3CA mutations in human solid tumors">3</a>]</li><li>Solid tumors with PIK3CA helical-domain activation and PI3K inhibitor use (inference) [<a href="#ref-3" class="ref-link" title="PIK3CA mutations in human solid tumors">3</a>, <a href="#ref-8" class="ref-link" title="PIK3CA Mutation - My Cancer Genome">8</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>539</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 539 (S)</p><p class='muted'>Position: <strong>539</strong></p><figure class="card">  <figcaption><strong>539</strong></figcaption>  <pre class="codeblock">
+Positions:  532                                539                                546  
+Wildtype:   K    A    I    S    T    R    D    <span class="mut">P</span>    L    S    E    I    T    E    Q    
+Mutant:     K    A    I    S    T    R    D    <span class="mut">S</span>    L    S    E    I    T    E    Q    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>IKBKE</td><td>0.00%</td><td>79.89%</td><td>+79.89%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>CAMK2D</td><td>0.00%</td><td>77.53%</td><td>+77.53%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>AURKA</td><td>0.00%</td><td>73.27%</td><td>+73.27%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (PRM/SRM) detects a PIK3CA pS539 peptide in P539S-expressing cells but not WT PIK3CA cells; directionality (presence/occupancy) is to be empirically determined [<a href="#ref-9" class="ref-link" title="EPSD: Eukaryotic Phosphorylation Site Database">9</a>].</li><li>Acute IKBKE inhibition/knockdown preferentially reduces PI3K–AKT pathway readouts (e.g., pAKT S473/T308, pPRAS40, pS6) in PIK3CA P539S cells versus WT, consistent with a mutant-specific dependency created by the predicted IKBKE recognition gain at S539 [<a href="#ref-10" class="ref-link" title="IKBKE Protein Activates Akt Independent of Phosphatidylinositol 3-Kinase/PH Domain">10</a>].</li><li>Acute AURKA inhibition/knockdown preferentially reduces the same PI3K–AKT pathway readouts in P539S versus WT cells, consistent with a mutant-specific dependency created by the predicted AURKA recognition gain at S539 [<a href="#ref-11" class="ref-link" title="Essential Roles of mTOR/Akt Pathway in Aurora-A Cell Transformation">11</a>].</li><li>Mechanism-discriminating epistasis: a PIK3CA P539A (non-phosphorylatable) variant abolishes (or markedly attenuates) the differential sensitivity of P539S cells to IKBKE/AURKA perturbation on AKT-pathway markers and viability, whereas a phosphomimetic P539E partially restores these phenotypes (to be tested) [<a href="#ref-9" class="ref-link" title="EPSD: Eukaryotic Phosphorylation Site Database">9</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Isogenic breast epithelial or breast cancer cell lines engineered to express PIK3CA WT vs P539S from the same locus/promoter (CRISPR knock-in or controlled cDNA addback) [<a href="#ref-2" class="ref-link" title="PIK3CA mutations in breast cancer: reconciling findings">2</a>].</li><li>A PIK3CA-dependent breast cancer cell line background for addback after endogenous PIK3CA suppression, to isolate allele-specific effects [<a href="#ref-2" class="ref-link" title="PIK3CA mutations in breast cancer: reconciling findings">2</a>].</li></ul><h4>Assays</h4><ul><li>Site-level readout: targeted MS quantification of PIK3CA pS539 (and neighboring phosphopeptides) across WT/P539S/P539A/P539E variants [<a href="#ref-9" class="ref-link" title="EPSD: Eukaryotic Phosphorylation Site Database">9</a>].</li><li>Kinase dependency tests: IKBKE and AURKA inhibition or genetic knockdown followed by time-course immunoblot/phospho-flow for AKT-pathway markers (pAKT S473/T308, pS6) and growth/survival assays [<a href="#ref-10" class="ref-link" title="IKBKE Protein Activates Akt Independent of Phosphatidylinositol 3-Kinase/PH Domain">10</a>, <a href="#ref-11" class="ref-link" title="Essential Roles of mTOR/Akt Pathway in Aurora-A Cell Transformation">11</a>].</li><li>Epistasis/rescue: compare P539S vs P539A and test whether phosphomimetic P539E rescues pathway output and drug-response phenotypes under IKBKE/AURKA perturbation; include kinase-dead IKBKE/AURKA expression as an orthogonal perturbation [<a href="#ref-10" class="ref-link" title="IKBKE Protein Activates Akt Independent of Phosphatidylinositol 3-Kinase/PH Domain">10</a>, <a href="#ref-11" class="ref-link" title="Essential Roles of mTOR/Akt Pathway in Aurora-A Cell Transformation">11</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Confirm comparable PIK3CA protein abundance and p85 binding across variants to avoid misattributing expression/stability changes to phosphorylation effects [<a href="#ref-6" class="ref-link" title="Oncogenic mutations of PIK3CA lead to increased membrane association and activation">6</a>].</li><li>Use multiple inhibitors/sgRNAs per kinase and rescue with inhibitor-resistant kinase alleles where feasible to control off-target effects [<a href="#ref-10" class="ref-link" title="IKBKE Protein Activates Akt Independent of Phosphatidylinositol 3-Kinase/PH Domain">10</a>, <a href="#ref-11" class="ref-link" title="Essential Roles of mTOR/Akt Pathway in Aurora-A Cell Transformation">11</a>].</li><li>Measure PI3K output (PIP3 levels or membrane recruitment assays) alongside AKT markers to distinguish effects upstream at PI3K from AKT-direct phosphorylation routes [<a href="#ref-6" class="ref-link" title="Oncogenic mutations of PIK3CA lead to increased membrane association and activation">6</a>, <a href="#ref-10" class="ref-link" title="IKBKE Protein Activates Akt Independent of Phosphatidylinositol 3-Kinase/PH Domain">10</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>Because S539 is a de novo site, a custom phospho-S539 antibody may not exist; targeted MS is the most direct way to validate site phosphorylation and its modulation by IKBKE/AURKA perturbations [<a href="#ref-9" class="ref-link" title="EPSD: Eukaryotic Phosphorylation Site Database">9</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>Kinase_events indicate predicted recognition rewiring at S539, not measured phosphorylation; the existence and occupancy of pS539 must be established experimentally [<a href="#ref-9" class="ref-link" title="EPSD: Eukaryotic Phosphorylation Site Database">9</a>].</li><li>IKBKE and AURKA can affect AKT signaling through multiple routes, so epistasis with P539A/P539E is required to attribute effects specifically to the S539 switch rather than generic kinase→AKT regulation [<a href="#ref-10" class="ref-link" title="IKBKE Protein Activates Akt Independent of Phosphatidylinositol 3-Kinase/PH Domain">10</a>, <a href="#ref-11" class="ref-link" title="Essential Roles of mTOR/Akt Pathway in Aurora-A Cell Transformation">11</a>].</li><li>The hypothesis extrapolates from general PI3K/AKT pathway biology in breast cancer and does not rely on mutation-specific prior literature for P539S, so allele-specific oncogenicity remains to be demonstrated [<a href="#ref-2" class="ref-link" title="PIK3CA mutations in breast cancer: reconciling findings">2</a>, <a href="#ref-4" class="ref-link" title="Somatic PIK3CA P539R | OncoKB">4</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>PIK3CA</span><span class='chip'>IKBKE</span><span class='chip'>AURKA</span><span class='chip'>CAMK2D</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;breast&#x27; and cell_type in [&#x27;luminal epithelial cell of mammary gland&#x27;, &#x27;mammary gland epithelial cell&#x27;] and disease == &#x27;invasive ductal breast carcinoma&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;breast&#x27; and cell_type in [&#x27;luminal epithelial cell of mammary gland&#x27;, &#x27;mammary gland epithelial cell&#x27;] and disease == &#x27;normal&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>PIK3CA</td><td>−0.130</td><td>−0.324</td><td>−77.2</td><td>8.25 &times; 10<sup>&minus;3</sup></td><td>3.30 &times; 10<sup>&minus;2</sup></td></tr><tr><td>AURKA</td><td>+0.050</td><td>0.427</td><td>30.5</td><td>2.09 &times; 10<sup>&minus;2</sup></td><td>3.66 &times; 10<sup>&minus;2</sup></td></tr><tr><td>CAMK2D</td><td>−0.051</td><td>−0.113</td><td>−22.3</td><td>2.85 &times; 10<sup>&minus;2</sup></td><td>3.66 &times; 10<sup>&minus;2</sup></td></tr><tr><td>IKBKE</td><td>+0.025</td><td>0.156</td><td>17.4</td><td>3.66 &times; 10<sup>&minus;2</sup></td><td>3.66 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><ul><li>Tissue=breast</li><li>Cell types combined=[&#x27;luminal epithelial cell of mammary gland&#x27;,&#x27;mammary gland epithelial cell&#x27;]</li><li>Comparison=invasive ductal breast carcinoma vs normal</li><li>Stats on ln(CPTT+1) scale</li></ul><h5>Mechanistic expectations</h5><ul><li>PIK3CA P539S creates an S539 phospho-switch increasing IKBKE/AURKA coupling to PI3K–AKT output</li><li>Expect higher IKBKE/AURKA activity; mRNA upregulation in tumor epithelium would be supportive</li><li>PIK3CA mRNA direction not required (PTM/mutation-driven mechanism)</li><li>CAMK2D is a secondary kinase candidate</li></ul><h5>Observed results</h5><ul><li>AURKA ↑ (logFC=+0.050, d=+0.427, q=0.037)</li><li>IKBKE ↑ (logFC=+0.025, d=+0.156, q=0.037)</li><li>PIK3CA ↓ (logFC=−0.130, d=−0.324, q=0.033)</li><li>CAMK2D ↓ (logFC=−0.051, d=−0.113, q=0.037)</li></ul><h5>Alignment assessment</h5><ul><li>Coordinated upregulation of proposed coupling kinases AURKA and IKBKE in tumor epithelium (effect sizes ≥0.15, q&lt;0.05) supports heightened kinase input capacity compatible with the phospho-switch hypothesis</li><li>PIK3CA mRNA is modestly lower; this does not contradict a PTM/mutation-centric mechanism and does not preclude enhanced signaling coupling</li><li>CAMK2D shows small downregulation, offering no positive support for its role</li></ul><h5>Conclusion</h5><ul><li>VERDICT = SUPPORTS</li><li>Rationale: two hypothesized kinases (AURKA, IKBKE) show non-trivial, FDR-significant increases in breast cancer epithelium consistent with increased coupling to PI3K–AKT</li><li>Confidence: medium (PTM-centric mechanism; mRNA proxy; combined epithelial subtypes).</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://medlineplus.gov/genetics/gene/pik3ca/' target='_blank' rel='noopener'>PIK3CA gene</a></p><p class='muted'>Overview of PIK3CA gene function (p110α of PI3K), its role in cell signaling, and associated conditions including cancers and PROS.</p><p class='muted' style='margin-top:6px'>ID: <code>MedlinePlusPIK3CA</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC4054885/' target='_blank' rel='noopener'>PIK3CA mutations in breast cancer: reconciling findings</a></p><p class='muted'>Review of PIK3CA mutations, their prevalence, prognostic associations, and therapeutic implications in breast cancer.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC4054885</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC3781181/' target='_blank' rel='noopener'>PIK3CA mutations in human solid tumors</a></p><p class='muted'>Survey of PIK3CA mutations across solid tumors and their role in oncogenic PI3K pathway activation.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC3781181</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://www.oncokb.org/gene/PIK3CA/P539R' target='_blank' rel='noopener'>Somatic PIK3CA P539R | OncoKB</a></p><p class='muted'>Curation page noting that residue 539 (P539R) lies in the helical domain and is observed in multiple cancers.</p><p class='muted' style='margin-top:6px'>ID: <code>OncoKB_PIK3CA_P539R</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC6676675/' target='_blank' rel='noopener'>Helical and kinase domain mutations of PIK3CA, and their associations</a></p><p class='muted'>Analysis of the frequency and clinical significance of helical (exon 9/10) and kinase (exon 20) domain mutations in PIK3CA.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC6676675</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://www.nature.com/articles/s41467-023-35789-6' target='_blank' rel='noopener'>Oncogenic mutations of PIK3CA lead to increased membrane association and activation</a></p><p class='muted'>Study examining how oncogenic PIK3CA mutations enhance membrane interactions and downstream signaling.</p><p class='muted' style='margin-top:6px'>ID: <code>NatCommun2023PIK3CA</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://atlasgeneticsoncology.org/gene/415/pik3ca-(phosphoinositide-3-kinase-catalytic-alpha-polypeptide)' target='_blank' rel='noopener'>PIK3CA (phosphoinositide-3-kinase, catalytic, alpha polypeptide)</a></p><p class='muted'>Gene-centric resource summarizing PIK3CA functions and oncogenic roles.</p><p class='muted' style='margin-top:6px'>ID: <code>AtlasGeneticsPIK3CA</code></p></article><article class='card' id='ref-8'><p><strong>[8]</strong> <a href='https://www.mycancergenome.org/content/alteration/pik3ca-mutation/' target='_blank' rel='noopener'>PIK3CA Mutation - My Cancer Genome</a></p><p class='muted'>Clinical trials and tumor types associated with PIK3CA-mutated cancers.</p><p class='muted' style='margin-top:6px'>ID: <code>MyCancerGenomePIK3CA</code></p></article><article class='card' id='ref-9'><p><strong>[9]</strong> <a href='http://epsd.biocuckoo.cn/' target='_blank' rel='noopener'>EPSD: Eukaryotic Phosphorylation Site Database</a></p><p class='muted'>Database of experimentally supported phosphorylation sites; used here to annotate local phosphosites (e.g., T544) in PIK3CA.</p><p class='muted' style='margin-top:6px'>ID: <code>EPSD</code></p></article><article class='card' id='ref-10'><p><strong>[10]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC3199486/' target='_blank' rel='noopener'>IKBKE Protein Activates Akt Independent of Phosphatidylinositol 3-Kinase/PH Domain</a></p><p class='muted' style='margin-top:6px'>ID: <code>PMC3199486</code></p></article><article class='card' id='ref-11'><p><strong>[11]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC2702827/' target='_blank' rel='noopener'>Essential Roles of mTOR/Akt Pathway in Aurora-A Cell Transformation</a></p><p class='muted' style='margin-top:6px'>ID: <code>PMC2702827</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

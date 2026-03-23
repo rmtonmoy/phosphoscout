@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KAT6A p.L134S</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>KAT6A p.L134S</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>KAT6A</td></tr><tr><td>Mutation (CDS)</td><td>c.401T&gt;C</td></tr><tr><td>Mutation (AA)</td><td>p.L134S</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=Q92794' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/Q92794' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>KAT6A p.L134S (c.401T&gt;C) is recorded as a missense variant (rs3824276) in public resources and variant compendia [<a href="#ref-7" class="ref-link" title="UniProtKB/Swiss-Prot variant VAR_047548 (Q92794: p.Leu134Ser)">7</a>, <a href="#ref-8" class="ref-link" title="Jumping translocations of 1q in donor cell-derived myelodysplastic syndrome (article)">8</a>, <a href="#ref-9" class="ref-link" title="KAT6A c.401T&gt;C (p.L134S) variant page">9</a>]. KAT6A functions as a histone acetyltransferase involved in transcriptional regulation and chromatin remodeling [<a href="#ref-1" class="ref-link" title="Histone acetyltransferase KAT6A - Homo sapiens (Human)">1</a>], and is recruited to unmethylated CpG islands via a winged-helix domain [<a href="#ref-2" class="ref-link" title="The histone acetyltransferase KAT6A is recruited to unmethylated CpG islands via a DNA binding winged helix domain">2</a>]. Within the analyzed 29-mer around residue 134, multiple serine phosphosites are documented in phosphorylation databases (e.g., at S132, S138, S141) and the L134S change creates a new serine at 134, yielding an additional potential phospho-acceptor; these positions are solvent-accessible by RSA criteria in AlphaFold/DSSP tracks [<a href="#ref-5" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">5</a>, <a href="#ref-6" class="ref-link" title="EPSD: Eukaryotic Phosphorylation Sites Database">6</a>]. Clinical phenotypes tied to KAT6A generally involve Arboleda–Tham syndrome, whereas mutation-specific disease assertions for p.L134S remain limited in curated databases [<a href="#ref-3" class="ref-link" title="What Have We Learned from Patients Who Have Arboleda-Tham Syndrome Due to a De Novo KAT6A Pathogenic Variant with Impaired Histone Acetyltransferase Function?">3</a>, <a href="#ref-4" class="ref-link" title="Research Themes in KAT6A Syndrome: A Scoping Review">4</a>, <a href="#ref-7" class="ref-link" title="UniProtKB/Swiss-Prot variant VAR_047548 (Q92794: p.Leu134Ser)">7</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>KAT6A L134S creates a stress-kinase–addressable phosphodegron-like switch at new S134 that functionally dampens chromatin acetylation programs in KAT6A syndrome</h3><p>The L134S substitution in KAT6A introduces a new solvent-accessible serine phospho-acceptor at position S134 and is predicted to rewire kinase–substrate specificity at this site with strong gains for EIF2AK4 and ULK1 (and additional gains for IKBKE/NEK6/NEK7) relative to wildtype, which lacks a phosphosite at 134 [<a href="#ref-5" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">5</a>, <a href="#ref-6" class="ref-link" title="EPSD: Eukaryotic Phosphorylation Sites Database">6</a>, <a href="#ref-7" class="ref-link" title="UniProtKB/Swiss-Prot variant VAR_047548 (Q92794: p.Leu134Ser)">7</a>]. KAT6A is a chromatin regulator/histone acetyltransferase that targets unmethylated CpG islands via a winged-helix DNA-binding module, so altered N-terminal phosphorylation at S134 is predicted to change KAT6A chromatin engagement and/or stability (directionality to be tested) and thereby shift transcriptional programs relevant to neurodevelopmental phenotypes seen in KAT6A syndrome [<a href="#ref-1" class="ref-link" title="Histone acetyltransferase KAT6A - Homo sapiens (Human)">1</a>, <a href="#ref-2" class="ref-link" title="The histone acetyltransferase KAT6A is recruited to unmethylated CpG islands via a DNA binding winged helix domain">2</a>, <a href="#ref-3" class="ref-link" title="What Have We Learned from Patients Who Have Arboleda-Tham Syndrome Due to a De Novo KAT6A Pathogenic Variant with Impaired Histone Acetyltransferase Function?">3</a>]. Mechanistically, the hypothesis is that the new S134 acts as a stress-responsive regulatory node whose phosphorylation (to be measured) becomes more likely under EIF2AK4/ULK1 signaling, functionally reducing effective KAT6A HAT output at CpG-island promoters and exacerbating disease-relevant transcriptional dysregulation (to be tested in patient-like neuronal models) [<a href="#ref-1" class="ref-link" title="Histone acetyltransferase KAT6A - Homo sapiens (Human)">1</a>, <a href="#ref-2" class="ref-link" title="The histone acetyltransferase KAT6A is recruited to unmethylated CpG islands via a DNA binding winged helix domain">2</a>, <a href="#ref-3" class="ref-link" title="What Have We Learned from Patients Who Have Arboleda-Tham Syndrome Due to a De Novo KAT6A Pathogenic Variant with Impaired Histone Acetyltransferase Function?">3</a>].</p><h4>Disease context</h4><ul><li>Arboleda–Tham syndrome / KAT6A syndrome [<a href="#ref-3" class="ref-link" title="What Have We Learned from Patients Who Have Arboleda-Tham Syndrome Due to a De Novo KAT6A Pathogenic Variant with Impaired Histone Acetyltransferase Function?">3</a>, <a href="#ref-4" class="ref-link" title="Research Themes in KAT6A Syndrome: A Scoping Review">4</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>134</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 134 (S)</p><p class='muted'>Position: <strong>134</strong></p><figure class="card">  <figcaption><strong>134</strong></figcaption>  <pre class="codeblock">
+Positions:  127                                134                                141  
+Wildtype:   G    Q    K    D    V    S    A    <span class="mut">L</span>    F    G    G    S    A    A    S    
+Mutant:     G    Q    K    D    V    S    A    <span class="mut">S</span>    F    G    G    S    A    A    S    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>ULK1</td><td>0.00%</td><td>70.41%</td><td>+70.41%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>EIF2AK4</td><td>0.00%</td><td>68.84%</td><td>+68.84%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>IKBKE</td><td>0.00%</td><td>63.66%</td><td>+63.66%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (PRM/SRM) detects phosphorylation on the new peptide encompassing KAT6A S134 in L134S but not wildtype, and this signal changes with EIF2AK4 or ULK1 perturbation (direction to be empirically determined) [<a href="#ref-7" class="ref-link" title="UniProtKB/Swiss-Prot variant VAR_047548 (Q92794: p.Leu134Ser)">7</a>].</li><li>In vitro kinase assays using recombinant KAT6A N-terminus (WT vs L134S) show increased phosphorylation of the mutant S134-containing substrate by EIF2AK4 and/or ULK1 compared to WT substrate (specificity gain test) [<a href="#ref-5" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">5</a>].</li><li>Chromatin engagement readout: CUT&amp;RUN/CUT&amp;Tag or ChIP-seq for KAT6A occupancy at unmethylated CpG-island promoters is altered in L134S compared with WT, and the effect is reduced by S134A substitution (site-causality) [<a href="#ref-2" class="ref-link" title="The histone acetyltransferase KAT6A is recruited to unmethylated CpG islands via a DNA binding winged helix domain">2</a>].</li><li>Mechanism-discriminating epistasis: any L134S-associated change in histone acetylation marks attributed to KAT6A activity (e.g., KAT6A-dependent acetylation readouts per model system) is rescued by S134A or by EIF2AK4/ULK1 inhibition, whereas a nearby-site mutant (e.g., S132A) does not rescue to the same extent (site-specificity) [<a href="#ref-1" class="ref-link" title="Histone acetyltransferase KAT6A - Homo sapiens (Human)">1</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Isogenic human iPSC-derived neurons engineered to carry KAT6A L134S vs WT (CRISPR knock-in) to model neurodevelopmental context [<a href="#ref-3" class="ref-link" title="What Have We Learned from Patients Who Have Arboleda-Tham Syndrome Due to a De Novo KAT6A Pathogenic Variant with Impaired Histone Acetyltransferase Function?">3</a>].</li><li>HEK293T or neuroblastoma cells for rapid phosphosite mapping and kinase perturbation prior to iPSC work (mechanism triage) [<a href="#ref-1" class="ref-link" title="Histone acetyltransferase KAT6A - Homo sapiens (Human)">1</a>].</li></ul><h4>Assays</h4><ul><li>Targeted LC–MS/MS phosphoproteomics for the S134-containing peptide ± stress induction and ± EIF2AK4/ULK1 inhibition/knockdown (phospho readout; directionality to be measured) [<a href="#ref-7" class="ref-link" title="UniProtKB/Swiss-Prot variant VAR_047548 (Q92794: p.Leu134Ser)">7</a>].</li><li>Mutational series: WT, L134S, L134S/S134A (phospho-dead), and L134S/S134D or S134E (phosphomimetic) to test causality of the new phosphosite [<a href="#ref-7" class="ref-link" title="UniProtKB/Swiss-Prot variant VAR_047548 (Q92794: p.Leu134Ser)">7</a>].</li><li>Kinase perturbation: EIF2AK4 and ULK1 CRISPRi/siRNA and/or selective inhibitors where available, measuring S134 phosphorylation plus downstream chromatin/transcription readouts (dependency shift) [<a href="#ref-1" class="ref-link" title="Histone acetyltransferase KAT6A - Homo sapiens (Human)">1</a>].</li><li>Chromatin targeting/output: KAT6A CUT&amp;RUN/CUT&amp;Tag (occupancy), and histone acetylation readouts relevant to KAT6A function (global and promoter-focused) with RNA-seq for transcriptional consequences (phenotype linkage) [<a href="#ref-1" class="ref-link" title="Histone acetyltransferase KAT6A - Homo sapiens (Human)">1</a>, <a href="#ref-2" class="ref-link" title="The histone acetyltransferase KAT6A is recruited to unmethylated CpG islands via a DNA binding winged helix domain">2</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Confirm comparable KAT6A protein abundance across genotypes (or explicitly model altered stability as an outcome) to avoid misattributing occupancy changes to expression differences [<a href="#ref-1" class="ref-link" title="Histone acetyltransferase KAT6A - Homo sapiens (Human)">1</a>].</li><li>Use kinase-dead controls or orthogonal kinase perturbations (EIF2AK4 vs ULK1) to distinguish direct S134 kinase dependency from indirect stress effects [<a href="#ref-1" class="ref-link" title="Histone acetyltransferase KAT6A - Homo sapiens (Human)">1</a>].</li><li>Include nearby-site control mutants (e.g., S132A) to distinguish effects of the created S134 site from pre-existing phosphosites in the same region [<a href="#ref-5" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">5</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>Because S134 is a created site, phospho-specific antibodies may not exist; targeted MS is the most direct initial readout, followed by custom antibody generation if needed [<a href="#ref-7" class="ref-link" title="UniProtKB/Swiss-Prot variant VAR_047548 (Q92794: p.Leu134Ser)">7</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>No provided literature directly links KAT6A L134S to altered phosphorylation, kinase usage, or functional outcomes; all phosphorylation consequences are predictions requiring direct measurement at S134 [<a href="#ref-7" class="ref-link" title="UniProtKB/Swiss-Prot variant VAR_047548 (Q92794: p.Leu134Ser)">7</a>].</li><li>Kinase events are model-based specificity rewiring signals, not evidence that EIF2AK4/ULK1/IKBKE phosphorylate KAT6A in vivo; the kinase–substrate relationships must be experimentally validated [<a href="#ref-5" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">5</a>].</li><li>The mechanistic link from an N-terminal phosphosite to KAT6A chromatin targeting/stability is plausible but not established for this specific region in the provided sources and requires dedicated structure/function assays [<a href="#ref-2" class="ref-link" title="The histone acetyltransferase KAT6A is recruited to unmethylated CpG islands via a DNA binding winged helix domain">2</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>KAT6A</span><span class='chip'>EIF2AK4</span><span class='chip'>ULK1</span><span class='chip'>IKBKE</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;brain&#x27; and cell_type in [&#x27;glutamatergic neuron&#x27;,&#x27;GABAergic neuron&#x27;] and disease == &#x27;cognitive disorder&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;brain&#x27; and cell_type in [&#x27;glutamatergic neuron&#x27;,&#x27;GABAergic neuron&#x27;] and disease == &#x27;normal&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>EIF2AK4</td><td>+0.168</td><td>0.323</td><td>25.1</td><td>2.54 &times; 10<sup>&minus;2</sup></td><td>3.77 &times; 10<sup>&minus;2</sup></td></tr><tr><td>ULK1</td><td>+0.143</td><td>0.338</td><td>24.7</td><td>2.58 &times; 10<sup>&minus;2</sup></td><td>3.77 &times; 10<sup>&minus;2</sup></td></tr><tr><td>KAT6A</td><td>+0.187</td><td>0.239</td><td>22.5</td><td>2.83 &times; 10<sup>&minus;2</sup></td><td>3.77 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><div class='barrier'>Non-significant (p ≥ 0.05)</div><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>IKBKE</td><td>+0.009</td><td>0.204</td><td>6.6</td><td>9.59 &times; 10<sup>&minus;2</sup></td><td>9.59 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><p>Brain neurons (glutamatergic + GABAergic) cognitive disorder vs normal; n_cells: disease=3171, normal=1,574,257</p><h5>Mechanistic expectations</h5><p>Hypothesis posits KAT6A L134S creates an S134 phospho-switch addressed by stress kinases (EIF2AK4/ULK1, ±IKBKE), dampening KAT6A HAT programs; PTM-centric mechanism does not stipulate specific mRNA up/down directions for KAT6A or kinases</p><h5>Observed results</h5><p>EIF2AK4 ↑ (logFC=+0.168, d=0.323, q=0.038); ULK1 ↑ (logFC=+0.143, d=0.338, q=0.038); KAT6A ↑ (logFC=+0.187, d=0.239, q=0.038); IKBKE ~no change (logFC=+0.009, d=0.204, q=0.096)</p><h5>Alignment assessment</h5><p>Coordinated upregulation of EIF2AK4 and ULK1 in disease neurons is contextually consistent with a stress-kinase milieu that could engage an S134 phospho-switch; KAT6A mRNA is also modestly higher (possibly compensatory) while IKBKE shows minimal change; however, because the mechanism is PTM-driven and does not predict transcript-level directions, these RNA changes do not directly test the phosphodegron or HAT dampening</p><h5>Conclusion</h5><ul><li>VERDICT = UNINFORMATIVE</li><li>The data show modest, significant upregulation of two implicated kinases and KAT6A in cognitive-disorder neurons, suggesting a permissive context but not a mechanistic confirmation; confidence = low (PTM-only mechanism; proxy disease label; multi-cell-type aggregation).</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://www.uniprot.org/uniprotkb/Q92794/entry' target='_blank' rel='noopener'>Histone acetyltransferase KAT6A - Homo sapiens (Human)</a></p><p class='muted'>UniProt entry describing KAT6A protein function, histone acetyltransferase activity, and curated annotations.</p><p class='muted' style='margin-top:6px'>ID: <code>UniProtQ92794</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://academic.oup.com/nar/article/51/2/574/6946999' target='_blank' rel='noopener'>The histone acetyltransferase KAT6A is recruited to unmethylated CpG islands via a DNA binding winged helix domain</a></p><p class='muted'>Demonstrates that KAT6A targets unmethylated CpG islands through a winged-helix DNA-binding domain, informing promoter targeting and chromatin regulation.</p><p class='muted' style='margin-top:6px'>ID: <code>NAR2023KAT6A_WHD</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/36672906/' target='_blank' rel='noopener'>What Have We Learned from Patients Who Have Arboleda-Tham Syndrome Due to a De Novo KAT6A Pathogenic Variant with Impaired Histone Acetyltransferase Function?</a></p><p class='muted'>Review of clinical phenotypes and molecular mechanisms associated with KAT6A syndrome.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID36672906</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://www.mdpi.com/2673-8856/5/2/21' target='_blank' rel='noopener'>Research Themes in KAT6A Syndrome: A Scoping Review</a></p><p class='muted'>Scoping review summarizing clinical and research themes for KAT6A syndrome.</p><p class='muted' style='margin-top:6px'>ID: <code>MDPI2024KAT6AScoping</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://europepmc.org/article/med/32008039' target='_blank' rel='noopener'>EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes</a></p><p class='muted'>Describes the EPSD database containing experimentally identified phosphorylation sites used for site evidence.</p><p class='muted' style='margin-top:6px'>ID: <code>EPSD2020</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://epsd.biocuckoo.cn/' target='_blank' rel='noopener'>EPSD: Eukaryotic Phosphorylation Sites Database</a></p><p class='muted'>Primary portal for querying experimentally supported phosphorylation sites.</p><p class='muted' style='margin-top:6px'>ID: <code>EPSDwebsite</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://web.expasy.org/variant_pages/VAR_047548.html' target='_blank' rel='noopener'>UniProtKB/Swiss-Prot variant VAR_047548 (Q92794: p.Leu134Ser)</a></p><p class='muted'>Variant page noting the KAT6A p.Leu134Ser substitution and cross-references.</p><p class='muted' style='margin-top:6px'>ID: <code>UniProtVAR047548</code></p></article><article class='card' id='ref-8'><p><strong>[8]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC7058023/' target='_blank' rel='noopener'>Jumping translocations of 1q in donor cell-derived myelodysplastic syndrome (article)</a></p><p class='muted'>Includes a variant table listing KAT6A p.L134S (rs3824276) among called variants in a cancer genomic context.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC7058023</code></p></article><article class='card' id='ref-9'><p><strong>[9]</strong> <a href='https://www.bibliome.ai/hg19/variant/8-41906095-A-G' target='_blank' rel='noopener'>KAT6A c.401T&gt;C (p.L134S) variant page</a></p><p class='muted'>Aggregated variant information noting c.401T&gt;C; p.L134S and rs3824276 cross-references.</p><p class='muted' style='margin-top:6px'>ID: <code>BibliomeL134S</code></p></article><article class='card' id='ref-10'><p><strong>[10]</strong> <a href='https://cis.hku.hk/CR2Cancer/browse.php?gene=KAT6A' target='_blank' rel='noopener'>CR2Cancer: KAT6A gene page</a></p><p class='muted'>Cancer-centric resource summarizing KAT6A gene information and alterations.</p><p class='muted' style='margin-top:6px'>ID: <code>CR2CancerKAT6A</code></p></article><article class='card' id='ref-11'><p><strong>[11]</strong> <a href='https://www.phosphosite.org/' target='_blank' rel='noopener'>PhosphoSitePlus</a></p><p class='muted'>Comprehensive PTM database frequently used for phosphorylation site annotations.</p><p class='muted' style='margin-top:6px'>ID: <code>PhosphoSitePlus</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

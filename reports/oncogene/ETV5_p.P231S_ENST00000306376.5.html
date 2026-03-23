@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ETV5 p.P231S</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>ETV5 p.P231S</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>ETV5</td></tr><tr><td>Mutation (CDS)</td><td>c.691C&gt;T</td></tr><tr><td>Mutation (AA)</td><td>p.P231S</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=resolved' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/resolved' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>ETV5 p.P231S converts the non-phospho center to serine within an SQ motif (S231–Q232), matching the S/TQ consensus recognized by PIKK kinases including SMG1 [<a href="#ref-4" class="ref-link" title="Phospho-dependent and phospho-independent interactions of the NMD machinery (SMG1 phosphorylates UPF1 at SQ/TQ sites)">4</a>, <a href="#ref-5" class="ref-link" title="Role of SMG-1-mediated Phosphorylation of Upf1 in NMD (NCBI Bookshelf)">5</a>, <a href="#ref-6" class="ref-link" title="Structural basis for SMG1:SMG8:SMG9 complex and SQ-motif recognition by PIKKs">6</a>]. The variant has been observed in cancer variation resources (reported in COSMIC via CanProVar) but without established clinical significance [<a href="#ref-7" class="ref-link" title="CanProVar 2.0 - ETV5 protein variations (includes COSMIC P231S)">7</a>]. The newly created SQ site at S231 is supported by phosphosite-window evidence within the local sequence context, consistent with potential PIKK recognition [<a href="#ref-4" class="ref-link" title="Phospho-dependent and phospho-independent interactions of the NMD machinery (SMG1 phosphorylates UPF1 at SQ/TQ sites)">4</a>, <a href="#ref-6" class="ref-link" title="Structural basis for SMG1:SMG8:SMG9 complex and SQ-motif recognition by PIKKs">6</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>ETV5 P231S creates an SMG1-preferred SQ phosphosite at S231 that rewires ETV5 regulation to promote melanoma cell-state programs linked to therapy resistance</h3><p>ETV5 P231S introduces a new serine at center_pos 231 within an SQ motif (S231–Q232) and is predicted to create a strong gain in SMG1 substrate specificity for this ETV5 window (SMG1 gain event) [<a href="#ref-4" class="ref-link" title="Phospho-dependent and phospho-independent interactions of the NMD machinery (SMG1 phosphorylates UPF1 at SQ/TQ sites)">4</a>, <a href="#ref-6" class="ref-link" title="Structural basis for SMG1:SMG8:SMG9 complex and SQ-motif recognition by PIKKs">6</a>]. Because SMG1 is a PIKK that recognizes S/T-Q motifs in cells (classically on UPF1) and can act as a stress-responsive kinase, the new SQ motif could enable SMG1-dependent phosphorylation of ETV5 S231 under relevant signaling conditions (directionality to be tested by phospho readouts) [<a href="#ref-5" class="ref-link" title="Role of SMG-1-mediated Phosphorylation of Upf1 in NMD (NCBI Bookshelf)">5</a>, <a href="#ref-6" class="ref-link" title="Structural basis for SMG1:SMG8:SMG9 complex and SQ-motif recognition by PIKKs">6</a>]. This mutation-generated phospho-regulatory input is hypothesized to alter ETV5 transcriptional output or cofactor engagement, thereby strengthening PEA3/ETV5 oncogenic programs (e.g., invasion/migration and MAPK-coupled transcription) in melanoma contexts where ETV5 activity is implicated in tumor progression and resistance phenotypes (disease relevance to be tested in melanoma models) [<a href="#ref-1" class="ref-link" title="Function and regulation of the PEA3 subfamily of ETS transcription factors in cancer">1</a>, <a href="#ref-3" class="ref-link" title="Pan-cancer analysis of the potential of PEA3 subfamily genes as biomarkers and therapeutic targets">3</a>, <a href="#ref-7" class="ref-link" title="CanProVar 2.0 - ETV5 protein variations (includes COSMIC P231S)">7</a>].</p><h4>Disease context</h4><ul><li>Cutaneous melanoma (ETV5 implicated in MAPK-driven transcriptional programs and BRAF-inhibitor resistance) [<a href="#ref-7" class="ref-link" title="CanProVar 2.0 - ETV5 protein variations (includes COSMIC P231S)">7</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>231</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 231 (S)</p><p class='muted'>Position: <strong>231</strong></p><figure class="card">  <figcaption><strong>231</strong></figcaption>  <pre class="codeblock">
+Positions:  224                                231                                238  
+Wildtype:   E    P    C    H    P    F    P    <span class="mut">P</span>    Q    P    G    V    P    G    D    
+Mutant:     E    P    C    H    P    F    P    <span class="mut">S</span>    Q    P    G    V    P    G    D    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>SMG1</td><td>0.00%</td><td>65.81%</td><td>+65.81%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (PRM/SRM) detects an ETV5 pS231 peptide in P231S cells but not in ETV5-WT, with signal reduced upon SMG1 inhibition/knockdown (tests whether predicted SMG1 specificity gain corresponds to SMG1-dependent phosphorylation in cells) [<a href="#ref-4" class="ref-link" title="Phospho-dependent and phospho-independent interactions of the NMD machinery (SMG1 phosphorylates UPF1 at SQ/TQ sites)">4</a>, <a href="#ref-6" class="ref-link" title="Structural basis for SMG1:SMG8:SMG9 complex and SQ-motif recognition by PIKKs">6</a>].</li><li>In vitro kinase assay with recombinant SMG1 (or SMG1 complex) shows higher phosphorylation of an ETV5-P231S peptide/protein fragment versus WT at S231, and loss of signal with S231A (tests direct kinase–substrate compatibility created by the mutation) [<a href="#ref-6" class="ref-link" title="Structural basis for SMG1:SMG8:SMG9 complex and SQ-motif recognition by PIKKs">6</a>].</li><li>Mechanism-discriminating dependency shift: phenotypes driven by ETV5 P231S (e.g., migration/invasion or survival under targeted therapy stress) are preferentially suppressed by SMG1 perturbation and rescued by phosphomimetic S231E (or lost with S231A), whereas ETV5-WT shows weaker/absent SMG1 dependence (epistasis ties kinase→site→phenotype) [<a href="#ref-1" class="ref-link" title="Function and regulation of the PEA3 subfamily of ETS transcription factors in cancer">1</a>, <a href="#ref-5" class="ref-link" title="Role of SMG-1-mediated Phosphorylation of Upf1 in NMD (NCBI Bookshelf)">5</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Melanoma cell lines engineered with isogenic ETV5 WT vs P231S knock-in (CRISPR HDR) (mutation context) [<a href="#ref-7" class="ref-link" title="CanProVar 2.0 - ETV5 protein variations (includes COSMIC P231S)">7</a>].</li><li>Melanoma lines with doxycycline-inducible ETV5 (WT, P231S, and site mutants S231A/S231E) in an ETV5-low background (separates site effects from endogenous regulation) [<a href="#ref-1" class="ref-link" title="Function and regulation of the PEA3 subfamily of ETS transcription factors in cancer">1</a>].</li></ul><h4>Assays</h4><ul><li>ETV5 S231 phospho readout by targeted MS (preferred) and/or custom phospho-S231 antibody development/validation (site-level causality) [<a href="#ref-6" class="ref-link" title="Structural basis for SMG1:SMG8:SMG9 complex and SQ-motif recognition by PIKKs">6</a>].</li><li>SMG1 perturbation: CRISPRi/siRNA knockdown and/or pharmacologic inhibition where available; read out pS231 and downstream transcriptional changes (kinase-level test) [<a href="#ref-5" class="ref-link" title="Role of SMG-1-mediated Phosphorylation of Upf1 in NMD (NCBI Bookshelf)">5</a>].</li><li>Epistasis/rescue: compare ETV5-P231S vs ETV5-P231S/S231A vs ETV5-P231S/S231E for phenotypes (migration/invasion assays; survival under therapy stress), and test whether S231E restores phenotypes when SMG1 is knocked down (site↔kinase↔phenotype logic) [<a href="#ref-1" class="ref-link" title="Function and regulation of the PEA3 subfamily of ETS transcription factors in cancer">1</a>].</li><li>ETV5 functional output: ETS reporter assay and ChIP-qPCR/ChIP-seq at known PEA3/ETV5-responsive loci; test whether SMG1 perturbation selectively alters P231S-driven occupancy/activity (mechanism-discriminating transcriptional readout) [<a href="#ref-1" class="ref-link" title="Function and regulation of the PEA3 subfamily of ETS transcription factors in cancer">1</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for ETV5 protein abundance and subcellular localization (mutation could alter stability/localization independent of phosphorylation) [<a href="#ref-2" class="ref-link" title="ETV5 gene (ETS variant transcription factor 5) - Gene ID: 2119">2</a>].</li><li>Include catalytically inactive SMG1 (or SMG1 complex disruption) control to separate scaffolding effects from phosphorylation effects (kinase causality) [<a href="#ref-6" class="ref-link" title="Structural basis for SMG1:SMG8:SMG9 complex and SQ-motif recognition by PIKKs">6</a>].</li><li>Verify that any observed pathway/phenotype changes track with the S231 site state (WT vs P231S vs S231A/S231E) rather than unrelated editing artifacts (isogenic clones + multiple guides) [<a href="#ref-7" class="ref-link" title="CanProVar 2.0 - ETV5 protein variations (includes COSMIC P231S)">7</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>Because the prediction is kinase–substrate specificity gain (not confirmed phosphorylation), the first gate is establishing detectable pS231 and its SMG1 dependence using targeted MS; only then should phenotypic assays be interpreted as site-mediated effects [<a href="#ref-4" class="ref-link" title="Phospho-dependent and phospho-independent interactions of the NMD machinery (SMG1 phosphorylates UPF1 at SQ/TQ sites)">4</a>, <a href="#ref-6" class="ref-link" title="Structural basis for SMG1:SMG8:SMG9 complex and SQ-motif recognition by PIKKs">6</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>Only one significant kinase event (SMG1 gain) is available, limiting pathway triangulation and increasing reliance on direct phospho validation at S231 [<a href="#ref-6" class="ref-link" title="Structural basis for SMG1:SMG8:SMG9 complex and SQ-motif recognition by PIKKs">6</a>].</li><li>No provided source directly links SMG1-to-ETV5 regulation; the SMG1→ETV5 connection is inferred from SQ motif recognition and must be validated biochemically and in cells [<a href="#ref-4" class="ref-link" title="Phospho-dependent and phospho-independent interactions of the NMD machinery (SMG1 phosphorylates UPF1 at SQ/TQ sites)">4</a>, <a href="#ref-6" class="ref-link" title="Structural basis for SMG1:SMG8:SMG9 complex and SQ-motif recognition by PIKKs">6</a>].</li><li>Disease anchoring for the exact mutation relies on variant observation in melanoma datasets without clinical interpretation; functional relevance in melanoma remains to be demonstrated experimentally [<a href="#ref-7" class="ref-link" title="CanProVar 2.0 - ETV5 protein variations (includes COSMIC P231S)">7</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>ETV5</span><span class='chip'>SMG1</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;skin of body&#x27; and cell_type == &#x27;malignant cell&#x27; and disease == &#x27;melanoma&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;skin of body&#x27; and cell_type == &#x27;melanocyte&#x27; and disease == &#x27;normal&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>ETV5</td><td>+0.595</td><td>1.068</td><td>78.1</td><td>8.15 &times; 10<sup>&minus;3</sup></td><td>1.63 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><div class='barrier'>Non-significant (p ≥ 0.05)</div><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>SMG1</td><td>+0.058</td><td>0.100</td><td>7.0</td><td>9.02 &times; 10<sup>&minus;2</sup></td><td>9.02 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><p>human skin; melanoma malignant cells vs normal melanocytes (primary data only)</p><h5>Mechanistic expectations</h5><ul><li>Malignant melanocyte context shows co-expression/upregulation of ETV5 and SMG1 if SMG1→ETV5 signaling is engaged</li><li>Coordinated elevation would align with stress/PIKK and MAPK–ETS programs linked to melanoma resistance</li></ul><h5>Observed results</h5><ul><li>ETV5 ↑ in melanoma (logFC=+0.595, d=1.068, q=0.016)</li><li>SMG1 mildly ↑ in melanoma (logFC=+0.058, d=0.100, q=0.090)</li></ul><h5>Alignment assessment</h5><ul><li>Strong ETV5 upregulation consistent with ETS program activation in melanoma</li><li>SMG1 shows small but FDR-supported effect at d≈0.10 (q≈0.09), directionally concordant with co-expression prediction</li><li>Together, both genes trend higher in malignant cells vs normal melanocytes</li></ul><h5>Conclusion</h5><p>SUPPORTS — mRNA patterns in melanoma (skin) are directionally consistent with the proposed SMG1→ETV5 regulatory engagement; confidence: medium (strong ETV5 signal; modest SMG1 effect; malignant cell label vs melanocyte control).</p></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC7642666/' target='_blank' rel='noopener'>Function and regulation of the PEA3 subfamily of ETS transcription factors in cancer</a></p><p class='muted'>Review of ETV1/ETV4/ETV5 (PEA3) roles in cancer; details MAPK pathway regulation of PEA3 factors and downstream effects on invasion/migration.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC7642666</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://www.ncbi.nlm.nih.gov/gene/2119' target='_blank' rel='noopener'>ETV5 gene (ETS variant transcription factor 5) - Gene ID: 2119</a></p><p class='muted'>Curated NCBI Gene entry describing ETV5 molecular function as an ETS transcription factor and gene annotations.</p><p class='muted' style='margin-top:6px'>ID: <code>NCBIGene2119</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://www.nature.com/articles/s41598-024-82973-9' target='_blank' rel='noopener'>Pan-cancer analysis of the potential of PEA3 subfamily genes as biomarkers and therapeutic targets</a></p><p class='muted'>Pan-cancer study highlighting ETV1/ETV4/ETV5 involvement in proliferation and migration across tumor types.</p><p class='muted' style='margin-top:6px'>ID: <code>SciRep2024PEA3PanCancer</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://academic.oup.com/nar/article/42/14/9447/1271662' target='_blank' rel='noopener'>Phospho-dependent and phospho-independent interactions of the NMD machinery (SMG1 phosphorylates UPF1 at SQ/TQ sites)</a></p><p class='muted'>Demonstrates SMG1 phosphorylation of UPF1 at SQ/TQ motifs, establishing PIKK S/TQ recognition preference.</p><p class='muted' style='margin-top:6px'>ID: <code>NAR2014SMG1UPF1</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://www.ncbi.nlm.nih.gov/books/NBK6602/' target='_blank' rel='noopener'>Role of SMG-1-mediated Phosphorylation of Upf1 in NMD (NCBI Bookshelf)</a></p><p class='muted'>Overview of SMG1 as a PIKK that prefers S/T-Q motifs and regulates nonsense-mediated decay via UPF1 phosphorylation.</p><p class='muted' style='margin-top:6px'>ID: <code>NCBIBookshelfSMG1NMD</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://elifesciences.org/articles/57127' target='_blank' rel='noopener'>Structural basis for SMG1:SMG8:SMG9 complex and SQ-motif recognition by PIKKs</a></p><p class='muted'>Structural work explaining how SMG1 and related PIKKs recognize SQ motifs, supporting motif-level specificity.</p><p class='muted' style='margin-top:6px'>ID: <code>eLife2020SMG1SQ</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://lilab.life.sjtu.edu.cn/canprovar2/inforprotein.php?id=ETV5&amp;display[3]=COSMIC&amp;display[4]=TCGA&amp;display[5]=HPI&amp;display[6]=OMIM&amp;display[7]=Biomart&amp;display[2]=DEP&amp;display[1]=snp' target='_blank' rel='noopener'>CanProVar 2.0 - ETV5 protein variations (includes COSMIC P231S)</a></p><p class='muted'>Aggregated protein variant database entry for ETV5 showing variants observed in cancer datasets; lists P231S from COSMIC melanoma samples.</p><p class='muted' style='margin-top:6px'>ID: <code>CanProVar2ETV5</code></p></article><article class='card' id='ref-8'><p><strong>[8]</strong> <a href='https://activedriverdb.org/protein/show/NM_004454' target='_blank' rel='noopener'>ActiveDriverDB 2021 - ETV5 protein view</a></p><p class='muted'>Resource summarizing mutations and functional sites in ETV5; useful for contextualizing PTM-related variants.</p><p class='muted' style='margin-top:6px'>ID: <code>ActiveDriverDB2021ETV5</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RET p.A680T</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>RET p.A680T</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>RET</td></tr><tr><td>Mutation (CDS)</td><td>c.2038G&gt;A</td></tr><tr><td>Mutation (AA)</td><td>p.A680T</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=P07949' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/P07949' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>RET p.A680T lies in the juxtamembrane-proximal region near Y687, an established RET autophosphorylation site that contributes to catalytic activation and signaling adaptor recruitment [<a href="#ref-1" class="ref-link" title="RET Functions as a Dual-Specificity Kinase that Requires Allosteric Inputs from Juxtamembrane Elements">1</a>, <a href="#ref-2" class="ref-link" title="RET Receptor Tyrosine Kinase: Role in Neurodegeneration, Obesity and Cancer">2</a>]. Recent precision oncology reviews note that the functional effect of p.A680T has not been demonstrated, and its clinical significance remains unclear [<a href="#ref-5" class="ref-link" title="Precision oncology for RET-related tumors">5</a>]. The region contains known phosphosites (including Y687) relevant to signal initiation from RET [<a href="#ref-1" class="ref-link" title="RET Functions as a Dual-Specificity Kinase that Requires Allosteric Inputs from Juxtamembrane Elements">1</a>, <a href="#ref-2" class="ref-link" title="RET Receptor Tyrosine Kinase: Role in Neurodegeneration, Obesity and Cancer">2</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>RET A680T creates a de novo T680 motif predicted to gain AKT/PDK1/SGK substrate specificity, enabling PI3K–AKT feed-forward tuning of oncogenic RET signaling in MEN2/MTC contexts</h3><p>RET p.A680T introduces a new juxtamembrane phospho-acceptor at center_pos 680 (T680) adjacent to the functionally important juxtamembrane segment that modulates RET activation (including nearby Y687) [<a href="#ref-1" class="ref-link" title="RET Functions as a Dual-Specificity Kinase that Requires Allosteric Inputs from Juxtamembrane Elements">1</a>, <a href="#ref-2" class="ref-link" title="RET Receptor Tyrosine Kinase: Role in Neurodegeneration, Obesity and Cancer">2</a>]. At this new site, the mutation is predicted to rewire kinase–substrate specificity with gains for AGC-family kinases including AKT1/2/3 and PDPK1 (PDK1) and for SGK1 (all direction=gain), potentially creating a PI3K–AKT-responsive phosphorylation node on RET rather than changing RET catalytic activity directly [<a href="#ref-5" class="ref-link" title="Precision oncology for RET-related tumors">5</a>]. Because RET oncogenic transformation and survival phenotypes can depend on PI3K/AKT pathway activation in RET-driven models, a new AKT/PDK1/SGK-compatible phosphosite in RET’s juxtamembrane region could provide a feed-forward mechanism that stabilizes adaptor engagement or receptor signaling competency (to be tested by phospho-readouts at T680) [<a href="#ref-7" class="ref-link" title="Transforming ability of MEN2A-RET requires activation of the phosphatidylinositol 3-kinase/AKT signaling pathway.">7</a>].</p><h4>Disease context</h4><ul><li>Medullary thyroid carcinoma (MTC) and MEN2-associated neoplasia where RET-driven PI3K/AKT signaling contributes to transforming phenotypes [<a href="#ref-4" class="ref-link" title="Results and Clinical Interpretation of Germline RET Analysis in a Large Cohort of Medullary Thyroid Carcinoma">4</a>, <a href="#ref-7" class="ref-link" title="Transforming ability of MEN2A-RET requires activation of the phosphatidylinositol 3-kinase/AKT signaling pathway.">7</a>]</li><li>RET-altered tumors broadly (precision oncology setting) [<a href="#ref-5" class="ref-link" title="Precision oncology for RET-related tumors">5</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>680</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 680 (T)</p><p class='muted'>Position: <strong>680</strong></p><figure class="card">  <figcaption><strong>680</strong></figcaption>  <pre class="codeblock">
+Positions:  673                                680                                687  
+Wildtype:   E    M    T    F    R    R    P    <span class="mut">A</span>    Q    A    F    P    V    S    Y    
+Mutant:     E    M    T    F    R    R    P    <span class="mut">T</span>    Q    A    F    P    V    S    Y    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>SGK1</td><td>0.00%</td><td>80.25%</td><td>+80.25%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>AKT3</td><td>0.00%</td><td>73.96%</td><td>+73.96%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>PDPK1</td><td>0.00%</td><td>72.32%</td><td>+72.32%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>AKT1</td><td>0.00%</td><td>72.25%</td><td>+72.25%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>AKT2</td><td>0.00%</td><td>67.88%</td><td>+67.88%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics or a custom phospho-specific antibody detects inducible phosphorylation at RET T680 in A680T (but not WT A680) cells; directionality and stimulus dependence (e.g., GDNF ligand vs. oncogenic activation) are measured rather than assumed [<a href="#ref-2" class="ref-link" title="RET Receptor Tyrosine Kinase: Role in Neurodegeneration, Obesity and Cancer">2</a>, <a href="#ref-5" class="ref-link" title="Precision oncology for RET-related tumors">5</a>].</li><li>Pharmacologic or genetic inhibition of AKT or PDPK1 reduces the T680 phospho-signal preferentially in A680T-expressing cells, consistent with the predicted AKT/PDK1 specificity gain at this site (discriminating from purely RET-autokinase-driven effects) [<a href="#ref-7" class="ref-link" title="Transforming ability of MEN2A-RET requires activation of the phosphatidylinositol 3-kinase/AKT signaling pathway.">7</a>].</li><li>A680T increases dependence on PI3K–AKT pathway activity for downstream survival/transforming readouts (e.g., growth factor withdrawal survival or soft agar growth), and this dependency is diminished by preventing phosphorylation at 680 (T680A) [<a href="#ref-7" class="ref-link" title="Transforming ability of MEN2A-RET requires activation of the phosphatidylinositol 3-kinase/AKT signaling pathway.">7</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>HEK293 or NIH3T3 engineered to express RET WT vs RET A680T at matched levels (plus kinase-dead RET control) [<a href="#ref-1" class="ref-link" title="RET Functions as a Dual-Specificity Kinase that Requires Allosteric Inputs from Juxtamembrane Elements">1</a>].</li><li>RET-altered thyroid cancer or MTC model systems where RET signaling is relevant, using add-back of RET WT/A680T constructs [<a href="#ref-2" class="ref-link" title="RET Receptor Tyrosine Kinase: Role in Neurodegeneration, Obesity and Cancer">2</a>, <a href="#ref-4" class="ref-link" title="Results and Clinical Interpretation of Germline RET Analysis in a Large Cohort of Medullary Thyroid Carcinoma">4</a>].</li></ul><h4>Assays</h4><ul><li>Site causality: generate RET A680T+T680A (phospho-null) and RET A680T+T680E (phosphomimetic) to test whether 680 phosphorylation is required/sufficient for the phenotype [<a href="#ref-5" class="ref-link" title="Precision oncology for RET-related tumors">5</a>].</li><li>Phospho readout: PRM/SRM targeted MS for the peptide spanning residues 673–687 including T680, plus global p-AKT (S473/T308) and downstream markers (e.g., p-S6) to connect pathway state to site occupancy without assuming directionality a priori [<a href="#ref-2" class="ref-link" title="RET Receptor Tyrosine Kinase: Role in Neurodegeneration, Obesity and Cancer">2</a>].</li><li>Kinase dependency: acute AKT inhibitor and PDPK1 inhibitor (or CRISPRi/siRNA) with measurement of T680 phosphorylation and cellular phenotypes; include RET inhibitor as a pathway-position control [<a href="#ref-5" class="ref-link" title="Precision oncology for RET-related tumors">5</a>, <a href="#ref-7" class="ref-link" title="Transforming ability of MEN2A-RET requires activation of the phosphatidylinositol 3-kinase/AKT signaling pathway.">7</a>].</li><li>Epistasis/rescue: test whether constitutively active AKT rescues growth/survival defects of A680T+T680A (site blocked), and whether this rescue occurs without restoring T680 phosphorylation (placing T680 upstream of AKT-dependent outputs) [<a href="#ref-7" class="ref-link" title="Transforming ability of MEN2A-RET requires activation of the phosphatidylinositol 3-kinase/AKT signaling pathway.">7</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for RET expression and membrane localization across constructs to avoid artifactual signaling differences [<a href="#ref-1" class="ref-link" title="RET Functions as a Dual-Specificity Kinase that Requires Allosteric Inputs from Juxtamembrane Elements">1</a>].</li><li>Because kinase_events indicate predicted specificity (not phosphorylation abundance), measure T680 phospho-occupancy directly and under defined stimulation/inhibition conditions before interpreting functional direction [<a href="#ref-5" class="ref-link" title="Precision oncology for RET-related tumors">5</a>].</li><li>Include RET WT, RET A680T, RET A680T+T680A, and RET A680T+T680E to separate effects of the amino-acid substitution from effects of phosphorylation capability at 680 [<a href="#ref-5" class="ref-link" title="Precision oncology for RET-related tumors">5</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>T680 is de novo and may require targeted MS rather than existing antibodies; peptide immunoprecipitation followed by PRM is a practical first pass for validating the phosphosite and its kinase dependence [<a href="#ref-5" class="ref-link" title="Precision oncology for RET-related tumors">5</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>Kinase-event signals are predictions of specificity rewiring; actual kinase usage and phosphorylation stoichiometry at T680 must be empirically determined [<a href="#ref-5" class="ref-link" title="Precision oncology for RET-related tumors">5</a>].</li><li>The mechanistic link to adaptor recruitment is proposed based on juxtamembrane functional importance rather than direct evidence that T680 regulates specific docking proteins [<a href="#ref-1" class="ref-link" title="RET Functions as a Dual-Specificity Kinase that Requires Allosteric Inputs from Juxtamembrane Elements">1</a>, <a href="#ref-2" class="ref-link" title="RET Receptor Tyrosine Kinase: Role in Neurodegeneration, Obesity and Cancer">2</a>].</li><li>Disease relevance of A680T specifically remains uncertain in patients, so functional effects may be context-dependent or modest [<a href="#ref-5" class="ref-link" title="Precision oncology for RET-related tumors">5</a>, <a href="#ref-6" class="ref-link" title="Frontiers in Oncology (XML): Report noting RET p.Gln681Argfs*50 co-present with p.A680T in an MTC patient">6</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><p class='muted'>No differential-expression table was returned for this run.</p></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC5199340/' target='_blank' rel='noopener'>RET Functions as a Dual-Specificity Kinase that Requires Allosteric Inputs from Juxtamembrane Elements</a></p><p class='muted'>Defines a key role for the RET juxtamembrane segment; Y687 enhances kinase activity and S909 is a dual-specificity autophosphorylation site. Establishes mechanistic importance of Y687 and activation-loop serine in RET signaling.</p><p class='muted' style='margin-top:6px'>ID: <code>PlazaMenacho2016CellRep</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://www.mdpi.com/1422-0067/21/19/7108' target='_blank' rel='noopener'>RET Receptor Tyrosine Kinase: Role in Neurodegeneration, Obesity and Cancer</a></p><p class='muted'>Review of RET biology, autophosphorylation sites (e.g., Y687, Y900/905, Y1015, Y1062), and downstream pathways including MAPK and PI3K/AKT; discusses roles in disease.</p><p class='muted' style='margin-top:6px'>ID: <code>RunebergRoos2020IJMS</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://www.elsevier.es/en-revista-clinics-22-articulo-the-hirschsprung-smultiple-endocrine-neoplasia-connection-S1807593222023985' target='_blank' rel='noopener'>The Hirschsprung’s–multiple endocrine neoplasia connection</a></p><p class='muted'>Summarizes co-segregation and shared genetic basis of Hirschsprung disease and MEN2/FMTC via RET.</p><p class='muted' style='margin-top:6px'>ID: <code>Clinics2022HSCRMEN2</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://www.mdpi.com/2072-6694/12/11/3268' target='_blank' rel='noopener'>Results and Clinical Interpretation of Germline RET Analysis in a Large Cohort of Medullary Thyroid Carcinoma</a></p><p class='muted'>Large cohort study and review of germline RET variants in MTC; outlines clinical implications of RET testing.</p><p class='muted' style='margin-top:6px'>ID: <code>Cancers2020RETgermline</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC9449844/' target='_blank' rel='noopener'>Precision oncology for RET-related tumors</a></p><p class='muted'>Review of RET alterations in cancer and targeted therapies; notes that functional impact of p.A680T has not been demonstrated.</p><p class='muted' style='margin-top:6px'>ID: <code>Subbiah2022PrecisionOncologyRET</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2022.992636/xml/nlm' target='_blank' rel='noopener'>Frontiers in Oncology (XML): Report noting RET p.Gln681Argfs*50 co-present with p.A680T in an MTC patient</a></p><p class='muted'>Mentions co-occurrence of a RET frameshift variant with p.A680T in an MTC patient; does not establish independent pathogenicity for p.A680T.</p><p class='muted' style='margin-top:6px'>ID: <code>FrontOnc2022MTC_A680Tmention</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/10651611/' target='_blank' rel='noopener'>Transforming ability of MEN2A-RET requires activation of the phosphatidylinositol 3-kinase/AKT signaling pathway.</a></p><p class='muted' style='margin-top:6px'>ID: <code>PMID_10651611_JBC_RET_PI3K_AKT</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

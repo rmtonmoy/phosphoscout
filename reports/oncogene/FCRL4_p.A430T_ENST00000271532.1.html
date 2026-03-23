@@ -1,0 +1,136 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FCRL4 p.A430T</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>FCRL4 p.A430T</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>FCRL4</td></tr><tr><td>Mutation (CDS)</td><td>c.1288G&gt;A</td></tr><tr><td>Mutation (AA)</td><td>p.A430T</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=Q96PJ5' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/Q96PJ5' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>FCRL4 p.A430T (c.1288G&gt;A) occurs in the proximal cytoplasmic region downstream of the transmembrane domain of FCRL4 [<a href="#ref-7" class="ref-link" title="FCRL4 - Fc receptor-like protein 4 (UniProt entry Q96PJ5)">7</a>]. Within the mutation-centered 29-mer, evidence-supported phospho-acceptor sites include S425, S436, and S437 cataloged in the EPSD resource [<a href="#ref-6" class="ref-link" title="EPSD 2.0: An updated database of protein phosphorylation sites across eukaryotic species">6</a>]. The A430T substitution introduces a threonine at position 430, creating a potential new phospho-acceptor in a solvent-accessible segment adjacent to known serine phosphosites [<a href="#ref-6" class="ref-link" title="EPSD 2.0: An updated database of protein phosphorylation sites across eukaryotic species">6</a>]. FCRL4’s inhibitory role in BCR signaling and IgA binding contextualize potential functional consequences of altered phosphorylation in this cytoplasmic region [<a href="#ref-1" class="ref-link" title="The inhibitory potential of Fc receptor homolog 4 on memory B cells">1</a>, <a href="#ref-2" class="ref-link" title="Of ITIMs, ITAMs and ITAMis, revisiting Immunoglobulin Fc Receptor signaling">2</a>, <a href="#ref-3" class="ref-link" title="Human FcRL4 and FcRL5 are receptors for IgA and IgG">3</a>, <a href="#ref-4" class="ref-link" title="Characterization of human FCRL4-positive B cells">4</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>FCRL4 A430T creates a novel T430 phospho-switch that biases FCRL4 toward clathrin-mediated internalization, indirectly reducing ITIM-dependent BCR inhibition in mucosal memory B cells</h3><h4>Disease context</h4><ul><li>Mucosal immune dysregulation with expansion/activation-state shifts of FCRL4+ tissue memory B cells (inference) [<a href="#ref-4" class="ref-link" title="Characterization of human FCRL4-positive B cells">4</a>]</li></ul></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>FCRL4</span><span class='chip'>AAK1</span><span class='chip'>CDK5</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;small intestine&#x27; and cell_type == &#x27;memory B cell&#x27; and disease == &#x27;Crohn disease&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;small intestine&#x27; and cell_type == &#x27;memory B cell&#x27; and disease == &#x27;normal&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>FCRL4</td><td>−0.052</td><td>−0.148</td><td>−7.3</td><td>8.68 &times; 10<sup>&minus;2</sup></td><td>2.60 &times; 10<sup>&minus;1</sup></td></tr><tr><td>AAK1</td><td>−0.006</td><td>−0.044</td><td>−2.0</td><td>2.98 &times; 10<sup>&minus;1</sup></td><td>3.44 &times; 10<sup>&minus;1</sup></td></tr><tr><td>CDK5</td><td>−0.007</td><td>−0.041</td><td>−1.7</td><td>3.44 &times; 10<sup>&minus;1</sup></td><td>3.44 &times; 10<sup>&minus;1</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><ul><li>Tissue=small intestine</li><li>Cell type=memory B cell</li><li>Comparison=Crohn disease vs normal</li><li>Genes queried=FCRL4, AAK1, CDK5</li></ul><h5>Mechanistic expectations</h5><ul><li>Hypothesis is PTM/trafficking-specific (FCRL4 A430T creates a T430 phospho-switch biasing clathrin-mediated internalization)</li><li>mRNA shifts are not required but supportive patterns could include higher FCRL4 or clathrin-pathway kinases (e.g., AAK1, CDK5) in mucosal memory B cells during disease</li></ul><h5>Observed results</h5><ul><li>FCRL4: logFC=-0.052, d=-0.148, q=0.260 (lower in Crohn; small magnitude; not FDR-significant)</li><li>AAK1: logFC=-0.006, d=-0.044, q=0.344 (no meaningful change)</li><li>CDK5: logFC=-0.007, d=-0.041, q=0.344 (no meaningful change)</li><li>Cross-check (colon, UC vs normal, memory B cells): all three genes ~no change; FCRL4 logFC≈-0.0004, q≈0.98; AAK1/CDK5 small, non-significant</li></ul><h5>Alignment assessment</h5><ul><li>No non-trivial, FDR-supported up- or down-regulation of FCRL4 or the selected kinases in mucosal memory B cells</li><li>Given the post-translational, variant-specific mechanism, lack of mRNA shifts neither supports nor contradicts the hypothesis</li></ul><h5>Conclusion</h5><ul><li>Verdict=UNINFORMATIVE</li><li>Rationale: PTM/allele-specific mechanism unlikely to manifest at the transcript level; observed effects are small and not significant; no coherent transcriptional co-dysregulation pattern detected</li><li>Confidence=low (PTM-specific mechanism; scRNA lacks genotype/PTM readouts)</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/14597715/' target='_blank' rel='noopener'>The inhibitory potential of Fc receptor homolog 4 on memory B cells</a></p><p class='muted'>Demonstrates that FcRL4 uses ITIM motifs to recruit SHP-1/SHP-2 and inhibit BCR signaling in memory B cells.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID14597715</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC4621791/' target='_blank' rel='noopener'>Of ITIMs, ITAMs and ITAMis, revisiting Immunoglobulin Fc Receptor signaling</a></p><p class='muted'>Review of Fc receptor signaling highlighting roles of ITIM-containing receptors and SHP-1/SHP-2 in inhibitory pathways, including FcRL family members.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC4621791</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC3634363/' target='_blank' rel='noopener'>Human FcRL4 and FcRL5 are receptors for IgA and IgG</a></p><p class='muted'>Shows FcRL4 binds IgA and FcRL5 binds IgG, supporting immune complex–dependent regulation of human B cells.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC3634363</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC5479562/' target='_blank' rel='noopener'>Characterization of human FCRL4-positive B cells</a></p><p class='muted'>Describes phenotypic and transcriptional features of FcRL4+ B cells, emphasizing inhibitory receptor expression and tissue-like memory localization.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC5479562</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC5988966/' target='_blank' rel='noopener'>Antibodies encoded by FCRL4-bearing memory B cells</a></p><p class='muted'>Links FcRL4+ memory B cells with altered somatic mutation profiles and features associated with chronic infection–related B cell exhaustion.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC5988966</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/40581078/' target='_blank' rel='noopener'>EPSD 2.0: An updated database of protein phosphorylation sites across eukaryotic species</a></p><p class='muted'>Database resource cataloging experimentally supported phosphorylation sites across eukaryotes; used here to reference known phosphosites near the variant.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID40581078</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://www.uniprot.org/uniprotkb/Q96PJ5/entry' target='_blank' rel='noopener'>FCRL4 - Fc receptor-like protein 4 (UniProt entry Q96PJ5)</a></p><p class='muted'>Curated protein entry providing domain architecture (Ig-like domains, transmembrane region, cytoplasmic tail) and functional annotations for FCRL4.</p><p class='muted' style='margin-top:6px'>ID: <code>UniProtQ96PJ5</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

@@ -1,0 +1,132 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TMSB4X p.I35T</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>TMSB4X p.I35T</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>TMSB4X</td></tr><tr><td>Mutation (CDS)</td><td>c.104T&gt;C</td></tr><tr><td>Mutation (AA)</td><td>p.I35T</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=P62328' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/P62328' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>TMSB4X (thymosin beta-4) p.I35T lies within a C-terminal region containing annotated phosphosites at S31 and T34 and introduces a new potential phospho-acceptor at position 35 within the analyzed peptide window [<a href="#ref-5" class="ref-link" title="iPTMnet Report for P62328 (TMSB4X)">5</a>, <a href="#ref-6" class="ref-link" title="EPSD: Eukaryotic Phosphorylation Site Database">6</a>]. All three identified phosphosite windows (S31, T34, and gained T35) were solvent-accessible by an AlphaFold-based RSA check (central ±3 positions ≥ 0.1) [<a href="#ref-7" class="ref-link" title="AlphaFold Protein Structure Database: TMSB4X (P62328)">7</a>]. Functional roles of TMSB4X in cytoskeletal regulation, migration, and angiogenesis provide relevant context for potential phosphorylation-mediated effects [<a href="#ref-1" class="ref-link" title="TMSB4X - Thymosin beta-4 - Homo sapiens (Human) | UniProtKB">1</a>, <a href="#ref-2" class="ref-link" title="The actin binding site on thymosin beta4 promotes angiogenesis">2</a>, <a href="#ref-3" class="ref-link" title="Thymosin β4-Enhancing Therapeutic Efficacy of Human Adipose-Derived Stem Cells">3</a>]. Kinase-specificity outcomes are summarized per window below.</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>TMSB4X I35T creates a novel T35 phosphosite predicted to gain BMP/activin receptor kinase recognition, potentially coupling thymosin β4’s actin-sequestration module to pro-metastatic programs in diffuse-type gastric cancer (DGC) .</h3><p>The TMSB4X I35T substitution introduces a new solvent-accessible phospho-acceptor at T35 (center_pos=35) within the C-terminal region adjacent to annotated phosphosites (S31/T34) [<a href="#ref-5" class="ref-link" title="iPTMnet Report for P62328 (TMSB4X)">5</a>, <a href="#ref-6" class="ref-link" title="EPSD: Eukaryotic Phosphorylation Site Database">6</a>, <a href="#ref-7" class="ref-link" title="AlphaFold Protein Structure Database: TMSB4X (P62328)">7</a>]. Kinase–substrate specificity modeling predicts a gain of recognition at this new T35 site for TGFβ-family receptor kinases ACVR2A, ACVR1B, BMPR1A, and BMPR2 (all direction=gain) [<a href="#ref-5" class="ref-link" title="iPTMnet Report for P62328 (TMSB4X)">5</a>, <a href="#ref-6" class="ref-link" title="EPSD: Eukaryotic Phosphorylation Site Database">6</a>]. A testable consequence is that phosphorylation at T35 (to be measured directly) could modulate thymosin β4’s actin-sequestration–linked control of cytoskeletal remodeling and motility, thereby shifting migratory/anoikis-resistance phenotypes that are relevant to metastasis biology [<a href="#ref-1" class="ref-link" title="TMSB4X - Thymosin beta-4 - Homo sapiens (Human) | UniProtKB">1</a>, <a href="#ref-2" class="ref-link" title="The actin binding site on thymosin beta4 promotes angiogenesis">2</a>, <a href="#ref-3" class="ref-link" title="Thymosin β4-Enhancing Therapeutic Efficacy of Human Adipose-Derived Stem Cells">3</a>]. This mechanism is disease-relevant because thymosin β4/Tmsb4x has been identified as a promoter of diffuse-type gastric cancer metastatic fitness in in vivo models (clonogenicity and anoikis resistance), providing a plausible phenotypic endpoint for a PTM-dependent functional rewiring at the T35 region [<a href="#ref-2" class="ref-link" title="The actin binding site on thymosin beta4 promotes angiogenesis">2</a>].</p><h4>Disease context</h4><ul><li>Diffuse-type gastric cancer (metastasis/anoikis resistance) [<a href="#ref-2" class="ref-link" title="The actin binding site on thymosin beta4 promotes angiogenesis">2</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>35</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 35 (T)</p><p class='muted'>Position: <strong>35</strong></p><figure class="card">  <figcaption><strong>35</strong></figcaption>  <pre class="codeblock">
+Positions:  28                                 35                                 42   
+Wildtype:   P    L    P    S    K    E    T    <span class="mut">I</span>    E    Q    E    K    Q    A    G    
+Mutant:     P    L    P    S    K    E    T    <span class="mut">T</span>    E    Q    E    K    Q    A    G    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>ACVR2A</td><td>0.00%</td><td>76.33%</td><td>+76.33%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>BMPR1A</td><td>0.00%</td><td>72.79%</td><td>+72.79%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>BMPR2</td><td>0.00%</td><td>66.09%</td><td>+66.09%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>ACVR1B</td><td>0.00%</td><td>64.24%</td><td>+64.24%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (PRM/SRM) or an antibody-based assay detects phosphorylation at TMSB4X T35 (center_pos=35) in I35T but not WT under conditions that engage activin/BMP receptor signaling; the directionality (increase/decrease) must be established empirically by quantifying pT35 abundance [<a href="#ref-5" class="ref-link" title="iPTMnet Report for P62328 (TMSB4X)">5</a>, <a href="#ref-6" class="ref-link" title="EPSD: Eukaryotic Phosphorylation Site Database">6</a>].</li><li>In vitro kinase assays using recombinant TMSB4X C-terminal peptides (WT vs I35T) show higher incorporation of phosphate at T35 with ACVR1B/ACVR2A/BMPR1A/BMPR2-containing kinase preparations compared with WT peptide (specificity gain prediction) [<a href="#ref-5" class="ref-link" title="iPTMnet Report for P62328 (TMSB4X)">5</a>, <a href="#ref-6" class="ref-link" title="EPSD: Eukaryotic Phosphorylation Site Database">6</a>].</li><li>Mechanism-discriminating: phenotypes linked to metastatic fitness (anoikis resistance in low-attachment culture and clonogenic growth) are selectively sensitive to blocking activin/BMP receptor kinase activity in I35T-expressing cells compared with WT-expressing cells, consistent with a new dependency created by T35 recognition (dependency shift rather than baseline pathway activation) [<a href="#ref-2" class="ref-link" title="The actin binding site on thymosin beta4 promotes angiogenesis">2</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>DGC-relevant gastric cancer cell lines or gastric organoid-derived tumor cells with engineered TMSB4X knockout/rescue (WT vs I35T) [<a href="#ref-2" class="ref-link" title="The actin binding site on thymosin beta4 promotes angiogenesis">2</a>].</li><li>HEK293 or similar for clean biochemical readouts (peptide phosphorylation, pull-downs) with controlled expression of WT vs I35T TMSB4X [<a href="#ref-1" class="ref-link" title="TMSB4X - Thymosin beta-4 - Homo sapiens (Human) | UniProtKB">1</a>].</li></ul><h4>Assays</h4><ul><li>Site causality: generate T35A (non-phosphorylatable) and T35E/T35D (phosphomimetic) in the I35T background (and corresponding WT controls) and quantify changes in motility, actin polymerization state (F/G-actin ratio), and anoikis resistance [<a href="#ref-1" class="ref-link" title="TMSB4X - Thymosin beta-4 - Homo sapiens (Human) | UniProtKB">1</a>, <a href="#ref-2" class="ref-link" title="The actin binding site on thymosin beta4 promotes angiogenesis">2</a>].</li><li>Kinase dependency: perturb ACVR/BMPR signaling using selective receptor kinase inhibitors and/or CRISPR/siRNA to ACVR1B/ACVR2A/BMPR1A/BMPR2, then measure pT35 by targeted MS plus phenotypes (migration, anoikis, clonogenicity) [<a href="#ref-2" class="ref-link" title="The actin binding site on thymosin beta4 promotes angiogenesis">2</a>].</li><li>Epistasis/rescue: test whether T35A suppresses I35T-driven phenotypes and whether phosphomimetic T35E restores them even when receptor kinase activity is inhibited, linking kinase→site→phenotype [<a href="#ref-2" class="ref-link" title="The actin binding site on thymosin beta4 promotes angiogenesis">2</a>, <a href="#ref-5" class="ref-link" title="iPTMnet Report for P62328 (TMSB4X)">5</a>, <a href="#ref-6" class="ref-link" title="EPSD: Eukaryotic Phosphorylation Site Database">6</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for TMSB4X expression level and subcellular localization across constructs to avoid conflating PTM effects with protein abundance/localization [<a href="#ref-1" class="ref-link" title="TMSB4X - Thymosin beta-4 - Homo sapiens (Human) | UniProtKB">1</a>].</li><li>Confirm that observed signals are specific to T35 (not nearby S31/T34) via phosphosite-mapping MS (site localization probability) [<a href="#ref-5" class="ref-link" title="iPTMnet Report for P62328 (TMSB4X)">5</a>, <a href="#ref-6" class="ref-link" title="EPSD: Eukaryotic Phosphorylation Site Database">6</a>].</li><li>Include kinase-dead or receptor-null controls to separate receptor-kinase catalytic effects from scaffolding/SMAD-mediated transcriptional effects if downstream readouts are added [<a href="#ref-2" class="ref-link" title="The actin binding site on thymosin beta4 promotes angiogenesis">2</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>Because kinase_events represent predicted specificity rewiring, the key feasibility gate is establishing whether pT35 exists in cells; targeted MS with synthetic pT35 standards is the most direct first step [<a href="#ref-5" class="ref-link" title="iPTMnet Report for P62328 (TMSB4X)">5</a>, <a href="#ref-6" class="ref-link" title="EPSD: Eukaryotic Phosphorylation Site Database">6</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>Only one impacted site window is provided (T35), so mechanism robustness depends strongly on validating pT35 occurrence and kinase responsibility in cells [<a href="#ref-5" class="ref-link" title="iPTMnet Report for P62328 (TMSB4X)">5</a>, <a href="#ref-6" class="ref-link" title="EPSD: Eukaryotic Phosphorylation Site Database">6</a>].</li><li>The implicated kinases (ACVR/BMPR) are receptors; assigning them as direct kinases for a cytosolic peptide requires biochemical validation rather than assumption [<a href="#ref-5" class="ref-link" title="iPTMnet Report for P62328 (TMSB4X)">5</a>, <a href="#ref-6" class="ref-link" title="EPSD: Eukaryotic Phosphorylation Site Database">6</a>].</li><li>No mutation-specific literature exists for TMSB4X I35T, so disease relevance is inferred from TMSB4X/Tmsb4x functional evidence and DGC metastasis association, not from variant-level studies [<a href="#ref-1" class="ref-link" title="TMSB4X - Thymosin beta-4 - Homo sapiens (Human) | UniProtKB">1</a>, <a href="#ref-2" class="ref-link" title="The actin binding site on thymosin beta4 promotes angiogenesis">2</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://www.uniprot.org/uniprotkb/P62328/entry' target='_blank' rel='noopener'>TMSB4X - Thymosin beta-4 - Homo sapiens (Human) | UniProtKB</a></p><p class='muted'>UniProtKB entry describing thymosin beta-4 (TMSB4X) protein function as a G-actin sequestering factor involved in cytoskeletal organization and related processes.</p><p class='muted' style='margin-top:6px'>ID: <code>UniProtP62328</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/14500546/' target='_blank' rel='noopener'>The actin binding site on thymosin beta4 promotes angiogenesis</a></p><p class='muted'>Experimental study demonstrating that thymosin beta-4 promotes angiogenic processes including endothelial cell migration and tubule formation.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID14500546</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC7139370/' target='_blank' rel='noopener'>Thymosin β4-Enhancing Therapeutic Efficacy of Human Adipose-Derived Stem Cells</a></p><p class='muted'>Review and experimental data on thymosin β4 in tissue repair/regeneration contexts, highlighting roles in wound healing and angiogenesis.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC7139370</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://www.omim.org/entry/300159' target='_blank' rel='noopener'>OMIM: 300159 - Thymosin, beta-4, X chromosome; TMSB4X</a></p><p class='muted'>Gene-centric resource summarizing TMSB4X locus information and literature links.</p><p class='muted' style='margin-top:6px'>ID: <code>OMIM300159TMSB4X</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://research.bioinformatics.udel.edu/iptmnet/entry/P62328/' target='_blank' rel='noopener'>iPTMnet Report for P62328 (TMSB4X)</a></p><p class='muted'>Integrated PTM resource aggregating reported phosphorylation and other PTMs for TMSB4X.</p><p class='muted' style='margin-top:6px'>ID: <code>iPTMnetP62328</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='http://epsd.biocuckoo.org/' target='_blank' rel='noopener'>EPSD: Eukaryotic Phosphorylation Site Database</a></p><p class='muted'>Curated database of experimentally supported phosphorylation sites across eukaryotic proteins.</p><p class='muted' style='margin-top:6px'>ID: <code>EPSDDatabase</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://alphafold.ebi.ac.uk/entry/P62328' target='_blank' rel='noopener'>AlphaFold Protein Structure Database: TMSB4X (P62328)</a></p><p class='muted'>Predicted structure for TMSB4X used for solvent accessibility assessment.</p><p class='muted' style='margin-top:6px'>ID: <code>AlphaFoldDBP62328</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

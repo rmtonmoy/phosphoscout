@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GATA3 p.A207T</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>GATA3 p.A207T</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>GATA3</td></tr><tr><td>Mutation (CDS)</td><td>c.619G&gt;A</td></tr><tr><td>Mutation (AA)</td><td>p.A207T</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=P23771' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/P23771' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>GATA3 p.A207T (ENST00000379328.3; c.619G&gt;A) is a missense change. Our analysis identified a gain of a central threonine phospho-acceptor at residue 207 within an evidence-supported phosphosite window that is solvent-accessible, enabling potential phosphorylation and kinase rewiring. GATA3 mutations are common in luminal breast cancer and interface with the ER-alpha–FOXA1–GATA3 transcriptional network [<a href="#ref-1" class="ref-link" title="Cancer-specific mutation of GATA3 disrupts the transcriptional network with ER-alpha and FOXA1">1</a>, <a href="#ref-2" class="ref-link" title="GATA3 mutations define a unique subtype of luminal-like breast cancer">2</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>GATA3 A207T creates a novel T207 phospho-motif predicted to gain CAMKK2/TAK1 (MAP3K7) recognition, shifting ER-alpha–FOXA1–GATA3 chromatin binding and luminal transcriptional programs in ER+ breast cancer</h3><p>GATA3 A207T introduces a new solvent-accessible phospho-acceptor threonine at residue 207 (center_pos=207) within the motif HSRGSMTTLGGASSS, with predicted kinase-substrate specificity gains for CAMKK2 and MAP3K7/TAK1 at T207 (direction=gain for both) [<a href="#ref-1" class="ref-link" title="Cancer-specific mutation of GATA3 disrupts the transcriptional network with ER-alpha and FOXA1">1</a>]. This predicted rewiring could create a conditional, signal-dependent PTM switch on GATA3 that alters its interactions and/or DNA binding kinetics within the ER-alpha–FOXA1–GATA3 transcriptional network, thereby redistributing ER-alpha/FOXA1 chromatin occupancy and downstream luminal gene programs in ER+ breast cancer [<a href="#ref-1" class="ref-link" title="Cancer-specific mutation of GATA3 disrupts the transcriptional network with ER-alpha and FOXA1">1</a>, <a href="#ref-2" class="ref-link" title="GATA3 mutations define a unique subtype of luminal-like breast cancer">2</a>]. In luminal breast cancer where GATA3 mutations are enriched, such a phosphorylation-enabled rewiring mechanism provides a testable route by which a single missense change can reprogram hormone-driven transcription without changing GATA3 abundance [<a href="#ref-1" class="ref-link" title="Cancer-specific mutation of GATA3 disrupts the transcriptional network with ER-alpha and FOXA1">1</a>, <a href="#ref-2" class="ref-link" title="GATA3 mutations define a unique subtype of luminal-like breast cancer">2</a>].</p><h4>Disease context</h4><ul><li>Luminal (ER+) breast cancer [<a href="#ref-2" class="ref-link" title="GATA3 mutations define a unique subtype of luminal-like breast cancer">2</a>]</li><li>ER-positive breast cancer models with ER-alpha–FOXA1–GATA3 network rewiring [<a href="#ref-1" class="ref-link" title="Cancer-specific mutation of GATA3 disrupts the transcriptional network with ER-alpha and FOXA1">1</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>207</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 207 (T)</p><p class='muted'>Position: <strong>207</strong></p><figure class="card">  <figcaption><strong>207</strong></figcaption>  <pre class="codeblock">
+Positions:  200                                207                                214  
+Wildtype:   H    S    R    G    S    M    T    <span class="mut">A</span>    L    G    G    A    S    S    S    
+Mutant:     H    S    R    G    S    M    T    <span class="mut">T</span>    L    G    G    A    S    S    S    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>CAMKK2</td><td>0.00%</td><td>78.09%</td><td>+78.09%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>MAP3K7</td><td>0.00%</td><td>74.20%</td><td>+74.20%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted PRM/SRM mass spectrometry detects phosphorylation at the new GATA3 T207 peptide in A207T-expressing cells but not WT; quantify across Ca2+/calmodulin or TAK1-activating conditions [<a href="#ref-1" class="ref-link" title="Cancer-specific mutation of GATA3 disrupts the transcriptional network with ER-alpha and FOXA1">1</a>].</li><li>Acute CAMKK2 vs MAP3K7/TAK1 inhibition/knockdown selectively reduces pT207 signal in A207T cells (not WT), identifying functional kinase coupling to the new motif [<a href="#ref-1" class="ref-link" title="Cancer-specific mutation of GATA3 disrupts the transcriptional network with ER-alpha and FOXA1">1</a>].</li><li>Compared to WT GATA3, A207T shows altered GATA3 and ER-alpha/FOXA1 ChIP-seq peak distribution with concordant ER target gene changes; dependence on CAMKK2 or MAP3K7 perturbation links the PTM switch to ER-network rewiring [<a href="#ref-1" class="ref-link" title="Cancer-specific mutation of GATA3 disrupts the transcriptional network with ER-alpha and FOXA1">1</a>, <a href="#ref-2" class="ref-link" title="GATA3 mutations define a unique subtype of luminal-like breast cancer">2</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>ER+ luminal breast cancer cell lines with isogenic GATA3 WT vs A207T knock-in or matched cDNA addback (e.g., MCF-7/T47D) [<a href="#ref-1" class="ref-link" title="Cancer-specific mutation of GATA3 disrupts the transcriptional network with ER-alpha and FOXA1">1</a>]</li><li>GATA3-null or GATA3-low background with controlled WT/A207T expression to isolate allele effects on chromatin binding [<a href="#ref-1" class="ref-link" title="Cancer-specific mutation of GATA3 disrupts the transcriptional network with ER-alpha and FOXA1">1</a>]</li></ul><h4>Assays</h4><ul><li>Targeted phosphoproteomics for GATA3 pT207 peptide across stimuli and kinase perturbations (CAMKK2 vs MAP3K7) [<a href="#ref-1" class="ref-link" title="Cancer-specific mutation of GATA3 disrupts the transcriptional network with ER-alpha and FOXA1">1</a>]</li><li>Generate A207T+T207A (phospho-dead) and A207T+T207E (phosphomimetic) constructs; test reversal/mimicry of A207T transcriptional/chromatin phenotype [<a href="#ref-1" class="ref-link" title="Cancer-specific mutation of GATA3 disrupts the transcriptional network with ER-alpha and FOXA1">1</a>]</li><li>Epistasis/rescue: if CAMKK2 or MAP3K7 perturbation suppresses the A207T phenotype, reintroduce T207E to test restoration of ER-alpha/FOXA1/GATA3 redistribution and growth/transcription outputs [<a href="#ref-1" class="ref-link" title="Cancer-specific mutation of GATA3 disrupts the transcriptional network with ER-alpha and FOXA1">1</a>]</li><li>Functional assays of estrogen-dependent proliferation and endocrine response coupled to above epistasis tests [<a href="#ref-2" class="ref-link" title="GATA3 mutations define a unique subtype of luminal-like breast cancer">2</a>]</li></ul><h4>Controls and confounders</h4><ul><li>Control total GATA3 levels and nuclear localization to attribute effects to PTM-state rather than expression/localization changes [<a href="#ref-1" class="ref-link" title="Cancer-specific mutation of GATA3 disrupts the transcriptional network with ER-alpha and FOXA1">1</a>]</li><li>Use multiple independent clones for knock-in/addback to mitigate clonal chromatin-state drift affecting ChIP-seq [<a href="#ref-1" class="ref-link" title="Cancer-specific mutation of GATA3 disrupts the transcriptional network with ER-alpha and FOXA1">1</a>]</li><li>Verify pathway engagement with downstream phospho-markers of CAMKK2 or MAP3K7/TAK1 to interpret negative pT207 results [<a href="#ref-1" class="ref-link" title="Cancer-specific mutation of GATA3 disrupts the transcriptional network with ER-alpha and FOXA1">1</a>]</li></ul><h4>Feasibility notes</h4><p class='muted'>Primary feasibility hinge is sensitive detection of the new pT207 peptide; if antibody generation is impractical, targeted MS provides a direct site-level readout [<a href="#ref-1" class="ref-link" title="Cancer-specific mutation of GATA3 disrupts the transcriptional network with ER-alpha and FOXA1">1</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>Kinase-events indicate predicted recognition changes, not confirmed phosphorylation; pT207 must be measured directly [<a href="#ref-1" class="ref-link" title="Cancer-specific mutation of GATA3 disrupts the transcriptional network with ER-alpha and FOXA1">1</a>].</li><li>Provided literature supports GATA3-mutation-driven ER-network rewiring but does not specify A207T or T207 phosphorylation; the hypothesis relies on the new site being utilized [<a href="#ref-1" class="ref-link" title="Cancer-specific mutation of GATA3 disrupts the transcriptional network with ER-alpha and FOXA1">1</a>, <a href="#ref-2" class="ref-link" title="GATA3 mutations define a unique subtype of luminal-like breast cancer">2</a>].</li><li>MAP3K7/TAK1 is an upstream kinase; whether it directly phosphorylates T207 vs acting indirectly requires biochemical validation (in vitro kinase assay) [<a href="#ref-1" class="ref-link" title="Cancer-specific mutation of GATA3 disrupts the transcriptional network with ER-alpha and FOXA1">1</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>GATA3</span><span class='chip'>CAMKK2</span><span class='chip'>MAP3K7</span><span class='chip'>ESR1</span><span class='chip'>FOXA1</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;breast&#x27; and cell_type == &#x27;luminal epithelial cell of mammary gland&#x27; and disease in [&#x27;invasive ductal breast carcinoma&#x27;,&#x27;invasive lobular breast carcinoma&#x27;,&#x27;breast carcinoma&#x27;]</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;breast&#x27; and cell_type == &#x27;luminal epithelial cell of mammary gland&#x27; and disease == &#x27;normal&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>GATA3</td><td>+0.942</td><td>1.271</td><td>118.1</td><td>5.39 &times; 10<sup>&minus;3</sup></td><td>2.69 &times; 10<sup>&minus;2</sup></td></tr><tr><td>ESR1</td><td>+0.299</td><td>0.316</td><td>38.3</td><td>1.66 &times; 10<sup>&minus;2</sup></td><td>3.32 &times; 10<sup>&minus;2</sup></td></tr><tr><td>FOXA1</td><td>+0.175</td><td>0.319</td><td>28.7</td><td>2.21 &times; 10<sup>&minus;2</sup></td><td>3.32 &times; 10<sup>&minus;2</sup></td></tr><tr><td>CAMKK2</td><td>−0.047</td><td>−0.150</td><td>−24.0</td><td>2.66 &times; 10<sup>&minus;2</sup></td><td>3.32 &times; 10<sup>&minus;2</sup></td></tr><tr><td>MAP3K7</td><td>−0.038</td><td>−0.096</td><td>−13.9</td><td>4.56 &times; 10<sup>&minus;2</sup></td><td>4.56 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><ul><li>Breast tissue</li><li>Cell type: luminal epithelial cell of mammary gland</li><li>Comparison: invasive ductal/lobular/breast carcinoma vs normal</li><li>Cells: disease n=14,316; normal n=152,272</li><li>Genes queried: GATA3, CAMKK2, MAP3K7, ESR1, FOXA1</li></ul><h5>Mechanistic expectations</h5><ul><li>Hypothesis is PTM-centric (GATA3 T207 gaining CAMKK2/MAP3K7 recognition) -&gt; mRNA shifts are not required</li><li>In ER+ luminal cancer, ER program TFs (ESR1/FOXA1/GATA3) should be maintained/high; kinases present to enable signaling crosstalk</li></ul><h5>Observed results</h5><ul><li>GATA3 up (logFC 0.94, d 1.27, q 0.027)</li><li>ESR1 up (logFC 0.30, d 0.32, q 0.033)</li><li>FOXA1 up (logFC 0.18, d 0.32, q 0.033)</li><li>CAMKK2 slight down (logFC -0.047, d -0.15, q 0.033)</li><li>MAP3K7 slight down (logFC -0.038, d -0.096, q 0.046)</li></ul><h5>Conclusion</h5><p>Verdict: UNINFORMATIVE</p><p><strong>Confidence:</strong> low</p></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/32232341/' target='_blank' rel='noopener'>Cancer-specific mutation of GATA3 disrupts the transcriptional network with ER-alpha and FOXA1</a></p><p class='muted'>Shows that GATA3 mutations can redistribute ER-alpha and FOXA1 genomic binding and alter chromatin architecture and gene expression in ER-positive breast cancer models.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID32232341</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/24477928/' target='_blank' rel='noopener'>GATA3 mutations define a unique subtype of luminal-like breast cancer</a></p><p class='muted'>Population studies show GATA3 mutations are enriched in luminal-like breast cancers and associate with distinct clinicopathologic features and outcomes.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID24477928</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://onlinelibrary.wiley.com/doi/full/10.1038/icb.2009.114' target='_blank' rel='noopener'>Transcriptional regulation of Th2 cell differentiation</a></p><p class='muted'>Review detailing the central role of GATA3 in Th2 differentiation and cytokine gene regulation.</p><p class='muted' style='margin-top:6px'>ID: <code>Zhu2010ICB</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/21632975/' target='_blank' rel='noopener'>An updated view on transcription factor GATA3-mediated regulation of Th1/Th2 differentiation</a></p><p class='muted'>Updated review on GATA3’s mechanisms in T helper lineage specification and immune regulation.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID21632975</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

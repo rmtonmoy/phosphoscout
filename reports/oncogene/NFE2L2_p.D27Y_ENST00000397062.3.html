@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NFE2L2 p.D27Y</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>NFE2L2 p.D27Y</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>NFE2L2</td></tr><tr><td>Mutation (CDS)</td><td>c.79G&gt;T</td></tr><tr><td>Mutation (AA)</td><td>p.D27Y</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=resolved' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/resolved' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>NFE2L2 p.D27Y resides within the Neh2 DLG degron motif that contributes to KEAP1 docking and NRF2 turnover [<a href="#ref-1" class="ref-link" title="Keap1 represses nuclear activation of antioxidant responsive elements by Nrf2 through binding to the amino-terminal Neh2 domain">1</a>, <a href="#ref-2" class="ref-link" title="Keap1 Recruits Neh2 through Binding to ETGE and DLG Motifs: Characterization of the Two-Site Molecular Recognition Model">2</a>]. The D27Y variant has been observed in human cancers, including in an anaplastic thyroid carcinoma PDX model (MDA-ATC6), and is cataloged in precision oncology resources [<a href="#ref-4" class="ref-link" title="Somatic NFE2L2 D27Y | OncoKB">4</a>, <a href="#ref-5" class="ref-link" title="Novel Anaplastic Thyroid Cancer PDXs and Cell Lines: Expanding Preclinical Models of Genetic Diversity">5</a>]. Within the mutation-centered 29-mer, we detected a gain of a central tyrosine phosphosite at residue 27 with supporting evidence and adequate solvent accessibility, positioning the site for potential tyrosine kinase regulation [<a href="#ref-2" class="ref-link" title="Keap1 Recruits Neh2 through Binding to ETGE and DLG Motifs: Characterization of the Two-Site Molecular Recognition Model">2</a>]. Kinase-specificity analysis on the mutant-centered 15-mer predicted substantial gains for multiple RTKs (EPHA3, FGFR1/2, PDGFRA, VEGFR3) relative to wildtype, consistent with a de novo Y-site [<a href="#ref-2" class="ref-link" title="Keap1 Recruits Neh2 through Binding to ETGE and DLG Motifs: Characterization of the Two-Site Molecular Recognition Model">2</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>NFE2L2 D27Y creates a de novo Tyr27 phospho-switch that rewires RTK recognition at the DLG degron to further impair KEAP1–CUL3 turnover, amplifying NRF2-driven tumor programs in anaplastic thyroid carcinoma</h3><p>NFE2L2 D27Y converts residue 27 within the Neh2 DLG degron into a solvent-accessible tyrosine-centered motif (center_pos=27) adjacent to the KEAP1 docking interface that helps recruit NRF2 to the KEAP1–CUL3 ubiquitin ligase for turnover [<a href="#ref-1" class="ref-link" title="Keap1 represses nuclear activation of antioxidant responsive elements by Nrf2 through binding to the amino-terminal Neh2 domain">1</a>, <a href="#ref-2" class="ref-link" title="Keap1 Recruits Neh2 through Binding to ETGE and DLG Motifs: Characterization of the Two-Site Molecular Recognition Model">2</a>]. Kinase-specificity modeling predicts strong gains of RTK-class recognition for the new Y27 site (EPHA3/FGFR1/FGFR2/PDGFRA/VEGFR3 gain) relative to wildtype, implying that growth-factor/RTK signaling could newly target this degron-proximal position for tyrosine phosphorylation (a prediction requiring phospho-readout validation, not an observed phosphorylation change) [<a href="#ref-2" class="ref-link" title="Keap1 Recruits Neh2 through Binding to ETGE and DLG Motifs: Characterization of the Two-Site Molecular Recognition Model">2</a>]. The hypothesis is that Y27 phosphorylation (if/when it occurs) further disrupts effective KEAP1 engagement at the DLG site and reduces KEAP1–CUL3-mediated NRF2 ubiquitination, thereby augmenting NRF2/ARE transcriptional programs that are implicated in solid-tumor adaptation and progression [<a href="#ref-1" class="ref-link" title="Keap1 represses nuclear activation of antioxidant responsive elements by Nrf2 through binding to the amino-terminal Neh2 domain">1</a>, <a href="#ref-2" class="ref-link" title="Keap1 Recruits Neh2 through Binding to ETGE and DLG Motifs: Characterization of the Two-Site Molecular Recognition Model">2</a>, <a href="#ref-3" class="ref-link" title="Epigenetic versus Genetic Deregulation of the KEAP1/NRF2 Axis in Solid Tumors">3</a>]. This mechanism is disease-relevant in ATC where D27Y has been observed in a PDX model, providing a concrete context in which RTK activity and NRF2 deregulation could converge on the mutant degron [<a href="#ref-3" class="ref-link" title="Epigenetic versus Genetic Deregulation of the KEAP1/NRF2 Axis in Solid Tumors">3</a>, <a href="#ref-5" class="ref-link" title="Novel Anaplastic Thyroid Cancer PDXs and Cell Lines: Expanding Preclinical Models of Genetic Diversity">5</a>].</p><h4>Disease context</h4><ul><li>Anaplastic thyroid carcinoma (ATC) [<a href="#ref-5" class="ref-link" title="Novel Anaplastic Thyroid Cancer PDXs and Cell Lines: Expanding Preclinical Models of Genetic Diversity">5</a>]</li><li>Solid tumors with KEAP1/NRF2 axis deregulation (generalizable context) [<a href="#ref-3" class="ref-link" title="Epigenetic versus Genetic Deregulation of the KEAP1/NRF2 Axis in Solid Tumors">3</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>27</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 27 (Y)</p><p class='muted'>Position: <strong>27</strong></p><figure class="card">  <figcaption><strong>27</strong></figcaption>  <pre class="codeblock">
+Positions:  20                                 27                                 34   
+Wildtype:   I    D    I    L    W    R    Q    <span class="mut">D</span>    I    D    L    G    V    S    R    
+Mutant:     I    D    I    L    W    R    Q    <span class="mut">Y</span>    I    D    L    G    V    S    R    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>VEGFR3</td><td>0.00%</td><td>90.57%</td><td>+90.57%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>PDGFRA</td><td>0.00%</td><td>88.18%</td><td>+88.18%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>FGFR1</td><td>0.00%</td><td>85.21%</td><td>+85.21%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (or a custom anti-pY27 antibody) detects phosphorylation on NRF2 Y27 in D27Y-expressing cells and shows that the pY27 signal increases upon stimulation of RTK signaling and/or decreases with FGFR/PDGFRA/VEGFR-pathway inhibition (directionality to be empirically established) [<a href="#ref-2" class="ref-link" title="Keap1 Recruits Neh2 through Binding to ETGE and DLG Motifs: Characterization of the Two-Site Molecular Recognition Model">2</a>].</li><li>Compared with WT NRF2, D27Y shows reduced KEAP1 association and/or reduced ubiquitination, and this difference is accentuated when RTKs predicted to gain recognition (e.g., FGFR1 or PDGFRA) are activated (testing the proposed phospho-dependent modulation of the DLG degron) [<a href="#ref-1" class="ref-link" title="Keap1 represses nuclear activation of antioxidant responsive elements by Nrf2 through binding to the amino-terminal Neh2 domain">1</a>, <a href="#ref-2" class="ref-link" title="Keap1 Recruits Neh2 through Binding to ETGE and DLG Motifs: Characterization of the Two-Site Molecular Recognition Model">2</a>].</li><li>Mechanism-discriminating: a Y27F reversion (D27Y→Y27F; retains aromatic residue but removes the phospho-acceptor) partially restores KEAP1 binding/ubiquitination relative to D27Y under RTK-active conditions, separating a phosphorylation-dependent effect from a purely structural D→Y degron perturbation [<a href="#ref-2" class="ref-link" title="Keap1 Recruits Neh2 through Binding to ETGE and DLG Motifs: Characterization of the Two-Site Molecular Recognition Model">2</a>].</li><li>NRF2 transcriptional output (e.g., ARE-luciferase reporter or canonical NRF2 target-gene induction) is higher in D27Y than WT, and is selectively reduced by perturbing the implicated RTK(s) if pY27 contributes functionally to NRF2 stabilization (not expected if D27Y acts only through non-phospho degron disruption) [<a href="#ref-1" class="ref-link" title="Keap1 represses nuclear activation of antioxidant responsive elements by Nrf2 through binding to the amino-terminal Neh2 domain">1</a>, <a href="#ref-3" class="ref-link" title="Epigenetic versus Genetic Deregulation of the KEAP1/NRF2 Axis in Solid Tumors">3</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>ATC model(s) from the Maniakas et al. PDX/cell line collection, prioritizing the D27Y-harboring model if available, or engineered isogenic ATC lines expressing NRF2 WT vs D27Y [<a href="#ref-5" class="ref-link" title="Novel Anaplastic Thyroid Cancer PDXs and Cell Lines: Expanding Preclinical Models of Genetic Diversity">5</a>]</li><li>KEAP1-proficient human epithelial cell line engineered to express NRF2 WT/D27Y at comparable levels for clean turnover assays [<a href="#ref-1" class="ref-link" title="Keap1 represses nuclear activation of antioxidant responsive elements by Nrf2 through binding to the amino-terminal Neh2 domain">1</a>]</li></ul><h4>Assays</h4><ul><li>Phospho-readout: PRM/SRM targeted MS for the peptide spanning residue 27 to quantify pY27 (and total NRF2 peptide as normalization) across conditions ± RTK ligands/inhibitors [<a href="#ref-2" class="ref-link" title="Keap1 Recruits Neh2 through Binding to ETGE and DLG Motifs: Characterization of the Two-Site Molecular Recognition Model">2</a>]</li><li>Site perturbation: compare NRF2 WT vs D27Y vs Y27F (non-phosphorylatable) vs Y27E/Y27D (phosphomimetic proxy, acknowledging Tyr phosphomimic limitations) for KEAP1 binding (co-IP) and NRF2 half-life (cycloheximide chase) [<a href="#ref-1" class="ref-link" title="Keap1 represses nuclear activation of antioxidant responsive elements by Nrf2 through binding to the amino-terminal Neh2 domain">1</a>, <a href="#ref-2" class="ref-link" title="Keap1 Recruits Neh2 through Binding to ETGE and DLG Motifs: Characterization of the Two-Site Molecular Recognition Model">2</a>]</li><li>Kinase perturbation: pharmacologic inhibition or CRISPR/siRNA of one or more predicted kinases (e.g., FGFR1/2 or PDGFRA axis) and measure effects on pY27, KEAP1 co-IP, NRF2 ubiquitination, and ARE reporter activity [<a href="#ref-2" class="ref-link" title="Keap1 Recruits Neh2 through Binding to ETGE and DLG Motifs: Characterization of the Two-Site Molecular Recognition Model">2</a>, <a href="#ref-3" class="ref-link" title="Epigenetic versus Genetic Deregulation of the KEAP1/NRF2 Axis in Solid Tumors">3</a>]</li><li>Epistasis/rescue: if RTK inhibition reduces NRF2 stabilization/ARE output in D27Y, test whether constitutively active NRF2 (e.g., KEAP1-binding-defective Neh2 mutants) rescues ARE output and survival phenotypes, placing RTK→Y27 upstream of KEAP1 control [<a href="#ref-1" class="ref-link" title="Keap1 represses nuclear activation of antioxidant responsive elements by Nrf2 through binding to the amino-terminal Neh2 domain">1</a>, <a href="#ref-2" class="ref-link" title="Keap1 Recruits Neh2 through Binding to ETGE and DLG Motifs: Characterization of the Two-Site Molecular Recognition Model">2</a>, <a href="#ref-3" class="ref-link" title="Epigenetic versus Genetic Deregulation of the KEAP1/NRF2 Axis in Solid Tumors">3</a>]</li></ul><h4>Controls and confounders</h4><ul><li>Control for KEAP1 status (WT vs mutant/low) because KEAP1 loss could mask any degron-proximal phospho-regulation [<a href="#ref-3" class="ref-link" title="Epigenetic versus Genetic Deregulation of the KEAP1/NRF2 Axis in Solid Tumors">3</a>]</li><li>Match NRF2 expression levels across constructs to avoid confounding turnover readouts by overexpression artifacts [<a href="#ref-1" class="ref-link" title="Keap1 represses nuclear activation of antioxidant responsive elements by Nrf2 through binding to the amino-terminal Neh2 domain">1</a>]</li><li>Use multiple RTK inhibitors or orthogonal genetic knockdown to address kinase-inhibitor polypharmacology when attributing effects to FGFR/PDGFRA/VEGFR-pathway activity [<a href="#ref-2" class="ref-link" title="Keap1 Recruits Neh2 through Binding to ETGE and DLG Motifs: Characterization of the Two-Site Molecular Recognition Model">2</a>]</li></ul><h4>Feasibility notes</h4><p class='muted'>pY27 antibody may not exist; targeted MS is the most direct initial phospho readout for the de novo site, followed by custom antibody generation if the signal is robust [<a href="#ref-2" class="ref-link" title="Keap1 Recruits Neh2 through Binding to ETGE and DLG Motifs: Characterization of the Two-Site Molecular Recognition Model">2</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>Kinase events represent predicted substrate specificity gains, not confirmed kinase–substrate relationships or phosphorylation levels; direct pY27 measurement is required to validate occurrence and directionality [<a href="#ref-2" class="ref-link" title="Keap1 Recruits Neh2 through Binding to ETGE and DLG Motifs: Characterization of the Two-Site Molecular Recognition Model">2</a>].</li><li>Y→E/D substitutions are imperfect phosphomimetics for tyrosine phosphorylation, so functional inference should prioritize Y27F and kinase-perturbation dependencies plus direct pY27 quantification [<a href="#ref-2" class="ref-link" title="Keap1 Recruits Neh2 through Binding to ETGE and DLG Motifs: Characterization of the Two-Site Molecular Recognition Model">2</a>].</li><li>The D27Y substitution may already weaken DLG-mediated KEAP1 binding independent of phosphorylation; the proposed model specifically adds a testable phosphorylation-dependent layer that must be separated by epistasis with Y27F and kinase perturbations [<a href="#ref-2" class="ref-link" title="Keap1 Recruits Neh2 through Binding to ETGE and DLG Motifs: Characterization of the Two-Site Molecular Recognition Model">2</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><p class='muted'>No differential-expression table was returned for this run.</p></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://genesdev.cshlp.org/content/13/1/76.full' target='_blank' rel='noopener'>Keap1 represses nuclear activation of antioxidant responsive elements by Nrf2 through binding to the amino-terminal Neh2 domain</a></p><p class='muted'>Foundational study showing KEAP1 binds the NRF2 Neh2 domain to repress ARE-driven transcription, establishing the KEAP1–NRF2 regulatory axis.</p><p class='muted' style='margin-top:6px'>ID: <code>Itoh1999GenesDev</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC1446969/' target='_blank' rel='noopener'>Keap1 Recruits Neh2 through Binding to ETGE and DLG Motifs: Characterization of the Two-Site Molecular Recognition Model</a></p><p class='muted'>Biophysical and structural characterization showing KEAP1 recognizes NRF2 Neh2 via high-affinity ETGE and lower-affinity DLG motifs to enable ubiquitination.</p><p class='muted' style='margin-top:6px'>ID: <code>Tong2006MCB</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC5872633/' target='_blank' rel='noopener'>Epigenetic versus Genetic Deregulation of the KEAP1/NRF2 Axis in Solid Tumors</a></p><p class='muted'>Review detailing frequent KEAP1 loss and NFE2L2 gain-of-function mutations in cancer, often clustering in Neh2 degrons, and their impact on tumor biology.</p><p class='muted' style='margin-top:6px'>ID: <code>Cuadrado2018OMCL</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://www.oncokb.org/gene/NFE2L2/D27Y' target='_blank' rel='noopener'>Somatic NFE2L2 D27Y | OncoKB</a></p><p class='muted'>Knowledge-base entry listing the NFE2L2 D27Y variant observed in cancer cohorts; limited functional annotation.</p><p class='muted' style='margin-top:6px'>ID: <code>OncoKB_NFE2L2_D27Y</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC8530744/' target='_blank' rel='noopener'>Novel Anaplastic Thyroid Cancer PDXs and Cell Lines: Expanding Preclinical Models of Genetic Diversity</a></p><p class='muted'>Reports an ATC PDX model (MDA-ATC6) harboring NFE2L2 D27Y among other alterations, documenting occurrence of this variant in thyroid cancer models.</p><p class='muted' style='margin-top:6px'>ID: <code>Maniakas2021JCEM</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

@@ -1,0 +1,144 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EGFR p.P694S</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>EGFR p.P694S</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>EGFR</td></tr><tr><td>Mutation (CDS)</td><td>c.2080C&gt;T</td></tr><tr><td>Mutation (AA)</td><td>p.P694S</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=P00533' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/P00533' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>EGFR p.P694S substitutes a conserved proline within the juxtamembrane/kinase–linker segment adjacent to T693, a site embedded in an FBXW7 phosphodegron that controls receptor turnover; experimental disruption of this degron at T693 or the adjacent P694 (including P694S) stabilizes EGFR and reduces EGF dependency in organoid models [<a href="#ref-3" class="ref-link" title="Epidermal growth factor receptor (EGFR) is a target of the tumor-suppressor E3 ligase FBXW7">3</a>]. This region harbors established phosphosites at T693 and S695 that couple to receptor internalization and regulatory tethering, underscoring its phosphorylation relevance [<a href="#ref-2" class="ref-link" title="Co-Conserved Features Associated with cis Regulation of ErbB Tyrosine Kinases">2</a>]. EGFR drives oncogenic signaling via ERK/MAPK and PI3K/AKT pathways in multiple tumor types, linking mutations in this area to proliferative signaling outputs [<a href="#ref-1" class="ref-link" title="Epidermal Growth Factor Receptor Cell Proliferation Signaling Pathways">1</a>]. Within the analyzed window, we detected evidence-supported phosphosite windows (including gain of a central S at 694) in a solvent-accessible context, consistent with potential modulation of local phosphorylation events [<a href="#ref-2" class="ref-link" title="Co-Conserved Features Associated with cis Regulation of ErbB Tyrosine Kinases">2</a>, <a href="#ref-3" class="ref-link" title="Epidermal growth factor receptor (EGFR) is a target of the tumor-suppressor E3 ligase FBXW7">3</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>EGFR P694S creates a novel IKK-targetable phospho-switch at S694 that antagonizes the adjacent FBXW7 degron (T693), stabilizing EGFR and promoting EGF-independent growth in epithelial cancers .</h3><p>EGFR P694S lies immediately adjacent to the FBXW7-recognized phosphodegron centered at T693 and experimentally stabilizes EGFR when the degron is disrupted [<a href="#ref-3" class="ref-link" title="Epidermal growth factor receptor (EGFR) is a target of the tumor-suppressor E3 ligase FBXW7">3</a>]. The mutation introduces a new phospho-acceptor at S694 (center_pos=694) with predicted kinase-substrate specificity gains for IKK complex kinases CHUK/IKKα and IKBKB/IKKβ, creating a potential inducible NF-κB-linked phospho-input into this juxtamembrane regulatory segment [<a href="#ref-3" class="ref-link" title="Epidermal growth factor receptor (EGFR) is a target of the tumor-suppressor E3 ligase FBXW7">3</a>]. In parallel, the same local sequence context shows predicted losses of MAPK-family and CDK-family kinase preferences at the adjacent known phosphosite T693 (center_pos=693), consistent with reduced compatibility of canonical proline-directed kinase recognition that often supports CPD priming for FBXW7 binding [<a href="#ref-3" class="ref-link" title="Epidermal growth factor receptor (EGFR) is a target of the tumor-suppressor E3 ligase FBXW7">3</a>]. Together, these specificity rewirings predict a shift from degron-priming phosphorylation at T693 toward a competing/adjacent phospho-mark at S694, weakening FBXW7-mediated turnover and sustaining EGFR signaling outputs that drive proliferation and survival programs in cancer [<a href="#ref-1" class="ref-link" title="Epidermal Growth Factor Receptor Cell Proliferation Signaling Pathways">1</a>, <a href="#ref-3" class="ref-link" title="Epidermal growth factor receptor (EGFR) is a target of the tumor-suppressor E3 ligase FBXW7">3</a>].</p><h4>Disease context</h4><ul><li>EGFR-driven epithelial cancers with altered receptor turnover (supported) [<a href="#ref-1" class="ref-link" title="Epidermal Growth Factor Receptor Cell Proliferation Signaling Pathways">1</a>, <a href="#ref-3" class="ref-link" title="Epidermal growth factor receptor (EGFR) is a target of the tumor-suppressor E3 ligase FBXW7">3</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>694</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 694 (S)</p><p class='muted'>Position: <strong>694</strong></p><figure class="card">  <figcaption><strong>694</strong></figcaption>  <pre class="codeblock">
+Positions:  687                                694                                701  
+Wildtype:   E    L    V    E    P    L    T    <span class="mut">P</span>    S    G    E    A    P    N    Q    
+Mutant:     E    L    V    E    P    L    T    <span class="mut">S</span>    S    G    E    A    P    N    Q    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>IKBKB</td><td>0.00%</td><td>83.13%</td><td>+83.13%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>CHUK</td><td>0.00%</td><td>75.25%</td><td>+75.25%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><div class='card' style='margin:10px 0'><h4><strong>693</strong></h4><p class='muted'>Known phosphosite at position 693 in the EPSD database</p><p class='muted'>Position: <strong>693</strong></p><figure class="card">  <figcaption><strong>693</strong></figcaption>  <pre class="codeblock">
+Positions:  686                                     694                           700  
+Wildtype:   R    E    L    V    E    P    L    T    <span class="mut">P</span>    S    G    E    A    P    N    
+Mutant:     R    E    L    V    E    P    L    T    <span class="mut">S</span>    S    G    E    A    P    N    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>MAPK14</td><td>85.10%</td><td>0.02%</td><td>−85.08%</td><td><span style='color:#dc2626;font-weight:700'>loss</span></td></tr><tr><td>CDK9</td><td>77.97%</td><td>0.01%</td><td>−77.96%</td><td><span style='color:#dc2626;font-weight:700'>loss</span></td></tr><tr><td>MAPK1</td><td>74.94%</td><td>0.04%</td><td>−74.90%</td><td><span style='color:#dc2626;font-weight:700'>loss</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics detects stimulus- and IKK-dependent phosphorylation at the de novo site EGFR pS694 in P694S cells but not WT EGFR cells (tested ± IKK inhibition).</li><li>Compared to WT EGFR, P694S shows reduced FBXW7 association and/or reduced EGFR ubiquitination; S694A editing partially rescues toward WT behavior.</li><li>EGFR protein half-life is longer in P694S than WT; stabilization attenuated by IKK inhibition or IKBKB/CHUK knockdown if S694 phosphorylation is required.</li><li>P694S cells display increased growth/survival under low EGF; effect reduced by S694A or by IKK inhibition if the new S694 site is causal.</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Isogenic human epithelial organoids or epithelial cancer lines engineered to EGFR WT vs EGFR P694S (± S694A/S694D).</li><li>FBXW7-proficient vs FBXW7-loss backgrounds to test turnover dependence.</li></ul><h4>Assays</h4><ul><li>Targeted MS for EGFR pS694 (and pT693) across WT/P694S/S694A/S694D ± IKK inhibition and ± EGF.</li><li>EGFR–FBXW7 co-IP and EGFR ubiquitination assays to link site state to E3 engagement.</li><li>EGFR turnover (cycloheximide chase) and receptor trafficking/internalization readouts.</li><li>Functional growth assays in low EGF and sensitivity to EGFR inhibitors ± IKK inhibition, with site mutants as epistasis tests.</li></ul><h4>Controls and confounders</h4><ul><li>Measure canonical EGFR autophosphorylation sites and ERK/AKT activation to exclude confounding changes in intrinsic kinase activity.</li><li>Use multiple IKK perturbations (IKBKB/CHUK knockdown and inhibitor).</li><li>Include S695A controls to distinguish effects from neighboring S695 phosphoregulation.</li></ul><h4>Feasibility notes</h4><p class='muted'>If no pS694 antibody is available, targeted MS and site mutants provide primary causal evidence.</p></details><details class='details' open><summary>Limitations</summary><ul><li>Kinase events are predicted specificity rewiring; site phosphorylation and directionality must be empirically established.</li><li>Link between IKK activity and EGFR juxtamembrane phosphorylation is a prediction; key falsifier is whether IKK perturbation changes pS694 and EGFR stability in an S694-dependent manner.</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>EGFR</span><span class='chip'>CHUK</span><span class='chip'>IKBKB</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;lung&#x27; and cell_type == &#x27;pulmonary alveolar type 2 cell&#x27; and disease == &#x27;lung adenocarcinoma&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;lung&#x27; and cell_type == &#x27;pulmonary alveolar type 2 cell&#x27; and disease == &#x27;normal&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>EGFR</td><td>−0.407</td><td>−0.483</td><td>−88.8</td><td>7.17 &times; 10<sup>&minus;3</sup></td><td>2.15 &times; 10<sup>&minus;2</sup></td></tr><tr><td>IKBKB</td><td>−0.114</td><td>−0.241</td><td>−39.0</td><td>1.63 &times; 10<sup>&minus;2</sup></td><td>2.45 &times; 10<sup>&minus;2</sup></td></tr><tr><td>CHUK</td><td>−0.029</td><td>−0.112</td><td>−15.9</td><td>4.00 &times; 10<sup>&minus;2</sup></td><td>4.00 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><ul><li>human lung</li><li>pulmonary alveolar type 2 (AT2) cells</li><li>lung adenocarcinoma vs normal</li></ul><h5>Mechanistic expectations</h5><ul><li>EGFR P694S enables IKKα/IKKβ-dependent S694 phosphorylation that antagonizes the FBXW7 T693 degron</li><li>predicts stabilized EGFR protein and sustained signaling</li><li>mRNA changes are not required but supportive patterns could include higher EGFR and/or IKK (CHUK/IKBKB) in tumor epithelial cells</li></ul><h5>Observed results</h5><ul><li>EGFR decreased in LUAD AT2 (logFC −0.407, d −0.483, q 0.022)</li><li>IKBKB decreased (logFC −0.114, d −0.241, q 0.024)</li><li>CHUK slightly decreased (logFC −0.029, d −0.112, q 0.040)</li><li>ancillary check in a broader epithelial slice (“epithelial cell of lung”) showed small EGFR increase (logFC +0.077, d +0.210) but not passing q ≤ 0.10</li></ul><h5>Alignment assessment</h5><ul><li>Coordinated downregulation of EGFR and IKK genes in AT2 does not provide mRNA-level support for a stabilization/activation model; however, the hypothesis is post-translational/protein-stability–centric, so mRNA decreases do not directly contradict the mechanism</li><li>mixed signals across epithelial subsets and lack of malignant-cell vs normal comparability limit inference</li></ul><h5>Conclusion</h5><ul><li>VERDICT = UNINFORMATIVE</li><li>Current single-cell mRNA data do not substantively support or contradict an IKK-driven EGFR S694 phospho-switch; effects are primarily post-translational and context granularity (malignant vs normal) is imperfect</li><li>Confidence: low–medium (good cell counts, but PTM-centric mechanism and mixed epithelial context).</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC5447962/' target='_blank' rel='noopener'>Epidermal Growth Factor Receptor Cell Proliferation Signaling Pathways</a></p><p class='muted'>Comprehensive review of EGFR structure, signaling (ERK/MAPK, PI3K/AKT, PLCγ/PKC, JAK/STAT), cell-cycle control, and clinical targeting across cancer types.</p><p class='muted' style='margin-top:6px'>ID: <code>Wee2017Cells</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC3001462/' target='_blank' rel='noopener'>Co-Conserved Features Associated with cis Regulation of ErbB Tyrosine Kinases</a></p><p class='muted'>Identifies ErbB-specific regulatory motifs linking juxtamembrane and C-terminal tail to kinase core; highlights residues around E690–N700 (including P694, S695) as functionally constrained and reports occurrences of P694 substitutions.</p><p class='muted' style='margin-top:6px'>ID: <code>Mirza2010PLOSOne</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC10962967/' target='_blank' rel='noopener'>Epidermal growth factor receptor (EGFR) is a target of the tumor-suppressor E3 ligase FBXW7</a></p><p class='muted'>Demonstrates EGFR as an FBXW7 substrate with CPD motifs; editing T693A and P694L/S stabilizes EGFR and reduces EGF dependency, linking degron integrity to receptor turnover and therapy response.</p><p class='muted' style='margin-top:6px'>ID: <code>Boretto2024PNAS</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

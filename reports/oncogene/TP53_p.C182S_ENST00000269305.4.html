@@ -1,0 +1,144 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TP53 p.C182S</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>TP53 p.C182S</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>TP53</td></tr><tr><td>Mutation (CDS)</td><td>c.544T&gt;A</td></tr><tr><td>Mutation (AA)</td><td>p.C182S</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=P04637' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/P04637' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>TP53 p.C182S (ENST00000269305, c.544T&gt;A) lies in the DNA-binding domain; Cys182 is redox-sensitive, and C182S retained p21 induction in cellular assays, indicating limited impact on basal transactivation in some contexts [<a href="#ref-4" class="ref-link" title="p53 Forms Redox-Dependent Protein–Protein Interactions through Cysteine 277">4</a>]. The local region contains experimentally supported phosphosites at Ser183 and Ser185 curated in EPSD [<a href="#ref-7" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites">7</a>, <a href="#ref-8" class="ref-link" title="EPSD: Eukaryotic Phosphorylation Sites Database User Guide">8</a>], and phosphorylation at S183 (and S185) has been implicated in modulating p53 DNA-binding cooperativity, with Aurora B reported to target S183 [<a href="#ref-5" class="ref-link" title="Rely on Each Other: DNA Binding Cooperativity Shapes p53 Functions in Tumor Suppression and Cancer Therapy">5</a>]. Given this phosphosite cluster, introducing Ser at 182 places a potential new S/T acceptor adjacent to known sites within the DNA-binding domain, a region where PTM crosstalk can influence p53 signaling outputs [<a href="#ref-6" class="ref-link" title="Mutant TP53 Posttranslational Modifications">6</a>, <a href="#ref-7" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites">7</a>]. Disease associations for this exact variant are scarce; TP53 mutations broadly contribute to oncogenesis through loss or alteration of tumor-suppressor functions [<a href="#ref-3" class="ref-link" title="TP53 mutations in cancer: Molecular features and therapeutic opportunities">3</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>TP53 C182S creates a novel Ser182 phospho-switch with predicted PLK1 gain-of-recognition that perturbs p53 DNA-binding cooperativity and tumor-suppressor output in cancer .</h3><p>TP53 C182S introduces a new solvent-accessible Ser at position 182 (center_pos=182) adjacent to the established cooperativity-regulating phosphocluster around S183/S185 in the DNA-binding domain, creating a candidate PTM crosstalk node [<a href="#ref-5" class="ref-link" title="Rely on Each Other: DNA Binding Cooperativity Shapes p53 Functions in Tumor Suppression and Cancer Therapy">5</a>, <a href="#ref-6" class="ref-link" title="Mutant TP53 Posttranslational Modifications">6</a>]. Kinase specificity models predict a gain of recognition for PLK1 at Ser182 (gain; mutant_confidence 0.676 vs 0.0 WT), implying a new potential PLK1-dependent phosphorylation route on p53 that could modulate p53 DNA-binding cooperativity and thereby shift transcriptional programs governing arrest/apoptosis (to be tested by phospho readouts and p53 target-gene outputs) [<a href="#ref-1" class="ref-link" title="The Cell-Cycle Arrest and Apoptotic Functions of p53 in Tumor Suppression">1</a>, <a href="#ref-5" class="ref-link" title="Rely on Each Other: DNA Binding Cooperativity Shapes p53 Functions in Tumor Suppression and Cancer Therapy">5</a>]. In parallel, the same mutation is predicted to increase FAM20C recognition at the nearby known phosphosite Ser183 (center_pos=183; gain; 0.609 vs 0.352 WT), suggesting a mutation-driven rewiring of kinase access across this local phosphocluster that could further bias p53 functional states without necessarily altering basal p21 induction in all settings [<a href="#ref-4" class="ref-link" title="p53 Forms Redox-Dependent Protein–Protein Interactions through Cysteine 277">4</a>, <a href="#ref-6" class="ref-link" title="Mutant TP53 Posttranslational Modifications">6</a>]. This mechanism is disease-relevant because altered p53 transcriptional output and cooperativity are central determinants of tumor suppression, and TP53 mutations broadly contribute to oncogenesis even when not fully abolishing basal transactivation in limited assays [<a href="#ref-3" class="ref-link" title="TP53 mutations in cancer: Molecular features and therapeutic opportunities">3</a>, <a href="#ref-4" class="ref-link" title="p53 Forms Redox-Dependent Protein–Protein Interactions through Cysteine 277">4</a>].</p><h4>Disease context</h4><ul><li>Cancer (TP53-mutant solid tumors broadly) [<a href="#ref-3" class="ref-link" title="TP53 mutations in cancer: Molecular features and therapeutic opportunities">3</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>182</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 182 (S)</p><p class='muted'>Position: <strong>182</strong></p><figure class="card">  <figcaption><strong>182</strong></figcaption>  <pre class="codeblock">
+Positions:  175                                182                                189  
+Wildtype:   R    C    P    H    H    E    R    <span class="mut">C</span>    S    D    S    D    G    L    A    
+Mutant:     R    C    P    H    H    E    R    <span class="mut">S</span>    S    D    S    D    G    L    A    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>PLK1</td><td>0.00%</td><td>67.57%</td><td>+67.57%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><div class='card' style='margin:10px 0'><h4><strong>183</strong></h4><p class='muted'>Known phosphosite at position 183 in the EPSD database</p><p class='muted'>Position: <strong>183</strong></p><figure class="card">  <figcaption><strong>183</strong></figcaption>  <pre class="codeblock">
+Positions:  176                           182                                     190  
+Wildtype:   C    P    H    H    E    R    <span class="mut">C</span>    S    D    S    D    G    L    A    P    
+Mutant:     C    P    H    H    E    R    <span class="mut">S</span>    S    D    S    D    G    L    A    P    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>FAM20C</td><td>35.18%</td><td>60.90%</td><td>+25.73%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (PRM/SRM) or unbiased phosphoproteomics detects a phosphorylation signal at the newly introduced Ser182 (pS182) in TP53 C182S but not in TP53 WT, with site localization confidence sufficient to distinguish pS182 from pS183 in the same peptide neighborhood [<a href="#ref-6" class="ref-link" title="Mutant TP53 Posttranslational Modifications">6</a>].</li><li>Perturbing PLK1 activity (acute PLK1 inhibitor or PLK1 knockdown) reduces the pS182 signal specifically in C182S-expressing cells more than it affects nearby pS183, consistent with PLK1 being the dominant kinase writing the new Ser182 mark (directionality to be established experimentally) [<a href="#ref-1" class="ref-link" title="The Cell-Cycle Arrest and Apoptotic Functions of p53 in Tumor Suppression">1</a>].</li><li>Compared with WT p53, TP53 C182S shows an altered p53 DNA-binding cooperativity/occupancy pattern at selected response elements (e.g., ChIP-qPCR/ChIP-seq stratified by motif strength) and a corresponding shift in transcriptional outputs governing arrest vs apoptosis (e.g., p21 vs pro-apoptotic targets), with the shift reversed by blocking Ser182 phosphorylation via S182A (i.e., reverting Ser182 to Ala in the C182S background) [<a href="#ref-1" class="ref-link" title="The Cell-Cycle Arrest and Apoptotic Functions of p53 in Tumor Suppression">1</a>, <a href="#ref-5" class="ref-link" title="Rely on Each Other: DNA Binding Cooperativity Shapes p53 Functions in Tumor Suppression and Cancer Therapy">5</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Isogenic TP53-null cancer cell line reconstituted with TP53 WT vs TP53 C182S at near-endogenous expression (e.g., lentiviral or knock-in) [<a href="#ref-3" class="ref-link" title="TP53 mutations in cancer: Molecular features and therapeutic opportunities">3</a>].</li><li>A TP53 WT background cell line with CRISPR knock-in of C182S to preserve endogenous regulation and stress responses [<a href="#ref-3" class="ref-link" title="TP53 mutations in cancer: Molecular features and therapeutic opportunities">3</a>].</li></ul><h4>Assays</h4><ul><li>Phosphosite measurement: targeted LC–MS/MS for pS182 and pS183 (and if feasible pS185) in basal and stress conditions (DNA damage, mitotic stress), plus development/validation of a pS182 phospho-specific antibody if peptide uniqueness permits [<a href="#ref-6" class="ref-link" title="Mutant TP53 Posttranslational Modifications">6</a>].</li><li>Kinase-dependency test: PLK1 inhibition/knockdown followed by pS182 quantification and p53 functional readouts (ChIP-qPCR at cooperativity-sensitive sites; qPCR/RNA-seq of p53 target genes; cell-cycle arrest and apoptosis assays) [<a href="#ref-1" class="ref-link" title="The Cell-Cycle Arrest and Apoptotic Functions of p53 in Tumor Suppression">1</a>].</li><li>Causality at the site: create TP53 C182S/S182A (non-phosphorylatable) and TP53 C182S/S182D or S182E (phosphomimetic proxy) variants; test whether these mutations respectively abrogate or phenocopy the functional shift attributed to the new phospho-switch [<a href="#ref-6" class="ref-link" title="Mutant TP53 Posttranslational Modifications">6</a>].</li><li>Epistasis/rescue: if PLK1 inhibition suppresses the C182S phenotype, test whether a phosphomimetic S182D/E restores the phenotype under PLK1 inhibition (kinase→site→phenotype ordering), while S182A eliminates PLK1 sensitivity (site required for kinase effect) [<a href="#ref-6" class="ref-link" title="Mutant TP53 Posttranslational Modifications">6</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for p53 protein stability and localization (total p53, nuclear fraction) to separate phosphorylation-state effects from abundance effects [<a href="#ref-6" class="ref-link" title="Mutant TP53 Posttranslational Modifications">6</a>].</li><li>Include a DNA-binding-defective TP53 mutant control to calibrate cooperativity/occupancy assays and ensure observed effects are not generic loss-of-function artifacts [<a href="#ref-5" class="ref-link" title="Rely on Each Other: DNA Binding Cooperativity Shapes p53 Functions in Tumor Suppression and Cancer Therapy">5</a>].</li><li>Because kinase-event predictions reflect specificity rewiring rather than phosphorylation levels, quantify actual site occupancy under matched conditions before interpreting downstream effects [<a href="#ref-6" class="ref-link" title="Mutant TP53 Posttranslational Modifications">6</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>The Ser182/Ser183 proximity may complicate phosphosite localization; high-resolution MS with appropriate fragmentation (e.g., EThcD) and synthetic phosphopeptide standards is recommended to confidently distinguish pS182 from pS183 and quantify occupancy changes upon PLK1 perturbation [<a href="#ref-6" class="ref-link" title="Mutant TP53 Posttranslational Modifications">6</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>Kinase-event signals are predicted specificity changes; phosphorylation at Ser182 and kinase assignment to PLK1 require empirical validation by MS and perturbation [<a href="#ref-6" class="ref-link" title="Mutant TP53 Posttranslational Modifications">6</a>].</li><li>FAM20C is classically associated with secretory pathway substrates; its predicted gain at Ser183 may reflect motif similarity rather than physiological kinase–substrate pairing, so it is treated as a secondary, testable branch [<a href="#ref-7" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites">7</a>].</li><li>C182 is redox-reactive and C182S retains p21 induction in some assays, so phenotypes may be stress-, cell-type-, and context-dependent rather than universal [<a href="#ref-4" class="ref-link" title="p53 Forms Redox-Dependent Protein–Protein Interactions through Cysteine 277">4</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>TP53</span><span class='chip'>PLK1</span><span class='chip'>FAM20C</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;lung&#x27; and cell_type == &#x27;pulmonary alveolar type 2 cell&#x27; and disease == &#x27;lung adenocarcinoma&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;lung&#x27; and cell_type == &#x27;pulmonary alveolar type 2 cell&#x27; and disease == &#x27;normal&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>PLK1</td><td>−0.010</td><td>−0.066</td><td>−11.2</td><td>5.67 &times; 10<sup>&minus;2</sup></td><td>1.70 &times; 10<sup>&minus;1</sup></td></tr><tr><td>FAM20C</td><td>+0.002</td><td>0.011</td><td>1.2</td><td>4.53 &times; 10<sup>&minus;1</sup></td><td>5.33 &times; 10<sup>&minus;1</sup></td></tr><tr><td>TP53</td><td>+0.003</td><td>0.009</td><td>0.9</td><td>5.33 &times; 10<sup>&minus;1</sup></td><td>5.33 &times; 10<sup>&minus;1</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><p>lung adenocarcinoma vs normal in pulmonary alveolar type 2 (AT2) cells; n_cells disease=12,635, normal=278,182</p><h5>Mechanistic expectations</h5><p>TP53 C182S predicts a PLK1-dependent phospho-switch near S183/S185 and possible shift in p53 transcriptional programs; mRNA-level proxies that could be supportive include higher PLK1 and/or FAM20C (kinase availability) with TP53 present, but the core mechanism is post-translational and does not require mRNA up/down</p><h5>Observed results (AT2)</h5><p>PLK1 ~ no change (logFC -0.010, d -0.066, q 0.17); TP53 ~ no change (logFC +0.0029, d +0.0088, q 0.53); FAM20C ~ no change (logFC +0.0021, d +0.011, q 0.53); all below non-trivial thresholds (|logFC|≥0.10 or |d|≥0.10 with q≤0.10)</p><h5>Cross-checks (same tissue, alt cell-type scopes)</h5><ul><li>Lung AT1: small decreases for PLK1 (d -0.103, q 0.135) and TP53 (d -0.135, q 0.135)</li><li>Lung epithelial cell (aggregate): PLK1 lower in cancer (logFC -0.105, d -0.355, q 0.0258), TP53 modestly lower (d -0.091, q 0.112), FAM20C minimal</li></ul><h5>Cross-checks (other epithelial cancers)</h5><ul><li>Colon colonocytes (colorectal cancer vs normal): TP53 up (logFC +0.121, d +0.435, q 0.073), PLK1 up (d +0.180, q 0.073), FAM20C up (d +0.177, q 0.073) → coordinated non-trivial increases suggest kinase/substrate availability but are not mutation-specific</li></ul><h5>Alignment assessment</h5><p>Primary, disease-relevant AT2 context shows essentially no signal; lung epithelial aggregate shows PLK1 decrease (not required to contradict a PTM-specific mechanism); colonocytes show coordinated upregulation of TP53/PLK1/FAM20C consistent with kinase availability but could reflect generic tumor programs and lacks TP53 C182S genotype resolution</p><h5>Conclusion</h5><ul><li>Verdict = UNINFORMATIVE (confidence: low)</li><li>The PTM-centric hypothesis cannot be tested with mRNA alone, and results are mixed across tissues; no clear, mutation-specific transcriptional signature emerges in the most relevant lung AT2 context.</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC4772082/' target='_blank' rel='noopener'>The Cell-Cycle Arrest and Apoptotic Functions of p53 in Tumor Suppression</a></p><p class='muted'>Review of p53-mediated cell-cycle arrest and apoptosis and their roles in tumor suppression, emphasizing transcriptional networks and stress responses.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC4772082</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC4852800/' target='_blank' rel='noopener'>p53 in the DNA-Damage-Repair Process</a></p><p class='muted'>Overview of p53 as a guardian of the genome coordinating multiple DNA repair pathways and DDR signaling.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC4852800</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC11554381/' target='_blank' rel='noopener'>TP53 mutations in cancer: Molecular features and therapeutic opportunities</a></p><p class='muted'>Comprehensive review summarizing prevalence, classes, and consequences of TP53 mutations across cancers, with therapeutic implications.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC11554381</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC8533633/' target='_blank' rel='noopener'>p53 Forms Redox-Dependent Protein–Protein Interactions through Cysteine 277</a></p><p class='muted'>Experimental study showing redox-dependent, disulfide-mediated p53 interactions; notes C182 reactivity and that C182S did not impair p21 induction in certain assays.</p><p class='muted' style='margin-top:6px'>ID: <code>Shi2021Antioxidants</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC8155944/' target='_blank' rel='noopener'>Rely on Each Other: DNA Binding Cooperativity Shapes p53 Functions in Tumor Suppression and Cancer Therapy</a></p><p class='muted'>Review discussing how p53 DNA-binding cooperativity is tuned, including roles for S183/S185 phosphorylation and potential regulation by Aurora B.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC8155944</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC4074372/' target='_blank' rel='noopener'>Mutant TP53 Posttranslational Modifications</a></p><p class='muted'>Review of PTM landscapes in mutant p53, highlighting crosstalk and functional consequences of phosphorylation and other PTMs.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC4074372</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC12448286/' target='_blank' rel='noopener'>EPSD 2.0: An Updated Database of Protein Phosphorylation Sites</a></p><p class='muted'>Describes the expanded EPSD database of experimentally identified phosphorylation sites across eukaryotes, supporting curated phosphosite annotations.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC12448286</code></p></article><article class='card' id='ref-8'><p><strong>[8]</strong> <a href='https://epsd.biocuckoo.cn/Userguide.php' target='_blank' rel='noopener'>EPSD: Eukaryotic Phosphorylation Sites Database User Guide</a></p><p class='muted'>User guide for searching EPSD by UniProt ID or peptide and interpreting annotations of experimentally supported phosphosites.</p><p class='muted' style='margin-top:6px'>ID: <code>EPSD_Userguide</code></p></article><article class='card' id='ref-9'><p><strong>[9]</strong> <a href='https://disprot.org/DP00086' target='_blank' rel='noopener'>DisProt entry DP00086 – Cellular tumor antigen p53</a></p><p class='muted'>DisProt curation of p53 disorder and variants; lists reported mutations including C182S in experimental constructs (contextual resource).</p><p class='muted' style='margin-top:6px'>ID: <code>DisProt_DP00086</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

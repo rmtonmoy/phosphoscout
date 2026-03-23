@@ -1,0 +1,144 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VRK3 p.S127R</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>VRK3 p.S127R</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>VRK3</td></tr><tr><td>Mutation (CDS)</td><td>c.381C&gt;G</td></tr><tr><td>Mutation (AA)</td><td>p.S127R</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure</strong></figcaption><p class='muted'>No structure could be resolved for this report.</p></figure><div class='card'><p>VRK3 p.S127R lies within a serine-rich, low-complexity segment that contains multiple experimentally supported phosphosites (S122, S126, S127, S129, S133) cataloged in EPSD [<a href="#ref-4" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites Across Eukaryotes">4</a>]. VRK3 downregulates ERK signaling via activation of VHR/DUSP3 [<a href="#ref-1" class="ref-link" title="Structure of the Pseudokinase VRK3 Reveals a Degraded Catalytic Site, a Highly Conserved Kinase Fold, and a Putative Regulatory Binding Site">1</a>, <a href="#ref-2" class="ref-link" title="Negative regulation of ERK activity by VRK3-mediated activation of VHR phosphatase">2</a>, <a href="#ref-3" class="ref-link" title="VRK3-mediated inactivation of ERK signaling in adult and embryonic tissues">3</a>]. Structure-based solvent accessibility analysis indicates these local sites are exposed (RSA &gt;= 0.1 within +/-3 of the center), consistent with phosphorylation competence in this region [<a href="#ref-5" class="ref-link" title="Highly accurate protein structure prediction with AlphaFold">5</a>]. The S127R substitution removes the central serine at a validated phosphosite (loss of S127) and occurs adjacent to additional phosphosites in the same cluster [<a href="#ref-4" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites Across Eukaryotes">4</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>VRK3 S127R rewires a serine-cluster phosphocode (S129) to shift VRK3-DUSP3/VHR-ERK/EGFR control, promoting lung epithelial oncogenic signaling in NSCLC/LUAD</h3><p>VRK3 forms a kinase-independent regulatory complex that activates DUSP3/VHR to downregulate nuclear ERK signaling [<a href="#ref-2" class="ref-link" title="Negative regulation of ERK activity by VRK3-mediated activation of VHR phosphatase">2</a>, <a href="#ref-3" class="ref-link" title="VRK3-mediated inactivation of ERK signaling in adult and embryonic tissues">3</a>]. In the serine cluster around residue 127, S127R removes a validated phospho-acceptor (S127) and is predicted to rewire kinase recognition at neighboring S129 (gains for CILK1/HIPK1/PRKCE; loss for MAPK15) [<a href="#ref-4" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites Across Eukaryotes">4</a>]. This rewiring may alter VRK3&#x27;s interaction/scaffolding state, reducing functional activation of DUSP3/VHR and shifting the balance toward higher ERK/EGFR signaling output [<a href="#ref-1" class="ref-link" title="Structure of the Pseudokinase VRK3 Reveals a Degraded Catalytic Site, a Highly Conserved Kinase Fold, and a Putative Regulatory Binding Site">1</a>, <a href="#ref-2" class="ref-link" title="Negative regulation of ERK activity by VRK3-mediated activation of VHR phosphatase">2</a>, <a href="#ref-3" class="ref-link" title="VRK3-mediated inactivation of ERK signaling in adult and embryonic tissues">3</a>].</p><h4>Disease context</h4><ul><li>Non-small cell lung cancer (NSCLC), including lung adenocarcinoma (LUAD) [<a href="#ref-3" class="ref-link" title="VRK3-mediated inactivation of ERK signaling in adult and embryonic tissues">3</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>129</strong></h4><p class='muted'>Known phosphosite at position 129 in the EPSD database</p><p class='muted'>Position: <strong>129</strong></p><figure class="card">  <figcaption><strong>129</strong></figcaption>  <pre class="codeblock">
+Positions:  122                      127                                          136  
+Wildtype:   S    P    Q    K    T    <span class="mut">S</span>    C    S    P    Q    K    T    R    Q    S    
+Mutant:     S    P    Q    K    T    <span class="mut">R</span>    C    S    P    Q    K    T    R    Q    S    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>CILK1</td><td>5.61%</td><td>77.74%</td><td>+72.13%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>PRKCE</td><td>1.71%</td><td>62.34%</td><td>+60.63%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>MAPK15</td><td>74.87%</td><td>30.22%</td><td>−44.64%</td><td><span style='color:#dc2626;font-weight:700'>loss</span></td></tr><tr><td>HIPK1</td><td>37.69%</td><td>77.08%</td><td>+39.40%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><div class='card' style='margin:10px 0'><h4><strong>127</strong></h4><p class='muted'>Position 127 was a proven phosphosite (S) in the EPSD database before mutation</p><p class='muted'>Position: <strong>127</strong></p><figure class="card">  <figcaption><strong>127</strong></figcaption>  <pre class="codeblock">
+Positions:  120                                127                                134  
+Wildtype:   R    G    S    P    Q    K    T    <span class="mut">S</span>    C    S    P    Q    K    T    R    
+Mutant:     R    G    S    P    Q    K    T    <span class="mut">R</span>    C    S    P    Q    K    T    R    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>PAK3</td><td>63.13%</td><td>0.00%</td><td>−63.13%</td><td><span style='color:#dc2626;font-weight:700'>loss</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics detects a genotype-dependent change in VRK3 pS129 between WT and S127R (direction to be measured) [<a href="#ref-4" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites Across Eukaryotes">4</a>]</li><li>VRK3 S127R cells show higher ERK/EGFR signaling readouts (e.g., pERK, ERK reporter, pEGFR) if DUSP3 activation is diminished [<a href="#ref-2" class="ref-link" title="Negative regulation of ERK activity by VRK3-mediated activation of VHR phosphatase">2</a>, <a href="#ref-3" class="ref-link" title="VRK3-mediated inactivation of ERK signaling in adult and embryonic tissues">3</a>]</li><li>Perturbing PRKCE/HIPK1/CILK1 reduces any S127R-dependent pS129 shift and ERK output, whereas MAPK15 perturbation shows the opposite pattern [<a href="#ref-4" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites Across Eukaryotes">4</a>]</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>NSCLC cell lines with EGFR/ErbB signaling dependency (e.g., H1299 plus an EGFR-driven LUAD line) [<a href="#ref-3" class="ref-link" title="VRK3-mediated inactivation of ERK signaling in adult and embryonic tissues">3</a>]</li><li>Isogenic VRK3 knockout with re-expression of VRK3 WT vs VRK3 S127R</li></ul><h4>Assays</h4><ul><li>Co-IP of VRK3 with DUSP3/VHR in WT vs S127R backgrounds</li><li>Targeted MS for pS129 (and loss of pS127) in WT vs S127R</li><li>Kinase-dependency tests: PRKCE/HIPK1/CILK1 vs MAPK15 perturbation; read pS129, pERK, pEGFR</li></ul><h4>Controls and confounders</h4><ul><li>Control VRK3 abundance and localization</li><li>Use non-cytotoxic kinase perturbations</li><li>Include DUSP3/VHR loss-of-function for epistasis</li></ul><h4>Feasibility notes</h4><p class='muted'>S129 detection likely requires MS-based phosphoproteomics; ERK/EGFR readouts are standard.</p></details><details class='details' open><summary>Limitations</summary><ul><li>Kinase-events are recognition predictions; pS129 change must be measured</li><li>The link from this phosphocluster to VRK3-VHR activity is plausible but not yet shown for these specific sites</li><li>Prevalence and clinical association of VRK3 S127R are not established here</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>VRK3</span><span class='chip'>DUSP3</span><span class='chip'>EGFR</span><span class='chip'>HIPK1</span><span class='chip'>PRKCE</span><span class='chip'>MAPK15</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;lung&#x27; and cell_type == &#x27;pulmonary alveolar type 2 cell&#x27; and disease == &#x27;lung adenocarcinoma&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;lung&#x27; and cell_type == &#x27;pulmonary alveolar type 2 cell&#x27; and disease == &#x27;normal&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>PRKCE</td><td>−0.404</td><td>−0.501</td><td>−160.4</td><td>3.97 &times; 10<sup>&minus;3</sup></td><td>2.15 &times; 10<sup>&minus;2</sup></td></tr><tr><td>EGFR</td><td>−0.407</td><td>−0.483</td><td>−88.8</td><td>7.17 &times; 10<sup>&minus;3</sup></td><td>2.15 &times; 10<sup>&minus;2</sup></td></tr><tr><td>HIPK1</td><td>−0.048</td><td>−0.122</td><td>−15.5</td><td>4.11 &times; 10<sup>&minus;2</sup></td><td>8.21 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><div class='barrier'>Non-significant (p ≥ 0.05)</div><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>DUSP3</td><td>−0.019</td><td>−0.051</td><td>−5.7</td><td>1.11 &times; 10<sup>&minus;1</sup></td><td>1.66 &times; 10<sup>&minus;1</sup></td></tr><tr><td>VRK3</td><td>−0.007</td><td>−0.023</td><td>−2.6</td><td>2.35 &times; 10<sup>&minus;1</sup></td><td>2.82 &times; 10<sup>&minus;1</sup></td></tr><tr><td>MAPK15</td><td>+0.003</td><td>0.023</td><td>2.1</td><td>2.84 &times; 10<sup>&minus;1</sup></td><td>2.84 &times; 10<sup>&minus;1</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><p>human lung AT2 cells; LUAD vs normal</p><h5>Observations</h5><p>EGFR and PRKCE lower in LUAD; others near zero</p><p><strong>Verdict:</strong> UNINFORMATIVE</p><p><strong>Confidence:</strong> low</p></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC2639636/' target='_blank' rel='noopener'>Structure of the Pseudokinase VRK3 Reveals a Degraded Catalytic Site, a Highly Conserved Kinase Fold, and a Putative Regulatory Binding Site</a></p><p class='muted'>Crystal structure shows VRK3 is a catalytically inactive pseudokinase with a conserved fold and conserved surface patches likely mediating protein interactions.</p><p class='muted' style='margin-top:6px'>ID: <code>Scheeff2009Structure</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/16845380/' target='_blank' rel='noopener'>Negative regulation of ERK activity by VRK3-mediated activation of VHR phosphatase</a></p><p class='muted'>Demonstrates that VRK3 activates VHR/DUSP3 to dephosphorylate and inactivate ERK in the nucleus, revealing a kinase-independent regulatory mechanism.</p><p class='muted' style='margin-top:6px'>ID: <code>Kang2006NatCellBiol</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/18035061/' target='_blank' rel='noopener'>VRK3-mediated inactivation of ERK signaling in adult and embryonic tissues</a></p><p class='muted'>Shows VRK3-VHR-ERK complexes and VRK3-dependent enhancement of VHR activity across rodent tissues, supporting a general role in ERK regulation.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID18035061</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/40581078/' target='_blank' rel='noopener'>EPSD 2.0: An Updated Database of Protein Phosphorylation Sites Across Eukaryotes</a></p><p class='muted'>Database of experimentally identified eukaryotic phosphorylation sites used here to annotate phosphosites within the VRK3 S-rich region.</p><p class='muted' style='margin-top:6px'>ID: <code>Lin2025NAR</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://www.nature.com/articles/s41586-021-03819-2' target='_blank' rel='noopener'>Highly accurate protein structure prediction with AlphaFold</a></p><p class='muted'>AlphaFold enables structure-based solvent accessibility estimation used here to evaluate local phosphosite exposure.</p><p class='muted' style='margin-top:6px'>ID: <code>Jumper2021Nature</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://www.ncbi.nlm.nih.gov/gene/51231' target='_blank' rel='noopener'>VRK3 VRK serine/threonine kinase 3 [Homo sapiens] - Gene</a></p><p class='muted'>NCBI Gene summary and identifiers for VRK3, including gene family context and annotations.</p><p class='muted' style='margin-top:6px'>ID: <code>NCBIGeneVRK3</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

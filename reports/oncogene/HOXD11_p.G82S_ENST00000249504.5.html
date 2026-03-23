@@ -1,0 +1,144 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HOXD11 p.G82S</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>HOXD11 p.G82S</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>HOXD11</td></tr><tr><td>Mutation (CDS)</td><td>c.244G&gt;A</td></tr><tr><td>Mutation (AA)</td><td>p.G82S</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=P31277' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/P31277' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>HOXD11 p.Gly82Ser (G82S) occurs in a glycine-rich region where our analysis identified two solvent-accessible serine-centered phosphosite windows: a mutation-created S82 (gain) and an EPSD-annotated S83 site [<a href="#ref-5" class="ref-link" title="Eukaryotic Phosphorylation Site Database (EPSD)">5</a>, <a href="#ref-6" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites Across Eukaryotic Species">6</a>, <a href="#ref-8" class="ref-link" title="Highly accurate protein structure prediction with AlphaFold">8</a>]. HOXD11 functions in limb morphogenesis and other developmental programs, and database resources link the gene to limb malformation phenotypes [<a href="#ref-1" class="ref-link" title="HOXD11 Gene - GeneCards | HXD11 Protein">1</a>, <a href="#ref-2" class="ref-link" title="NCBI Gene: HOXD11 (homeobox D11)">2</a>, <a href="#ref-3" class="ref-link" title="Harmonizome: HOXD11">3</a>, <a href="#ref-4" class="ref-link" title="DISEASES (JensenLab): HOXD11">4</a>]. No mutation-specific clinical reports were identified in our rapid survey; thus, phosphorylation relevance is inferred from local site evidence and accessibility [<a href="#ref-5" class="ref-link" title="Eukaryotic Phosphorylation Site Database (EPSD)">5</a>, <a href="#ref-6" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites Across Eukaryotic Species">6</a>, <a href="#ref-8" class="ref-link" title="Highly accurate protein structure prediction with AlphaFold">8</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>HOXD11 G82S rewires predicted kinase specificity at the S82/S83 glycine-rich segment, potentially shifting HOXD11 transcriptional output in limb morphogenesis</h3><p>HOXD11 G82S creates a new solvent-accessible phospho-acceptor at S82 (center_pos=82) and, in parallel, alters the local sequence context around the adjacent evidence-supported S83 phosphosite (center_pos=83) [<a href="#ref-5" class="ref-link" title="Eukaryotic Phosphorylation Site Database (EPSD)">5</a>, <a href="#ref-6" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites Across Eukaryotic Species">6</a>]. The mutation is predicted to cause kinase–substrate specificity rewiring at S82 with gains for ATR and multiple proline/serine-directed or stress/cell-cycle kinases (e.g., ATR gain at S82; direction=gain) while at S83 it is predicted to reduce specificity for several CDKs (e.g., CDK4/CDK9 loss at S83; direction=loss) and reduce ATR specificity (ATR loss at S83) [<a href="#ref-5" class="ref-link" title="Eukaryotic Phosphorylation Site Database (EPSD)">5</a>, <a href="#ref-6" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites Across Eukaryotic Species">6</a>]. Mechanistically, this rewiring could shift which kinase pathways can productively target this N-terminal low-complexity segment, thereby changing HOXD11 post-translational regulation (to be tested by site-specific phospho readouts rather than assumed) and altering HOXD11 transcriptional program timing/dosage during limb development [<a href="#ref-1" class="ref-link" title="HOXD11 Gene - GeneCards | HXD11 Protein">1</a>, <a href="#ref-2" class="ref-link" title="NCBI Gene: HOXD11 (homeobox D11)">2</a>, <a href="#ref-4" class="ref-link" title="DISEASES (JensenLab): HOXD11">4</a>]. Such altered HOXD11 regulatory state is predicted to perturb limb morphogenesis outputs, consistent with HOXD11 being linked to limb malformation phenotypes in curated disease-association resources [<a href="#ref-1" class="ref-link" title="HOXD11 Gene - GeneCards | HXD11 Protein">1</a>, <a href="#ref-4" class="ref-link" title="DISEASES (JensenLab): HOXD11">4</a>].</p><h4>Disease context</h4><ul><li>Congenital limb malformation phenotypes linked to HOXD11 (supported) [<a href="#ref-1" class="ref-link" title="HOXD11 Gene - GeneCards | HXD11 Protein">1</a>, <a href="#ref-4" class="ref-link" title="DISEASES (JensenLab): HOXD11">4</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>82</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 82 (S)</p><p class='muted'>Position: <strong>82</strong></p><figure class="card">  <figcaption><strong>82</strong></figcaption>  <pre class="codeblock">
+Positions:  75                                 82                                 89   
+Wildtype:   Y    R    G    G    G    G    G    <span class="mut">G</span>    S    A    G    G    G    S    S    
+Mutant:     Y    R    G    G    G    G    G    <span class="mut">S</span>    S    A    G    G    G    S    S    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>ATR</td><td>0.00%</td><td>74.02%</td><td>+74.02%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>GSK3B</td><td>0.00%</td><td>66.35%</td><td>+66.35%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><div class='card' style='margin:10px 0'><h4><strong>83</strong></h4><p class='muted'>Known phosphosite at position 83 in the EPSD database</p><p class='muted'>Position: <strong>83</strong></p><figure class="card">  <figcaption><strong>83</strong></figcaption>  <pre class="codeblock">
+Positions:  76                            82                                      90   
+Wildtype:   R    G    G    G    G    G    <span class="mut">G</span>    S    A    G    G    G    S    S    G    
+Mutant:     R    G    G    G    G    G    <span class="mut">S</span>    S    A    G    G    G    S    S    G    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>ATR</td><td>78.78%</td><td>12.97%</td><td>−65.81%</td><td><span style='color:#dc2626;font-weight:700'>loss</span></td></tr><tr><td>CDK4</td><td>70.38%</td><td>16.77%</td><td>−53.61%</td><td><span style='color:#dc2626;font-weight:700'>loss</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (PRM/SRM) over HOXD11 peptides spanning residues ~75–90 detects a new phosphopeptide consistent with pS82 in G82S samples, while quantifying pS83 occupancy separately; the direction (increase/decrease) at each site is to be empirically determined (prediction of site usage change based on specificity rewiring) [<a href="#ref-5" class="ref-link" title="Eukaryotic Phosphorylation Site Database (EPSD)">5</a>, <a href="#ref-6" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites Across Eukaryotic Species">6</a>].</li><li>Kinase-perturbation test of predicted rewiring: ATR inhibition reduces the abundance of the pS82-containing HOXD11 phosphopeptide preferentially in the G82S background (discriminates S82-ATR routing from alternative kinases), whereas CDK4/9 perturbation shows a reduced effect on pS83 in G82S relative to WT (consistent with predicted CDK loss at S83) [<a href="#ref-5" class="ref-link" title="Eukaryotic Phosphorylation Site Database (EPSD)">5</a>, <a href="#ref-6" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites Across Eukaryotic Species">6</a>].</li><li>HOXD11 transcriptional output shifts in a developmental reporter context (e.g., HOX-responsive reporter or limb-patterning gene expression panel) more strongly for G82S than WT, and the shift is attenuated by blocking phosphorylation at S82 (S82A) or restored by phosphomimetic at S83 (S83D/E) depending on measured site-directionality (mechanism-discriminating epistasis) [<a href="#ref-1" class="ref-link" title="HOXD11 Gene - GeneCards | HXD11 Protein">1</a>, <a href="#ref-2" class="ref-link" title="NCBI Gene: HOXD11 (homeobox D11)">2</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Human cell line amenable to transcriptional reporter assays with HOXD11 overexpression or knock-in (e.g., HEK293T for mechanistic dissection) [<a href="#ref-2" class="ref-link" title="NCBI Gene: HOXD11 (homeobox D11)">2</a>].</li><li>iPSC-derived limb-bud mesenchyme or chondrogenic differentiation model for developmental relevance (phenotype context) [<a href="#ref-1" class="ref-link" title="HOXD11 Gene - GeneCards | HXD11 Protein">1</a>, <a href="#ref-4" class="ref-link" title="DISEASES (JensenLab): HOXD11">4</a>].</li></ul><h4>Assays</h4><ul><li>Construct panel: HOXD11 WT, G82S, S82A (in G82S background), S82D/E (in G82S background), S83A, S83D/E; confirm expression/localization [<a href="#ref-2" class="ref-link" title="NCBI Gene: HOXD11 (homeobox D11)">2</a>].</li><li>Phospho readout: targeted MS for pS82 and pS83; optionally generate custom phospho-specific antibodies if MS indicates robust occupancy [<a href="#ref-5" class="ref-link" title="Eukaryotic Phosphorylation Site Database (EPSD)">5</a>, <a href="#ref-6" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites Across Eukaryotic Species">6</a>].</li><li>Kinase dependency: ATR inhibitor (and/or ATR knockdown) plus CDK4/9 inhibitor/knockdown; measure changes in pS82/pS83 peptides to validate routing (specificity rewiring → phosphorylation readout) [<a href="#ref-5" class="ref-link" title="Eukaryotic Phosphorylation Site Database (EPSD)">5</a>, <a href="#ref-6" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites Across Eukaryotic Species">6</a>].</li><li>Epistasis/rescue: test whether S82A abolishes any ATR-dependency of G82S-driven transcriptional changes; test whether S83 phosphomimetic rescues phenotypes attributable to S83 routing loss (choose direction after phospho mapping) [<a href="#ref-1" class="ref-link" title="HOXD11 Gene - GeneCards | HXD11 Protein">1</a>, <a href="#ref-2" class="ref-link" title="NCBI Gene: HOXD11 (homeobox D11)">2</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for global kinase-inhibitor effects on cell cycle/stress by monitoring canonical pathway markers in parallel; interpret HOXD11 phospho changes as site-specific only when HOXD11 peptide changes exceed global shifts [<a href="#ref-5" class="ref-link" title="Eukaryotic Phosphorylation Site Database (EPSD)">5</a>, <a href="#ref-6" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites Across Eukaryotic Species">6</a>].</li><li>Ensure that any transcriptional phenotype is not solely due to altered HOXD11 abundance by measuring HOXD11 protein stability and nuclear localization across constructs [<a href="#ref-2" class="ref-link" title="NCBI Gene: HOXD11 (homeobox D11)">2</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>Because kinase_events are predictions of specificity rewiring rather than measured phosphorylation, initial targeted phosphoproteomics to establish whether S82 and/or S83 are detectably phosphorylated in the chosen model is a required first gate before deeper developmental phenotyping [<a href="#ref-5" class="ref-link" title="Eukaryotic Phosphorylation Site Database (EPSD)">5</a>, <a href="#ref-6" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites Across Eukaryotic Species">6</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>No mutation-specific clinical/mechanistic literature for HOXD11 G82S was provided, so disease relevance is inferred from gene-level limb phenotype associations rather than variant-level evidence [<a href="#ref-1" class="ref-link" title="HOXD11 Gene - GeneCards | HXD11 Protein">1</a>, <a href="#ref-4" class="ref-link" title="DISEASES (JensenLab): HOXD11">4</a>].</li><li>Kinase-event direction reflects predicted specificity changes, not phosphorylation magnitude; phosphorylation directionality at S82/S83 must be experimentally measured to interpret functional consequences [<a href="#ref-5" class="ref-link" title="Eukaryotic Phosphorylation Site Database (EPSD)">5</a>, <a href="#ref-6" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites Across Eukaryotic Species">6</a>].</li><li>Downstream transcriptional consequences of HOXD11 N-terminal phosphorylation are not established in the provided literature and are framed as testable predictions tied to HOXD11’s developmental role [<a href="#ref-2" class="ref-link" title="NCBI Gene: HOXD11 (homeobox D11)">2</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><p class='muted'>No differential-expression table was returned for this run.</p></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://www.genecards.org/cgi-bin/carddisp.pl?gene=HOXD11' target='_blank' rel='noopener'>HOXD11 Gene - GeneCards | HXD11 Protein</a></p><p class='muted'>Aggregated gene-centric resource summarizing HOXD11 functions and associated disorders; lists limb malformation phenotypes among associations.</p><p class='muted' style='margin-top:6px'>ID: <code>GeneCardsHOXD11</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://www.ncbi.nlm.nih.gov/gene/3237' target='_blank' rel='noopener'>NCBI Gene: HOXD11 (homeobox D11)</a></p><p class='muted'>Gene record noting HOXD11 encodes a homeobox transcription factor with roles in forelimb morphogenesis (mouse data) and developmental regulation.</p><p class='muted' style='margin-top:6px'>ID: <code>NCBIGeneHOXD11</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://maayanlab.cloud/Harmonizome/gene/HOXD11' target='_blank' rel='noopener'>Harmonizome: HOXD11</a></p><p class='muted'>Integrative compendium linking HOXD11 to biological processes such as limb outgrowth and kidney development.</p><p class='muted' style='margin-top:6px'>ID: <code>HarmonizomeHOXD11</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://diseases.jensenlab.org/Entity?documents=10&amp;type1=9606&amp;id1=ENSP00000249504&amp;type2=-26&amp;id2=DOID:0060242' target='_blank' rel='noopener'>DISEASES (JensenLab): HOXD11</a></p><p class='muted'>Text-mining based associations connecting HOXD11 and the HOXD cluster to embryonic limb development and related phenotypes.</p><p class='muted' style='margin-top:6px'>ID: <code>JensenDiseasesHOXD11</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://epsd.biocuckoo.cn/' target='_blank' rel='noopener'>Eukaryotic Phosphorylation Site Database (EPSD)</a></p><p class='muted'>Primary portal for curated eukaryotic phosphorylation sites; used here to reference known phosphosites near HOXD11 positions 82–83.</p><p class='muted' style='margin-top:6px'>ID: <code>EPSDWeb</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/40581078/' target='_blank' rel='noopener'>EPSD 2.0: An Updated Database of Protein Phosphorylation Sites Across Eukaryotic Species</a></p><p class='muted'>Describes the EPSD 2.0 update with expanded experimentally supported phosphosites; basis for phosphosite evidence annotation.</p><p class='muted' style='margin-top:6px'>ID: <code>Chen2024NAR</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://ngdc.cncb.ac.cn/databasecommons/database/id/6945' target='_blank' rel='noopener'>Database Commons: EPSD entry</a></p><p class='muted'>Database registry entry summarizing EPSD scope and content for phosphorylation site evidence.</p><p class='muted' style='margin-top:6px'>ID: <code>DatabaseCommonsEPSD</code></p></article><article class='card' id='ref-8'><p><strong>[8]</strong> <a href='https://www.nature.com/articles/s41586-021-03819-2' target='_blank' rel='noopener'>Highly accurate protein structure prediction with AlphaFold</a></p><p class='muted'>AlphaFold framework enabling structural models used here for RSA/DSSP-based solvent accessibility assessment.</p><p class='muted' style='margin-top:6px'>ID: <code>Jumper2021Nature</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

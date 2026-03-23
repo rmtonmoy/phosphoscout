@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PIM1 p.P16S</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>PIM1 p.P16S</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>PIM1</td></tr><tr><td>Mutation (CDS)</td><td>c.46C&gt;T</td></tr><tr><td>Mutation (AA)</td><td>p.P16S</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=P11309' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/P11309' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>PIM1 p.P16S (ENST00000373509) is a missense change in the N-terminal region of the kinase; PIM1 is an oncogenic serine/threonine kinase linked to hematologic and solid tumors [<a href="#ref-1" class="ref-link" title="PIM1 - Serine/threonine-protein kinase pim-1 (Human) - UniProtKB entry">1</a>, <a href="#ref-2" class="ref-link" title="PIM Kinase as an Executional Target in Cancer">2</a>, <a href="#ref-3" class="ref-link" title="PIM1 genetic alterations associated with distinct molecular profiles, phenotypes and drug responses in diffuse large B-cell lymphoma">3</a>]. Within the local 29-mer, this variant creates a new central serine phospho-acceptor at S16 and lies adjacent to a known T23 phosphosite curated in EPSD [<a href="#ref-5" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">5</a>, <a href="#ref-6" class="ref-link" title="EPSD: Eukaryotic Phosphorylation Sites Database">6</a>]. Both S16 and T23 windows are solvent-accessible by AlphaFold/DSSP RSA analysis (central ±3) [<a href="#ref-7" class="ref-link" title="Internal phosphosite, solvent accessibility, and kinase specificity analysis for PIM1 p.P16S">7</a>]. Kinase specificity modeling predicts substantial gains at the S16-centered motif for multiple ST kinase families (e.g., AMPK/PRKAA1-2, SIK1-3, MARK1-4, RSK/RPS6KA1-6, CaMKs, AKT1/3), suggesting potential rewiring of upstream signaling [<a href="#ref-7" class="ref-link" title="Internal phosphosite, solvent accessibility, and kinase specificity analysis for PIM1 p.P16S">7</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>PIM1 P16S creates a novel N-terminal S16 phospho-motif with predicted AMPK-family kinase gains that tunes PIM1 stability/oncogenic output in DLBCL</h3><p>The PIM1 P16S variant introduces a new, solvent-accessible serine phospho-acceptor at center_pos S16 (LAHLRAASCNDLHAT) [<a href="#ref-7" class="ref-link" title="Internal phosphosite, solvent accessibility, and kinase specificity analysis for PIM1 p.P16S">7</a>], and kinase specificity modeling predicts strong *gains* in upstream kinase preference for AMPK-family kinases (PRKAA1/PRKAA2, SIK1/2/3, MARK1-4) at this S16-centered motif [<a href="#ref-7" class="ref-link" title="Internal phosphosite, solvent accessibility, and kinase specificity analysis for PIM1 p.P16S">7</a>]. I hypothesize that this predicted specificity rewiring enables context-dependent phosphorylation of PIM1 S16 that modulates PIM1 N-terminal regulation (e.g., protein stability/turnover and/or subcellular localization), thereby shifting PIM1-driven pro-survival signaling output and drug-response phenotypes in DLBCL where PIM1 genetic alterations are associated with distinct molecular profiles and therapeutic responses [<a href="#ref-1" class="ref-link" title="PIM1 - Serine/threonine-protein kinase pim-1 (Human) - UniProtKB entry">1</a>, <a href="#ref-2" class="ref-link" title="PIM Kinase as an Executional Target in Cancer">2</a>, <a href="#ref-3" class="ref-link" title="PIM1 genetic alterations associated with distinct molecular profiles, phenotypes and drug responses in diffuse large B-cell lymphoma">3</a>]. Because kinase events are predictions of specificity (not measured phosphorylation), the key test is whether S16 becomes phosphorylated in cells and whether AMPK-family kinases are the causal upstream writers for that site in the P16S background [<a href="#ref-7" class="ref-link" title="Internal phosphosite, solvent accessibility, and kinase specificity analysis for PIM1 p.P16S">7</a>].</p><h4>Disease context</h4><ul><li>Diffuse large B-cell lymphoma (DLBCL) [<a href="#ref-3" class="ref-link" title="PIM1 genetic alterations associated with distinct molecular profiles, phenotypes and drug responses in diffuse large B-cell lymphoma">3</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>16</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 16 (S)</p><p class='muted'>Position: <strong>16</strong></p><figure class="card">  <figcaption><strong>16</strong></figcaption>  <pre class="codeblock">
+Positions:  9                                  16                                 23   
+Wildtype:   L    A    H    L    R    A    A    <span class="mut">P</span>    C    N    D    L    H    A    T    
+Mutant:     L    A    H    L    R    A    A    <span class="mut">S</span>    C    N    D    L    H    A    T    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>SIK2</td><td>0.00%</td><td>94.59%</td><td>+94.59%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>MARK3</td><td>0.00%</td><td>93.42%</td><td>+93.42%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>PRKAA2</td><td>0.00%</td><td>92.87%</td><td>+92.87%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>PRKAA1</td><td>0.00%</td><td>92.41%</td><td>+92.41%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Phospho-readout: targeted phosphoproteomics (PRM/SRM) detects a PIM1 phosphopeptide containing pS16 in P16S-expressing cells but not in P16 (WT) cells; directionality (presence/stoichiometry) must be empirically measured [<a href="#ref-7" class="ref-link" title="Internal phosphosite, solvent accessibility, and kinase specificity analysis for PIM1 p.P16S">7</a>].</li><li>Kinase-dependency readout: acute AMPK inhibition (e.g., pharmacologic AMPK/PRKAA1/2 inhibition) or PRKAA1/2 knockdown reduces the pS16 signal selectively in the P16S background, distinguishing AMPK-family writing from alternative kinases predicted to also gain specificity (e.g., AKT1) [<a href="#ref-7" class="ref-link" title="Internal phosphosite, solvent accessibility, and kinase specificity analysis for PIM1 p.P16S">7</a>].</li><li>Mechanism-discriminating phenotype: if S16 phosphorylation stabilizes PIM1 or increases functional output, then P16S cells show increased sensitivity to PIM inhibitors or altered survival under stress compared with WT, and this difference is lost when S16 is made non-phosphorylatable (S16A) despite retaining the P16S substitution context [<a href="#ref-2" class="ref-link" title="PIM Kinase as an Executional Target in Cancer">2</a>, <a href="#ref-3" class="ref-link" title="PIM1 genetic alterations associated with distinct molecular profiles, phenotypes and drug responses in diffuse large B-cell lymphoma">3</a>, <a href="#ref-7" class="ref-link" title="Internal phosphosite, solvent accessibility, and kinase specificity analysis for PIM1 p.P16S">7</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>DLBCL cell lines with endogenous PIM1 alteration background or engineered isogenic pairs expressing PIM1 WT (P16) vs P16S [<a href="#ref-3" class="ref-link" title="PIM1 genetic alterations associated with distinct molecular profiles, phenotypes and drug responses in diffuse large B-cell lymphoma">3</a>].</li><li>HEK293T or similar for rapid phosphosite mapping and kinase-perturbation optimization (then validate in DLBCL) [<a href="#ref-2" class="ref-link" title="PIM Kinase as an Executional Target in Cancer">2</a>].</li></ul><h4>Assays</h4><ul><li>Generate constructs: PIM1-WT (P16), PIM1-P16S, and phosphosite mutants in the P16S background (S16A non-phosphorylatable; S16D/E phosphomimetic) [<a href="#ref-7" class="ref-link" title="Internal phosphosite, solvent accessibility, and kinase specificity analysis for PIM1 p.P16S">7</a>].</li><li>Phosphosite measurement: develop/perform targeted LC-MS/MS for the S16-containing peptide (± enrichment) to quantify pS16 under basal and stress conditions [<a href="#ref-7" class="ref-link" title="Internal phosphosite, solvent accessibility, and kinase specificity analysis for PIM1 p.P16S">7</a>].</li><li>Kinase perturbation: PRKAA1/2 CRISPRi/siRNA and/or AMPK-pathway inhibitors; in parallel, test an alternative predicted writer (e.g., AKT inhibition) as a discriminating control arm [<a href="#ref-7" class="ref-link" title="Internal phosphosite, solvent accessibility, and kinase specificity analysis for PIM1 p.P16S">7</a>].</li><li>Epistasis/rescue: (i) test whether PRKAA1/2 perturbation effects on PIM1 stability/signaling/viability are rescued by S16 phosphomimetic (S16D/E) but not by S16A; (ii) conversely, test whether P16S-specific phenotypes are abolished by S16A while PIM1 kinase activity remains otherwise intact [<a href="#ref-2" class="ref-link" title="PIM Kinase as an Executional Target in Cancer">2</a>, <a href="#ref-7" class="ref-link" title="Internal phosphosite, solvent accessibility, and kinase specificity analysis for PIM1 p.P16S">7</a>].</li><li>Downstream functional readouts: PIM1 abundance/half-life (cycloheximide chase), ubiquitination pull-downs, and canonical PIM pathway output markers relevant to survival/proliferation in lymphoma contexts [<a href="#ref-2" class="ref-link" title="PIM Kinase as an Executional Target in Cancer">2</a>, <a href="#ref-3" class="ref-link" title="PIM1 genetic alterations associated with distinct molecular profiles, phenotypes and drug responses in diffuse large B-cell lymphoma">3</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for PIM1 expression level (equalize via inducible system) so pS16 changes are not driven by expression differences [<a href="#ref-2" class="ref-link" title="PIM Kinase as an Executional Target in Cancer">2</a>].</li><li>Verify that S16A/S16D mutations do not grossly disrupt PIM1 folding or kinase catalytic activity (in vitro kinase assay) to attribute phenotypes to regulation rather than loss-of-function artifacts [<a href="#ref-1" class="ref-link" title="PIM1 - Serine/threonine-protein kinase pim-1 (Human) - UniProtKB entry">1</a>].</li><li>Because many kinases are predicted to gain specificity at S16, use kinase-panel perturbations (AMPK vs AKT vs CaMK) to resolve which kinase(s) actually write pS16 in the relevant context [<a href="#ref-7" class="ref-link" title="Internal phosphosite, solvent accessibility, and kinase specificity analysis for PIM1 p.P16S">7</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>S16 is a newly created site, so MS-based phospho-mapping is likely more practical than relying on existing phospho-specific antibodies; once validated, an antibody can be generated for higher-throughput assays [<a href="#ref-7" class="ref-link" title="Internal phosphosite, solvent accessibility, and kinase specificity analysis for PIM1 p.P16S">7</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>Kinase events represent predicted specificity rewiring, not measured phosphorylation; pS16 existence, occupancy, and writer kinases must be experimentally established [<a href="#ref-7" class="ref-link" title="Internal phosphosite, solvent accessibility, and kinase specificity analysis for PIM1 p.P16S">7</a>].</li><li>The mechanism posits altered PIM1 regulation (e.g., stability/localization) but the exact regulatory consequence of N-terminal S16 phosphorylation is not established in the provided literature and remains to be mapped experimentally in the chosen disease context [<a href="#ref-2" class="ref-link" title="PIM Kinase as an Executional Target in Cancer">2</a>, <a href="#ref-7" class="ref-link" title="Internal phosphosite, solvent accessibility, and kinase specificity analysis for PIM1 p.P16S">7</a>].</li><li>Only one impacted site is available in the payload, limiting multi-site convergence tests within PIM1 for this variant [<a href="#ref-7" class="ref-link" title="Internal phosphosite, solvent accessibility, and kinase specificity analysis for PIM1 p.P16S">7</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>PIM1</span><span class='chip'>PRKAA1</span><span class='chip'>PRKAA2</span><span class='chip'>SIK2</span><span class='chip'>MARK3</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;lymph node&#x27; and disease == &#x27;diffuse large B-cell lymphoma&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;lymph node&#x27; and disease == &#x27;normal&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>SIK2</td><td>−0.106</td><td>−0.204</td><td>−35.2</td><td>1.81 &times; 10<sup>&minus;2</sup></td><td>4.17 &times; 10<sup>&minus;2</sup></td></tr><tr><td>PIM1</td><td>+0.169</td><td>0.260</td><td>28.2</td><td>2.26 &times; 10<sup>&minus;2</sup></td><td>4.17 &times; 10<sup>&minus;2</sup></td></tr><tr><td>PRKAA1</td><td>+0.123</td><td>0.264</td><td>25.5</td><td>2.50 &times; 10<sup>&minus;2</sup></td><td>4.17 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><div class='barrier'>Non-significant (p ≥ 0.05)</div><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>MARK3</td><td>+0.058</td><td>0.099</td><td>11.3</td><td>5.63 &times; 10<sup>&minus;2</sup></td><td>7.04 &times; 10<sup>&minus;2</sup></td></tr><tr><td>PRKAA2</td><td>−0.001</td><td>−0.031</td><td>−7.2</td><td>8.77 &times; 10<sup>&minus;2</sup></td><td>8.77 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><ul><li>Hypothesis tests whether AMPK-family kinases can phosphorylate PIM1 S16 in DLBCL; transcriptomic proxy is co-dysregulation of PIM1 with AMPK-family members in DLBCL lymph node</li><li>Primary analysis aggregates all cell types in lymph node (disease vs normal); plasma cell-specific slice was attempted but underpowered</li></ul><h5>Mechanistic expectations</h5><ul><li>Look for co-upregulation (availability) of substrate PIM1 and AMPK-family writers (PRKAA1/2, SIK2, MARK3) in DLBCL vs normal</li><li>No strict mRNA direction is required for a PTM-driven mechanism; coordinated increases strengthen plausibility</li></ul><h5>Observed results (ln(CPTT+1) scale)</h5><ul><li>PIM1 up in DLBCL: logFC +0.169, d 0.260, q 0.042</li><li>PRKAA1 (AMPKα1) up: logFC +0.123, d 0.264, q 0.042</li><li>MARK3 slight up: logFC +0.058, d 0.099, q 0.070</li><li>PRKAA2 ~flat: logFC −0.001, q 0.088</li><li>SIK2 down: logFC −0.106, d −0.204, q 0.042</li></ul><h5>Cross-check (plasma cell slice, 30 DLBCL vs 9,671 normal)</h5><ul><li>No gene reached q ≤ 0.10; effects small to moderate, likely underpowered</li></ul><h5>Alignment assessment</h5><ul><li>Coordinated, non-trivial, FDR-significant upregulation of PIM1 and PRKAA1 in DLBCL lymph node supports increased writer–substrate availability consistent with the proposed AMPK-mediated regulation of PIM1 S16</li><li>Mixed signals across AMPK-family (SIK2 down, MARK3 modest up) are plausible given cell-type heterogeneity in the fallback context and do not contradict a PTM-centric mechanism</li></ul><h5>Conclusion</h5><ul><li>VERDICT = SUPPORTS (low–medium confidence): co-upregulation of PIM1 and AMPKα1 in DLBCL vs normal provides supportive transcriptomic context for the hypothesized AMPK-family phosphorylation of PIM1 S16; however, results rely on tissue+disease aggregation and do not demonstrate phosphorylation or kinase causality.</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://www.uniprot.org/uniprotkb/P11309/entry' target='_blank' rel='noopener'>PIM1 - Serine/threonine-protein kinase pim-1 (Human) - UniProtKB entry</a></p><p class='muted'>Curated UniProt entry for human PIM1 detailing function as a proto-oncogenic serine/threonine kinase involved in survival and proliferation.</p><p class='muted' style='margin-top:6px'>ID: <code>UniProtP11309</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC6197848/' target='_blank' rel='noopener'>PIM Kinase as an Executional Target in Cancer</a></p><p class='muted'>Review summarizing oncogenic roles of PIM kinases in hematologic and solid tumors, their substrates, and therapeutic targeting.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC6197848</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC9005929/' target='_blank' rel='noopener'>PIM1 genetic alterations associated with distinct molecular profiles, phenotypes and drug responses in diffuse large B-cell lymphoma</a></p><p class='muted'>Study describing PIM1 genetic alterations in DLBCL and associated phenotypes and drug responses.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC9005929</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://www.phosphosite.org/uniprotAccAction?id=P11309' target='_blank' rel='noopener'>PhosphoSitePlus entry: Pim1 (P11309)</a></p><p class='muted'>Database of experimentally observed PTMs and phosphosites for Pim1.</p><p class='muted' style='margin-top:6px'>ID: <code>PSP_P11309</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://academic.oup.com/bib/article/22/1/298/5686325' target='_blank' rel='noopener'>EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes</a></p><p class='muted'>Describes the EPSD database compiling experimentally identified eukaryotic phosphorylation sites.</p><p class='muted' style='margin-top:6px'>ID: <code>Lin2020BIB</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://epsd.biocuckoo.cn/' target='_blank' rel='noopener'>EPSD: Eukaryotic Phosphorylation Sites Database</a></p><p class='muted'>Web portal for the EPSD database of experimentally curated phosphorylation sites.</p><p class='muted' style='margin-top:6px'>ID: <code>EPSDWebsite</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='N/A' target='_blank' rel='noopener'>Internal phosphosite, solvent accessibility, and kinase specificity analysis for PIM1 p.P16S</a></p><p class='muted'>Computational analysis in this report: 29-mer resolution, EPSD-based evidence tagging, AlphaFold/DSSP RSA checks, and kinase specificity modeling with proximity filtering.</p><p class='muted' style='margin-top:6px'>ID: <code>ThisWork</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

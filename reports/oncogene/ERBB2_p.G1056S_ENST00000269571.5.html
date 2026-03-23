@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ERBB2 p.G1056S</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>ERBB2 p.G1056S</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>ERBB2</td></tr><tr><td>Mutation (CDS)</td><td>c.3166G&gt;A</td></tr><tr><td>Mutation (AA)</td><td>p.G1056S</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=P04626' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/P04626' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>ERBB2 p.G1056S (ENST00000269571) lies in the cytoplasmic C‑terminal tail downstream of the kinase domain, within a region bearing multiple S/T phosphorylation sites documented by phosphoproteomics databases [<a href="#ref-1" class="ref-link" title="A comprehensive review of HER2 in cancer biology and therapeutics">1</a>, <a href="#ref-5" class="ref-link" title="PhosphoSitePlus, 2014: mutations, PTMs and recalibrations">5</a>]. Mutation-specific clinical reports for p.G1056S were not identified in this survey; most characterized oncogenic ERBB2 alterations involve amplification or kinase-domain mutations [<a href="#ref-2" class="ref-link" title="Oncogenic alterations in ERBB2/HER2 represent potential therapeutic opportunities">2</a>, <a href="#ref-3" class="ref-link" title="Mutations in the kinase domain of the HER2/ERBB2 gene identified in human cancers">3</a>]. Within the 29-mer window, evidence-supported phosphosites (central S/T) were detected at positions 1049–1054 and 1060, and solvent accessibility was high, indicating phosphorylation feasibility [<a href="#ref-5" class="ref-link" title="PhosphoSitePlus, 2014: mutations, PTMs and recalibrations">5</a>]. Our computational analysis predicts a gain of a central serine phosphosite at 1056 (G→S) with broad increases in ST-kinase preferences (e.g., AKT, RSK, SRPK families), and additional window-specific specificity changes (e.g., NEK7/RIPK3 at 1054; SMG1 decrease at 1060) [<a href="#ref-6" class="ref-link" title="Internal computational PTM and kinase-specificity analysis (this work)">6</a>]</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>ERBB2 G1056S creates a new tail phospho-motif that rewires AAK1 recognition and shifts HER2 endocytic trafficking, amplifying oncogenic HER2 signaling in breast cancer .</h3><p>The ERBB2 G1056S substitution introduces a new serine at center_pos 1056 in the HER2 C-terminal tail and is predicted to strongly increase kinase–substrate specificity for AAK1 at this newly created site (gain) [<a href="#ref-6" class="ref-link" title="Internal computational PTM and kinase-specificity analysis (this work)">6</a>]. AAK1 is an adaptor-associated kinase that regulates clathrin-mediated endocytosis via phosphorylation of AP2 and associated endocytic machinery, providing a plausible route by which altered AAK1 recruitment to HER2 could shift receptor internalization/recycling kinetics (prediction) [<a href="#ref-7" class="ref-link" title="Identification of an adaptor-associated kinase, AAK1, as a regulator of clathrin-mediated endocytosis">7</a>]. In HER2-driven cancers, altered HER2 trafficking can modulate the magnitude/duration of downstream PI3K–AKT and MAPK outputs (prediction), so an AAK1-rewired HER2 tail motif could favor sustained pro-survival signaling and growth (prediction) in HER2-positive breast carcinoma [<a href="#ref-1" class="ref-link" title="A comprehensive review of HER2 in cancer biology and therapeutics">1</a>].</p><h4>Disease context</h4><ul><li>HER2-positive breast carcinoma (supported) [<a href="#ref-1" class="ref-link" title="A comprehensive review of HER2 in cancer biology and therapeutics">1</a>]</li><li>Other HER2-driven solid tumors (inference) [<a href="#ref-1" class="ref-link" title="A comprehensive review of HER2 in cancer biology and therapeutics">1</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>1056</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 1056 (S)</p><p class='muted'>Position: <strong>1056</strong></p><figure class="card">  <figcaption><strong>1056</strong></figcaption>  <pre class="codeblock">
+Positions:  1049                               1056                               1063 
+Wildtype:   S    S    S    T    R    S    G    <span class="mut">G</span>    G    D    L    T    L    G    L    
+Mutant:     S    S    S    T    R    S    G    <span class="mut">S</span>    G    D    L    T    L    G    L    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>AKT1</td><td>0.00%</td><td>92.44%</td><td>+92.44%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>AAK1</td><td>0.00%</td><td>85.48%</td><td>+85.48%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Phospho readout: targeted phosphoproteomics (PRM/SRM) detects phosphorylation at ERBB2 S1056 in G1056S-expressing cells but not in WT ERBB2 controls, and the directionality/occupancy is quantified rather than assumed [<a href="#ref-6" class="ref-link" title="Internal computational PTM and kinase-specificity analysis (this work)">6</a>].</li><li>Kinase-dependency readout: AAK1 inhibition or AAK1 knockdown reduces the abundance of pS1056 (if present) and/or reduces AAK1 association with ERBB2 complexes (co-IP/proximity labeling), discriminating AAK1-driven modification from alternative kinases predicted at S1056 (e.g., AKT) [<a href="#ref-6" class="ref-link" title="Internal computational PTM and kinase-specificity analysis (this work)">6</a>, <a href="#ref-7" class="ref-link" title="Identification of an adaptor-associated kinase, AAK1, as a regulator of clathrin-mediated endocytosis">7</a>].</li><li>Trafficking readout (discriminating): relative to WT ERBB2, G1056S shows altered clathrin-mediated internalization and/or recycling kinetics (surface biotinylation pulse-chase; live-cell internalization assays), and this phenotype is preferentially sensitive to AAK1 perturbation [<a href="#ref-7" class="ref-link" title="Identification of an adaptor-associated kinase, AAK1, as a regulator of clathrin-mediated endocytosis">7</a>].</li><li>Pathway output readout: under matched ligand/heterodimerization conditions, G1056S shifts downstream signaling dynamics (time-resolved pAKT and/or pERK), and the shift is reduced by AAK1 perturbation, linking the trafficking effect to oncogenic signaling output (prediction) [<a href="#ref-1" class="ref-link" title="A comprehensive review of HER2 in cancer biology and therapeutics">1</a>, <a href="#ref-7" class="ref-link" title="Identification of an adaptor-associated kinase, AAK1, as a regulator of clathrin-mediated endocytosis">7</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>HER2+ breast cancer cell line with endogenous ERBB2 (engineer knock-in G1056S) or ERBB2-null background reconstituted with WT vs G1056S ERBB2 at matched expression [<a href="#ref-1" class="ref-link" title="A comprehensive review of HER2 in cancer biology and therapeutics">1</a>].</li><li>Isogenic lines expressing ERBB2 G1056S plus site mutants S1056A (phospho-null) and S1056D/E (phosphomimetic) as causal tests [<a href="#ref-6" class="ref-link" title="Internal computational PTM and kinase-specificity analysis (this work)">6</a>].</li></ul><h4>Assays</h4><ul><li>Targeted MS or phospho-enrichment MS to quantify ERBB2 pS1056 and to avoid assuming phosphorylation direction from specificity rewiring [<a href="#ref-6" class="ref-link" title="Internal computational PTM and kinase-specificity analysis (this work)">6</a>].</li><li>AAK1 perturbation: small-molecule inhibitor and/or CRISPRi/siRNA of AAK1, with rescue by inhibitor-resistant AAK1 or AAK1 re-expression (epistasis) [<a href="#ref-7" class="ref-link" title="Identification of an adaptor-associated kinase, AAK1, as a regulator of clathrin-mediated endocytosis">7</a>].</li><li>Trafficking: surface biotinylation internalization/recycling assays and clathrin/AP2 colocalization imaging, comparing WT vs G1056S and testing AAK1 dependence [<a href="#ref-7" class="ref-link" title="Identification of an adaptor-associated kinase, AAK1, as a regulator of clathrin-mediated endocytosis">7</a>].</li><li>Phenotype: proliferation/survival under HER2-targeted therapy (e.g., trastuzumab/kinase inhibitors) and test whether S1056A abolishes any G1056S-specific resistance phenotype (epistasis) [<a href="#ref-1" class="ref-link" title="A comprehensive review of HER2 in cancer biology and therapeutics">1</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Match ERBB2 surface expression and total abundance between WT and G1056S constructs to separate trafficking effects from expression artifacts (control) [<a href="#ref-1" class="ref-link" title="A comprehensive review of HER2 in cancer biology and therapeutics">1</a>].</li><li>Include kinase-dead AAK1 or catalytic inhibition controls to test whether effects require AAK1 kinase activity rather than scaffolding (control) [<a href="#ref-7" class="ref-link" title="Identification of an adaptor-associated kinase, AAK1, as a regulator of clathrin-mediated endocytosis">7</a>].</li><li>Control for AKT-pathway feedback by measuring pAKT/pERK time courses and using PI3K/AKT inhibitors to avoid misattributing signaling changes solely to endocytosis (confounder control) [<a href="#ref-1" class="ref-link" title="A comprehensive review of HER2 in cancer biology and therapeutics">1</a>, <a href="#ref-6" class="ref-link" title="Internal computational PTM and kinase-specificity analysis (this work)">6</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>Because kinase-events represent predicted specificity rewiring, the first decisive step is direct detection of ERBB2 pS1056 and its sensitivity to AAK1 perturbation before concluding any phosphorylation directionality or functional consequence [<a href="#ref-6" class="ref-link" title="Internal computational PTM and kinase-specificity analysis (this work)">6</a>, <a href="#ref-7" class="ref-link" title="Identification of an adaptor-associated kinase, AAK1, as a regulator of clathrin-mediated endocytosis">7</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>The AAK1 gain is a predicted specificity change, so phosphorylation of S1056 (and its direction/stoichiometry) must be empirically established by MS or a validated phospho-specific antibody [<a href="#ref-6" class="ref-link" title="Internal computational PTM and kinase-specificity analysis (this work)">6</a>].</li><li>Direct evidence that HER2 tail phosphorylation at/near 1056 controls HER2 internalization is not provided in the current payload and remains to be tested [<a href="#ref-1" class="ref-link" title="A comprehensive review of HER2 in cancer biology and therapeutics">1</a>].</li><li>AAK1 is primarily characterized as an endocytic machinery kinase, so whether it directly phosphorylates ERBB2 S1056 versus acting indirectly via adaptor remodeling requires biochemical validation (in vitro kinase assay and mapping) [<a href="#ref-7" class="ref-link" title="Identification of an adaptor-associated kinase, AAK1, as a regulator of clathrin-mediated endocytosis">7</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>ERBB2</span><span class='chip'>AKT1</span><span class='chip'>AAK1</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;breast&#x27; and disease == &#x27;HER2 positive breast carcinoma&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;breast&#x27; and disease == &#x27;normal&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>ERBB2</td><td>+0.063</td><td>0.185</td><td>14.7</td><td>4.33 &times; 10<sup>&minus;2</sup></td><td>8.15 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><div class='barrier'>Non-significant (p ≥ 0.05)</div><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>AKT1</td><td>−0.039</td><td>−0.096</td><td>−11.7</td><td>5.44 &times; 10<sup>&minus;2</sup></td><td>8.15 &times; 10<sup>&minus;2</sup></td></tr><tr><td>AAK1</td><td>−0.013</td><td>−0.023</td><td>−2.6</td><td>2.37 &times; 10<sup>&minus;1</sup></td><td>2.37 &times; 10<sup>&minus;1</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><ul><li>breast tissue; disease vs normal using tissue+disease-only fallback (cell-type labels mismatch: tumor epithelial cells annotated as &#x27;malignant cell&#x27; lack normal counterpart)</li><li>Genes tested: ERBB2, AKT1, AAK1</li></ul><h5>Mechanistic expectations</h5><ul><li>Hypothesis is post-translational (ERBB2 G1056S enabling AKT/AAK1 phosphorylation, altering trafficking to sustain PI3K–AKT); mRNA-level shifts are not required</li><li>If any mRNA expectation exists, HER2-driven tumors should show elevated ERBB2; AKT1/AAK1 mRNA changes are not strictly predicted</li></ul><h5>Observed results</h5><ul><li>ERBB2 ↑ modestly (logFC +0.063, d 0.185, q 0.082)</li><li>AKT1 ~no meaningful change (logFC −0.039, |d| 0.096, q 0.082)</li><li>AAK1 no change (logFC −0.013, |d| 0.023, q 0.237)</li></ul><h5>Alignment assessment</h5><ul><li>ERBB2 elevation is directionally consistent with HER2-positive status, but effect is modest and measured in a broad tissue mix; AKT1/AAK1 mRNA provide no supportive signal</li><li>Given the PTM-centric mechanism, transcriptomics are not diagnostic</li></ul><h5>Conclusion</h5><ul><li>VERDICT = UNINFORMATIVE</li><li>The available single-cell mRNA data neither support nor contradict the specific AKT/AAK1-dependent trafficking mechanism; modest tissue-level ERBB2 upregulation is expected for HER2+ disease but does not test the proposed phosphosite-driven rewiring</li><li>Confidence: low (PTM mechanism, fallback context, cell-type mismatch).</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC11275319/' target='_blank' rel='noopener'>A comprehensive review of HER2 in cancer biology and therapeutics</a></p><p class='muted'>Overview of HER2/ERBB2 structure, signaling through MAPK/PI3K pathways, oncogenic amplification, and targeted therapies across cancers.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC11275319</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC4294606/' target='_blank' rel='noopener'>Oncogenic alterations in ERBB2/HER2 represent potential therapeutic opportunities</a></p><p class='muted'>Summarizes ERBB2 alterations including amplification and hotspot mutations, with implications for inhibitor sensitivity.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC4294606</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC6136063/' target='_blank' rel='noopener'>Mutations in the kinase domain of the HER2/ERBB2 gene identified in human cancers</a></p><p class='muted'>Describes recurrent ERBB2 kinase-domain mutations across tumor types and their functional relevance.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC6136063</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://www.uniprot.org/uniprotkb/P04626/entry' target='_blank' rel='noopener'>ERBB2 (HER2) — UniProtKB entry P04626</a></p><p class='muted'>Curated protein information for HER2, including domains, subcellular localization, and functional annotations.</p><p class='muted' style='margin-top:6px'>ID: <code>UniProtP04626</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4384078/' target='_blank' rel='noopener'>PhosphoSitePlus, 2014: mutations, PTMs and recalibrations</a></p><p class='muted'>Describes PhosphoSitePlus, a comprehensive resource cataloging experimentally observed PTMs including phosphorylation sites across proteins.</p><p class='muted' style='margin-top:6px'>ID: <code>Hornbeck2015NAR</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='n/a' target='_blank' rel='noopener'>Internal computational PTM and kinase-specificity analysis (this work)</a></p><p class='muted'>In silico phosphosite-window extraction, solvent accessibility estimation, and kinase specificity scoring for ERBB2 p.G1056S.</p><p class='muted' style='margin-top:6px'>ID: <code>InternalAnalysis2026</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC2173317/' target='_blank' rel='noopener'>Identification of an adaptor-associated kinase, AAK1, as a regulator of clathrin-mediated endocytosis</a></p><p class='muted' style='margin-top:6px'>ID: <code>PMC2173317</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

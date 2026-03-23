@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TP53 p.P177S</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>TP53 p.P177S</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>TP53</td></tr><tr><td>Mutation (CDS)</td><td>c.529C&gt;T</td></tr><tr><td>Mutation (AA)</td><td>p.P177S</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=P04637' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/P04637' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>TP53 p.Pro177Ser (c.529C&gt;T; ENST00000269305) is recorded in ClinVar (VCV000646495) and appears in community cancer knowledgebases/datasets [<a href="#ref-3" class="ref-link" title="NM_000546.6(TP53):c.529C&gt;T (p.Pro177Ser) — ClinVar Variation ID 646495">3</a>, <a href="#ref-4" class="ref-link" title="CIViC: TP53 P177S variant entry">4</a>, <a href="#ref-5" class="ref-link" title="Genomenon Cancer Knowledgebase (CKB): TP53 P177S">5</a>, <a href="#ref-6" class="ref-link" title="cBioPortal: TCGA GBM sample page noting TP53 P177S">6</a>]. p53 is a DNA-damage response transcription factor regulating cell-cycle arrest, apoptosis, senescence, and DNA repair [<a href="#ref-1" class="ref-link" title="Tumor-Suppressor Functions of the TP53 Pathway">1</a>, <a href="#ref-2" class="ref-link" title="p53-Mediated Tumor Suppression: DNA-Damage Response and Pathways (Cancers 2019;11:1983)">2</a>]. Within the local 29-aa window, a known phosphosite centered at S183 is cataloged, and the P177S change introduces a serine at 177 that creates a candidate new phospho-acceptor window adjacent to S183 [<a href="#ref-7" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes (Database Commons)">7</a>, <a href="#ref-8" class="ref-link" title="EPSD 2.0 User Guide">8</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>TP53 P177S creates a new S177 motif predicted to recruit AKT/SGK/S6K kinases, shifting p53 regulation toward PI3K–AKT survival signaling in glioblastoma</h3><p>TP53 P177S introduces a new phospho-acceptor serine at center_pos 177 (gain-of-site) in the proline-rich region, creating a mutant motif predicted to gain kinase substrate specificity for AKT1/AKT2/AKT3, SGK1, and RPS6KB1 (all direction=gain) relative to wild type at this position [<a href="#ref-3" class="ref-link" title="NM_000546.6(TP53):c.529C&gt;T (p.Pro177Ser) — ClinVar Variation ID 646495">3</a>, <a href="#ref-9" class="ref-link" title="UniProtKB P04637 (Cellular tumor antigen p53)">9</a>]. This rewiring is predicted to couple p53 more directly to PI3K–AKT family kinases, which could bias p53 regulation toward survival/stress-adaptation programs rather than canonical tumor-suppressive outputs, contingent on whether S177 becomes phosphorylated in cells (to be measured) [<a href="#ref-1" class="ref-link" title="Tumor-Suppressor Functions of the TP53 Pathway">1</a>, <a href="#ref-2" class="ref-link" title="p53-Mediated Tumor Suppression: DNA-Damage Response and Pathways (Cancers 2019;11:1983)">2</a>]. In glioblastoma, where TP53 alterations and PI3K–AKT pathway activity are disease-relevant, a new AKT/SGK/S6K-addressable site on p53 could provide an additional route for oncogenic signaling to functionally dampen p53-dependent apoptosis/cell-cycle arrest without requiring complete TP53 loss (testable) [<a href="#ref-1" class="ref-link" title="Tumor-Suppressor Functions of the TP53 Pathway">1</a>, <a href="#ref-6" class="ref-link" title="cBioPortal: TCGA GBM sample page noting TP53 P177S">6</a>].</p><h4>Disease context</h4><ul><li>Glioblastoma (supported: TP53 P177S observed in TCGA GBM) [<a href="#ref-6" class="ref-link" title="cBioPortal: TCGA GBM sample page noting TP53 P177S">6</a>]</li><li>Cancer broadly where PI3K–AKT signaling is engaged (inference) [<a href="#ref-1" class="ref-link" title="Tumor-Suppressor Functions of the TP53 Pathway">1</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>177</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 177 (S)</p><p class='muted'>Position: <strong>177</strong></p><figure class="card">  <figcaption><strong>177</strong></figcaption>  <pre class="codeblock">
+Positions:  170                                177                                184  
+Wildtype:   T    E    V    V    R    R    C    <span class="mut">P</span>    H    H    E    R    C    S    D    
+Mutant:     T    E    V    V    R    R    C    <span class="mut">S</span>    H    H    E    R    C    S    D    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>AKT3</td><td>0.00%</td><td>71.10%</td><td>+71.10%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>AKT1</td><td>0.00%</td><td>70.85%</td><td>+70.85%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>SGK1</td><td>0.00%</td><td>69.85%</td><td>+69.85%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>RPS6KB1</td><td>0.00%</td><td>69.06%</td><td>+69.06%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>AKT2</td><td>0.00%</td><td>68.68%</td><td>+68.68%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (PRM/SRM) detects a peptide containing pS177 in TP53 P177S cells but not in TP53-WT cells, establishing whether the predicted new site is actually phosphorylated in vivo [<a href="#ref-9" class="ref-link" title="UniProtKB P04637 (Cellular tumor antigen p53)">9</a>].</li><li>Acute inhibition or knockdown of AKT (pan-AKT) and/or SGK1 and/or mTORC1/S6K reduces the pS177 signal in TP53 P177S cells (directionality to be empirically determined), consistent with the predicted AKT/SGK/S6K specificity gain at S177 [<a href="#ref-1" class="ref-link" title="Tumor-Suppressor Functions of the TP53 Pathway">1</a>].</li><li>Mechanism-discriminating: A TP53 P177S+S177A (nonphosphorylatable at the new site) construct restores p53 transcriptional outputs and stress-induced apoptosis/cell-cycle arrest relative to TP53 P177S, and this difference is reduced/abolished when AKT/SGK/S6K activity is suppressed (epistasis consistent with S177 being the relevant integration point) [<a href="#ref-1" class="ref-link" title="Tumor-Suppressor Functions of the TP53 Pathway">1</a>, <a href="#ref-2" class="ref-link" title="p53-Mediated Tumor Suppression: DNA-Damage Response and Pathways (Cancers 2019;11:1983)">2</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Glioblastoma cell lines with endogenous TP53 alteration suitable for isogenic editing (e.g., engineered knock-in of TP53 P177S vs WT) [<a href="#ref-6" class="ref-link" title="cBioPortal: TCGA GBM sample page noting TP53 P177S">6</a>]</li><li>Isogenic TP53-null background reconstituted with TP53-WT vs TP53-P177S vs TP53-P177S/S177A to isolate site effects [<a href="#ref-1" class="ref-link" title="Tumor-Suppressor Functions of the TP53 Pathway">1</a>]</li></ul><h4>Assays</h4><ul><li>CRISPR knock-in of TP53 P177S (and matched WT revertant) followed by targeted MS for pS177 quantification (PRM) [<a href="#ref-9" class="ref-link" title="UniProtKB P04637 (Cellular tumor antigen p53)">9</a>]</li><li>Kinase perturbations: pan-AKT inhibitor (or AKT1/2/3 depletion), SGK1 inhibitor/depletion, and mTORC1/S6K pathway inhibition; measure effects on pS177 and p53 functional outputs [<a href="#ref-1" class="ref-link" title="Tumor-Suppressor Functions of the TP53 Pathway">1</a>]</li><li>Epistasis/rescue: compare TP53-P177S vs TP53-P177S/S177A (and optionally phosphomimetic S177D/E) for p53 target-gene induction and apoptosis/cell-cycle arrest; test whether kinase inhibition equalizes phenotypes between variants (site↔kinase dependency shift) [<a href="#ref-1" class="ref-link" title="Tumor-Suppressor Functions of the TP53 Pathway">1</a>, <a href="#ref-2" class="ref-link" title="p53-Mediated Tumor Suppression: DNA-Damage Response and Pathways (Cancers 2019;11:1983)">2</a>]</li></ul><h4>Controls and confounders</h4><ul><li>Control for total p53 abundance and canonical p53 activating phosphorylations to ensure observed phenotypes are not due to gross p53 destabilization unrelated to S177 [<a href="#ref-1" class="ref-link" title="Tumor-Suppressor Functions of the TP53 Pathway">1</a>].</li><li>Use multiple independent clones and verify on-target editing to avoid clonal artifacts in GBM models [<a href="#ref-6" class="ref-link" title="cBioPortal: TCGA GBM sample page noting TP53 P177S">6</a>].</li><li>Because kinase_events reflect specificity predictions rather than phosphorylation levels, treat pS177 directionality as unknown until MS/antibody validation is obtained [<a href="#ref-9" class="ref-link" title="UniProtKB P04637 (Cellular tumor antigen p53)">9</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>No standard commercial pS177 antibody is assumed; targeted MS is the most direct initial phospho readout for the novel site, followed by custom antibody generation if needed [<a href="#ref-9" class="ref-link" title="UniProtKB P04637 (Cellular tumor antigen p53)">9</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>The central molecular uncertainty is whether S177 is phosphorylated in cells and under which stimuli; kinase specificity rewiring alone does not guarantee measurable occupancy [<a href="#ref-9" class="ref-link" title="UniProtKB P04637 (Cellular tumor antigen p53)">9</a>].</li><li>Downstream functional direction (attenuation vs enhancement of specific p53 outputs) must be empirically resolved with p53 transcriptional and phenotypic assays rather than assumed from kinase identity [<a href="#ref-1" class="ref-link" title="Tumor-Suppressor Functions of the TP53 Pathway">1</a>, <a href="#ref-2" class="ref-link" title="p53-Mediated Tumor Suppression: DNA-Damage Response and Pathways (Cancers 2019;11:1983)">2</a>].</li><li>This hypothesis does not assert that S183 (nearby known phosphosite) is altered, because the provided impacted_sites list only supports a gain-of-site at S177 [<a href="#ref-7" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes (Database Commons)">7</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>TP53</span><span class='chip'>AKT1</span><span class='chip'>AKT2</span><span class='chip'>AKT3</span><span class='chip'>SGK1</span><span class='chip'>RPS6KB1</span><span class='chip'>MDM2</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;brain&#x27; and cell_type in [&#x27;astrocyte&#x27;, &#x27;oligodendrocyte precursor cell&#x27;, &#x27;radial glial cell&#x27;] and disease == &#x27;glioblastoma&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;brain&#x27; and cell_type in [&#x27;astrocyte&#x27;, &#x27;oligodendrocyte precursor cell&#x27;, &#x27;radial glial cell&#x27;] and disease == &#x27;normal&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>SGK1</td><td>+0.385</td><td>0.504</td><td>74.8</td><td>8.51 &times; 10<sup>&minus;3</sup></td><td>3.65 &times; 10<sup>&minus;2</sup></td></tr><tr><td>MDM2</td><td>+0.156</td><td>0.315</td><td>49.2</td><td>1.29 &times; 10<sup>&minus;2</sup></td><td>3.65 &times; 10<sup>&minus;2</sup></td></tr><tr><td>RPS6KB1</td><td>+0.097</td><td>0.251</td><td>40.7</td><td>1.56 &times; 10<sup>&minus;2</sup></td><td>3.65 &times; 10<sup>&minus;2</sup></td></tr><tr><td>AKT2</td><td>+0.050</td><td>0.102</td><td>21.3</td><td>2.99 &times; 10<sup>&minus;2</sup></td><td>4.28 &times; 10<sup>&minus;2</sup></td></tr><tr><td>AKT3</td><td>−0.120</td><td>−0.113</td><td>−20.8</td><td>3.05 &times; 10<sup>&minus;2</sup></td><td>4.28 &times; 10<sup>&minus;2</sup></td></tr><tr><td>TP53</td><td>−0.027</td><td>−0.060</td><td>−14.0</td><td>4.53 &times; 10<sup>&minus;2</sup></td><td>5.28 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><div class='barrier'>Non-significant (p ≥ 0.05)</div><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>AKT1</td><td>+0.016</td><td>0.044</td><td>9.2</td><td>6.92 &times; 10<sup>&minus;2</sup></td><td>6.92 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><p>Brain glioblastoma vs normal in glial lineages (astrocyte, OPC, radial glia); logFC on ln(CPTT+1) scale; positive = higher in glioblastoma.</p><h5>Mechanistic expectations</h5><p>TP53 P177S creates an S177 motif engaging AKT/SGK/S6K → shift toward PI3K–AKT survival signaling and p53 suppression; expect higher SGK1/S6K/MDM2 and possibly AKT isoforms; TP53 mRNA change not required.</p><h5>Observed results</h5><ul><li>SGK1 up (logFC +0.385, d +0.504, q 0.036)</li><li>RPS6KB1/S6K up (+0.097, +0.251, q 0.036)</li><li>MDM2 up (+0.156, +0.315, q 0.036)</li><li>AKT2 slight up (+0.050, +0.102, q 0.043)</li><li>AKT3 slight down (−0.120, −0.113, q 0.043)</li><li>TP53 slight down (−0.027, −0.060, q 0.053)</li><li>AKT1 minimal change (+0.016, +0.044, q 0.069).</li></ul><h5>Alignment assessment</h5><p>Coherent upregulation of SGK1, S6K (RPS6KB1), and MDM2 with non-trivial effect sizes and FDR&lt;0.05 is consistent with enhanced AKT/SGK/S6K activity and p53 repression; mixed/weak AKT isoform shifts do not overturn the pathway-level pattern.</p><h5>Conclusion</h5><p>Verdict = SUPPORTS (medium confidence).</p></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC4852799/' target='_blank' rel='noopener'>Tumor-Suppressor Functions of the TP53 Pathway</a></p><p class='muted'>Comprehensive review of p53 biology including roles in DNA damage response, apoptosis, senescence, and tumor suppression.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC4852799</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://www.mdpi.com/2072-6694/11/12/1983' target='_blank' rel='noopener'>p53-Mediated Tumor Suppression: DNA-Damage Response and Pathways (Cancers 2019;11:1983)</a></p><p class='muted'>Review summarizing mechanisms of p53-mediated tumor suppression and stress responses.</p><p class='muted' style='margin-top:6px'>ID: <code>Cancers2019TP53Review</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://www.ncbi.nlm.nih.gov/clinvar/variation/646495/' target='_blank' rel='noopener'>NM_000546.6(TP53):c.529C&gt;T (p.Pro177Ser) — ClinVar Variation ID 646495</a></p><p class='muted'>ClinVar record for TP53 p.Pro177Ser (c.529C&gt;T), including genomic coordinates and submission details.</p><p class='muted' style='margin-top:6px'>ID: <code>ClinVarTP53P177S</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://civicdb.org/variants/3784/flags' target='_blank' rel='noopener'>CIViC: TP53 P177S variant entry</a></p><p class='muted'>Community-curated clinical interpretations referencing TP53 P177S.</p><p class='muted' style='margin-top:6px'>ID: <code>CIViC_TP53_P177S</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://ckb.genomenon.com/geneVariant/show?geneVariantId=1527' target='_blank' rel='noopener'>Genomenon Cancer Knowledgebase (CKB): TP53 P177S</a></p><p class='muted'>Knowledgebase page listing TP53 P177S with links to evidence and related profiles.</p><p class='muted' style='margin-top:6px'>ID: <code>CKB_TP53_P177S</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='http://www.cbioportal.org/patient?sampleId=TCGA-02-0046-01&amp;studyId=gbm_tcga_pub' target='_blank' rel='noopener'>cBioPortal: TCGA GBM sample page noting TP53 P177S</a></p><p class='muted'>An example TCGA GBM sample harboring TP53 P177S among other alterations.</p><p class='muted' style='margin-top:6px'>ID: <code>cBioPortal_TCGA_GBM</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://ngdc.cncb.ac.cn/databasecommons/database/id/6945' target='_blank' rel='noopener'>EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes (Database Commons)</a></p><p class='muted'>Database description and statistics for the EPSD phosphorylation site resource.</p><p class='muted' style='margin-top:6px'>ID: <code>Lin2020EPSD</code></p></article><article class='card' id='ref-8'><p><strong>[8]</strong> <a href='https://epsd.biocuckoo.cn/Userguide.php' target='_blank' rel='noopener'>EPSD 2.0 User Guide</a></p><p class='muted'>Instructions and examples for querying phosphorylation sites in EPSD (includes TP53 accession examples).</p><p class='muted' style='margin-top:6px'>ID: <code>EPSD_UserGuide</code></p></article><article class='card' id='ref-9'><p><strong>[9]</strong> <a href='https://www.uniprot.org/uniprotkb/P04637/entry' target='_blank' rel='noopener'>UniProtKB P04637 (Cellular tumor antigen p53)</a></p><p class='muted'>Canonical UniProt entry for human TP53 (P04637) used for sequence mapping.</p><p class='muted' style='margin-top:6px'>ID: <code>UniProtP04637</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

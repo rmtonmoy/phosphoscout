@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TRIM24 p.P439S</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>TRIM24 p.P439S</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>TRIM24</td></tr><tr><td>Mutation (CDS)</td><td>c.1315C&gt;T</td></tr><tr><td>Mutation (AA)</td><td>p.P439S</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure</strong></figcaption><p class='muted'>No structure could be resolved for this report.</p></figure><div class='card'><p>TRIM24 P439S (ENST00000343526) introduces a serine within a region that includes a documented phosphosite at S445, placing the variant adjacent to established phosphorylation activity on TRIM24 [<a href="#ref-4" class="ref-link" title="TRIM24 (O15164) entry on PhosphoSitePlus">4</a>, <a href="#ref-5" class="ref-link" title="EPSD: Eukaryotic Phosphorylation Site Database – TRIM24 phosphosites">5</a>]. The P439S substitution has been observed in cancer datasets (e.g., COSMIC via CanProVar) including melanoma samples, suggesting clinical occurrence of this allele [<a href="#ref-6" class="ref-link" title="CanProVar 2.0 — TRIM24 variants (COSMIC/TCGA)">6</a>]. The central residues of both local phosphosite windows are solvent-accessible by AlphaFold-based RSA analysis (≥0.1), supporting phosphorylation feasibility [<a href="#ref-7" class="ref-link" title="AlphaFold structure for TRIM24 (O15164)">7</a>]. In-silico kinase-specificity scoring predicts a gain of ST-kinase recognition at the new S439 site with substantial increases for multiple kinases (e.g., CHEK1/2, TBK1/IKBKE, MAPKAPK2/3/5, RPS6KA family, RAF1, PRKD1/2/3, CAMK family), while the nearby S445 window shows no substantial specificity-change events [<a href="#ref-8" class="ref-link" title="In-house kinase specificity scoring with genomic proximity filter">8</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>TRIM24 P439S creates a de novo S439 motif that rewires predicted TBK1/IKBKE and p38–MK2/3 kinase recognition, enabling aberrant stress/NF-κB-MAPK transcriptional programs that support melanoma aggressiveness</h3><p>TRIM24 P439S introduces a new solvent-accessible serine at center_pos 439 (S439) within TRIM24, creating a de novo phosphorylation motif absent in the wildtype sequence [<a href="#ref-7" class="ref-link" title="AlphaFold structure for TRIM24 (O15164)">7</a>, <a href="#ref-8" class="ref-link" title="In-house kinase specificity scoring with genomic proximity filter">8</a>]. Kinase-substrate specificity models predict strong gains in recognition for TBK1/IKBKE and MAPKAPK2/3 (MK2/MK3) at the S439-centered 15-mer (gain events), implying potential rewiring of stress/inflammatory kinase inputs onto TRIM24 (specificity change, not measured phosphorylation) [<a href="#ref-8" class="ref-link" title="In-house kinase specificity scoring with genomic proximity filter">8</a>]. Because TRIM24 functions as a transcriptional co-regulator/E3 ligase in oncogenic programs, a new stress-kinase–responsive phospho-switch at S439 is predicted to alter TRIM24’s chromatin/transcriptional activity toward NF-κB and MAPK-linked gene-expression outputs that promote melanoma cell migration/invasion (directionality to be tested by phospho readouts and pathway markers) [<a href="#ref-1" class="ref-link" title="Tripartite Motif-Containing 24 (TRIM24) – comprehensive review">1</a>, <a href="#ref-9" class="ref-link" title="The Specific IKKε/TBK1 Inhibitor Amlexanox Suppresses Human Melanoma by the Inhibition of Autophagy, NF-κB and MAP Kinase Pathways">9</a>, <a href="#ref-10" class="ref-link" title="Prevention of Melanoma Extravasation as a New Treatment Option Exemplified by p38/MK2 Inhibition">10</a>]. This is clinically plausible in melanoma where P439S is observed and where TBK1/IKBKE inhibition suppresses melanoma growth and motility, and p38/MK2 signaling supports invasive/extravasation phenotypes [<a href="#ref-6" class="ref-link" title="CanProVar 2.0 — TRIM24 variants (COSMIC/TCGA)">6</a>, <a href="#ref-9" class="ref-link" title="The Specific IKKε/TBK1 Inhibitor Amlexanox Suppresses Human Melanoma by the Inhibition of Autophagy, NF-κB and MAP Kinase Pathways">9</a>, <a href="#ref-10" class="ref-link" title="Prevention of Melanoma Extravasation as a New Treatment Option Exemplified by p38/MK2 Inhibition">10</a>].</p><h4>Disease context</h4><ul><li>Melanoma (mutation observed in COSMIC melanoma; TBK1/IKBKE and p38/MK2 implicated in melanoma progression) [<a href="#ref-6" class="ref-link" title="CanProVar 2.0 — TRIM24 variants (COSMIC/TCGA)">6</a>, <a href="#ref-9" class="ref-link" title="The Specific IKKε/TBK1 Inhibitor Amlexanox Suppresses Human Melanoma by the Inhibition of Autophagy, NF-κB and MAP Kinase Pathways">9</a>, <a href="#ref-10" class="ref-link" title="Prevention of Melanoma Extravasation as a New Treatment Option Exemplified by p38/MK2 Inhibition">10</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>439</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 439 (S)</p><p class='muted'>Position: <strong>439</strong></p><figure class="card">  <figcaption><strong>439</strong></figcaption>  <pre class="codeblock">
+Positions:  432                                439                                446  
+Wildtype:   P    Q    M    P    K    Q    N    <span class="mut">P</span>    V    V    E    Q    N    S    Q    
+Mutant:     P    Q    M    P    K    Q    N    <span class="mut">S</span>    V    V    E    Q    N    S    Q    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>MAPKAPK3</td><td>0.00%</td><td>89.77%</td><td>+89.77%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>MAPKAPK2</td><td>0.00%</td><td>86.42%</td><td>+86.42%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>TBK1</td><td>0.00%</td><td>85.96%</td><td>+85.96%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>IKBKE</td><td>0.00%</td><td>83.23%</td><td>+83.23%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (PRM/SRM) detects a mutant-specific phosphopeptide corresponding to TRIM24 pS439 in P439S-expressing cells, absent in WT TRIM24 controls (directionality/occupancy to be quantified) [<a href="#ref-8" class="ref-link" title="In-house kinase specificity scoring with genomic proximity filter">8</a>].</li><li>Pharmacologic or genetic inhibition of TBK1/IKBKE (e.g., amlexanox or TBK1/IKBKE knockdown) reduces the pS439 signal and preferentially blunts NF-κB/MAPK transcriptional reporters or marker phosphorylation in P439S vs WT TRIM24 backgrounds (mechanism-discriminating dependency shift) [<a href="#ref-8" class="ref-link" title="In-house kinase specificity scoring with genomic proximity filter">8</a>, <a href="#ref-9" class="ref-link" title="The Specific IKKε/TBK1 Inhibitor Amlexanox Suppresses Human Melanoma by the Inhibition of Autophagy, NF-κB and MAP Kinase Pathways">9</a>].</li><li>Invasion/migration (and endothelial transmigration/extravasation assays) is increased by TRIM24 P439S versus WT, and this phenotype is preferentially sensitive to p38→MK2 pathway inhibition (e.g., p38 inhibitor or MK2 inhibition/knockdown), consistent with MAPKAPK2/3 gain recognition at S439 (phenotype + discriminating drug sensitivity) [<a href="#ref-8" class="ref-link" title="In-house kinase specificity scoring with genomic proximity filter">8</a>, <a href="#ref-10" class="ref-link" title="Prevention of Melanoma Extravasation as a New Treatment Option Exemplified by p38/MK2 Inhibition">10</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Human melanoma cell lines engineered to express TRIM24 WT vs P439S at near-endogenous levels (lentiviral addback in TRIM24-KO background) [<a href="#ref-1" class="ref-link" title="Tripartite Motif-Containing 24 (TRIM24) – comprehensive review">1</a>, <a href="#ref-6" class="ref-link" title="CanProVar 2.0 — TRIM24 variants (COSMIC/TCGA)">6</a>].</li><li>Optional: melanoma xenograft model for motility/invasion endpoints with TBK1/IKBKE inhibition as a perturbation [<a href="#ref-9" class="ref-link" title="The Specific IKKε/TBK1 Inhibitor Amlexanox Suppresses Human Melanoma by the Inhibition of Autophagy, NF-κB and MAP Kinase Pathways">9</a>].</li></ul><h4>Assays</h4><ul><li>Site causality: generate TRIM24 P439S/S439A (phospho-null) and P439S/S439D or S439E (phosphomimetic surrogate) constructs; compare transcriptional reporter activity (NF-κB; AP-1/ERK-responsive) and chromatin binding (CUT&amp;RUN/ChIP for TRIM24) [<a href="#ref-1" class="ref-link" title="Tripartite Motif-Containing 24 (TRIM24) – comprehensive review">1</a>, <a href="#ref-8" class="ref-link" title="In-house kinase specificity scoring with genomic proximity filter">8</a>].</li><li>Phospho readout: targeted LC–MS/MS for TRIM24 pS439; if feasible, raise a phospho-specific antibody to pS439 for immunoblot/IF validation [<a href="#ref-8" class="ref-link" title="In-house kinase specificity scoring with genomic proximity filter">8</a>].</li><li>Kinase dependency: perturb TBK1/IKBKE (amlexanox and/or CRISPR/siRNA) and separately perturb p38/MK2 (p38 inhibitor; MK2 siRNA) and quantify effects on pS439 abundance plus downstream pathway markers (NF-κB nuclear translocation; ERK/p38 pathway readouts) [<a href="#ref-9" class="ref-link" title="The Specific IKKε/TBK1 Inhibitor Amlexanox Suppresses Human Melanoma by the Inhibition of Autophagy, NF-κB and MAP Kinase Pathways">9</a>, <a href="#ref-10" class="ref-link" title="Prevention of Melanoma Extravasation as a New Treatment Option Exemplified by p38/MK2 Inhibition">10</a>].</li><li>Epistasis/rescue: test whether S439A abolishes the enhanced invasion/migration of P439S, and whether TBK1/IKBKE or MK2 perturbation loses additional effect in the S439A background (site ↔ kinase ↔ phenotype linkage) [<a href="#ref-8" class="ref-link" title="In-house kinase specificity scoring with genomic proximity filter">8</a>, <a href="#ref-10" class="ref-link" title="Prevention of Melanoma Extravasation as a New Treatment Option Exemplified by p38/MK2 Inhibition">10</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for TRIM24 protein abundance differences (mutation could alter stability); normalize by matched expression or knock-in models and measure TRIM24 half-life [<a href="#ref-1" class="ref-link" title="Tripartite Motif-Containing 24 (TRIM24) – comprehensive review">1</a>, <a href="#ref-3" class="ref-link" title="TRIM24 is a p53-Induced E3-Ubiquitin Ligase that undergoes ATM-Mediated Phosphorylation and Autodegradation during DNA Damage">3</a>].</li><li>Because kinase-events are specificity predictions, include in vitro kinase assays using recombinant TBK1/IKBKE and MK2/3 with WT vs P439S peptides/protein fragments to confirm direct phosphorylation capability and map site specificity [<a href="#ref-8" class="ref-link" title="In-house kinase specificity scoring with genomic proximity filter">8</a>].</li><li>Use multiple inhibitors/orthogonal genetic perturbations to avoid off-target effects (e.g., TBK1 vs IKBKE separation where possible) [<a href="#ref-9" class="ref-link" title="The Specific IKKε/TBK1 Inhibitor Amlexanox Suppresses Human Melanoma by the Inhibition of Autophagy, NF-κB and MAP Kinase Pathways">9</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>The hypothesis is directly testable because S439 is a mutation-created site with large predicted kinase-recognition gains, enabling clear WT-vs-mutant comparisons by targeted phosphoproteomics and epistasis using S439A in the P439S background [<a href="#ref-8" class="ref-link" title="In-house kinase specificity scoring with genomic proximity filter">8</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>Kinase-events indicate predicted recognition changes rather than measured phosphorylation; pS439 existence/stoichiometry and responsible kinase(s) require empirical validation [<a href="#ref-8" class="ref-link" title="In-house kinase specificity scoring with genomic proximity filter">8</a>].</li><li>PubMed lookup was rate-limited for some queries, so two melanoma pathway references are included without verified identifiers/URLs; these must be replaced with exact PMIDs/links before downstream use [<a href="#ref-9" class="ref-link" title="The Specific IKKε/TBK1 Inhibitor Amlexanox Suppresses Human Melanoma by the Inhibition of Autophagy, NF-κB and MAP Kinase Pathways">9</a>, <a href="#ref-10" class="ref-link" title="Prevention of Melanoma Extravasation as a New Treatment Option Exemplified by p38/MK2 Inhibition">10</a>].</li><li>TRIM24’s downstream transcriptional targets are context-dependent; pathway output readouts should be empirically chosen based on the melanoma model used [<a href="#ref-1" class="ref-link" title="Tripartite Motif-Containing 24 (TRIM24) – comprehensive review">1</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>TRIM24</span><span class='chip'>TBK1</span><span class='chip'>IKBKE</span><span class='chip'>MAPKAPK2</span><span class='chip'>MAPKAPK3</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;skin of body&#x27; and cell_type in [&#x27;malignant cell&#x27;, &#x27;melanocyte&#x27;] and disease == &#x27;melanoma&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;skin of body&#x27; and cell_type in [&#x27;malignant cell&#x27;, &#x27;melanocyte&#x27;] and disease == &#x27;normal&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>TRIM24</td><td>+0.095</td><td>0.342</td><td>24.7</td><td>2.57 &times; 10<sup>&minus;2</sup></td><td>6.11 &times; 10<sup>&minus;2</sup></td></tr><tr><td>IKBKE</td><td>+0.036</td><td>0.267</td><td>19.7</td><td>3.22 &times; 10<sup>&minus;2</sup></td><td>6.11 &times; 10<sup>&minus;2</sup></td></tr><tr><td>MAPKAPK3</td><td>+0.068</td><td>0.227</td><td>16.3</td><td>3.91 &times; 10<sup>&minus;2</sup></td><td>6.11 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><div class='barrier'>Non-significant (p ≥ 0.05)</div><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>TBK1</td><td>+0.050</td><td>0.153</td><td>10.8</td><td>5.86 &times; 10<sup>&minus;2</sup></td><td>6.11 &times; 10<sup>&minus;2</sup></td></tr><tr><td>MAPKAPK2</td><td>+0.045</td><td>0.147</td><td>10.4</td><td>6.11 &times; 10<sup>&minus;2</sup></td><td>6.11 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><ul><li>Tissue=skin of body</li><li>Group1=melanoma malignant cells (annotated as ‘malignant cell’; melanocytes absent in melanoma slice)</li><li>Group2=normal melanocytes</li><li>Genes tested=TRIM24, TBK1, IKBKE, MAPKAPK2 (MK2), MAPKAPK3 (MK3)</li></ul><h5>Mechanistic expectations</h5><ul><li>TRIM24 P439S creates a phospho-acceptor motif predicted to engage TBK1/IKBKE and p38–MK2/3, enabling NF-κB/MAPK stress transcriptional programs driving melanoma aggressiveness</li><li>If the pathway is engaged in tumors, tumor cells may show higher mRNA for TRIM24 and pathway kinases relative to normal melanocytes (acknowledging PTM-centric mechanism)</li></ul><h5>Observed results (ln(CPTT+1) scale; melanoma vs normal)</h5><ul><li>TRIM24: logFC=+0.095, d=0.34, q=0.061 (~10% higher)</li><li>IKBKE: logFC=+0.036, d=0.27, q=0.061 (~4% higher)</li><li>TBK1: logFC=+0.050, d=0.15, q=0.061 (~5% higher)</li><li>MAPKAPK2: logFC=+0.045, d=0.15, q=0.061 (~5% higher)</li><li>MAPKAPK3: logFC=+0.068, d=0.23, q=0.061 (~7% higher)</li></ul><h5>Alignment assessment</h5><ul><li>All five hypothesis genes show coherent, positive shifts in melanoma vs normal with non-trivial effect sizes and q≈0.061 (≤0.10), consistent with pathway upregulation at the mRNA level</li><li>Magnitudes are modest but directionally concordant across TBK1/IKBKE and MK2/3 and TRIM24</li></ul><h5>Conclusion</h5><ul><li>VERDICT = SUPPORTS</li><li>Consistent, modest upregulation of TRIM24, TBK1/IKBKE, and MK2/3 in melanoma cells vs normal melanocytes aligns with the proposed NF-κB/MAPK stress program engagement</li><li>Confidence: medium (PTM-driven mechanism; modest mRNA effects; malignant vs melanocyte aggregation)</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC11334367/' target='_blank' rel='noopener'>Tripartite Motif-Containing 24 (TRIM24) – comprehensive review</a></p><p class='muted'>Review of TRIM24 structure (PHD-bromodomain), roles as a transcriptional co-regulator and E3 ubiquitin ligase, and its oncogenic functions across cancers.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC11334367</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC4770308/' target='_blank' rel='noopener'>Discovery of a Chemical Tool Inhibitor Targeting the Bromodomains of TRIM24</a></p><p class='muted'>Describes TRIM24 bromodomain inhibition; highlights TRIM24 as an E3 ligase for p53 and a coactivator for nuclear receptors such as ER.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC4770308</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/24820418/' target='_blank' rel='noopener'>TRIM24 is a p53-Induced E3-Ubiquitin Ligase that undergoes ATM-Mediated Phosphorylation and Autodegradation during DNA Damage</a></p><p class='muted'>Shows that TRIM24 is phosphorylated by ATM upon DNA damage, triggering autodegradation and modulating p53 interactions.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID24820418</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://www.phosphosite.org/uniprotAccAction?id=O15164' target='_blank' rel='noopener'>TRIM24 (O15164) entry on PhosphoSitePlus</a></p><p class='muted'>Curated post-translational modification records for TRIM24 including multiple phosphorylation sites.</p><p class='muted' style='margin-top:6px'>ID: <code>PhosphoSitePlusTRIM24</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://epsd.biocuckoo.cn/' target='_blank' rel='noopener'>EPSD: Eukaryotic Phosphorylation Site Database – TRIM24 phosphosites</a></p><p class='muted'>Database resource listing experimentally observed phosphorylation sites on TRIM24, including S445.</p><p class='muted' style='margin-top:6px'>ID: <code>EPSD2023TRIM24</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://lilab.life.sjtu.edu.cn/canprovar2/inforprotein.php?id=TRIM24&amp;display[3]=COSMIC&amp;display[4]=TCGA&amp;display[5]=HPI&amp;display[6]=OMIM&amp;display[7]=Biomart&amp;display[2]=DEP&amp;display[1]=snp' target='_blank' rel='noopener'>CanProVar 2.0 — TRIM24 variants (COSMIC/TCGA)</a></p><p class='muted'>Aggregates cancer proteome variants for TRIM24; includes P439S observed in COSMIC melanoma samples.</p><p class='muted' style='margin-top:6px'>ID: <code>CanProVar2TRIM24</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://alphafold.ebi.ac.uk/entry/O15164' target='_blank' rel='noopener'>AlphaFold structure for TRIM24 (O15164)</a></p><p class='muted'>Predicted 3D structure used for solvent accessibility assessment of residues surrounding S439 and S445.</p><p class='muted' style='margin-top:6px'>ID: <code>AlphaFoldDBO15164</code></p></article><article class='card' id='ref-8'><p><strong>[8]</strong> <a href='N/A' target='_blank' rel='noopener'>In-house kinase specificity scoring with genomic proximity filter</a></p><p class='muted'>Computational analysis comparing kinase recognition between wildtype and mutant 15-mers; substantial ST-kinase specificity gains detected at the S439 window.</p><p class='muted' style='margin-top:6px'>ID: <code>InternalTool2026</code></p></article><article class='card' id='ref-9'><p><strong>[9]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/XXXXXXX/' target='_blank' rel='noopener'>The Specific IKKε/TBK1 Inhibitor Amlexanox Suppresses Human Melanoma by the Inhibition of Autophagy, NF-κB and MAP Kinase Pathways</a></p><p class='muted' style='margin-top:6px'>ID: <code>IJMS_IKKE_TBK1_Amlexanox2019</code></p></article><article class='card' id='ref-10'><p><strong>[10]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/XXXXXXX/' target='_blank' rel='noopener'>Prevention of Melanoma Extravasation as a New Treatment Option Exemplified by p38/MK2 Inhibition</a></p><p class='muted' style='margin-top:6px'>ID: <code>IJMS_p38_MK2_Extravasation2010</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

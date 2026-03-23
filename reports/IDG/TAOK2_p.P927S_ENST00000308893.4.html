@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TAOK2 p.P927S</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>TAOK2 p.P927S</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>TAOK2</td></tr><tr><td>Mutation (CDS)</td><td>c.2779C&gt;T</td></tr><tr><td>Mutation (AA)</td><td>p.P927S</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure</strong></figcaption><p class='muted'>No structure could be resolved for this report.</p></figure><div class='card'><p>P927S creates a new solvent-accessible serine site at 927 with predicted kinase-preference gains in the mutant window (e.g., ACVR1B, ACVR2A, BMPR1A, BMPR2, CLK3, DYRK4, PRP4K) [<a href="#ref-3" class="ref-link" title="Pleiotropic functions of TAO kinases and their dysregulation in disease">3</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>TAOK2 P927S creates a novel S927 phospho-switch that rewires TAOK2 C-terminal signaling toward TGF-β/BMP-family receptor kinase inputs, perturbing neurodevelopmental pathways relevant to 16p11.2/ASD phenotypes</h3><p>P927S introduces solvent-accessible S927 in a proline-rich C-terminus with predicted kinase-preference gains for ACVR2A, BMPR2, ACVR1B, BMPR1A. This may act as a phospho-switch altering TAOK2 C-terminal regulation and downstream JNK/p38 outputs during neuronal development in ASD-relevant contexts [<a href="#ref-3" class="ref-link" title="Pleiotropic functions of TAO kinases and their dysregulation in disease">3</a>][<a href="#ref-1" class="ref-link" title="TAOK2 rescues autism-linked developmental deficits in a 16p11.2 microdeletion mouse model">1</a>][<a href="#ref-5" class="ref-link" title="Altered TAOK2 activity causes autism-related neurodevelopmental and behavioral deficits">5</a>][<a href="#ref-4" class="ref-link" title="SFARI Gene: TAOK2">4</a>].</p><h4>Disease context</h4><ul><li>Autism spectrum disorder / 16p11.2 [<a href="#ref-1" class="ref-link" title="TAOK2 rescues autism-linked developmental deficits in a 16p11.2 microdeletion mouse model">1</a>][<a href="#ref-5" class="ref-link" title="Altered TAOK2 activity causes autism-related neurodevelopmental and behavioral deficits">5</a>][<a href="#ref-4" class="ref-link" title="SFARI Gene: TAOK2">4</a>]</li><li>Neurodevelopmental disorders via TAO kinase dysregulation [<a href="#ref-3" class="ref-link" title="Pleiotropic functions of TAO kinases and their dysregulation in disease">3</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>927</strong></h4><p class='muted'>Mutation creates a new phosphosite at 927 (S)</p><p class='muted'>Position: <strong>927</strong></p><figure class="card">  <figcaption><strong>927</strong></figcaption>  <pre class="codeblock">
+Positions:  920                                927                                934  
+Wildtype:   G    C    P    S    P    D    I    <span class="mut">P</span>    P    E    P    P    P    T    H    
+Mutant:     G    C    P    S    P    D    I    <span class="mut">S</span>    P    E    P    P    P    T    H    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>BMPR2</td><td>0.00%</td><td>87.42%</td><td>+87.42%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>ACVR2A</td><td>0.00%</td><td>86.09%</td><td>+86.09%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>BMPR1A</td><td>0.00%</td><td>76.10%</td><td>+76.10%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>ACVR1B</td><td>0.00%</td><td>74.79%</td><td>+74.79%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted MS detects pS927 dependent on BMP/TGF-β stimulation and ACVR2A/BMPR2 activity [<a href="#ref-3" class="ref-link" title="Pleiotropic functions of TAO kinases and their dysregulation in disease">3</a>]</li><li>P927S shifts JNK/p38 responses to BMP/TGF-β ligands vs WT; dependency on ACVR2A/BMPR2 [<a href="#ref-3" class="ref-link" title="Pleiotropic functions of TAO kinases and their dysregulation in disease">3</a>]</li><li>Neuronal morphology/synaptic readouts altered by P927S and partially rescued by BMP/TGF-β pathway inhibition [<a href="#ref-1" class="ref-link" title="TAOK2 rescues autism-linked developmental deficits in a 16p11.2 microdeletion mouse model">1</a>][<a href="#ref-5" class="ref-link" title="Altered TAOK2 activity causes autism-related neurodevelopmental and behavioral deficits">5</a>]</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Human iPSC-derived cortical neurons (WT vs P927S)</li><li>HEK293T/neuroblastoma for rapid phosphosite mapping</li></ul><h4>Assays</h4><ul><li>S927A/S927D epistasis; targeted MS or custom pS927 antibody</li><li>ACVR2A/BMPR2 perturbation and JNK/p38 readouts with ligand stimulation</li><li>Rescue by pathway inhibition vs phosphomimetic non-rescue</li></ul><h4>Controls and confounders</h4><ul><li>Match TAOK2 isoform/expression/localization</li><li>Ligand-free vs stimulated conditions</li><li>Kinase-activity-dependent controls</li></ul><h4>Feasibility notes</h4><p class='muted'>Targeted MS is fastest to establish site and dependency.</p></details><details class='details' open><summary>Limitations</summary><ul><li>Receptor kinases as direct S927 kinases are predicted, not proven [<a href="#ref-3" class="ref-link" title="Pleiotropic functions of TAO kinases and their dysregulation in disease">3</a>]</li><li>C-terminal phosphorylation may be functionally silent</li><li>ASD relevance inferred from TAOK2 context, not P927S clinical data</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>TAOK2</span><span class='chip'>ACVR2A</span><span class='chip'>BMPR2</span><span class='chip'>ACVR1B</span><span class='chip'>BMPR1A</span><span class='chip'>CLK3</span><span class='chip'>DYRK4</span><span class='chip'>PRP4K</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;brain&#x27; and cell_type == &#x27;GABAergic neuron&#x27; and disease == &#x27;schizophrenia&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;brain&#x27; and cell_type == &#x27;GABAergic neuron&#x27; and disease == &#x27;normal&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>PRP4K</td><td>+0.221</td><td>0.378</td><td>28.9</td><td>2.20 &times; 10<sup>&minus;2</sup></td><td>8.18 &times; 10<sup>&minus;2</sup></td></tr><tr><td>BMPR2</td><td>−0.195</td><td>−0.184</td><td>−21.5</td><td>2.96 &times; 10<sup>&minus;2</sup></td><td>8.18 &times; 10<sup>&minus;2</sup></td></tr><tr><td>BMPR1A</td><td>+0.107</td><td>0.143</td><td>13.0</td><td>4.87 &times; 10<sup>&minus;2</sup></td><td>8.18 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><div class='barrier'>Non-significant (p ≥ 0.05)</div><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>CLK3</td><td>+0.029</td><td>0.102</td><td>7.7</td><td>8.18 &times; 10<sup>&minus;2</sup></td><td>8.18 &times; 10<sup>&minus;2</sup></td></tr><tr><td>TAOK2</td><td>+0.030</td><td>0.099</td><td>7.8</td><td>8.10 &times; 10<sup>&minus;2</sup></td><td>8.18 &times; 10<sup>&minus;2</sup></td></tr><tr><td>ACVR1B</td><td>+0.055</td><td>0.095</td><td>8.7</td><td>7.31 &times; 10<sup>&minus;2</sup></td><td>8.18 &times; 10<sup>&minus;2</sup></td></tr><tr><td>ACVR2A</td><td>+0.076</td><td>0.095</td><td>9.1</td><td>6.99 &times; 10<sup>&minus;2</sup></td><td>8.18 &times; 10<sup>&minus;2</sup></td></tr><tr><td>DYRK4</td><td>−0.010</td><td>−0.065</td><td>−10.6</td><td>6.01 &times; 10<sup>&minus;2</sup></td><td>8.18 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><p>Context: brain GABAergic neurons, schizophrenia vs normal; small mixed shifts across hypothesis genes (e.g., PRP4K up, BMPR1A up, BMPR2 down; TAOK2 ~flat). PTM-centric mechanism; mRNA not predicted. Verdict: UNINFORMATIVE. Confidence: low.</p></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC9734055/' target='_blank' rel='noopener'>TAOK2 rescues autism-linked developmental deficits in a 16p11.2 microdeletion mouse model</a></p><p class='muted'>TAOK2 impacts cortical neuronal migration/JNK1; rescue in 16p11.2 models.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC9734055</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC5937037/' target='_blank' rel='noopener'>A new TAO kinase inhibitor reduces tau phosphorylation at sites associated with neurodegeneration in human tauopathies</a></p><p class='muted'>TAO kinase inhibition reduces tau phosphorylation; neuronal phosphorylation context.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC5937037</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC11810052/' target='_blank' rel='noopener'>Pleiotropic functions of TAO kinases and their dysregulation in disease</a></p><p class='muted'>TAOK2 biology in JNK/p38 signaling and disease.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC11810052</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://gene.sfari.org/database/human-gene/TAOK2' target='_blank' rel='noopener'>SFARI Gene: TAOK2</a></p><p class='muted'>TAOK2 in 16p11.2 with strong ASD association.</p><p class='muted' style='margin-top:6px'>ID: <code>SFARI_TAOK2</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://www.nature.com/articles/s41380-018-0025-5' target='_blank' rel='noopener'>Altered TAOK2 activity causes autism-related neurodevelopmental and behavioral deficits</a></p><p class='muted'>TAOK2 activity changes drive neurodevelopmental/behavioral deficits.</p><p class='muted' style='margin-top:6px'>ID: <code>Richter2018MolPsych</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

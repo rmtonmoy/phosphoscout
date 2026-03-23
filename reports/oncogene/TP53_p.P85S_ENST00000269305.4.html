@@ -1,0 +1,132 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TP53 p.P85S</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>TP53 p.P85S</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>TP53</td></tr><tr><td>Mutation (CDS)</td><td>c.253C&gt;T</td></tr><tr><td>Mutation (AA)</td><td>p.P85S</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=P04637' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/P04637' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>TP53 p.P85S (ENST00000269305) lies within the proline-rich region (residues ~64–92) implicated in p53-mediated apoptosis/growth suppression [<a href="#ref-2" class="ref-link" title="Structure of tumor suppressor p53 and its intrinsically disordered N-terminal transactivation domain">2</a>, <a href="#ref-3" class="ref-link" title="The requirement for the p53 proline-rich functional domain for efficient growth suppression">3</a>]. This region encompasses the JNK-responsive Thr81 phosphosite that supports p53 stabilization and transcriptional activity under stress [<a href="#ref-4" class="ref-link" title="Jun NH2-Terminal Kinase Phosphorylation of p53 on Thr-81 Is Important for p53 Stabilization and Transcriptional Activities in Response to Stress">4</a>]. Within the mutation-centered 29-mer, we identified an evidence-supported T81 phosphosite (EPSD) and a predicted gain of an S85 phosphosite window; both windows are solvent-accessible by AlphaFold/DSSP RSA (≥0.1 within central ±3) [<a href="#ref-5" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">5</a>, <a href="#ref-6" class="ref-link" title="EPSD 2.0: Eukaryotic Phosphorylation Site Database">6</a>, <a href="#ref-8" class="ref-link" title="Internal computational phosphosite and kinase-specificity analysis (mutation_data_collector pipeline)">8</a>]. Kinase-specificity scoring detected substantial increases for STK16 and TRPM6 at the S85-gain window, suggesting altered local Ser/Thr kinase engagement potential [<a href="#ref-8" class="ref-link" title="Internal computational phosphosite and kinase-specificity analysis (mutation_data_collector pipeline)">8</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>TP53 P85S creates a new S85 phospho-motif that is predicted to gain STK16/TRPM6 recognition, potentially rewiring p53 proline-rich–domain control of growth suppression in cancer/Li–Fraumeni contexts</h3><p>The TP53 P85S substitution creates a new, solvent-accessible serine phospho-acceptor at p53 residue 85 within the N-terminal proline-rich region (PRR) that is required for efficient growth suppression [<a href="#ref-2" class="ref-link" title="Structure of tumor suppressor p53 and its intrinsically disordered N-terminal transactivation domain">2</a>, <a href="#ref-3" class="ref-link" title="The requirement for the p53 proline-rich functional domain for efficient growth suppression">3</a>]. Kinase–substrate specificity models predict that S85 is a gained recognition site for STK16 (gain) and TRPM6 (gain), implying a potential new phosphorylation input into the PRR rather than a measured change in phosphorylation level [<a href="#ref-8" class="ref-link" title="Internal computational phosphosite and kinase-specificity analysis (mutation_data_collector pipeline)">8</a>]. We hypothesize that acquisition of this new S85-directed kinase input alters PRR-mediated control of p53 tumor-suppressive outputs (e.g., apoptotic/growth-suppressive programs), thereby weakening p53 function in cancer predisposition and tumor evolution contexts linked to TP53 dysfunction (including Li–Fraumeni syndrome) [<a href="#ref-3" class="ref-link" title="The requirement for the p53 proline-rich functional domain for efficient growth suppression">3</a>, <a href="#ref-7" class="ref-link" title="Li–Fraumeni Syndrome: Mutation of TP53 Is a Biomarker of Inherited Cancer Predisposition">7</a>].</p><h4>Disease context</h4><ul><li>Li–Fraumeni syndrome (TP53 germline predisposition) [<a href="#ref-7" class="ref-link" title="Li–Fraumeni Syndrome: Mutation of TP53 Is a Biomarker of Inherited Cancer Predisposition">7</a>]</li><li>Solid tumors with frequent TP53 pathway disruption (e.g., breast and colorectal cancer) [<a href="#ref-7" class="ref-link" title="Li–Fraumeni Syndrome: Mutation of TP53 Is a Biomarker of Inherited Cancer Predisposition">7</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>85</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 85 (S)</p><p class='muted'>Position: <strong>85</strong></p><figure class="card">  <figcaption><strong>85</strong></figcaption>  <pre class="codeblock">
+Positions:  78                                 85                                 92   
+Wildtype:   A    A    P    T    P    A    A    <span class="mut">P</span>    A    P    A    P    S    W    P    
+Mutant:     A    A    P    T    P    A    A    <span class="mut">S</span>    A    P    A    P    S    W    P    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>STK16</td><td>0.00%</td><td>78.93%</td><td>+78.93%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>TRPM6</td><td>0.00%</td><td>78.72%</td><td>+78.72%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (PRM/SRM) detects phosphorylation at p53 S85 specifically in TP53 P85S-expressing cells but not TP53 P85 (WT) cells, establishing whether the predicted new phosphosite is used in cells (direction/extent to be empirically measured) [<a href="#ref-8" class="ref-link" title="Internal computational phosphosite and kinase-specificity analysis (mutation_data_collector pipeline)">8</a>].</li><li>STK16 or TRPM6 perturbation (e.g., CRISPR knockdown or kinase-dead overexpression) changes the abundance of p53 pS85 signal in TP53 P85S cells (readout: S85 phosphopeptide level), discriminating which gained-kinase prediction is functionally engaged in vivo [<a href="#ref-8" class="ref-link" title="Internal computational phosphosite and kinase-specificity analysis (mutation_data_collector pipeline)">8</a>].</li><li>Compared with WT TP53, TP53 P85S shows altered PRR-dependent growth-suppressive outputs (e.g., reduced colony suppression and/or altered induction of canonical p53 transcriptional programs), and this phenotype is modulated by preventing S85 phosphorylation (S85A) (discriminating readout: WT vs P85S vs P85S/S85A) [<a href="#ref-3" class="ref-link" title="The requirement for the p53 proline-rich functional domain for efficient growth suppression">3</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>TP53-null human cancer cell lines reconstituted with WT TP53 vs TP53 P85S (isogenic expression) [<a href="#ref-3" class="ref-link" title="The requirement for the p53 proline-rich functional domain for efficient growth suppression">3</a>]</li><li>Patient-derived Li–Fraumeni or sporadic tumor models with engineered knock-in TP53 P85S (if feasible) [<a href="#ref-7" class="ref-link" title="Li–Fraumeni Syndrome: Mutation of TP53 Is a Biomarker of Inherited Cancer Predisposition">7</a>]</li></ul><h4>Assays</h4><ul><li>Site-resolved phospho readout: targeted MS for p53 pS85 peptide ± enrichment; optional custom pS85 antibody validation [<a href="#ref-8" class="ref-link" title="Internal computational phosphosite and kinase-specificity analysis (mutation_data_collector pipeline)">8</a>].</li><li>Causal site perturbation: generate TP53 P85S/S85A (phospho-null) and TP53 P85S/S85D or S85E (phosphomimetic) constructs and compare to TP53 P85S in matched cells [<a href="#ref-8" class="ref-link" title="Internal computational phosphosite and kinase-specificity analysis (mutation_data_collector pipeline)">8</a>].</li><li>Kinase dependency tests: perturb STK16 and TRPM6 separately (CRISPRi/siRNA/kinase-dead constructs) and measure effects on pS85 signal and p53 functional outputs (cell-cycle arrest/apoptosis reporters; colony formation) [<a href="#ref-3" class="ref-link" title="The requirement for the p53 proline-rich functional domain for efficient growth suppression">3</a>, <a href="#ref-8" class="ref-link" title="Internal computational phosphosite and kinase-specificity analysis (mutation_data_collector pipeline)">8</a>].</li><li>Epistasis/rescue: test whether S85A eliminates any STK16/TRPM6-perturbation effect on phenotype (kinase → pS85 → phenotype chain), and whether phosphomimetic S85D/E rescues phenotype changes caused by STK16/TRPM6 loss in the P85S background [<a href="#ref-3" class="ref-link" title="The requirement for the p53 proline-rich functional domain for efficient growth suppression">3</a>, <a href="#ref-8" class="ref-link" title="Internal computational phosphosite and kinase-specificity analysis (mutation_data_collector pipeline)">8</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for total p53 abundance and canonical N-terminal phosphorylation (e.g., Thr81) to separate S85-specific effects from broader p53 stabilization/stress signaling differences [<a href="#ref-4" class="ref-link" title="Jun NH2-Terminal Kinase Phosphorylation of p53 on Thr-81 Is Important for p53 Stabilization and Transcriptional Activities in Response to Stress">4</a>].</li><li>Include PRR-disruptive mutants as benchmarks for PRR function to contextualize P85S effect sizes [<a href="#ref-3" class="ref-link" title="The requirement for the p53 proline-rich functional domain for efficient growth suppression">3</a>].</li><li>Verify subcellular localization and expression levels of TRPM6 in the chosen model, as limited TRPM6 expression could shift emphasis to STK16 in some cell types [<a href="#ref-8" class="ref-link" title="Internal computational phosphosite and kinase-specificity analysis (mutation_data_collector pipeline)">8</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>Because the kinase-events are predicted specificity gains (not measured phosphorylation changes), the first milestone is to establish the existence and regulation of p53 pS85 by targeted MS before prioritizing STK16 vs TRPM6 as the dominant upstream kinase in a given model [<a href="#ref-8" class="ref-link" title="Internal computational phosphosite and kinase-specificity analysis (mutation_data_collector pipeline)">8</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>Kinase-event evidence is model-based specificity rewiring; actual S85 phosphorylation and its upstream kinase(s) must be empirically established [<a href="#ref-8" class="ref-link" title="Internal computational phosphosite and kinase-specificity analysis (mutation_data_collector pipeline)">8</a>].</li><li>Direct literature linking STK16 or TRPM6 to p53 regulation is not established in the provided sources, so kinase assignment remains a prediction to be tested [<a href="#ref-8" class="ref-link" title="Internal computational phosphosite and kinase-specificity analysis (mutation_data_collector pipeline)">8</a>].</li><li>TRPM6 biology is often discussed in the context of its channel-kinase function; nuclear access and effective p53 targeting may be context-dependent and requires model selection/verification [<a href="#ref-8" class="ref-link" title="Internal computational phosphosite and kinase-specificity analysis (mutation_data_collector pipeline)">8</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://www.uniprot.org/uniprotkb/P04637/entry' target='_blank' rel='noopener'>Cellular tumor antigen p53 (TP53) - Homo sapiens (Human) - UniProtKB/Swiss-Prot P04637</a></p><p class='muted'>Comprehensive UniProtKB entry describing p53 functions in tumor suppression, cell-cycle arrest, apoptosis, DNA repair, and stress responses.</p><p class='muted' style='margin-top:6px'>ID: <code>UniProtP04637</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://www.pnas.org/doi/10.1073/pnas.0801353105' target='_blank' rel='noopener'>Structure of tumor suppressor p53 and its intrinsically disordered N-terminal transactivation domain</a></p><p class='muted'>PNAS study detailing the N-terminal architecture of p53 including the intrinsically disordered transactivation domain and adjacent proline-rich region (~64–92).</p><p class='muted' style='margin-top:6px'>ID: <code>Wells2008PNAS</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/9707426/' target='_blank' rel='noopener'>The requirement for the p53 proline-rich functional domain for efficient growth suppression</a></p><p class='muted'>EMBO Journal paper demonstrating that the p53 proline-rich region is critical for efficient growth suppression/apoptotic functions.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID9707426</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/11283254/' target='_blank' rel='noopener'>Jun NH2-Terminal Kinase Phosphorylation of p53 on Thr-81 Is Important for p53 Stabilization and Transcriptional Activities in Response to Stress</a></p><p class='muted'>Reports JNK-mediated phosphorylation of p53 at Thr81 and its role in p53 stabilization and transcriptional activity under stress.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID11283254</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/32008039/' target='_blank' rel='noopener'>EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes</a></p><p class='muted'>Describes the EPSD database containing experimentally supported eukaryotic phosphorylation sites used for site validation.</p><p class='muted' style='margin-top:6px'>ID: <code>Lin2020BriefBioinf</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://epsd.biocuckoo.cn/' target='_blank' rel='noopener'>EPSD 2.0: Eukaryotic Phosphorylation Site Database</a></p><p class='muted'>Web portal for EPSD 2.0 providing access to curated phosphorylation site evidence across eukaryotic proteomes.</p><p class='muted' style='margin-top:6px'>ID: <code>EPSDweb</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC9367397/' target='_blank' rel='noopener'>Li–Fraumeni Syndrome: Mutation of TP53 Is a Biomarker of Inherited Cancer Predisposition</a></p><p class='muted'>Review of Li-Fraumeni syndrome highlighting the causal role of germline TP53 mutations in this hereditary cancer predisposition.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC9367397</code></p></article><article class='card' id='ref-8'><p><strong>[8]</strong> <a href='N/A' target='_blank' rel='noopener'>Internal computational phosphosite and kinase-specificity analysis (mutation_data_collector pipeline)</a></p><p class='muted'>This work: 29-mer mutation-centric windowing, EPSD-backed phosphosite filtering, solvent accessibility via AlphaFold/DSSP (RSA≥0.1), and proximity-based kinase specificity scoring.</p><p class='muted' style='margin-top:6px'>ID: <code>ThisAnalysis2026</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

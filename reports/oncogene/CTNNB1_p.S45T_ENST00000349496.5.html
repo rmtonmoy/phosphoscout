@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CTNNB1 p.S45T</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>CTNNB1 p.S45T</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>CTNNB1</td></tr><tr><td>Mutation (CDS)</td><td>c.133T&gt;A</td></tr><tr><td>Mutation (AA)</td><td>p.S45T</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=resolved' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/resolved' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>CTNNB1 p.S45T resides in exon 3 within the N-terminal regulatory region where CK1α phosphorylates Ser45 to prime subsequent GSK3 phosphorylation at Thr41/Ser37/Ser33 that targets β-catenin for degradation [<a href="#ref-4" class="ref-link" title="Mutation Hotspots in the β-Catenin Gene: Lessons from the Human Cancer Genome Databases">4</a>, <a href="#ref-5" class="ref-link" title="Inhibition of GSK3 Phosphorylation of β-Catenin by HGF/Met-β-catenin signaling">5</a>]. Although Ser45 priming facilitates the GSK3 cascade, phosphorylation at GSK3 sites can still occur even when Ser45 is deleted, indicating nuanced control of β-catenin turnover [<a href="#ref-6" class="ref-link" title="Oncogenic Ser45-deleted β-Catenin remains susceptible to GSK3β phosphorylation">6</a>]. Exon 3 mutations, including changes affecting the CK1/GSK3 degron, are mutation hotspots across multiple cancers (e.g., hepatocellular and endometrial carcinomas) [<a href="#ref-4" class="ref-link" title="Mutation Hotspots in the β-Catenin Gene: Lessons from the Human Cancer Genome Databases">4</a>, <a href="#ref-8" class="ref-link" title="CTNNB1 - My Cancer Genome">8</a>, <a href="#ref-9" class="ref-link" title="Nuclear β-Catenin Localization and Mutation of the CTNNB1 Gene in Endometrial Carcinoma">9</a>]. Within the 29-mer around S45T, we identified five evidence-supported phosphosite windows (centers at positions 40, 41, 42, 45, 47) that are solvent-accessible; kinase-scoring at the central 45 window indicates marked loss of CK1-family site preference upon S45T, consistent with disruption of the Ser45 CK1 site [<a href="#ref-7" class="ref-link" title="CTNNB1 S45T: Gene Variant Detail - Cancer Knowledgebase (CKB)">7</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>CTNNB1 S45T rewires predicted CK1-family recognition at the Ser45 degron to weaken β-TrCP-dependent turnover, promoting nuclear β-catenin–driven transcription in endometrial carcinoma</h3><p>CTNNB1 p.S45T alters the Ser45-centered phosphosite window (center_pos 45) and is predicted to cause a strong loss of kinase–substrate specificity for CK1 isoforms (CSNK1A1/CSNK1D/CSNK1E/CSNK1G1/2/3) at that site, consistent with disruption of the canonical Ser45 priming motif (specificity rewiring, not measured phosphorylation) [<a href="#ref-5" class="ref-link" title="Inhibition of GSK3 Phosphorylation of β-Catenin by HGF/Met-β-catenin signaling">5</a>, <a href="#ref-7" class="ref-link" title="CTNNB1 S45T: Gene Variant Detail - Cancer Knowledgebase (CKB)">7</a>]. Because Ser45 phosphorylation normally primes subsequent degron phosphorylation that enables SCFβ-TrCP recognition and proteasomal turnover, reduced CK1 compatibility at position 45 is predicted to shift the β-catenin destruction complex toward less efficient targeting and increased nuclear Wnt/β-catenin transcriptional output (directionality to be validated by phospho and turnover assays) [<a href="#ref-4" class="ref-link" title="Mutation Hotspots in the β-Catenin Gene: Lessons from the Human Cancer Genome Databases">4</a>, <a href="#ref-5" class="ref-link" title="Inhibition of GSK3 Phosphorylation of β-Catenin by HGF/Met-β-catenin signaling">5</a>]. This mechanism is disease-relevant in endometrial carcinoma where CTNNB1 exon 3 mutations associate with nuclear β-catenin localization and recurrence risk, implying selection for stabilized β-catenin signaling [<a href="#ref-9" class="ref-link" title="Nuclear β-Catenin Localization and Mutation of the CTNNB1 Gene in Endometrial Carcinoma">9</a>].</p><h4>Disease context</h4><ul><li>Endometrial carcinoma (low-grade, early-stage; recurrence risk association) [<a href="#ref-9" class="ref-link" title="Nuclear β-Catenin Localization and Mutation of the CTNNB1 Gene in Endometrial Carcinoma">9</a>]</li><li>Pan-cancer CTNNB1 exon 3 hotspot tumors (generalizability) [<a href="#ref-4" class="ref-link" title="Mutation Hotspots in the β-Catenin Gene: Lessons from the Human Cancer Genome Databases">4</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>45</strong></h4><p class='muted'>Position 45 was a proven phosphosite (S) in the EPSD database before mutation</p><p class='muted'>Position: <strong>45</strong></p><figure class="card">  <figcaption><strong>45</strong></figcaption>  <pre class="codeblock">
+Positions:  38                                 45                                 52   
+Wildtype:   G    A    T    T    T    A    P    <span class="mut">S</span>    L    S    G    K    G    N    P    
+Mutant:     G    A    T    T    T    A    P    <span class="mut">T</span>    L    S    G    K    G    N    P    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>CSNK1A1</td><td>74.59%</td><td>9.26%</td><td>−65.34%</td><td><span style='color:#dc2626;font-weight:700'>loss</span></td></tr><tr><td>CSNK1D</td><td>72.61%</td><td>8.28%</td><td>−64.33%</td><td><span style='color:#dc2626;font-weight:700'>loss</span></td></tr><tr><td>CSNK1E</td><td>71.79%</td><td>8.67%</td><td>−63.12%</td><td><span style='color:#dc2626;font-weight:700'>loss</span></td></tr><tr><td>CSNK1G1</td><td>73.94%</td><td>13.75%</td><td>−60.19%</td><td><span style='color:#dc2626;font-weight:700'>loss</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (PRM/SRM) or phospho-specific immunoblotting will show reduced or altered pS45 signal on CTNNB1 S45T versus WT under matched conditions, consistent with the predicted loss of CK1-family recognition at center_pos 45 (directionality must be empirically determined by this readout) [<a href="#ref-5" class="ref-link" title="Inhibition of GSK3 Phosphorylation of β-Catenin by HGF/Met-β-catenin signaling">5</a>]</li><li>CTNNB1 S45T cells will display increased β-catenin stability (e.g., longer half-life in cycloheximide chase) and increased nuclear β-catenin with higher TCF/LEF reporter activity compared with WT, consistent with impaired destruction-complex turnover (to be tested experimentally) [<a href="#ref-4" class="ref-link" title="Mutation Hotspots in the β-Catenin Gene: Lessons from the Human Cancer Genome Databases">4</a>, <a href="#ref-9" class="ref-link" title="Nuclear β-Catenin Localization and Mutation of the CTNNB1 Gene in Endometrial Carcinoma">9</a>]</li><li>Mechanism-discriminating: CK1 inhibition (or CSNK1A1 knockdown) will have a diminished incremental effect on β-catenin turnover/TCF activity in S45T versus WT (dependency shift predicted because CK1 recognition at the Ser45 window is already rewired in S45T) [<a href="#ref-5" class="ref-link" title="Inhibition of GSK3 Phosphorylation of β-Catenin by HGF/Met-β-catenin signaling">5</a>]</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Isogenic endometrial cancer cell line engineered to express CTNNB1 WT vs S45T from the endogenous locus (CRISPR knock-in) [<a href="#ref-9" class="ref-link" title="Nuclear β-Catenin Localization and Mutation of the CTNNB1 Gene in Endometrial Carcinoma">9</a>]</li><li>HEK293T or other Wnt-responsive cells for rapid reporter and degradation assays (as a tractable Wnt/β-catenin system) [<a href="#ref-1" class="ref-link" title="Walking the tight wire between cell adhesion and WNT signalling: β-catenin at the crossroads">1</a>]</li></ul><h4>Assays</h4><ul><li>Phospho readout: PRM/SRM for the Ser45 peptide and adjacent degron phosphopeptides; or immunoblot with pS45-CTNNB1 antibody, normalized to total β-catenin [<a href="#ref-5" class="ref-link" title="Inhibition of GSK3 Phosphorylation of β-Catenin by HGF/Met-β-catenin signaling">5</a>]</li><li>Turnover/destruction: cycloheximide chase for β-catenin half-life ± proteasome inhibition; co-IP for β-TrCP association as a functional proxy for degron engagement [<a href="#ref-4" class="ref-link" title="Mutation Hotspots in the β-Catenin Gene: Lessons from the Human Cancer Genome Databases">4</a>]</li><li>Pathway output: TCF/LEF luciferase reporter ± Wnt3a stimulation; immunofluorescence or fractionation for nuclear β-catenin [<a href="#ref-9" class="ref-link" title="Nuclear β-Catenin Localization and Mutation of the CTNNB1 Gene in Endometrial Carcinoma">9</a>]</li><li>Causal site perturbation: introduce CTNNB1 S45A (non-phosphorylatable) and S45D/E (phosphomimetic) in the same backbone to test whether restoring a &quot;phospho-like&quot; state rescues turnover and suppresses TCF/LEF output in the S45T background (epistasis at the site level) [<a href="#ref-5" class="ref-link" title="Inhibition of GSK3 Phosphorylation of β-Catenin by HGF/Met-β-catenin signaling">5</a>]</li><li>Kinase perturbation + epistasis: CSNK1A1/CSNK1D inhibition or knockdown in WT and S45T lines, then test whether the S45D/E phosphomimetic reduces the phenotype and blunts CK1-perturbation sensitivity (site↔kinase↔phenotype linkage) [<a href="#ref-5" class="ref-link" title="Inhibition of GSK3 Phosphorylation of β-Catenin by HGF/Met-β-catenin signaling">5</a>]</li></ul><h4>Controls and confounders</h4><ul><li>Control for Wnt ligand availability and APC/AXIN/GSK3 status, since destruction complex alterations can independently stabilize β-catenin and confound S45-specific effects [<a href="#ref-4" class="ref-link" title="Mutation Hotspots in the β-Catenin Gene: Lessons from the Human Cancer Genome Databases">4</a>]</li><li>Use equal expression controls (endogenous knock-in preferred) to avoid overexpression artifacts that can saturate the degradation machinery and mimic stabilization [<a href="#ref-4" class="ref-link" title="Mutation Hotspots in the β-Catenin Gene: Lessons from the Human Cancer Genome Databases">4</a>]</li></ul><h4>Feasibility notes</h4><p class='muted'>Because kinase_events represent predicted specificity changes rather than phosphorylation levels, the plan prioritizes direct site-level phospho measurement at Ser45 plus functional turnover assays to establish directionality and causal linkage to CK1 perturbations [<a href="#ref-5" class="ref-link" title="Inhibition of GSK3 Phosphorylation of β-Catenin by HGF/Met-β-catenin signaling">5</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>Only one impacted phosphosite window (center_pos 45) met the kinase-threshold criteria in this payload, limiting multi-site convergence tests [<a href="#ref-7" class="ref-link" title="CTNNB1 S45T: Gene Variant Detail - Cancer Knowledgebase (CKB)">7</a>]</li><li>Ser45-independent phosphorylation of downstream degron residues has been reported in related contexts, so S45T may not fully abrogate degradation; experimental measurement of multiple degron phosphopeptides and β-TrCP binding is required to quantify the net effect [<a href="#ref-6" class="ref-link" title="Oncogenic Ser45-deleted β-Catenin remains susceptible to GSK3β phosphorylation">6</a>]</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><p class='muted'>No differential-expression table was returned for this run.</p></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://royalsocietypublishing.org/rsob/article/10/12/200267/90937/Walking-the-tight-wire-between-cell-adhesion-and' target='_blank' rel='noopener'>Walking the tight wire between cell adhesion and WNT signalling: β-catenin at the crossroads</a></p><p class='muted'>Review describing β-catenin’s dual roles in adherens junctions and Wnt/β-catenin transcriptional signaling, and how these functions are balanced.</p><p class='muted' style='margin-top:6px'>ID: <code>Daugherty2020RSOB</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC3138306/' target='_blank' rel='noopener'>Wnt/β-Catenin Pathway in Podocytes Integrates Cell Adhesion, Motility, Cell Death, and Differentiation</a></p><p class='muted'>Experimental study detailing Wnt/β-catenin signaling roles in cell adhesion and differentiation, illustrating β-catenin’s functional breadth.</p><p class='muted' style='margin-top:6px'>ID: <code>Kato2011JASN</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2023.1143328/full' target='_blank' rel='noopener'>CTNNB1 in neurodevelopmental disorders</a></p><p class='muted'>Review of CTNNB1’s role in neurodevelopment and its links to neurodevelopmental phenotypes.</p><p class='muted' style='margin-top:6px'>ID: <code>Zhuang2023FrontiersPsych</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC6354055/' target='_blank' rel='noopener'>Mutation Hotspots in the β-Catenin Gene: Lessons from the Human Cancer Genome Databases</a></p><p class='muted'>Pan-cancer review showing CTNNB1 exon 3 as a recurrent hotspot with oncogenic impacts across multiple tumor types.</p><p class='muted' style='margin-top:6px'>ID: <code>Kim2019Cancers</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0004926' target='_blank' rel='noopener'>Inhibition of GSK3 Phosphorylation of β-Catenin by HGF/Met-β-catenin signaling</a></p><p class='muted'>Demonstrates CK1 phosphorylation at Ser45 as a priming step for subsequent GSK3 phosphorylation at Thr41/Ser37/Ser33 in β-catenin.</p><p class='muted' style='margin-top:6px'>ID: <code>PLOSOne2009_CK1Priming</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://www.mdpi.com/2072-6694/12/8/2114' target='_blank' rel='noopener'>Oncogenic Ser45-deleted β-Catenin remains susceptible to GSK3β phosphorylation</a></p><p class='muted'>Reports that even without Ser45, phosphorylation at GSK3 sites can occur, highlighting complexity of β-catenin regulation.</p><p class='muted' style='margin-top:6px'>ID: <code>Cancers2020_S45del</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://ckb.genomenon.com/geneVariant/show?geneVariantId=5072' target='_blank' rel='noopener'>CTNNB1 S45T: Gene Variant Detail - Cancer Knowledgebase (CKB)</a></p><p class='muted'>Knowledgebase entry noting S45T in the GSK3/CK1 regulatory region of β-catenin.</p><p class='muted' style='margin-top:6px'>ID: <code>CKB_CTNNB1_S45T</code></p></article><article class='card' id='ref-8'><p><strong>[8]</strong> <a href='https://www.mycancergenome.org/content/gene/ctnnb1/' target='_blank' rel='noopener'>CTNNB1 - My Cancer Genome</a></p><p class='muted'>Summarizes associations of CTNNB1 mutations across multiple cancers including hepatocellular and endometrial carcinomas.</p><p class='muted' style='margin-top:6px'>ID: <code>MyCancerGenome_CTNNB1</code></p></article><article class='card' id='ref-9'><p><strong>[9]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC6168348/' target='_blank' rel='noopener'>Nuclear β-Catenin Localization and Mutation of the CTNNB1 Gene in Endometrial Carcinoma</a></p><p class='muted'>Links CTNNB1 exon 3 mutations with nuclear β-catenin and recurrence risk in low-grade, early-stage endometrial cancer.</p><p class='muted' style='margin-top:6px'>ID: <code>Kurnit2018GynecolOncol</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

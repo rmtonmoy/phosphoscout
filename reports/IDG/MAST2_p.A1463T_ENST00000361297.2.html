@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MAST2 p.A1463T</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>MAST2 p.A1463T</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>MAST2</td></tr><tr><td>Mutation (CDS)</td><td>c.4387G&gt;A</td></tr><tr><td>Mutation (AA)</td><td>p.A1463T</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=Q6P0Q8' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/Q6P0Q8' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>MAST2 p.A1463T (c.4387G&gt;A) is a missense substitution reported in variant resources (Swiss-Prot VAR_040781; rs3737738) and classified as likely benign in UniProt/Swiss-Prot [<a href="#ref-5" class="ref-link" title="UniProtKB/Swiss-Prot variant VAR_040781 (MAST2 p.A1463T)">5</a>, <a href="#ref-6" class="ref-link" title="Supplementary Table: Germline mutations identified by whole genome sequencing (includes MAST2 p.A1463T; rs3737738)">6</a>]. Within the 29-mer context, the variant creates a new threonine phospho-acceptor at position 1463 in one local 15-mer window, and this site is solvent-accessible (RSA ≥ 0.1 within central ±3) [<a href="#ref-7" class="ref-link" title="Internal computational PTM analysis of MAST2 p.A1463T">7</a>]. Kinase-specificity scoring for this window predicts substantial increases in ST-kinase recognition by MAP4K5 and TAOK2 in the mutant relative to wildtype [<a href="#ref-7" class="ref-link" title="Internal computational PTM analysis of MAST2 p.A1463T">7</a>]. Given MAST2’s roles in PDZ-mediated complexes and cytoskeletal signaling, altered phosphorylation at this site could intersect with these pathways [<a href="#ref-1" class="ref-link" title="MAST2 - Microtubule-associated serine/threonine-protein kinase 2 (UniProt Q6P0Q8)">1</a>, <a href="#ref-2" class="ref-link" title="Interactions between beta 2-syntrophin and a family of microtubule-associated serine/threonine kinases">2</a>, <a href="#ref-4" class="ref-link" title="Microtubule-Associated Serine/Threonine (MAST) Kinases in Development and Disease">4</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>MAST2 A1463T creates a de novo T1463 motif predicted to gain MAP4K5/TAOK2 recognition, shifting MAST2 scaffolding toward stress-MAPK (p38/JNK) wiring that secondarily perturbs PTEN–PI3K–AKT neuro-survival signaling in Alzheimer-relevant neurons</h3><p>MAST2 p.A1463T creates a new threonine phospho-acceptor at center_pos 1463 (T1463) in a solvent-accessible window, with predicted kinase-substrate specificity gains for MAP4K5 and TAOK2 at this new motif (preference rewiring, not measured phosphorylation) [<a href="#ref-7" class="ref-link" title="Internal computational PTM analysis of MAST2 p.A1463T">7</a>]. TAOK2-family kinases are established upstream regulators of stress-responsive p38/JNK MAPK pathways, providing a plausible route by which a new TAOK2-recognized motif on a cytoskeletal/scaffold kinase like MAST2 could alter stress-MAPK pathway engagement [<a href="#ref-8" class="ref-link" title="Regulation of stress-responsive mitogen-activated protein (MAP) kinase pathways by TAO2">8</a>, <a href="#ref-9" class="ref-link" title="Osmotic stress activates the TAK1-JNK pathway while blocking TAK1-mediated NF-kappaB activation: TAO2 regulates TAK1 pathways">9</a>]. Because MAST2 participates in PDZ-mediated complexes including PTEN, altered phosphorylation-dependent docking or conformation at/near T1463 is predicted to modulate MAST2–PTEN complex behavior, shifting downstream PI3K–AKT neuro-survival signaling and thereby increasing vulnerability to neurodegenerative stress in Alzheimer-relevant neurons (directionality to be tested by phospho and pathway readouts) [<a href="#ref-1" class="ref-link" title="MAST2 - Microtubule-associated serine/threonine-protein kinase 2 (UniProt Q6P0Q8)">1</a>, <a href="#ref-3" class="ref-link" title="Interference with the PTEN-MAST2 interaction by a viral protein">3</a>].</p><h4>Disease context</h4><ul><li>Alzheimer disease (neuronal stress-survival signaling context; PTEN/PI3K–AKT axis implicated) [<a href="#ref-3" class="ref-link" title="Interference with the PTEN-MAST2 interaction by a viral protein">3</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>1463</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 1463 (T)</p><p class='muted'>Position: <strong>1463</strong></p><figure class="card">  <figcaption><strong>1463</strong></figcaption>  <pre class="codeblock">
+Positions:  1456                               1463                               1470 
+Wildtype:   S    V    L    S    G    K    G    <span class="mut">A</span>    L    P    G    K    G    V    L    
+Mutant:     S    V    L    S    G    K    G    <span class="mut">T</span>    L    P    G    K    G    V    L    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>MAP4K5</td><td>0.00%</td><td>65.68%</td><td>+65.68%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>TAOK2</td><td>0.00%</td><td>61.99%</td><td>+61.99%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (PRM/SRM) or a custom phospho-specific antibody detects phosphorylation at MAST2 T1463 in A1463T cells/neurons but not WT, and the signal is reduced by TAOK2 inhibition/knockdown and/or MAP4K5 inhibition/knockdown (directional phosphorylation change is a testable prediction) [<a href="#ref-7" class="ref-link" title="Internal computational PTM analysis of MAST2 p.A1463T">7</a>].</li><li>TAOK2 or MAP4K5 perturbation produces a larger change in stress-MAPK pathway markers (e.g., p-p38, p-JNK) in A1463T versus WT backgrounds, consistent with a dependency shift driven by the predicted kinase-recognition gains (discriminating readout vs generic MAST2 effects) [<a href="#ref-8" class="ref-link" title="Regulation of stress-responsive mitogen-activated protein (MAP) kinase pathways by TAO2">8</a>, <a href="#ref-9" class="ref-link" title="Osmotic stress activates the TAK1-JNK pathway while blocking TAK1-mediated NF-kappaB activation: TAO2 regulates TAK1 pathways">9</a>].</li><li>Co-immunoprecipitation or proximity labeling shows altered PTEN association with MAST2 in A1463T versus WT, and this association change is specifically reversed by T1463A (phospho-dead) or mimicked by T1463E/T1463D (phosphomimetic) constructs (epistasis at the site level) [<a href="#ref-3" class="ref-link" title="Interference with the PTEN-MAST2 interaction by a viral protein">3</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Human iPSC-derived neurons engineered to be isogenic for MAST2 WT vs A1463T [<a href="#ref-3" class="ref-link" title="Interference with the PTEN-MAST2 interaction by a viral protein">3</a>]</li><li>Neuronal cell line (e.g., SH-SY5Y) with CRISPR knock-in of A1463T or doxy-inducible MAST2 WT/A1463T expression with endogenous MAST2 knockdown-rescue [<a href="#ref-1" class="ref-link" title="MAST2 - Microtubule-associated serine/threonine-protein kinase 2 (UniProt Q6P0Q8)">1</a>]</li></ul><h4>Assays</h4><ul><li>Site causality: express MAST2 A1463T alongside T1463A (phospho-dead) and T1463E/T1463D (phosphomimetic) variants; quantify PTEN binding (co-IP) and downstream signaling (p-AKT, p-p38, p-JNK) [<a href="#ref-3" class="ref-link" title="Interference with the PTEN-MAST2 interaction by a viral protein">3</a>, <a href="#ref-8" class="ref-link" title="Regulation of stress-responsive mitogen-activated protein (MAP) kinase pathways by TAO2">8</a>].</li><li>Kinase dependency: TAOK2 and MAP4K5 CRISPRi/siRNA or selective inhibitors (when available) followed by measurement of MAST2 pT1463 (targeted MS) and stress-MAPK pathway activation markers [<a href="#ref-7" class="ref-link" title="Internal computational PTM analysis of MAST2 p.A1463T">7</a>, <a href="#ref-9" class="ref-link" title="Osmotic stress activates the TAK1-JNK pathway while blocking TAK1-mediated NF-kappaB activation: TAO2 regulates TAK1 pathways">9</a>].</li><li>Epistasis/rescue: test whether TAOK2/MAP4K5 perturbation effects on stress-MAPK readouts are lost in the T1463A background (site required) and whether phosphomimetic T1463E/D reduces sensitivity to kinase perturbation (site downstream of kinase) [<a href="#ref-7" class="ref-link" title="Internal computational PTM analysis of MAST2 p.A1463T">7</a>, <a href="#ref-8" class="ref-link" title="Regulation of stress-responsive mitogen-activated protein (MAP) kinase pathways by TAO2">8</a>].</li><li>Phenotype: neuronal survival under stress (e.g., oxidative or osmotic stress) comparing WT vs A1463T and the site/kinase epistasis conditions, linking signaling changes to a disease-relevant cellular outcome [<a href="#ref-3" class="ref-link" title="Interference with the PTEN-MAST2 interaction by a viral protein">3</a>, <a href="#ref-9" class="ref-link" title="Osmotic stress activates the TAK1-JNK pathway while blocking TAK1-mediated NF-kappaB activation: TAO2 regulates TAK1 pathways">9</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for MAST2 expression level and subcellular localization across constructs to avoid attributing abundance/localization artifacts to phosphorylation effects [<a href="#ref-1" class="ref-link" title="MAST2 - Microtubule-associated serine/threonine-protein kinase 2 (UniProt Q6P0Q8)">1</a>].</li><li>Because the site is de novo, confirm that the pT1463 signal is absent in WT even under stress stimulation, to ensure assay specificity [<a href="#ref-7" class="ref-link" title="Internal computational PTM analysis of MAST2 p.A1463T">7</a>].</li><li>Include kinase-dead TAOK2 (or catalytically inactive mutant) rescue to confirm kinase-activity dependence rather than scaffolding effects [<a href="#ref-8" class="ref-link" title="Regulation of stress-responsive mitogen-activated protein (MAP) kinase pathways by TAO2">8</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>If no commercial pT1463 antibody exists, targeted MS (PRM) on the T1463-containing peptide provides a direct phospho readout for this de novo site and enables kinase-perturbation tests without antibody development [<a href="#ref-7" class="ref-link" title="Internal computational PTM analysis of MAST2 p.A1463T">7</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>A1463T is annotated as likely benign in variant resources, so any disease relevance is likely context-dependent and may require stress/aging conditions to manifest [<a href="#ref-5" class="ref-link" title="UniProtKB/Swiss-Prot variant VAR_040781 (MAST2 p.A1463T)">5</a>].</li><li>MAP4K5’s downstream wiring is not explicitly established here in the provided sources, so its role is treated as part of the kinase-recognition gain signal and must be validated experimentally rather than assumed [<a href="#ref-7" class="ref-link" title="Internal computational PTM analysis of MAST2 p.A1463T">7</a>].</li><li>Kinase-event outputs indicate predicted recognition changes, not measured phosphorylation stoichiometry; all phospho-directionality claims are predictions requiring direct phospho assays [<a href="#ref-7" class="ref-link" title="Internal computational PTM analysis of MAST2 p.A1463T">7</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>MAST2</span><span class='chip'>PTEN</span><span class='chip'>TAOK2</span><span class='chip'>MAP4K5</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;brain&#x27; and cell_type == &#x27;glutamatergic neuron&#x27; and disease == &#x27;Alzheimer disease&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;brain&#x27; and cell_type == &#x27;glutamatergic neuron&#x27; and disease == &#x27;normal&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>MAST2</td><td>−0.171</td><td>−0.219</td><td>−131.4</td><td>4.85 &times; 10<sup>&minus;3</sup></td><td>1.01 &times; 10<sup>&minus;2</sup></td></tr><tr><td>PTEN</td><td>+0.208</td><td>0.277</td><td>126.4</td><td>5.04 &times; 10<sup>&minus;3</sup></td><td>1.01 &times; 10<sup>&minus;2</sup></td></tr><tr><td>MAP4K5</td><td>+0.124</td><td>0.149</td><td>71.9</td><td>8.86 &times; 10<sup>&minus;3</sup></td><td>1.18 &times; 10<sup>&minus;2</sup></td></tr><tr><td>TAOK2</td><td>+0.025</td><td>0.084</td><td>35.8</td><td>1.78 &times; 10<sup>&minus;2</sup></td><td>1.78 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><ul><li>Human brain glutamatergic neurons, Alzheimer disease vs normal (single cell-type, primary data only)</li></ul><h5>Mechanistic expectations</h5><ul><li>Variant MAST2 A1463T biases scaffolding toward stress-MAPK (p38/JNK) via MAP4K5/TAOK2 engagement</li><li>mRNA direction for MAST2 not mandated (PTM-centric), but stress-MAPK kinases could be elevated</li><li>PTEN–PI3K–AKT neuro-survival signaling expected to be perturbed; PTEN up would be consistent with reduced AKT</li></ul><h5>Observed results (ln(CPTT+1) scale; call non-trivial if |logFC|≥0.10 and q≤0.10)</h5><ul><li>MAP4K5: +0.124 (d≈0.149, q=0.0118) → non-trivial up in AD</li><li>TAOK2: +0.025 (d≈0.084, q=0.0178) → tiny change, below magnitude threshold</li><li>PTEN: +0.208 (d≈0.277, q=0.0101) → non-trivial up in AD</li><li>MAST2: −0.171 (d≈−0.219, q=0.0101) → non-trivial down in AD</li></ul><h5>Alignment assessment</h5><ul><li>Stress-MAPK axis: MAP4K5 up (non-trivial) supports increased stress-MAPK wiring; TAOK2 shows only a minimal shift (neutral)</li><li>PTEN up in AD glutamatergic neurons aligns with a perturbation consistent with dampened PI3K–AKT survival signaling</li><li>MAST2 downregulation at mRNA does not contradict a PTM-dependent gain-of-function mechanism; it may reflect disease-stage transcriptional changes</li></ul><h5>Conclusion</h5><p>SUPPORTS — Coordinated, non-trivial upregulation of MAP4K5 and PTEN in AD-relevant neurons is consistent with the proposed shift toward stress-MAPK signaling and secondary impact on PTEN–PI3K–AKT; TAOK2 shows only minor change; confidence: medium (PTM-centric mechanism, moderate effect sizes, single cell-type context).</p></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://www.uniprot.org/uniprotkb/Q6P0Q8/entry' target='_blank' rel='noopener'>MAST2 - Microtubule-associated serine/threonine-protein kinase 2 (UniProt Q6P0Q8)</a></p><p class='muted'>Curated protein entry describing MAST2 function, domains, and interactions, including links to dystrophin/utrophin via syntrophins.</p><p class='muted' style='margin-top:6px'>ID: <code>UniProtQ6P0Q8</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/10404183/' target='_blank' rel='noopener'>Interactions between beta 2-syntrophin and a family of microtubule-associated serine/threonine kinases</a></p><p class='muted'>Demonstrates interactions between β2-syntrophin and MAST family kinases, suggesting linkage of the dystrophin/utrophin network to microtubules.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID10404183</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/22894835/' target='_blank' rel='noopener'>Interference with the PTEN-MAST2 interaction by a viral protein</a></p><p class='muted'>Shows that disrupting the PTEN–MAST2 complex modulates neuronal survival, highlighting a functional MAST2–PTEN interaction via PDZ motifs.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID22894835</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://www.mdpi.com/1422-0067/24/15/11913' target='_blank' rel='noopener'>Microtubule-Associated Serine/Threonine (MAST) Kinases in Development and Disease</a></p><p class='muted'>Review summarizing the structure, regulation, and biological roles of MAST kinases, including MAST2, in development and disease contexts.</p><p class='muted' style='margin-top:6px'>ID: <code>MDPI2023IJMS_MASTReview</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://web.expasy.org/variant_pages/VAR_040781.html' target='_blank' rel='noopener'>UniProtKB/Swiss-Prot variant VAR_040781 (MAST2 p.A1463T)</a></p><p class='muted'>Swiss-Prot variant page for MAST2 A1463T; annotated as likely benign/benign.</p><p class='muted' style='margin-top:6px'>ID: <code>ExpasyVAR040781</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://cdn-links.lww.com/permalink/cm9/a/cm9_2019_10_18_li_cmj-2019-1000_sdc1.xlsx' target='_blank' rel='noopener'>Supplementary Table: Germline mutations identified by whole genome sequencing (includes MAST2 p.A1463T; rs3737738)</a></p><p class='muted'>Supplementary dataset listing germline variants, including MAST2 c.G4387A (p.A1463T) with rs3737738 annotation.</p><p class='muted' style='margin-top:6px'>ID: <code>Li2019CMJSupplement</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='internal' target='_blank' rel='noopener'>Internal computational PTM analysis of MAST2 p.A1463T</a></p><p class='muted'>This analysis resolved the 29-mer context, identified a gain of a T-centered phosphosite at 1463, confirmed solvent accessibility, and predicted kinase specificity changes.</p><p class='muted' style='margin-top:6px'>ID: <code>ThisWork2026</code></p></article><article class='card' id='ref-8'><p><strong>[8]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/9395521/' target='_blank' rel='noopener'>Regulation of stress-responsive mitogen-activated protein (MAP) kinase pathways by TAO2</a></p><p class='muted' style='margin-top:6px'>ID: <code>PMID9395521</code></p></article><article class='card' id='ref-9'><p><strong>[9]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/10648385/' target='_blank' rel='noopener'>Osmotic stress activates the TAK1-JNK pathway while blocking TAK1-mediated NF-kappaB activation: TAO2 regulates TAK1 pathways</a></p><p class='muted' style='margin-top:6px'>ID: <code>PMID10648385</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

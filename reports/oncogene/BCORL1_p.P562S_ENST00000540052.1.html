@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BCORL1 p.P562S</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>BCORL1 p.P562S</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>BCORL1</td></tr><tr><td>Mutation (CDS)</td><td>c.1684C&gt;T</td></tr><tr><td>Mutation (AA)</td><td>p.P562S</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=resolved' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/resolved' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>BCORL1 p.P562S (ENST00000540052.1) affects a transcriptional corepressor that functions within PRC1.1 and is known to associate with class II HDAC complexes [<a href="#ref-1" class="ref-link" title="Variants in the transcriptional corepressor BCORL1 are associated with an X-linked disorder of intellectual disability, dysmorphic features, and behavioral abnormalities">1</a>, <a href="#ref-2" class="ref-link" title="BCOR and BCORL1 Mutations Drive Epigenetic Reprogramming and Oncogenic Signaling by Unlinking PRC1.1 from Target Genes">2</a>]. BCOR/BCORL1 alterations are implicated in myeloid malignancies via PRC1.1 dysregulation and activation of signaling such as FGFR1/RAS–MAPK [<a href="#ref-2" class="ref-link" title="BCOR and BCORL1 Mutations Drive Epigenetic Reprogramming and Oncogenic Signaling by Unlinking PRC1.1 from Target Genes">2</a>]. No specific clinical significance for BCORL1 p.P562S was identified in public variant listings at the time of this query [<a href="#ref-3" class="ref-link" title="List of variants in gene BCORL1 reported as uncertain significance (ClinVarMiner)">3</a>]. Within the analyzed region, P562S creates a new central serine (S562) phospho-acceptor that is solvent-accessible (RSA ≥ 0.1), supporting potential phosphorylation-dependent regulation at this locus [<a href="#ref-4" class="ref-link" title="In-silico phosphorylation window and solvent-accessibility analysis for BCORL1 p.P562S (this work)">4</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>BCORL1 P562S creates a de novo MAPKAPK3 (MK3) docking/phospho site that links stress/MAPK signaling to PRC1.1 corepressor disengagement in myeloid malignancy</h3><p>BCORL1 P562S creates a new solvent-accessible phospho-acceptor at S562 and is predicted to specifically gain MAPKAPK3 (MK3) substrate preference at this window (MAPKAPK3 gain event at center_pos 562) [<a href="#ref-4" class="ref-link" title="In-silico phosphorylation window and solvent-accessibility analysis for BCORL1 p.P562S (this work)">4</a>]. Because BCORL1 functions as a transcriptional corepressor within PRC1.1 and associates with class II HDAC-containing complexes, MAPK-linked phosphorylation at a newly created BCORL1 site could mechanistically couple MAPK pathway activity to altered corepressor complex behavior and PRC1.1 target engagement [<a href="#ref-1" class="ref-link" title="Variants in the transcriptional corepressor BCORL1 are associated with an X-linked disorder of intellectual disability, dysmorphic features, and behavioral abnormalities">1</a>, <a href="#ref-2" class="ref-link" title="BCOR and BCORL1 Mutations Drive Epigenetic Reprogramming and Oncogenic Signaling by Unlinking PRC1.1 from Target Genes">2</a>]. In myeloid malignancy settings where BCOR/BCORL1 mutations are implicated in epigenetic reprogramming and are associated with activation of signaling such as FGFR1/RAS–MAPK, this de novo MAPKAPK3-compatible site provides a testable route for MAPK signaling to modulate PRC1.1 function via BCORL1 phospho-dependent interactions (predicted specificity rewiring, not yet measured phosphorylation) [<a href="#ref-2" class="ref-link" title="BCOR and BCORL1 Mutations Drive Epigenetic Reprogramming and Oncogenic Signaling by Unlinking PRC1.1 from Target Genes">2</a>, <a href="#ref-4" class="ref-link" title="In-silico phosphorylation window and solvent-accessibility analysis for BCORL1 p.P562S (this work)">4</a>].</p><h4>Disease context</h4><ul><li>Myeloid malignancies (e.g., AML/MDS) where BCOR/BCORL1 alterations drive PRC1.1 dysregulation and oncogenic signaling [<a href="#ref-2" class="ref-link" title="BCOR and BCORL1 Mutations Drive Epigenetic Reprogramming and Oncogenic Signaling by Unlinking PRC1.1 from Target Genes">2</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>562</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 562 (S)</p><p class='muted'>Position: <strong>562</strong></p><figure class="card">  <figcaption><strong>562</strong></figcaption>  <pre class="codeblock">
+Positions:  555                                562                                569  
+Wildtype:   T    A    S    A    K    V    L    <span class="mut">P</span>    T    P    Q    P    L    L    P    
+Mutant:     T    A    S    A    K    V    L    <span class="mut">S</span>    T    P    Q    P    L    L    P    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>MAPKAPK3</td><td>0.00%</td><td>61.89%</td><td>+61.89%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (PRM/SRM) detects phosphorylation at BCORL1 S562 specifically in the P562S background, with directionality and stimulus dependence (e.g., p38/MAPK activation) empirically determined rather than assumed [<a href="#ref-4" class="ref-link" title="In-silico phosphorylation window and solvent-accessibility analysis for BCORL1 p.P562S (this work)">4</a>, <a href="#ref-5" class="ref-link" title="ERK and p38 MAPK-activated protein kinases: a family of protein kinases with diverse biological functions">5</a>].</li><li>In vitro kinase assay using recombinant MAPKAPK3 shows higher incorporation of phosphate onto a BCORL1 peptide containing S562 versus the WT P562 peptide, supporting the predicted gain in MAPKAPK3 compatibility at this window [<a href="#ref-4" class="ref-link" title="In-silico phosphorylation window and solvent-accessibility analysis for BCORL1 p.P562S (this work)">4</a>, <a href="#ref-5" class="ref-link" title="ERK and p38 MAPK-activated protein kinases: a family of protein kinases with diverse biological functions">5</a>].</li><li>Mechanism-discriminating dependency: MAPKAPK3 perturbation (CRISPRi/siRNA or kinase inhibition) preferentially alters PRC1.1-related chromatin outputs (e.g., PRC1.1 occupancy at target loci by CUT&amp;RUN/ChIP for PRC1.1 components, and expression of PRC1.1-regulated genes) in P562S cells compared with WT, consistent with a phosphorylation-coupled complex regulation model [<a href="#ref-2" class="ref-link" title="BCOR and BCORL1 Mutations Drive Epigenetic Reprogramming and Oncogenic Signaling by Unlinking PRC1.1 from Target Genes">2</a>, <a href="#ref-4" class="ref-link" title="In-silico phosphorylation window and solvent-accessibility analysis for BCORL1 p.P562S (this work)">4</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Isogenic myeloid cell line pair (WT BCORL1 vs BCORL1 P562S knock-in) selected for PRC1.1 study relevance [<a href="#ref-2" class="ref-link" title="BCOR and BCORL1 Mutations Drive Epigenetic Reprogramming and Oncogenic Signaling by Unlinking PRC1.1 from Target Genes">2</a>].</li><li>Complementation system in BCORL1-deficient background expressing WT vs P562S vs S562A vs S562D/E BCORL1 constructs [<a href="#ref-2" class="ref-link" title="BCOR and BCORL1 Mutations Drive Epigenetic Reprogramming and Oncogenic Signaling by Unlinking PRC1.1 from Target Genes">2</a>, <a href="#ref-4" class="ref-link" title="In-silico phosphorylation window and solvent-accessibility analysis for BCORL1 p.P562S (this work)">4</a>].</li></ul><h4>Assays</h4><ul><li>Site phospho readout: targeted MS for pS562 (± MAPK pathway stimulation) and/or generation/use of a custom phospho-S562 antibody if feasible (directionality to be measured) [<a href="#ref-4" class="ref-link" title="In-silico phosphorylation window and solvent-accessibility analysis for BCORL1 p.P562S (this work)">4</a>].</li><li>Kinase causality: MAPKAPK3 loss-of-function (CRISPR/siRNA) and/or chemical inhibition, followed by pS562 readout and PRC1.1 functional readouts [<a href="#ref-4" class="ref-link" title="In-silico phosphorylation window and solvent-accessibility analysis for BCORL1 p.P562S (this work)">4</a>, <a href="#ref-5" class="ref-link" title="ERK and p38 MAPK-activated protein kinases: a family of protein kinases with diverse biological functions">5</a>].</li><li>PRC1.1 function: CUT&amp;RUN/ChIP for PRC1.1 components and associated chromatin marks at known PRC1.1 targets; RNA-seq for PRC1.1-linked transcriptional programs [<a href="#ref-2" class="ref-link" title="BCOR and BCORL1 Mutations Drive Epigenetic Reprogramming and Oncogenic Signaling by Unlinking PRC1.1 from Target Genes">2</a>].</li><li>Epistasis/rescue: test whether S562A abolishes (and S562D/E mimics) the P562S-associated dependence on MAPKAPK3 for PRC1.1 occupancy/transcriptional effects and for any growth/fitness phenotype in myeloid cells [<a href="#ref-2" class="ref-link" title="BCOR and BCORL1 Mutations Drive Epigenetic Reprogramming and Oncogenic Signaling by Unlinking PRC1.1 from Target Genes">2</a>, <a href="#ref-4" class="ref-link" title="In-silico phosphorylation window and solvent-accessibility analysis for BCORL1 p.P562S (this work)">4</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Confirm equal BCORL1 protein abundance and nuclear localization across constructs to avoid interpreting stability/localization artifacts as signaling effects [<a href="#ref-1" class="ref-link" title="Variants in the transcriptional corepressor BCORL1 are associated with an X-linked disorder of intellectual disability, dysmorphic features, and behavioral abnormalities">1</a>].</li><li>Include kinase-dead MAPKAPK3 or parallel perturbation of related MAPKAPKs to ensure specificity of the inferred kinase-substrate pairing [<a href="#ref-5" class="ref-link" title="ERK and p38 MAPK-activated protein kinases: a family of protein kinases with diverse biological functions">5</a>].</li><li>Use multiple MAPK-activating conditions and time courses to distinguish basal vs inducible pS562 behavior, since kinase preference change does not guarantee phosphorylation in vivo [<a href="#ref-4" class="ref-link" title="In-silico phosphorylation window and solvent-accessibility analysis for BCORL1 p.P562S (this work)">4</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>If a phospho-S562 antibody is not available, targeted MS on immunoprecipitated BCORL1 can provide the necessary site-specific phosphorylation readout to validate directionality and kinase dependency [<a href="#ref-4" class="ref-link" title="In-silico phosphorylation window and solvent-accessibility analysis for BCORL1 p.P562S (this work)">4</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>Only one significant kinase event (MAPKAPK3 gain) is available, so kinase-network redundancy could complicate attribution without strong perturbation and rescue evidence [<a href="#ref-4" class="ref-link" title="In-silico phosphorylation window and solvent-accessibility analysis for BCORL1 p.P562S (this work)">4</a>, <a href="#ref-5" class="ref-link" title="ERK and p38 MAPK-activated protein kinases: a family of protein kinases with diverse biological functions">5</a>].</li><li>The S562 phosphosite is newly created by the mutation and is not a previously annotated endogenous phosphosite, so in-cell phosphorylation must be empirically established by site-specific assays [<a href="#ref-4" class="ref-link" title="In-silico phosphorylation window and solvent-accessibility analysis for BCORL1 p.P562S (this work)">4</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><p class='muted'>No differential-expression table was returned for this run.</p></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/30941876/' target='_blank' rel='noopener'>Variants in the transcriptional corepressor BCORL1 are associated with an X-linked disorder of intellectual disability, dysmorphic features, and behavioral abnormalities</a></p><p class='muted'>Reports families with germline BCORL1 variants presenting intellectual disability and dysmorphic features; highlights BCORL1 as a transcriptional corepressor interacting with class II HDAC complexes.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID30941876</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC9414116/' target='_blank' rel='noopener'>BCOR and BCORL1 Mutations Drive Epigenetic Reprogramming and Oncogenic Signaling by Unlinking PRC1.1 from Target Genes</a></p><p class='muted'>Demonstrates that BCOR/BCORL1 mutations disrupt PRC1.1 assembly in leukemia, causing derepression of target loci and activation of signaling (e.g., FGFR1/RAS–MAPK), with therapeutic implications.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC9414116</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://clinvarminer.genetics.utah.edu/variants-by-gene/BCORL1/' target='_blank' rel='noopener'>List of variants in gene BCORL1 reported as uncertain significance (ClinVarMiner)</a></p><p class='muted'>Aggregates ClinVar submissions for BCORL1; many variants have uncertain significance; no specific clinical annotation found for p.P562S at time of review.</p><p class='muted' style='margin-top:6px'>ID: <code>ClinVarMinerBCORL1</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='N/A' target='_blank' rel='noopener'>In-silico phosphorylation window and solvent-accessibility analysis for BCORL1 p.P562S (this work)</a></p><p class='muted'>Computational pipeline identified one evidence-supported phosphosite window with a gain of central S562 and RSA ≥ 0.1; kinase specificity scoring indicated a substantial increase for MAPKAPK3.</p><p class='muted' style='margin-top:6px'>ID: <code>InternalAnalysis2026</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='N/A' target='_blank' rel='noopener'>ERK and p38 MAPK-activated protein kinases: a family of protein kinases with diverse biological functions</a></p><p class='muted' style='margin-top:6px'>ID: <code>Roux2004MMBR</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

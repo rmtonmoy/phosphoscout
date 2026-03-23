@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GNAS p.A467S</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>GNAS p.A467S</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>GNAS</td></tr><tr><td>Mutation (CDS)</td><td>c.1399G&gt;T</td></tr><tr><td>Mutation (AA)</td><td>p.A467S</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=P63092' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/P63092' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>GNAS p.A467S (ENST00000371100) has been reported as a novel variant predicted to be benign in a Chinese cohort study using in silico tools [<a href="#ref-5" class="ref-link" title="Rare and novel GNAS gene mutations in Chinese patients with endocrine disorders">5</a>]. The C‑terminal region surrounding residue 467 is acidic/low‑complexity, and the introduced serine sits within a context consistent with casein kinase 1 preference for acidic or primed motifs [<a href="#ref-6" class="ref-link" title="Casein kinase 1 dynamics underlie substrate selectivity and function">6</a>]. In our phosphosite-window analysis centered on residue 467, we observed a gain of a central S phospho‑acceptor, and the site is solvent‑accessible within ±3 residues by AlphaFold RSA; kinase‑specificity scoring highlighted increased compatibility with CK1 family kinases and AAK1/STK16.</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>GNAS A467S may introduce a CK1-family–recognized phospho-switch at S467 that dampens Gαs→cAMP signaling in GNAS-spectrum endocrine disorders</h3><p>GNAS p.A467S creates a new, solvent-accessible serine phospho-acceptor at center_pos 467 within an acidic sequence window (…DPDSGA…) that is predicted to gain CK1-family substrate specificity (CSNK1A1/CSNK1D/CSNK1E/CSNK1G1/CSNK1G2; all gains) relative to wild type (which lacks the acceptor) [<a href="#ref-5" class="ref-link" title="Rare and novel GNAS gene mutations in Chinese patients with endocrine disorders">5</a>, <a href="#ref-6" class="ref-link" title="Casein kinase 1 dynamics underlie substrate selectivity and function">6</a>]. Because CK1 kinases preferentially recognize acidic/primed motifs, this mutation could enable a novel CK1-directed regulatory phosphorylation event at S467 that allosterically reduces Gαs coupling/effector engagement, thereby decreasing GPCR–Gs–cAMP pathway output in relevant endocrine tissues (prediction; phosphorylation directionality must be measured) [<a href="#ref-1" class="ref-link" title="The GNAS spectrum of disorders">1</a>, <a href="#ref-3" class="ref-link" title="Mammalian G Proteins and Their Cell Type–Specific Functions">3</a>, <a href="#ref-6" class="ref-link" title="Casein kinase 1 dynamics underlie substrate selectivity and function">6</a>]. This mechanism would be most relevant in GNAS-spectrum endocrine phenotypes where altered Gαs/cAMP signaling drives hormone resistance and related clinical features [<a href="#ref-1" class="ref-link" title="The GNAS spectrum of disorders">1</a>].</p><h4>Disease context</h4><ul><li>GNAS spectrum of disorders including pseudohypoparathyroidism / Albright hereditary osteodystrophy (gene- and pathway-linked) [<a href="#ref-1" class="ref-link" title="The GNAS spectrum of disorders">1</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>467</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 467 (S)</p><p class='muted'>Position: <strong>467</strong></p><figure class="card">  <figcaption><strong>467</strong></figcaption>  <pre class="codeblock">
+Positions:  460                                467                                474  
+Wildtype:   D    A    P    A    D    P    D    <span class="mut">A</span>    G    A    A    P    E    A    P    
+Mutant:     D    A    P    A    D    P    D    <span class="mut">S</span>    G    A    A    P    E    A    P    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>CSNK1A1</td><td>0.00%</td><td>82.79%</td><td>+82.79%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>CSNK1D</td><td>0.00%</td><td>82.20%</td><td>+82.20%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>CSNK1E</td><td>0.00%</td><td>79.02%</td><td>+79.02%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (PRM/SRM) detects a phosphopeptide containing pS467 in cells expressing GNAS A467S but not in GNAS WT (site-level readout establishing whether the de novo site is phosphorylated) [<a href="#ref-5" class="ref-link" title="Rare and novel GNAS gene mutations in Chinese patients with endocrine disorders">5</a>].</li><li>Pharmacologic CK1 inhibition or CK1A1 depletion reduces the pS467 signal in A467S-expressing cells (dependency consistent with predicted CK1-family specificity gain; directionality of phosphorylation change to be measured) [<a href="#ref-6" class="ref-link" title="Casein kinase 1 dynamics underlie substrate selectivity and function">6</a>].</li><li>Upon GPCR agonist stimulation, A467S shows reduced cAMP accumulation (e.g., EPAC FRET sensor or cAMP ELISA) versus WT, and this functional deficit is rescued by removing the phospho-acceptor (A467 back-mutation or S467A) (mechanism-discriminating epistasis) [<a href="#ref-1" class="ref-link" title="The GNAS spectrum of disorders">1</a>, <a href="#ref-3" class="ref-link" title="Mammalian G Proteins and Their Cell Type–Specific Functions">3</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>HEK293 or similar GPCR/cAMP-tractable cells with CRISPR knock-in of GNAS A467S or isogenic WT/A467S cDNA add-back (to control background GNAS) [<a href="#ref-3" class="ref-link" title="Mammalian G Proteins and Their Cell Type–Specific Functions">3</a>].</li><li>Endocrine-relevant cell models where GNAS/cAMP signaling is functional (e.g., thyroid or renal tubule-derived lines) for disease-proximal signaling assays (context rationale) [<a href="#ref-1" class="ref-link" title="The GNAS spectrum of disorders">1</a>].</li></ul><h4>Assays</h4><ul><li>Targeted MS for the S467-containing peptide ± phospho-enrichment to quantify pS467 (primary phospho readout) [<a href="#ref-5" class="ref-link" title="Rare and novel GNAS gene mutations in Chinese patients with endocrine disorders">5</a>].</li><li>CK1 perturbation: CK1 inhibitor panel and/or CSNK1A1 knockdown/knockout; measure effect on pS467 and cAMP output (tests kinase dependence predicted by specificity gain) [<a href="#ref-6" class="ref-link" title="Casein kinase 1 dynamics underlie substrate selectivity and function">6</a>].</li><li>Site causality: engineer A467S+S467A (non-phosphorylatable) and A467S+S467D/E (phosphomimetic proxy) and compare GPCR-stimulated cAMP responses and downstream PKA substrate phosphorylation (tests functional consequence of the site) [<a href="#ref-3" class="ref-link" title="Mammalian G Proteins and Their Cell Type–Specific Functions">3</a>].</li><li>Rescue/epistasis: if A467S reduces cAMP, test whether CK1 inhibition rescues cAMP in A467S but has minimal effect in WT, and whether S467A abolishes any CK1-inhibitor sensitivity (ties kinase→site→phenotype) [<a href="#ref-3" class="ref-link" title="Mammalian G Proteins and Their Cell Type–Specific Functions">3</a>, <a href="#ref-6" class="ref-link" title="Casein kinase 1 dynamics underlie substrate selectivity and function">6</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for expression level and localization of Gαs constructs (to avoid misattributing trafficking/stability effects to phosphorylation) [<a href="#ref-4" class="ref-link" title="GNAS2_HUMAN (P63092) - Guanine nucleotide-binding protein G(s) subunit alpha">4</a>].</li><li>Use multiple CK1-family perturbations (genetic + pharmacologic) to reduce off-target interpretation (CK1 family redundancy) [<a href="#ref-6" class="ref-link" title="Casein kinase 1 dynamics underlie substrate selectivity and function">6</a>].</li><li>Because kinase-event scores are specificity predictions, treat phosphorylation direction and stoichiometry as unknown until measured by MS (avoid assuming hyperphosphorylation) [<a href="#ref-6" class="ref-link" title="Casein kinase 1 dynamics underlie substrate selectivity and function">6</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>pS467 is a de novo site without a commercial antibody expectation; targeted MS is the most direct initial validation, followed by functional cAMP assays and CK1/S467 epistasis to establish causality [<a href="#ref-3" class="ref-link" title="Mammalian G Proteins and Their Cell Type–Specific Functions">3</a>, <a href="#ref-6" class="ref-link" title="Casein kinase 1 dynamics underlie substrate selectivity and function">6</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>No provided evidence that residue 467 lies in a known regulatory region of Gαs or that phosphorylation at this position affects coupling; functional impact is therefore a testable but unproven inference [<a href="#ref-3" class="ref-link" title="Mammalian G Proteins and Their Cell Type–Specific Functions">3</a>, <a href="#ref-4" class="ref-link" title="GNAS2_HUMAN (P63092) - Guanine nucleotide-binding protein G(s) subunit alpha">4</a>].</li><li>Kinase-event outputs indicate predicted substrate specificity rewiring, not observed phosphorylation; pS467 may not occur in vivo or may be catalyzed by a different kinase than CK1 under specific cellular conditions [<a href="#ref-6" class="ref-link" title="Casein kinase 1 dynamics underlie substrate selectivity and function">6</a>].</li><li>The mutation was reported as predicted benign in one cohort, so any pathogenic effect may be context-dependent (tissue/imprinting/allele-specific expression) [<a href="#ref-1" class="ref-link" title="The GNAS spectrum of disorders">1</a>, <a href="#ref-5" class="ref-link" title="Rare and novel GNAS gene mutations in Chinese patients with endocrine disorders">5</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>GNAS</span><span class='chip'>CSNK1A1</span><span class='chip'>CSNK1D</span><span class='chip'>CSNK1E</span><span class='chip'>CSNK1G2</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;pancreas&#x27; and cell_type == &#x27;type B pancreatic cell&#x27; and disease == &#x27;type 2 diabetes mellitus&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;pancreas&#x27; and cell_type == &#x27;type B pancreatic cell&#x27; and disease == &#x27;normal&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>GNAS</td><td>+0.598</td><td>0.634</td><td>111.1</td><td>5.73 &times; 10<sup>&minus;3</sup></td><td>2.87 &times; 10<sup>&minus;2</sup></td></tr><tr><td>CSNK1A1</td><td>−0.125</td><td>−0.220</td><td>−36.2</td><td>1.76 &times; 10<sup>&minus;2</sup></td><td>4.39 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><div class='barrier'>Non-significant (p ≥ 0.05)</div><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>CSNK1G2</td><td>−0.010</td><td>−0.044</td><td>−6.9</td><td>9.20 &times; 10<sup>&minus;2</sup></td><td>1.22 &times; 10<sup>&minus;1</sup></td></tr><tr><td>CSNK1E</td><td>−0.011</td><td>−0.034</td><td>−5.2</td><td>1.20 &times; 10<sup>&minus;1</sup></td><td>1.22 &times; 10<sup>&minus;1</sup></td></tr><tr><td>CSNK1D</td><td>−0.012</td><td>−0.034</td><td>−5.2</td><td>1.22 &times; 10<sup>&minus;1</sup></td><td>1.22 &times; 10<sup>&minus;1</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><ul><li>Human pancreas β cells (type B pancreatic cell) comparing T2D vs normal</li></ul><h5>Mechanistic expectations</h5><ul><li>Hypothesis is mutation- and PTM-specific (CK1 phosphorylation at GNAS S467) → does not require mRNA up/down</li><li>If anything, endocrine disease with reduced Gαs/cAMP could show lower GNAS or higher CK1s, but this is not mandated</li></ul><h5>Observed results</h5><ul><li>GNAS markedly higher in T2D (logFC +0.598, d=+0.63, q=0.0287)</li><li>CSNK1A1 modestly lower in T2D (logFC −0.125, d=−0.22, q=0.0439)</li><li>CSNK1D/CSNK1E/CSNK1G2 ~no meaningful change (|logFC|≤0.012, q≈0.122)</li></ul><h5>Alignment assessment</h5><ul><li>No coherent CK1 upregulation; GNAS upregulation runs counter to any expectation of reduced cAMP that would correlate with lower GNAS, but the hypothesis does not posit transcript-level regulation and T2D is not a canonical GNAS-spectrum disorder</li><li>Therefore, these mRNA shifts neither substantively support nor robustly contradict a CK1-driven phospho-switch mechanism</li></ul><h5>Conclusion</h5><ul><li>VERDICT = UNINFORMATIVE</li><li>PTM-specific, mutation-centric mechanism not testable by bulk mRNA shifts here; endocrine contexts most relevant to GNAS-spectrum disorders were not available with disease vs normal in Census; confidence = low</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC4417430/' target='_blank' rel='noopener'>The GNAS spectrum of disorders</a></p><p class='muted'>Review of GNAS locus imprinting, gene products (Gαs/XLαs), and clinical phenotypes; activating mutations cause McCune–Albright/fibrous dysplasia and inactivating mutations cause pseudohypoparathyroidism.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC4417430</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://www.frontiersin.org/articles/10.3389/fgene.2021.680537/full' target='_blank' rel='noopener'>Maternal GNAS Contributes to the Extra-Large G Protein α-Subunit (XLαs) Expression</a></p><p class='muted'>Explores imprinting control of XLαs expression and tissue-specific roles with skeletal implications.</p><p class='muted' style='margin-top:6px'>ID: <code>Cui2021FrontGenet</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://journals.physiology.org/doi/pdf/10.1152/physrev.00003.2005' target='_blank' rel='noopener'>Mammalian G Proteins and Their Cell Type–Specific Functions</a></p><p class='muted'>Comprehensive review of G protein families and signaling, including Gαs and cAMP pathway roles.</p><p class='muted' style='margin-top:6px'>ID: <code>Wettschureck2005PhysiolRev</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://www.uniprot.org/uniprotkb/P63092/entry' target='_blank' rel='noopener'>GNAS2_HUMAN (P63092) - Guanine nucleotide-binding protein G(s) subunit alpha</a></p><p class='muted'>UniProt entry describing GNAS gene products, imprinting complexity, and functional annotations.</p><p class='muted' style='margin-top:6px'>ID: <code>UniProtP63092</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://onlinelibrary.wiley.com/doi/full/10.1002/prm2.12039' target='_blank' rel='noopener'>Rare and novel GNAS gene mutations in Chinese patients with endocrine disorders</a></p><p class='muted'>Cohort report including c.1399G&gt;T (p.A467S), noted as novel and predicted benign by in silico tools.</p><p class='muted' style='margin-top:6px'>ID: <code>PRM2_2019_GNASChina</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC7012598/' target='_blank' rel='noopener'>Casein kinase 1 dynamics underlie substrate selectivity and function</a></p><p class='muted'>Details CK1 preference for acidic/primed pSxxS motifs and anion-directed substrate recognition.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC7012598</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://www.ensembl.org/id/ENST00000371100' target='_blank' rel='noopener'>Transcript: ENST00000371100 (GNAS-214) - Ensembl</a></p><p class='muted'>Ensembl transcript record for GNAS-214; used to anchor the variant to a specific coding transcript.</p><p class='muted' style='margin-top:6px'>ID: <code>Ensembl_ENST00000371100</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

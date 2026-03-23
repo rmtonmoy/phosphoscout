@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EGFR p.A1118T</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>EGFR p.A1118T</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>EGFR</td></tr><tr><td>Mutation (CDS)</td><td>c.3352G&gt;A</td></tr><tr><td>Mutation (AA)</td><td>p.A1118T</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure</strong></figcaption><p class='muted'>No structure could be resolved for this report.</p></figure><div class='card'><p>EGFR p.A1118T lies in the cytoplasmic C-terminal tail; it has been observed in cancer resources but is not established as oncogenic [<a href="#ref-3" class="ref-link" title="Somatic EGFR A1118T (OncoKB)">3</a>, <a href="#ref-4" class="ref-link" title="T-ALL cells display different survival pathways">4</a>], Cell2024iScienceSuppl]. Nearby annotated phosphosites include S1120 and Y1125 [<a href="#ref-5" class="ref-link" title="PhosphoSIGNOR: EGFR Ser1120">5</a>, <a href="#ref-6" class="ref-link" title="EGFR S/T sites regulate trafficking">6</a>, <a href="#ref-7" class="ref-link" title="EPSD 2.0 phosphorylation database">7</a>]. The A1118T change creates a potential new S/T acceptor at 1118 [<a href="#ref-6" class="ref-link" title="EGFR S/T sites regulate trafficking">6</a>, <a href="#ref-7" class="ref-link" title="EPSD 2.0 phosphorylation database">7</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>EGFR A1118T creates a new tail phospho-switch (T1118) recruiting endocytic kinases (AAK1/GAK/BMP2K) to re-route EGFR trafficking and bias downstream signaling in cancer</h3><p>A1118T introduces T1118 in the EGFR tail (pos 1118) and is predicted to gain recognition by AAK1, GAK, and BMP2K relative to WT lacking this acceptor [<a href="#ref-3" class="ref-link" title="Somatic EGFR A1118T (OncoKB)">3</a>, <a href="#ref-7" class="ref-link" title="EPSD 2.0 phosphorylation database">7</a>]. EGFR tail S/T phosphorylation can regulate endocytosis and trafficking, thereby reshaping ErbB signaling outputs [<a href="#ref-2" class="ref-link" title="ErbB/HER Signaling | CST">2</a>, <a href="#ref-6" class="ref-link" title="EGFR S/T sites regulate trafficking">6</a>]. Thus T1118 may act as a new trafficking control element in A1118T cells (prediction).</p><h4>Disease context</h4><ul><li>EGFR-mutant solid tumors including lung adenocarcinoma [<a href="#ref-2" class="ref-link" title="ErbB/HER Signaling | CST">2</a>, <a href="#ref-3" class="ref-link" title="Somatic EGFR A1118T (OncoKB)">3</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>1118</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 1118 (T)</p><p class='muted'>Position: <strong>1118</strong></p><figure class="card">  <figcaption><strong>1118</strong></figcaption>  <pre class="codeblock">
+Positions:  1111                               1118                               1125 
+Wildtype:   H    N    Q    P    L    N    P    <span class="mut">A</span>    P    S    R    D    P    H    Y    
+Mutant:     H    N    Q    P    L    N    P    <span class="mut">T</span>    P    S    R    D    P    H    Y    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>BMP2K</td><td>0.00%</td><td>79.14%</td><td>+79.14%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>AAK1</td><td>0.00%</td><td>77.06%</td><td>+77.06%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>GAK</td><td>0.00%</td><td>63.25%</td><td>+63.25%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted MS detects EGFR pT1118 preferentially in A1118T cells; reduced upon AAK1/GAK perturbation [<a href="#ref-6" class="ref-link" title="EGFR S/T sites regulate trafficking">6</a>]</li><li>A1118T alters EGFR internalization/recycling vs degradation compared to WT [<a href="#ref-6" class="ref-link" title="EGFR S/T sites regulate trafficking">6</a>]</li><li>Endocytosis-kinase dependence of signaling duration (pERK/pAKT time-course) is greater in A1118T vs WT [<a href="#ref-2" class="ref-link" title="ErbB/HER Signaling | CST">2</a>]</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Isogenic reconstitution of EGFR-WT vs EGFR-A1118T in an EGFR-null/low line</li><li>Cancer line with engineered A1118T if needed</li></ul><h4>Assays</h4><ul><li>Site causality: T1118A/T1118E variants; trafficking and signaling time-courses</li><li>Kinase dependency: AAK1/GAK/BMP2K perturbation; T1118 occupancy by targeted MS</li><li>Epistasis/rescue: T1118A abolishes and T1118E rescues trafficking/signaling phenotypes</li></ul><h4>Controls and confounders</h4><ul><li>Match EGFR expression and ligand conditions</li><li>Include kinase-dead EGFR or EGFR inhibitor controls</li><li>Verify on-target effects; check transferrin uptake as control</li></ul><h4>Feasibility notes</h4><p class='muted'>pT1118 likely requires targeted MS initially.</p></details><details class='details' open><summary>Limitations</summary><ul><li>Kinase events are predictions; pT1118 must be measured</li><li>Direct AAK1/GAK/BMP2K-to-EGFR-tail linkage at 1118 not established in literature here</li><li>A1118T oncogenicity is uncertain and may be context-dependent</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>EGFR</span><span class='chip'>AAK1</span><span class='chip'>GAK</span><span class='chip'>BMP2K</span><span class='chip'>MAPK1</span><span class='chip'>MAPK3</span><span class='chip'>AKT1</span><span class='chip'>AKT2</span><span class='chip'>AKT3</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;lung&#x27; and cell_type == &#x27;pulmonary alveolar type 2 cell&#x27; and disease == &#x27;lung adenocarcinoma&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;lung&#x27; and cell_type == &#x27;pulmonary alveolar type 2 cell&#x27; and disease == &#x27;normal&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>EGFR</td><td>−0.407</td><td>−0.483</td><td>−88.8</td><td>7.17 &times; 10<sup>&minus;3</sup></td><td>3.03 &times; 10<sup>&minus;2</sup></td></tr><tr><td>MAPK1</td><td>−0.257</td><td>−0.395</td><td>−61.3</td><td>1.04 &times; 10<sup>&minus;2</sup></td><td>3.03 &times; 10<sup>&minus;2</sup></td></tr><tr><td>BMP2K</td><td>−0.099</td><td>−0.257</td><td>−49.7</td><td>1.28 &times; 10<sup>&minus;2</sup></td><td>3.03 &times; 10<sup>&minus;2</sup></td></tr><tr><td>AAK1</td><td>−0.150</td><td>−0.286</td><td>−46.2</td><td>1.38 &times; 10<sup>&minus;2</sup></td><td>3.03 &times; 10<sup>&minus;2</sup></td></tr><tr><td>AKT3</td><td>−0.035</td><td>−0.150</td><td>−36.1</td><td>1.76 &times; 10<sup>&minus;2</sup></td><td>3.03 &times; 10<sup>&minus;2</sup></td></tr><tr><td>GAK</td><td>−0.103</td><td>−0.221</td><td>−31.5</td><td>2.02 &times; 10<sup>&minus;2</sup></td><td>3.03 &times; 10<sup>&minus;2</sup></td></tr><tr><td>AKT2</td><td>−0.040</td><td>−0.107</td><td>−12.9</td><td>4.92 &times; 10<sup>&minus;2</sup></td><td>5.55 &times; 10<sup>&minus;2</sup></td></tr><tr><td>AKT1</td><td>−0.055</td><td>−0.113</td><td>−12.9</td><td>4.93 &times; 10<sup>&minus;2</sup></td><td>5.55 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><div class='barrier'>Non-significant (p ≥ 0.05)</div><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>MAPK3</td><td>−0.013</td><td>−0.045</td><td>−4.9</td><td>1.29 &times; 10<sup>&minus;1</sup></td><td>1.29 &times; 10<sup>&minus;1</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><p>Context: lung adenocarcinoma vs normal within pulmonary alveolar type 2 cells; primary data only. Observed small-to-moderate decreases for EGFR and several kinases/effectors at mRNA level. Given the post-translational trafficking hypothesis, mRNA levels do not provide a direct test. Conclusion: VERDICT = UNINFORMATIVE. Confidence: low-to-medium.</p></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC11975551/' target='_blank' rel='noopener'>A Structural Insight Into EGFR and HER2</a></p><p class='muted'>Review of EGFR/HER2 structure and signaling.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC11975551</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://www.cellsignal.com/pathways/erbb-her-signaling' target='_blank' rel='noopener'>ErbB/HER Signaling | CST</a></p><p class='muted'>Pathway overview for EGFR/ErbB signaling.</p><p class='muted' style='margin-top:6px'>ID: <code>CST_ErbBPathway</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://www.oncokb.org/gene/EGFR/A1118T' target='_blank' rel='noopener'>Somatic EGFR A1118T (OncoKB)</a></p><p class='muted'>Knowledgebase entry for EGFR A1118T.</p><p class='muted' style='margin-top:6px'>ID: <code>OncoKBEGFRA1118T</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC5706016/' target='_blank' rel='noopener'>T-ALL cells display different survival pathways</a></p><p class='muted'>Notes EGFR A1118T in CCRF-CEM; not known oncogenic.</p><p class='muted' style='margin-top:6px'>ID: <code>Moharram2017JCancer</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://signor.uniroma2.it/PhosphoSIGNOR/results/entity.php?role=residue&amp;ID=P00533_CAMK2A_Ser1120' target='_blank' rel='noopener'>PhosphoSIGNOR: EGFR Ser1120</a></p><p class='muted'>Annotation for S1120.</p><p class='muted' style='margin-top:6px'>ID: <code>PhosphoSIGNOR_Ser1120</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC2742444/' target='_blank' rel='noopener'>EGFR S/T sites regulate trafficking</a></p><p class='muted'>EGFR tail S/T phosphorylation regulates trafficking.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC2742444</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/40581078/' target='_blank' rel='noopener'>EPSD 2.0 phosphorylation database</a></p><p class='muted'>Aggregated experimentally supported phosphosites.</p><p class='muted' style='margin-top:6px'>ID: <code>EPSD2024NAR</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

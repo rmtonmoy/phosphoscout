@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WNK2 p.S2052F</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>WNK2 p.S2052F</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>WNK2</td></tr><tr><td>Mutation (CDS)</td><td>c.6155C&gt;T</td></tr><tr><td>Mutation (AA)</td><td>p.S2052F</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=resolved' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/resolved' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>WNK2 p.S2052F (ENST00000297954.4) falls within a region harboring multiple EPSD-reported serine phosphorylation sites (S2056, S2058, S2059), indicating local PTM relevance [<a href="#ref-4" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">4</a>, <a href="#ref-5" class="ref-link" title="Eukaryotic Phosphorylation Sites Database (EPSD)">5</a>]. WNK2 functions as a serine/threonine kinase and has tumor suppressor roles with epigenetic silencing reported in meningiomas/gliomas [<a href="#ref-1" class="ref-link" title="WNK lysine deficient protein kinase 2 (human) Gene">1</a>, <a href="#ref-2" class="ref-link" title="Epigenetic silencing of the kinase tumor suppressor WNK2 is tumor-type and tumor-grade specific">2</a>]. Germline WNK2 variants have been implicated in serrated polyposis syndrome, underscoring possible disease relevance of WNK2 perturbation in human disease [<a href="#ref-3" class="ref-link" title="Germline mutations in WNK2 could be associated with serrated polyposis syndrome">3</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>WNK2 S2052F rewires PAK2 recognition at WNK2 pS2056 (predicted loss), weakening WNK2 restraint on MEK/ERK signaling in meningioma/glioma contexts</h3><p>WNK2 is a tumor-suppressive kinase whose loss/silencing is linked to increased EGFR–MEK/ERK signaling in meningiomas/gliomas [<a href="#ref-1" class="ref-link" title="WNK lysine deficient protein kinase 2 (human) Gene">1</a>, <a href="#ref-2" class="ref-link" title="Epigenetic silencing of the kinase tumor suppressor WNK2 is tumor-type and tumor-grade specific">2</a>]. The S2052F substitution is predicted to cause a loss of PAK2 kinase-substrate specificity at the nearby, evidence-supported phosphosite WNK2 S2056 (center_pos=2056) (PAK2 confidence 0.60→0.37; direction=loss), implying reduced compatibility of PAK2 with the WNK2 pS2056 motif rather than an observed phosphorylation change [<a href="#ref-4" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">4</a>, <a href="#ref-5" class="ref-link" title="Eukaryotic Phosphorylation Sites Database (EPSD)">5</a>]. Because WNK2 negatively modulates MEK1/ERK1/2 pathway output and interacts with regulation around MEK1 Ser298 (a PAK-regulated MEK1 site), loss of PAK2→WNK2(S2056) recognition is hypothesized to shift WNK2’s scaffolding/feedback control in a way that facilitates sustained MEK/ERK activation and growth phenotypes in WNK2-compromised tumors [<a href="#ref-2" class="ref-link" title="Epigenetic silencing of the kinase tumor suppressor WNK2 is tumor-type and tumor-grade specific">2</a>].</p><h4>Disease context</h4><ul><li>Meningioma (especially higher grade) [<a href="#ref-2" class="ref-link" title="Epigenetic silencing of the kinase tumor suppressor WNK2 is tumor-type and tumor-grade specific">2</a>]</li><li>Glioma [<a href="#ref-2" class="ref-link" title="Epigenetic silencing of the kinase tumor suppressor WNK2 is tumor-type and tumor-grade specific">2</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>2056</strong></h4><p class='muted'>Known phosphosite at position 2056 in the EPSD database [<a href="#ref-4" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">4</a>, <a href="#ref-5" class="ref-link" title="Eukaryotic Phosphorylation Sites Database (EPSD)">5</a>].</p><p class='muted'>Position: <strong>2056</strong></p><figure class="card">  <figcaption><strong>2056</strong></figcaption>  <pre class="codeblock">
+Positions:  2049           2052                                                   2063 
+Wildtype:   Q    P    C    <span class="mut">S</span>    V    R    A    S    L    S    S    D    I    C    S    
+Mutant:     Q    P    C    <span class="mut">F</span>    V    R    A    S    L    S    S    D    I    C    S    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>PAK2</td><td>60.23%</td><td>36.50%</td><td>−23.73%</td><td><span style='color:#dc2626;font-weight:700'>loss</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (PRM/SRM) or a custom phospho-specific antibody assay will show a genotype-dependent difference in phosphorylation at WNK2 S2056 (pS2056) between WT and S2052F; the direction (increase vs decrease) is a testable readout (not assumed) [<a href="#ref-4" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">4</a>, <a href="#ref-5" class="ref-link" title="Eukaryotic Phosphorylation Sites Database (EPSD)">5</a>].</li><li>PAK2 perturbation (PAK2 inhibitor or CRISPR/siRNA) will alter the pS2056 signal more strongly in WT-WNK2 than in S2052F-WNK2 backgrounds (discriminating dependency shift consistent with predicted PAK2 specificity loss at S2056) [<a href="#ref-4" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">4</a>, <a href="#ref-5" class="ref-link" title="Eukaryotic Phosphorylation Sites Database (EPSD)">5</a>].</li><li>Cells expressing WNK2 S2052F will show higher MEK/ERK pathway output (e.g., pERK1/2 levels and ERK target gene activation) compared with WT-WNK2 under EGFR stimulation, consistent with reduced WNK2 restraint on EGFR–MEK/ERK signaling (pathway readout) [<a href="#ref-2" class="ref-link" title="Epigenetic silencing of the kinase tumor suppressor WNK2 is tumor-type and tumor-grade specific">2</a>].</li><li>A WNK2-S2056A (phospho-null) variant will phenocopy either WT or S2052F with respect to ERK output and growth; matching phenotypes would implicate S2056 as a causal node, while divergence would argue for other S2052F-local effects (mechanism-discriminating site epistasis) [<a href="#ref-4" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">4</a>, <a href="#ref-5" class="ref-link" title="Eukaryotic Phosphorylation Sites Database (EPSD)">5</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Meningioma- or glioma-derived cell lines with low endogenous WNK2 (re-expression system) [<a href="#ref-2" class="ref-link" title="Epigenetic silencing of the kinase tumor suppressor WNK2 is tumor-type and tumor-grade specific">2</a>]</li><li>HeLa or other epithelial line for pathway-reconstitution and phosphosite mapping, followed by validation in meningioma/glioma lines [<a href="#ref-2" class="ref-link" title="Epigenetic silencing of the kinase tumor suppressor WNK2 is tumor-type and tumor-grade specific">2</a>]</li></ul><h4>Assays</h4><ul><li>Generate isogenic expression of WNK2-WT vs WNK2-S2052F; quantify pS2056 by targeted MS and/or custom phospho-antibody, plus total WNK2 control [<a href="#ref-4" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">4</a>, <a href="#ref-5" class="ref-link" title="Eukaryotic Phosphorylation Sites Database (EPSD)">5</a>].</li><li>Kinase dependency: acute PAK2 inhibition or PAK2 knockdown/knockout; measure effects on pS2056 and downstream pERK1/2 dynamics after EGFR stimulation (time course) [<a href="#ref-2" class="ref-link" title="Epigenetic silencing of the kinase tumor suppressor WNK2 is tumor-type and tumor-grade specific">2</a>].</li><li>Site causality: introduce WNK2-S2056A (and optionally S2056D/E phosphomimetic) on both WT and S2052F backgrounds; test ERK signaling and proliferation/invasion phenotypes (epistasis) [<a href="#ref-2" class="ref-link" title="Epigenetic silencing of the kinase tumor suppressor WNK2 is tumor-type and tumor-grade specific">2</a>].</li><li>Rescue logic: if S2052F elevates ERK output, test whether restoring a phosphomimetic at S2056 (S2056D/E) or forced PAK2-WNK2 proximity (e.g., engineered tether) normalizes ERK output and growth (mechanism-specific rescue) [<a href="#ref-2" class="ref-link" title="Epigenetic silencing of the kinase tumor suppressor WNK2 is tumor-type and tumor-grade specific">2</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for WNK2 protein abundance/stability changes caused by S2052F (immunoblot, cycloheximide chase), since altered stability could mimic signaling effects independent of phosphorylation rewiring [<a href="#ref-1" class="ref-link" title="WNK lysine deficient protein kinase 2 (human) Gene">1</a>].</li><li>Include kinase-dead WNK2 to separate catalytic effects from scaffolding/feedback effects on ERK signaling [<a href="#ref-1" class="ref-link" title="WNK lysine deficient protein kinase 2 (human) Gene">1</a>].</li><li>Use matched EGFR stimulation conditions and include MEK inhibitor control to confirm ERK-dependent phenotypes [<a href="#ref-2" class="ref-link" title="Epigenetic silencing of the kinase tumor suppressor WNK2 is tumor-type and tumor-grade specific">2</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>Because pS2056 reagents may not exist, targeted MS is a practical first-line phospho readout; successful mapping then enables custom antibody development if needed [<a href="#ref-4" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">4</a>, <a href="#ref-5" class="ref-link" title="Eukaryotic Phosphorylation Sites Database (EPSD)">5</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>Only one significant kinase-event (PAK2 loss) was provided, limiting convergence evidence across sites/kinases [<a href="#ref-4" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">4</a>, <a href="#ref-5" class="ref-link" title="Eukaryotic Phosphorylation Sites Database (EPSD)">5</a>].</li><li>The model depends on a predicted kinase-substrate specificity change, so the phosphorylation direction at S2056 must be empirically determined (no assumption of hyper/hypo-phosphorylation) [<a href="#ref-4" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">4</a>, <a href="#ref-5" class="ref-link" title="Eukaryotic Phosphorylation Sites Database (EPSD)">5</a>].</li><li>Direct literature linking PAK2 to WNK2 S2056 was not provided; the hypothesis rests on the computational specificity rewiring plus established WNK2→MEK/ERK disease relevance in meningioma/glioma [<a href="#ref-2" class="ref-link" title="Epigenetic silencing of the kinase tumor suppressor WNK2 is tumor-type and tumor-grade specific">2</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>WNK2</span><span class='chip'>PAK2</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;brain&#x27; and cell_type in [&#x27;astrocyte&#x27;,&#x27;oligodendrocyte&#x27;,&#x27;oligodendrocyte precursor cell&#x27;] and disease == &#x27;glioblastoma&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;brain&#x27; and cell_type in [&#x27;astrocyte&#x27;,&#x27;oligodendrocyte&#x27;,&#x27;oligodendrocyte precursor cell&#x27;] and disease == &#x27;normal&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>PAK2</td><td>+0.298</td><td>0.446</td><td>144.6</td><td>4.40 &times; 10<sup>&minus;3</sup></td><td>5.39 &times; 10<sup>&minus;3</sup></td></tr><tr><td>WNK2</td><td>−0.092</td><td>−0.207</td><td>−118.0</td><td>5.39 &times; 10<sup>&minus;3</sup></td><td>5.39 &times; 10<sup>&minus;3</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><ul><li>Human brain</li><li>Cell types aggregated: astrocyte, oligodendrocyte, oligodendrocyte precursor cell</li><li>Comparison: glioblastoma vs normal</li><li>Statistics on ln(CPTT+1) scale</li></ul><h5>Mechanistic expectations</h5><ul><li>WNK2 acts as tumor-suppressive brake on MEK/ERK; loss/silencing in gliomas/meningiomas should reduce WNK2 mRNA/protein</li><li>PAK2 recognition loss at WNK2 S2056 (due to S2052F) is a PTM-level effect; mRNA changes are not required but increased PAK2 and/or decreased WNK2 would be directionally compatible with sustained ERK signaling</li></ul><h5>Observed results</h5><ul><li>WNK2: logFC = -0.092, d = -0.207, q = 0.005 (lower in glioblastoma)</li><li>PAK2: logFC = +0.298, d = +0.446, q = 0.005 (higher in glioblastoma)</li></ul><h5>Alignment assessment</h5><ul><li>WNK2 is significantly reduced (non-trivial effect size), consistent with WNK2 compromise in glioma</li><li>PAK2 is significantly increased, compatible with a context where PAK signaling could be maintained/enhanced even as WNK2 control weakens</li><li>Signals were observed within glial-lineage cells relevant to the hypothesis; effects are coherent and q-values strong</li><li>Caveat: the hypothesized mechanism is PTM-specific (PAK2→WNK2 S2056 recognition) and cannot be proven by mRNA alone; meningioma-specific context not available, so glioblastoma used as glioma proxy</li></ul><h5>Conclusion</h5><ul><li>VERDICT: SUPPORTS (medium confidence)</li><li>Coordinated WNK2 down and PAK2 up in glioblastoma glial cells align with the proposed loss-of-restraint on MEK/ERK, though causality via the specific phosphosite cannot be confirmed from transcriptomics.</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://www.ncbi.nlm.nih.gov/gene/65268' target='_blank' rel='noopener'>WNK lysine deficient protein kinase 2 (human) Gene</a></p><p class='muted'>NCBI Gene summary indicating WNK2 encodes a cytoplasmic serine/threonine kinase in the WNK family.</p><p class='muted' style='margin-top:6px'>ID: <code>NCBIGeneWNK2</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC2743221/' target='_blank' rel='noopener'>Epigenetic silencing of the kinase tumor suppressor WNK2 is tumor-type and tumor-grade specific</a></p><p class='muted'>Reports frequent WNK2 promoter CpG island methylation in higher-grade meningiomas (and gliomas), reduced expression, and tumor-suppressive effects of WNK2 with links to EGFR–MEK/ERK signaling.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC2743221</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC10313964/' target='_blank' rel='noopener'>Germline mutations in WNK2 could be associated with serrated polyposis syndrome</a></p><p class='muted'>Identifies rare germline WNK2 variants associated with serrated polyposis syndrome; functional data suggest effects in the MAPK context.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC10313964</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/32008039/' target='_blank' rel='noopener'>EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes</a></p><p class='muted'>Describes the EPSD database aggregating experimentally validated phosphorylation sites across eukaryotes.</p><p class='muted' style='margin-top:6px'>ID: <code>Lin2019NAR_EPSD</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://epsd.biocuckoo.cn/' target='_blank' rel='noopener'>Eukaryotic Phosphorylation Sites Database (EPSD)</a></p><p class='muted'>Public web portal for EPSD, providing curated phosphosite annotations and related resources.</p><p class='muted' style='margin-top:6px'>ID: <code>EPSDweb</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

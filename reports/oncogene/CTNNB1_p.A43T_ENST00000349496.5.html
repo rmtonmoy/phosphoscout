@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CTNNB1 p.A43T</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>CTNNB1 p.A43T</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>CTNNB1</td></tr><tr><td>Mutation (CDS)</td><td>c.127G&gt;A</td></tr><tr><td>Mutation (AA)</td><td>p.A43T</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure</strong></figcaption><p class='muted'>No structure could be resolved for this report.</p></figure><div class='card'><p>CTNNB1 p.A43T (ENST00000349496) lies within exon 3 of β-catenin’s N‑terminal degron adjacent to the CK1/GSK3 phosphorylation cluster (Ser45/Ser41/Ser37/Ser33) that controls β‑TrCP–dependent degradation and WNT/β‑catenin signaling output [<a href="#ref-1" class="ref-link" title="Walking the tight wire between cell adhesion and WNT signalling">1</a>]. Exon 3 changes that perturb degron phosphorylation or recognition commonly activate WNT/β‑catenin signaling across tumor types, including desmoid-type fibromatosis, endometrioid endometrial carcinoma, and Wilms tumor [<a href="#ref-3" class="ref-link" title="β-Catenin Mutation Status and Outcomes in Sporadic Desmoid Tumors">3</a>, <a href="#ref-4" class="ref-link" title="Nuclear β-Catenin Localization and Mutation of the CTNNB1 Gene">4</a>, <a href="#ref-5" class="ref-link" title="CTNNB1 Mutations and Overexpression of Wnt/β-Catenin Target Genes in Wilms&#x27; Tumors">5</a>]. The local region harbors multiple regulatory phosphosites in the N-terminus, underscoring phosphorylation relevance at this site [<a href="#ref-1" class="ref-link" title="Walking the tight wire between cell adhesion and WNT signalling">1</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>CTNNB1 A43T creates a novel T43 phospho-switch that recruits stress MAPKs (MAPK14/MAPK10) to modulate β-catenin degron handling and WNT output in exon-3–mutant tumors</h3><p>CTNNB1 A43T introduces a new phospho-acceptor at T43 within the N-terminal degron-adjacent region (positions 36–50) [<a href="#ref-1" class="ref-link" title="Walking the tight wire between cell adhesion and WNT signalling">1</a>]. The mutation is predicted to rewire kinase–substrate specificity at the new site with gains for MAPK14 (p38α) and MAPK10 (JNK3) versus wildtype (direction=gain), creating a potential MAPK-responsive phospho-switch at center_pos 43 (this is a predicted preference change, not measured phosphorylation) [<a href="#ref-1" class="ref-link" title="Walking the tight wire between cell adhesion and WNT signalling">1</a>]. Because β-catenin stability and WNT signaling output are controlled by N-terminal degron phosphorylation and β-TrCP–mediated degradation, MAPK-driven phosphorylation at the newly created T43 is predicted to modulate degron handling (e.g., by altering local recognition/priming/competition near the CK1/GSK3 cluster) and thereby shift β-catenin nuclear signaling capacity in exon-3–mutant tumors (directionality of phosphorylation and stability change must be empirically established) [<a href="#ref-1" class="ref-link" title="Walking the tight wire between cell adhesion and WNT signalling">1</a>, <a href="#ref-3" class="ref-link" title="β-Catenin Mutation Status and Outcomes in Sporadic Desmoid Tumors">3</a>]. This mechanism is relevant to cancers where CTNNB1 exon 3 mutations are common and clinically impactful, including desmoid tumors, endometrioid endometrial cancer, and Wilms tumor [<a href="#ref-3" class="ref-link" title="β-Catenin Mutation Status and Outcomes in Sporadic Desmoid Tumors">3</a>, <a href="#ref-4" class="ref-link" title="Nuclear β-Catenin Localization and Mutation of the CTNNB1 Gene">4</a>, <a href="#ref-5" class="ref-link" title="CTNNB1 Mutations and Overexpression of Wnt/β-Catenin Target Genes in Wilms&#x27; Tumors">5</a>].</p><h4>Disease context</h4><ul><li>Desmoid-type fibromatosis (CTNNB1 exon 3-mutant) [<a href="#ref-3" class="ref-link" title="β-Catenin Mutation Status and Outcomes in Sporadic Desmoid Tumors">3</a>]</li><li>Endometrioid endometrial carcinoma/low-grade endometrioid endometrial cancer (CTNNB1 mutation with nuclear β-catenin) [<a href="#ref-4" class="ref-link" title="Nuclear β-Catenin Localization and Mutation of the CTNNB1 Gene">4</a>]</li><li>Wilms tumor (exon 3 CTNNB1 mutations activating β-catenin targets) [<a href="#ref-5" class="ref-link" title="CTNNB1 Mutations and Overexpression of Wnt/β-Catenin Target Genes in Wilms&#x27; Tumors">5</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>43</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 43 (T)</p><p class='muted'>Position: <strong>43</strong></p><figure class="card">  <figcaption><strong>43</strong></figcaption>  <pre class="codeblock">
+Positions:  36                                 43                                 50   
+Wildtype:   H    S    G    A    T    T    T    <span class="mut">A</span>    P    S    L    S    G    K    G    
+Mutant:     H    S    G    A    T    T    T    <span class="mut">T</span>    P    S    L    S    G    K    G    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>MAPK10</td><td>0.00%</td><td>68.44%</td><td>+68.44%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>MAPK14</td><td>0.00%</td><td>61.73%</td><td>+61.73%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>A43T-expressing cells show detectable phosphorylation at CTNNB1 T43 by targeted phosphoproteomics (PRM/SRM) or a custom phospho-T43 antibody, whereas CTNNB1 A43 (WT) lacks this site (site-existence and occupancy to be measured) [<a href="#ref-1" class="ref-link" title="Walking the tight wire between cell adhesion and WNT signalling">1</a>].</li><li>MAPK14 inhibition or knockdown (and separately MAPK10 perturbation where expressed) reduces the T43 phospho-signal in A43T cells more strongly than it affects nearby canonical degron phosphosites, consistent with the predicted MAPK14/MAPK10 specificity gain at T43 (kinase→site dependency readout) [<a href="#ref-1" class="ref-link" title="Walking the tight wire between cell adhesion and WNT signalling">1</a>].</li><li>A43T alters β-catenin degradation dynamics and/or nuclear localization and increases TCF/LEF transcriptional reporter activity relative to WT under conditions that activate p38/JNK signaling (direction to be empirically determined), and these effects are attenuated by MAPK14/MAPK10 pathway blockade (mechanism-discriminating dependency shift) [<a href="#ref-1" class="ref-link" title="Walking the tight wire between cell adhesion and WNT signalling">1</a>, <a href="#ref-4" class="ref-link" title="Nuclear β-Catenin Localization and Mutation of the CTNNB1 Gene">4</a>].</li><li>Site-causality test: adding a non-phosphorylatable revertant at the new site (A43T/T43A) abolishes the MAPK-dependent component of the phenotype (T43 phospho-signal and downstream WNT reporter/nuclear localization changes) while retaining the local sequence context, distinguishing T43 phosphorylation effects from other structural consequences of A43T (discriminating epistasis) [<a href="#ref-1" class="ref-link" title="Walking the tight wire between cell adhesion and WNT signalling">1</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Engineered isogenic cell lines with endogenous CTNNB1 editing to A43T (and matched WT) in a WNT-responsive epithelial line; include A43T/T43A and A43T/T43E as site-perturbation alleles (phospho-null and phosphomimetic) [<a href="#ref-1" class="ref-link" title="Walking the tight wire between cell adhesion and WNT signalling">1</a>].</li><li>Desmoid tumor-derived or endometrioid endometrial cancer models with CTNNB1 exon 3 alterations where β-catenin nuclear localization/WNT output is measurable [<a href="#ref-3" class="ref-link" title="β-Catenin Mutation Status and Outcomes in Sporadic Desmoid Tumors">3</a>, <a href="#ref-4" class="ref-link" title="Nuclear β-Catenin Localization and Mutation of the CTNNB1 Gene">4</a>].</li></ul><h4>Assays</h4><ul><li>Targeted phosphoproteomics for CTNNB1 T43 (plus canonical degron phosphosites as comparators) across WT vs A43T vs A43T/T43A ± MAPK14 inhibitor and ± JNK pathway perturbation (phospho readout + specificity dependency) [<a href="#ref-1" class="ref-link" title="Walking the tight wire between cell adhesion and WNT signalling">1</a>].</li><li>β-catenin stability and turnover assays (cycloheximide chase ± proteasome inhibition) and subcellular fractionation/immunofluorescence for nuclear β-catenin in the same perturbation matrix (pathway-proximal mechanism readouts) [<a href="#ref-1" class="ref-link" title="Walking the tight wire between cell adhesion and WNT signalling">1</a>, <a href="#ref-4" class="ref-link" title="Nuclear β-Catenin Localization and Mutation of the CTNNB1 Gene">4</a>].</li><li>TCF/LEF luciferase reporter and WNT target gene panels to quantify functional output, with epistasis: (A43T → phenotype) should be reduced by (T43A) and by MAPK14/MAPK10 perturbation, and potentially rescued by phosphomimetic (T43E) in kinase-inhibited conditions (site↔kinase↔phenotype logic) [<a href="#ref-1" class="ref-link" title="Walking the tight wire between cell adhesion and WNT signalling">1</a>, <a href="#ref-5" class="ref-link" title="CTNNB1 Mutations and Overexpression of Wnt/β-Catenin Target Genes in Wilms&#x27; Tumors">5</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for global p38/JNK pathway activation state (stimulus-dependent effects) to avoid attributing baseline differences to kinase rewiring when kinases are inactive [<a href="#ref-1" class="ref-link" title="Walking the tight wire between cell adhesion and WNT signalling">1</a>].</li><li>Include readouts for canonical degron phosphosites (e.g., S45/S33/S37/T41) to distinguish a T43-specific mechanism from generalized perturbation of the degron phosphorylation cascade [<a href="#ref-1" class="ref-link" title="Walking the tight wire between cell adhesion and WNT signalling">1</a>].</li><li>Use β-catenin/TCF inhibition controls to confirm that proliferation/transcription phenotypes are WNT-pathway mediated rather than off-target MAPK effects [<a href="#ref-1" class="ref-link" title="Walking the tight wire between cell adhesion and WNT signalling">1</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>Key gating reagent is a robust T43 phospho-assay (targeted MS is the most direct initial approach), and the decisive test is epistasis showing that MAPK14/MAPK10 perturbation effects on WNT output require the newly created T43 site (A43T/T43A comparison) [<a href="#ref-1" class="ref-link" title="Walking the tight wire between cell adhesion and WNT signalling">1</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>Only one impacted site (T43) and two kinase events are available, limiting cross-site convergence and increasing dependence on a single phospho-assay outcome [<a href="#ref-1" class="ref-link" title="Walking the tight wire between cell adhesion and WNT signalling">1</a>].</li><li>The kinase events indicate predicted specificity rewiring (gain) rather than confirmed phosphorylation; the existence, occupancy, and functional direction of pT43 must be experimentally determined [<a href="#ref-1" class="ref-link" title="Walking the tight wire between cell adhesion and WNT signalling">1</a>].</li><li>Direct literature linking A43T specifically to MAPK14/MAPK10 signaling is not provided; disease relevance is supported at the exon-3/β-catenin-activation level rather than mutation-specific mechanism level [<a href="#ref-3" class="ref-link" title="β-Catenin Mutation Status and Outcomes in Sporadic Desmoid Tumors">3</a>, <a href="#ref-4" class="ref-link" title="Nuclear β-Catenin Localization and Mutation of the CTNNB1 Gene">4</a>, <a href="#ref-5" class="ref-link" title="CTNNB1 Mutations and Overexpression of Wnt/β-Catenin Target Genes in Wilms&#x27; Tumors">5</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>CTNNB1</span><span class='chip'>MAPK14</span><span class='chip'>MAPK10</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;colon&#x27; and cell_type in [&#x27;colonocyte&#x27;, &#x27;transit amplifying cell&#x27;, &#x27;intestinal crypt stem cell of colon&#x27;, &#x27;intestinal crypt stem cell&#x27;] and disease == &#x27;colorectal cancer&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;colon&#x27; and cell_type in [&#x27;colonocyte&#x27;, &#x27;transit amplifying cell&#x27;, &#x27;intestinal crypt stem cell of colon&#x27;, &#x27;intestinal crypt stem cell&#x27;] and disease == &#x27;normal&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>CTNNB1</td><td>−0.108</td><td>−0.131</td><td>−12.8</td><td>4.98 &times; 10<sup>&minus;2</sup></td><td>1.49 &times; 10<sup>&minus;1</sup></td></tr></tbody></table></div><div class='barrier'>Non-significant (p ≥ 0.05)</div><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>MAPK14</td><td>−0.014</td><td>−0.041</td><td>−3.6</td><td>1.74 &times; 10<sup>&minus;1</sup></td><td>2.61 &times; 10<sup>&minus;1</sup></td></tr><tr><td>MAPK10</td><td>−0.000</td><td>−0.003</td><td>−0.3</td><td>8.38 &times; 10<sup>&minus;1</sup></td><td>8.38 &times; 10<sup>&minus;1</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><p>Examined colon epithelial/stem compartments (colonocyte, transit amplifying, intestinal crypt stem cells) in colorectal cancer vs normal because direct endometrioid endometrial carcinoma/desmoid contexts lacked diseased cells</p><h5>Mechanistic expectations</h5><p>A CTNNB1 A43T phospho-switch (MAPK14/MAPK10) sustains β-catenin signaling; no explicit mRNA-direction expectation for CTNNB1 or kinases (PTM-centric)</p><h5>Observed results</h5><p>CTNNB1 slightly lower in CRC (logFC −0.108, d −0.131, q 0.149); MAPK14 ~no change (logFC −0.014, q 0.261); MAPK10 ~no change (logFC −0.0004, q 0.838)</p><h5>Alignment assessment</h5><p>Effects are small and not FDR-significant; PTM-only mechanism means mRNA may not reflect activity; surrogate tissue/disease reduces relevance</p><h5>Conclusion</h5><ul><li>VERDICT = UNINFORMATIVE</li><li>No robust, directional mRNA signals for CTNNB1/MAPK14/MAPK10 in this surrogate context; data neither support nor contradict the phospho-switch mechanism; confidence low (PTM-centric + context mismatch).</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC7776579/' target='_blank' rel='noopener'>Walking the tight wire between cell adhesion and WNT signalling</a></p><p class='muted'>Comprehensive review of β-catenin’s dual roles in adherens junctions and WNT/CTNNB1 signaling, including regulation by N-terminal degron phosphorylation (CK1/GSK3) and β-TrCP-mediated degradation.</p><p class='muted' style='margin-top:6px'>ID: <code>Valenta2021JCS</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://medlineplus.gov/genetics/gene/ctnnb1/' target='_blank' rel='noopener'>CTNNB1 gene: MedlinePlus Genetics</a></p><p class='muted'>Lay-level but authoritative overview of CTNNB1/β-catenin function across tissues and general health relevance.</p><p class='muted' style='margin-top:6px'>ID: <code>MedlinePlusCTNNB1</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC3780636/' target='_blank' rel='noopener'>β-Catenin Mutation Status and Outcomes in Sporadic Desmoid Tumors</a></p><p class='muted'>Clinical study showing frequent CTNNB1 exon 3 mutations in desmoid-type fibromatosis and their association with outcomes.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC3780636</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC6168348/' target='_blank' rel='noopener'>Nuclear β-Catenin Localization and Mutation of the CTNNB1 Gene</a></p><p class='muted'>Study linking CTNNB1 mutations to recurrence risk in low-grade endometrioid endometrial cancer and nuclear β-catenin localization.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC6168348</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC1618727/' target='_blank' rel='noopener'>CTNNB1 Mutations and Overexpression of Wnt/β-Catenin Target Genes in Wilms&#x27; Tumors</a></p><p class='muted'>Evidence that gain-of-function CTNNB1 mutations in exon 3 occur in Wilms’ tumors and activate β-catenin target genes.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC1618727</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

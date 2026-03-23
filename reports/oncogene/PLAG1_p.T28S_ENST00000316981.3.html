@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PLAG1 p.T28S</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>PLAG1 p.T28S</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>PLAG1</td></tr><tr><td>Mutation (CDS)</td><td>c.83C&gt;G</td></tr><tr><td>Mutation (AA)</td><td>p.T28S</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=mapping' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/mapping' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>PLAG1 p.T28S (ENST00000316981) is a missense variant at residue 28 in the N‑terminal region; it has been observed in sequencing datasets but without established clinical significance [<a href="#ref-10" class="ref-link" title="NEPdb variant listing for PLAG1 (includes p.T28S)">10</a>, <a href="#ref-11" class="ref-link" title="Supplementary Table (Frontiers): EGFR-Mutant SCC cohort variants (includes PLAG1 c.83C&gt;G, p.T28S)">11</a>]. The site corresponds to a validated phosphothreonine (pT28) reported in the EPSD resource, indicating prior experimental phosphorylation at this position [<a href="#ref-8" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites in Eukaryotes">8</a>]. Structural exposure analysis using AlphaFold predictions with DSSP shows the site resides in a solvent-exposed context (RSA ≥0.1, central ±3), making phosphorylation events biophysically plausible [<a href="#ref-12" class="ref-link" title="Highly accurate protein structure prediction with AlphaFold">12</a>, <a href="#ref-13" class="ref-link" title="Dictionary of protein secondary structure (DSSP)">13</a>]. Given PLAG1’s role in IGF2 pathway regulation and oncogenic activation, phosphoregulation at this region could influence PLAG1’s transcriptional activity [<a href="#ref-1" class="ref-link" title="PLAG1, the Main Translocation Target in Pleomorphic Adenoma of the Salivary Glands, Activates IGF-II P3 Promoter">1</a>, <a href="#ref-2" class="ref-link" title="Cell type and context-specific function of PLAG1 for IGF2 P3 promoter">2</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>PLAG1 T28S rewires a validated N-terminal phosphosite (pos28) toward predicted PIM1 (gain), potentially stabilizing/activating PLAG1-driven IGF2 transcription in PLAG1-altered salivary gland tumors</h3><p>PLAG1 T28S converts a validated N-terminal phosphothreonine site at center_pos 28 (pT28) to serine (pS28), preserving a phospho-acceptor but changing local motif identity in a solvent-accessible basic region [<a href="#ref-8" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites in Eukaryotes">8</a>, <a href="#ref-12" class="ref-link" title="Highly accurate protein structure prediction with AlphaFold">12</a>, <a href="#ref-13" class="ref-link" title="Dictionary of protein secondary structure (DSSP)">13</a>]. Kinase–substrate models predict a gain in specificity for several Ser/Thr kinases at this site, including PIM1 (gain; mutant_confidence &gt; wildtype_confidence) as well as CLK1 and DYRK3 (gain), indicating potential rewiring of upstream phosphorylation inputs on PLAG1 at residue 28 [<a href="#ref-8" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites in Eukaryotes">8</a>, <a href="#ref-10" class="ref-link" title="NEPdb variant listing for PLAG1 (includes p.T28S)">10</a>]. This predicted rewiring could alter PLAG1 transcriptional activity toward increased IGF2 P3 promoter activation (a core oncogenic PLAG1 output), thereby promoting growth-factor signaling programs relevant to pleomorphic adenoma biology [<a href="#ref-1" class="ref-link" title="PLAG1, the Main Translocation Target in Pleomorphic Adenoma of the Salivary Glands, Activates IGF-II P3 Promoter">1</a>, <a href="#ref-2" class="ref-link" title="Cell type and context-specific function of PLAG1 for IGF2 P3 promoter">2</a>]. Directionality of phosphorylation at S28 is a testable prediction (not an observed change) requiring direct phospho-occupancy measurements at residue 28 under kinase perturbation [<a href="#ref-8" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites in Eukaryotes">8</a>].</p><h4>Disease context</h4><ul><li>Pleomorphic adenoma of the salivary gland (PLAG1-driven) [<a href="#ref-1" class="ref-link" title="PLAG1, the Main Translocation Target in Pleomorphic Adenoma of the Salivary Glands, Activates IGF-II P3 Promoter">1</a>]</li><li>Carcinoma ex pleomorphic adenoma (PLAG1 alteration) [<a href="#ref-4" class="ref-link" title="PLAG1 Alteration in Carcinoma Ex Pleomorphic Adenoma">4</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>28</strong></h4><p class='muted'>Position 28 was a proven phosphosite (T) in the EPSD database before mutation</p><p class='muted'>Position: <strong>28</strong></p><figure class="card">  <figcaption><strong>28</strong></figcaption>  <pre class="codeblock">
+Positions:  21                                 28                                 35   
+Wildtype:   G    K    R    K    R    G    E    <span class="mut">T</span>    K    P    R    K    N    F    P    
+Mutant:     G    K    R    K    R    G    E    <span class="mut">S</span>    K    P    R    K    N    F    P    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>DYRK3</td><td>35.96%</td><td>67.93%</td><td>+31.97%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>CLK1</td><td>35.16%</td><td>61.03%</td><td>+25.88%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>PIM1</td><td>37.81%</td><td>63.46%</td><td>+25.65%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Site-level phospho readout: targeted MS (PRM/SRM) detecting phosphorylation occupancy at PLAG1 residue 28 and distinguishing pS28 (mutant) from pT28 (WT), with kinase perturbations (e.g., PIM1 inhibitor/KO) shifting the occupancy pattern if PIM1 is the dominant writer in the mutant context [<a href="#ref-8" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites in Eukaryotes">8</a>].</li><li>Mechanism-discriminating dependency: compared to PLAG1-WT, PLAG1-T28S cells show increased sensitivity of an IGF2 P3 promoter luciferase reporter (or endogenous IGF2 transcripts) to PIM1 perturbation (CRISPR/siRNA or small-molecule), consistent with a predicted PIM1 specificity gain at the pos28 site [<a href="#ref-1" class="ref-link" title="PLAG1, the Main Translocation Target in Pleomorphic Adenoma of the Salivary Glands, Activates IGF-II P3 Promoter">1</a>, <a href="#ref-2" class="ref-link" title="Cell type and context-specific function of PLAG1 for IGF2 P3 promoter">2</a>].</li><li>Downstream pathway readout: PLAG1-T28S expression increases IGF2-axis signaling outputs (e.g., IGF2 mRNA and IGF2-responsive pathway markers) relative to WT PLAG1 in the same cellular background, and this effect is reduced by disrupting residue 28 phosphorylation capacity (S28A) [<a href="#ref-1" class="ref-link" title="PLAG1, the Main Translocation Target in Pleomorphic Adenoma of the Salivary Glands, Activates IGF-II P3 Promoter">1</a>, <a href="#ref-2" class="ref-link" title="Cell type and context-specific function of PLAG1 for IGF2 P3 promoter">2</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Salivary gland pleomorphic adenoma or carcinoma ex pleomorphic adenoma models with PLAG1 alteration (cell lines or patient-derived organoids, if available) [<a href="#ref-1" class="ref-link" title="PLAG1, the Main Translocation Target in Pleomorphic Adenoma of the Salivary Glands, Activates IGF-II P3 Promoter">1</a>, <a href="#ref-4" class="ref-link" title="PLAG1 Alteration in Carcinoma Ex Pleomorphic Adenoma">4</a>].</li><li>Engineered epithelial cell model with inducible PLAG1-WT vs PLAG1-T28S expression plus matched empty vector control to isolate mutation effect [<a href="#ref-1" class="ref-link" title="PLAG1, the Main Translocation Target in Pleomorphic Adenoma of the Salivary Glands, Activates IGF-II P3 Promoter">1</a>].</li></ul><h4>Assays</h4><ul><li>CRISPR knock-in of T28S (or ectopic PLAG1-WT vs T28S) followed by targeted phosphoproteomics at residue 28 (WT pT28 vs mutant pS28) under PIM1/CLK1/DYRK3 perturbation to map kinase dependency [<a href="#ref-8" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites in Eukaryotes">8</a>].</li><li>Site perturbation epistasis: compare PLAG1-T28S vs PLAG1-S28A (phospho-dead) vs PLAG1-S28D/E (phosphomimetic proxy) for IGF2 P3 promoter reporter activity and endogenous IGF2 expression [<a href="#ref-1" class="ref-link" title="PLAG1, the Main Translocation Target in Pleomorphic Adenoma of the Salivary Glands, Activates IGF-II P3 Promoter">1</a>, <a href="#ref-2" class="ref-link" title="Cell type and context-specific function of PLAG1 for IGF2 P3 promoter">2</a>].</li><li>Kinase perturbation epistasis/rescue: test whether PIM1 inhibition/KO reduces the PLAG1-T28S-driven IGF2 promoter activity, and whether this reduction is abrogated in the S28A background (site required) or bypassed by phosphomimetic S28D/E (site acts downstream of kinase) [<a href="#ref-1" class="ref-link" title="PLAG1, the Main Translocation Target in Pleomorphic Adenoma of the Salivary Glands, Activates IGF-II P3 Promoter">1</a>, <a href="#ref-2" class="ref-link" title="Cell type and context-specific function of PLAG1 for IGF2 P3 promoter">2</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for PLAG1 expression level/nuclear localization to ensure reporter effects are not due to altered protein abundance independent of phosphorylation status [<a href="#ref-2" class="ref-link" title="Cell type and context-specific function of PLAG1 for IGF2 P3 promoter">2</a>].</li><li>Include parallel perturbations of CLK1 and DYRK3 to discriminate whether the key dependency is PIM1-specific versus broader ST-kinase rewiring at pos28 [<a href="#ref-8" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites in Eukaryotes">8</a>].</li><li>Use kinase-dead PIM1 (or inactive inhibitor analog) controls to separate catalytic dependence from scaffolding effects [<a href="#ref-1" class="ref-link" title="PLAG1, the Main Translocation Target in Pleomorphic Adenoma of the Salivary Glands, Activates IGF-II P3 Promoter">1</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>A custom targeted MS assay is likely required because residue-28 phospho-specific antibodies for PLAG1 are unlikely to be available; the T→S substitution enables unambiguous peptide mass/fragment differences for pT vs pS quantification at the same position [<a href="#ref-8" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites in Eukaryotes">8</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>Kinase events represent predicted specificity rewiring, not measured phosphorylation changes; direct site-occupancy measurements at residue 28 are required to validate directionality and the responsible kinase(s) [<a href="#ref-8" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites in Eukaryotes">8</a>].</li><li>No mutation-specific disease mechanism is established for PLAG1 T28S in the provided literature; disease relevance is inferred by anchoring to established PLAG1→IGF2 oncogenic output in salivary gland tumors [<a href="#ref-1" class="ref-link" title="PLAG1, the Main Translocation Target in Pleomorphic Adenoma of the Salivary Glands, Activates IGF-II P3 Promoter">1</a>, <a href="#ref-2" class="ref-link" title="Cell type and context-specific function of PLAG1 for IGF2 P3 promoter">2</a>].</li><li>Additional kinase gains (EIF2AK1, PHKG2) could indicate alternative stress/metabolic regulatory inputs at the same site that are not resolved by the current hypothesis [<a href="#ref-10" class="ref-link" title="NEPdb variant listing for PLAG1 (includes p.T28S)">10</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><p class='muted'>No differential-expression table was returned for this run.</p></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://aacrjournals.org/cancerres/article/60/1/106/506251/PLAG1-the-Main-Translocation-Target-in-Pleomorphic' target='_blank' rel='noopener'>PLAG1, the Main Translocation Target in Pleomorphic Adenoma of the Salivary Glands, Activates IGF-II P3 Promoter</a></p><p class='muted'>Seminal study identifying PLAG1 as a key translocation target in pleomorphic adenoma and showing activation of IGF2 promoter P3 by PLAG1.</p><p class='muted' style='margin-top:6px'>ID: <code>Kas2000CancerRes</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC3583874/' target='_blank' rel='noopener'>Cell type and context-specific function of PLAG1 for IGF2 P3 promoter</a></p><p class='muted'>Demonstrates PLAG1 binding/activation of IGF2 P3 promoter with context-specific effects, supporting a mechanistic link between PLAG1 and IGF2.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC3583874</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://joe.bioscientifica.com/view/journals/joe/228/2/R45.xml' target='_blank' rel='noopener'>Emerging role of PLAG1 as a regulator of growth and reproduction (review)</a></p><p class='muted'>Review of PLAG1 biology, expression, and roles in development and cancer, including its transcriptional targets and pathways.</p><p class='muted' style='margin-top:6px'>ID: <code>JOE2016PLAG1Review</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC3422590/' target='_blank' rel='noopener'>PLAG1 Alteration in Carcinoma Ex Pleomorphic Adenoma</a></p><p class='muted'>Explores PLAG1 as a marker and driver in carcinoma ex pleomorphic adenoma, reinforcing disease association.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC3422590</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://onlinelibrary.wiley.com/doi/full/10.1002/gcc.70023' target='_blank' rel='noopener'>The Transcriptomic and Gene Fusion Landscape of Pleomorphic Adenoma</a></p><p class='muted'>Overview of fusion events and gene expression in pleomorphic adenoma, noting PLAG1 as a developmentally regulated transcription factor frequently altered.</p><p class='muted' style='margin-top:6px'>ID: <code>WileyGCCPleomorphicAdenoma</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://www.cancer-genetics.org/PLAG1.htm' target='_blank' rel='noopener'>PLAG1 - Cancer Genetics Web</a></p><p class='muted'>Aggregated overview of PLAG1 alterations and tumor associations across studies.</p><p class='muted' style='margin-top:6px'>ID: <code>CancerGeneticsWebPLAG1</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://atlasgeneticsoncology.org/gene/74/plag1-(pleomorphic-adenoma-gene-1)' target='_blank' rel='noopener'>PLAG1 (Pleomorphic adenoma gene 1)</a></p><p class='muted'>Atlas entry summarizing chromosomal rearrangements at PLAG1 and associated tumor types.</p><p class='muted' style='margin-top:6px'>ID: <code>AtlasGeneticsOncologyPLAG1</code></p></article><article class='card' id='ref-8'><p><strong>[8]</strong> <a href='https://academic.oup.com/gpb/article/23/3/qzaf057/8171679' target='_blank' rel='noopener'>EPSD 2.0: An Updated Database of Protein Phosphorylation Sites in Eukaryotes</a></p><p class='muted'>Describes the updated EPSD 2.0 resource, cataloging experimentally identified phosphorylation sites across eukaryotes.</p><p class='muted' style='margin-top:6px'>ID: <code>Lin2024EPSD2</code></p></article><article class='card' id='ref-9'><p><strong>[9]</strong> <a href='https://ngdc.cncb.ac.cn/databasecommons/database/id/6945' target='_blank' rel='noopener'>EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes</a></p><p class='muted'>Resource description of the EPSD database with scope and annotations of phosphosites.</p><p class='muted' style='margin-top:6px'>ID: <code>Lin2020EPSD</code></p></article><article class='card' id='ref-10'><p><strong>[10]</strong> <a href='http://nep.whu.edu.cn/predictionresult/148/' target='_blank' rel='noopener'>NEPdb variant listing for PLAG1 (includes p.T28S)</a></p><p class='muted'>Database page listing PLAG1 variants including p.T28S with COSMIC cross-references.</p><p class='muted' style='margin-top:6px'>ID: <code>NEPdb2021PLAG1</code></p></article><article class='card' id='ref-11'><p><strong>[11]</strong> <a href='https://www.frontiersin.org/api/v4/articles/680804/file/Table_2.xlsx/680804_supplementary-materials_tables_2_xlsx/2' target='_blank' rel='noopener'>Supplementary Table (Frontiers): EGFR-Mutant SCC cohort variants (includes PLAG1 c.83C&gt;G, p.T28S)</a></p><p class='muted'>Supplementary variant table from an EGFR-mutant SCC study listing PLAG1 p.T28S among detected mutations.</p><p class='muted' style='margin-top:6px'>ID: <code>Frontiers2021EGFRSCCSupp</code></p></article><article class='card' id='ref-12'><p><strong>[12]</strong> <a href='https://www.nature.com/articles/s41586-021-03819-2' target='_blank' rel='noopener'>Highly accurate protein structure prediction with AlphaFold</a></p><p class='muted'>AlphaFold method paper describing high-accuracy protein structure predictions used here for RSA context.</p><p class='muted' style='margin-top:6px'>ID: <code>Jumper2021Nature</code></p></article><article class='card' id='ref-13'><p><strong>[13]</strong> <a href='https://swift.cmbi.umcn.nl/gv/dssp/' target='_blank' rel='noopener'>Dictionary of protein secondary structure (DSSP)</a></p><p class='muted'>DSSP method for secondary structure and solvent accessibility assignment used to compute RSA.</p><p class='muted' style='margin-top:6px'>ID: <code>KabschSander1983DSSP</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

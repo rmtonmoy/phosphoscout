@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PAK5 p.S364L</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>PAK5 p.S364L</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>PAK5</td></tr><tr><td>Mutation (CDS)</td><td>c.1091C&gt;T</td></tr><tr><td>Mutation (AA)</td><td>p.S364L</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=Q9NQU5' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/Q9NQU5' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>PAK5 p.Ser364Leu (S364L) has been observed in melanoma cohorts and functionally shown to drive mitogenic signaling, enhancing ERK and PKA pathway outputs and melanocyte proliferation [<a href="#ref-1" class="ref-link" title="Melanoma-associated mutants within the serine-rich domain of PAK5 direct kinase activity to mitogenic pathways">1</a>, <a href="#ref-2" class="ref-link" title="Somatic PAK5 S364L | OncoKB">2</a>]. Within the local region of S364, we detected evidence-supported phosphosites at S360 and S362 (EPSD) and confirmed solvent accessibility by AlphaFold/DSSP RSA (≥0.1) around both sites [<a href="#ref-6" class="ref-link" title="EPSD: Eukaryotic Phosphorylation Site Database">6</a>, <a href="#ref-7" class="ref-link" title="AlphaFold structure (Q9NQU5) with DSSP-derived RSA">7</a>]. Kinase-specificity modeling indicates a substantial gain in SIK2 serine/threonine kinase preference in the S360-centered window in the mutant relative to wildtype, suggesting altered kinase engagement near the variant [<a href="#ref-8" class="ref-link" title="Proximity-based kinase specificity analysis (internal model)">8</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>PAK5 S364L may create a neo-SIK2 docking/recognition module that rewires phosphorylation at PAK5 S360 to couple mutant PAK5 to SIK2-controlled CREB/CRTC transcription, augmenting mitogenic programs in melanoma</h3><p>PAK5 S364L is a melanoma-associated mutation reported to increase ERK and PKA signaling outputs and melanocyte proliferation [<a href="#ref-1" class="ref-link" title="Melanoma-associated mutants within the serine-rich domain of PAK5 direct kinase activity to mitogenic pathways">1</a>, <a href="#ref-2" class="ref-link" title="Somatic PAK5 S364L | OncoKB">2</a>]. In the mutant sequence window around the evidence-supported phosphosite S360 (center_pos=360), kinase-specificity modeling predicts a gain of SIK2 preference for the S360-centered motif relative to WT (SIK2 gain event), implying SIK2–substrate recognition is rewired by S364L rather than directly proving altered phosphorylation in cells [<a href="#ref-6" class="ref-link" title="EPSD: Eukaryotic Phosphorylation Site Database">6</a>, <a href="#ref-8" class="ref-link" title="Proximity-based kinase specificity analysis (internal model)">8</a>]. Because SIK2 is a known regulator of CREB-regulated transcriptional coactivators (CRTCs) and integrates with cAMP/PKA signaling via inhibitory PKA phosphorylation of SIK family kinases, a new SIK2→PAK5(S360) axis could couple mutant PAK5 to CREB/CRTC-dependent transcriptional programs that support melanoma cell state changes and growth downstream of PKA/mitogenic signaling [<a href="#ref-1" class="ref-link" title="Melanoma-associated mutants within the serine-rich domain of PAK5 direct kinase activity to mitogenic pathways">1</a>, <a href="#ref-9" class="ref-link" title="Nuts and bolts of the salt-inducible kinases (SIKs).">9</a>]. This model predicts that melanoma phenotypes driven by PAK5 S364L become selectively sensitive to SIK2 perturbation and to site-specific disruption of the PAK5 S360 phosphomotif [<a href="#ref-1" class="ref-link" title="Melanoma-associated mutants within the serine-rich domain of PAK5 direct kinase activity to mitogenic pathways">1</a>, <a href="#ref-8" class="ref-link" title="Proximity-based kinase specificity analysis (internal model)">8</a>].</p><h4>Disease context</h4><ul><li>Melanoma (supported) [<a href="#ref-1" class="ref-link" title="Melanoma-associated mutants within the serine-rich domain of PAK5 direct kinase activity to mitogenic pathways">1</a>, <a href="#ref-2" class="ref-link" title="Somatic PAK5 S364L | OncoKB">2</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>360</strong></h4><p class='muted'>Known phosphosite at position 360 in the EPSD database</p><p class='muted'>Position: <strong>360</strong></p><figure class="card">  <figcaption><strong>360</strong></figcaption>  <pre class="codeblock">
+Positions:  353                                                    364            367  
+Wildtype:   G    P    A    K    L    P    Q    S    Q    S    K    <span class="mut">S</span>    G    Y    S    
+Mutant:     G    P    A    K    L    P    Q    S    Q    S    K    <span class="mut">L</span>    G    Y    S    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>SIK2</td><td>2.18%</td><td>62.96%</td><td>+60.77%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (PRM/SRM) or a custom phospho-specific antibody will show a mutation-dependent change in phosphorylation stoichiometry at PAK5 S360 (increase or decrease to be empirically determined) when comparing PAK5 WT vs S364L in the same cellular background, consistent with altered SIK2 recognition (not assumed a priori) [<a href="#ref-6" class="ref-link" title="EPSD: Eukaryotic Phosphorylation Site Database">6</a>, <a href="#ref-8" class="ref-link" title="Proximity-based kinase specificity analysis (internal model)">8</a>].</li><li>In vitro kinase assays using recombinant SIK2 and WT vs S364L PAK5 peptides/protein spanning the S360 motif will show higher catalytic efficiency and/or binding for the mutant substrate context than WT, consistent with the predicted SIK2 specificity gain [<a href="#ref-8" class="ref-link" title="Proximity-based kinase specificity analysis (internal model)">8</a>].</li><li>Melanoma or melanocyte cells expressing PAK5 S364L will display a larger functional response (direction to be empirically determined) in CREB/CRTC pathway reporters (e.g., CRE-luciferase and/or CRTC nuclear localization) upon SIK2 inhibition/knockdown than cells expressing PAK5 WT, indicating a mutant-specific dependency on SIK2–CRTC signaling [<a href="#ref-1" class="ref-link" title="Melanoma-associated mutants within the serine-rich domain of PAK5 direct kinase activity to mitogenic pathways">1</a>, <a href="#ref-9" class="ref-link" title="Nuts and bolts of the salt-inducible kinases (SIKs).">9</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Human melanoma cell lines with endogenous PAK5 expression engineered to express PAK5 WT vs S364L at comparable levels (e.g., CRISPR knock-in or doxycycline-inducible cDNA replacement) [<a href="#ref-1" class="ref-link" title="Melanoma-associated mutants within the serine-rich domain of PAK5 direct kinase activity to mitogenic pathways">1</a>].</li><li>Immortalized melanocytes used in the original functional context (or similar) for proliferation and signaling assays [<a href="#ref-1" class="ref-link" title="Melanoma-associated mutants within the serine-rich domain of PAK5 direct kinase activity to mitogenic pathways">1</a>].</li></ul><h4>Assays</h4><ul><li>Site causality: mutate the impacted phosphosite (PAK5 S360A to block phosphorylation; S360D/E as phosphomimetic proxy) in the S364L background and measure ERK output, PKA output, and proliferation to test whether S360 is required for the S364L phenotype [<a href="#ref-1" class="ref-link" title="Melanoma-associated mutants within the serine-rich domain of PAK5 direct kinase activity to mitogenic pathways">1</a>, <a href="#ref-6" class="ref-link" title="EPSD: Eukaryotic Phosphorylation Site Database">6</a>].</li><li>Kinase dependency: perturb SIK2 (CRISPRi/siRNA and a selective SIK inhibitor where feasible) and quantify (i) PAK5 pS360 by targeted phosphoproteomics, (ii) CREB/CRTC transcriptional activity (CRE-luciferase; CRTC localization), and (iii) proliferation/colony formation, to test whether the S364L phenotype shows increased SIK2 dependence [<a href="#ref-1" class="ref-link" title="Melanoma-associated mutants within the serine-rich domain of PAK5 direct kinase activity to mitogenic pathways">1</a>, <a href="#ref-8" class="ref-link" title="Proximity-based kinase specificity analysis (internal model)">8</a>, <a href="#ref-9" class="ref-link" title="Nuts and bolts of the salt-inducible kinases (SIKs).">9</a>].</li><li>Epistasis/rescue: test whether S360A (or S360A/S364L) phenocopies SIK2 knockdown in S364L-expressing cells, and whether forced CRTC nuclear localization or CREB activation can rescue downstream transcriptional/proliferative effects when SIK2 is inhibited, establishing ordering SIK2→PAK5(S360)→CRTC/CREB→phenotype [<a href="#ref-8" class="ref-link" title="Proximity-based kinase specificity analysis (internal model)">8</a>, <a href="#ref-9" class="ref-link" title="Nuts and bolts of the salt-inducible kinases (SIKs).">9</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for equal PAK5 protein abundance and kinase activity across constructs to separate expression effects from phospho-motif rewiring [<a href="#ref-1" class="ref-link" title="Melanoma-associated mutants within the serine-rich domain of PAK5 direct kinase activity to mitogenic pathways">1</a>].</li><li>Include PAK5 kinase-dead controls to distinguish scaffolding/docking effects from catalytic effects in downstream ERK/PKA readouts [<a href="#ref-1" class="ref-link" title="Melanoma-associated mutants within the serine-rich domain of PAK5 direct kinase activity to mitogenic pathways">1</a>].</li><li>Because SIKs are regulated by PKA and 14-3-3 binding, include cAMP/PKA modulation controls (e.g., forskolin/PKA inhibitor) to ensure observed effects are not solely due to upstream PKA altering SIK2 global activity [<a href="#ref-1" class="ref-link" title="Melanoma-associated mutants within the serine-rich domain of PAK5 direct kinase activity to mitogenic pathways">1</a>, <a href="#ref-9" class="ref-link" title="Nuts and bolts of the salt-inducible kinases (SIKs).">9</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>A direct pS360 antibody may not exist; targeted MS for the S360-containing phosphopeptide is the most straightforward site-specific readout to test directionality and SIK2 dependence without assuming phosphorylation change a priori [<a href="#ref-6" class="ref-link" title="EPSD: Eukaryotic Phosphorylation Site Database">6</a>, <a href="#ref-8" class="ref-link" title="Proximity-based kinase specificity analysis (internal model)">8</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>Only one significant kinase-event is available (SIK2 gain at S360), so pathway linkage relies on established SIK2 substrate biology rather than multiple independent rewiring signals [<a href="#ref-8" class="ref-link" title="Proximity-based kinase specificity analysis (internal model)">8</a>, <a href="#ref-9" class="ref-link" title="Nuts and bolts of the salt-inducible kinases (SIKs).">9</a>].</li><li>The kinase-event represents predicted specificity rewiring, not measured phosphorylation; the direction of pS360 change must be determined experimentally in cells and in vitro [<a href="#ref-8" class="ref-link" title="Proximity-based kinase specificity analysis (internal model)">8</a>].</li><li>The proposed CREB/CRTC coupling is a mechanistic extension; PAK5 is not an established canonical SIK2 substrate in the provided sources, so direct biochemical validation of SIK2→PAK5(S360) is essential [<a href="#ref-8" class="ref-link" title="Proximity-based kinase specificity analysis (internal model)">8</a>, <a href="#ref-9" class="ref-link" title="Nuts and bolts of the salt-inducible kinases (SIKs).">9</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>CRTC3</span><span class='chip'>CRTC1</span><span class='chip'>CREB1</span><span class='chip'>CRTC2</span><span class='chip'>PAK5</span><span class='chip'>SIK2</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;skin of body&#x27; and cell_type in [&#x27;malignant cell&#x27;,&#x27;melanocyte&#x27;,&#x27;melanocyte of skin&#x27;] and disease == &#x27;melanoma&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;skin of body&#x27; and cell_type in [&#x27;malignant cell&#x27;,&#x27;melanocyte&#x27;,&#x27;melanocyte of skin&#x27;] and disease == &#x27;normal&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>CRTC3</td><td>+0.119</td><td>0.359</td><td>26.1</td><td>2.43 &times; 10<sup>&minus;2</sup></td><td>8.24 &times; 10<sup>&minus;2</sup></td></tr><tr><td>CRTC1</td><td>+0.053</td><td>0.228</td><td>16.6</td><td>3.83 &times; 10<sup>&minus;2</sup></td><td>8.24 &times; 10<sup>&minus;2</sup></td></tr><tr><td>CREB1</td><td>+0.097</td><td>0.213</td><td>15.4</td><td>4.12 &times; 10<sup>&minus;2</sup></td><td>8.24 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><div class='barrier'>Non-significant (p ≥ 0.05)</div><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>CRTC2</td><td>−0.044</td><td>−0.134</td><td>−9.6</td><td>6.63 &times; 10<sup>&minus;2</sup></td><td>9.94 &times; 10<sup>&minus;2</sup></td></tr><tr><td>PAK5</td><td>−0.001</td><td>−0.018</td><td>−1.3</td><td>4.25 &times; 10<sup>&minus;1</sup></td><td>5.10 &times; 10<sup>&minus;1</sup></td></tr><tr><td>SIK2</td><td>−0.002</td><td>−0.005</td><td>−0.4</td><td>7.70 &times; 10<sup>&minus;1</sup></td><td>7.70 &times; 10<sup>&minus;1</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><ul><li>Human skin</li><li>Comparison = melanoma malignant cells (disease) vs normal melanocytes (controls), aggregated across [&#x27;malignant cell&#x27;,&#x27;melanocyte&#x27;,&#x27;melanocyte of skin&#x27;]</li><li>Genes tested: PAK5(S364L mechanism), SIK2, CREB1, CRTC1/2/3</li></ul><h5>Mechanistic expectations</h5><ul><li>Mutation rewires PAK5–SIK2 to enhance CREB/CRTC-driven transcription and proliferation</li><li>mRNA of PAK5 or SIK2 need not change; modest upregulation of CREB/CRTC components and/or coordinated axis activity would be consistent</li><li>Strong opposite-direction mRNA shifts in axis members would contradict</li></ul><h5>Observed results</h5><ul><li>CRTC3 up in melanoma (logFC≈+0.119, d≈0.359, q≈0.082)</li><li>CRTC1 up (logFC≈+0.053, d≈0.228, q≈0.082)</li><li>CREB1 up (logFC≈+0.097, d≈0.213, q≈0.082)</li><li>CRTC2 slightly down (logFC≈−0.044, d≈−0.134, q≈0.099)</li><li>PAK5 ~no change (logFC≈−0.001, q≈0.51)</li><li>SIK2 ~no change (logFC≈−0.002, q≈0.77)</li></ul><h5>Alignment assessment</h5><ul><li>Multiple CREB/CRTC components show coordinated, non-trivial increases with q≤0.10, aligning with enhanced CREB/CRTC axis activity</li><li>Lack of PAK5/SIK2 mRNA change does not conflict given PTM-centric mechanism</li><li>Minor CRTC2 decrease does not offset consistent CRTC3/CREB1/CRTC1 increases</li><li>Caveat: aggregated malignant vs normal melanocyte cell types may introduce identity effects</li></ul><h5>Conclusion</h5><ul><li>SUPPORTS</li><li>Data show modest but coordinated upregulation of CREB/CRTC components in melanoma consistent with the proposed PAK5–SIK2→CREB/CRTC activation; confidence = medium due to PTM nature and aggregated cell-type comparison.</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC5986637/' target='_blank' rel='noopener'>Melanoma-associated mutants within the serine-rich domain of PAK5 direct kinase activity to mitogenic pathways</a></p><p class='muted'>Demonstrates that PAK5 S364L and D421N are melanoma-associated, enhance ERK and PKA signaling, and promote melanocyte proliferation; kinase activity of common mutants otherwise similar to WT.</p><p class='muted' style='margin-top:6px'>ID: <code>LaPak2018Oncotarget</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://www.oncokb.org/gene/PAK5/S364L' target='_blank' rel='noopener'>Somatic PAK5 S364L | OncoKB</a></p><p class='muted'>Catalog entry noting PAK5 S364L occurrence in melanoma and regional context near a proline-rich motif.</p><p class='muted' style='margin-top:6px'>ID: <code>OncoKBPAK5S364L</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://www.pnas.org/doi/10.1073/pnas.1116560109' target='_blank' rel='noopener'>Identification of neuronal substrates implicates Pak5 in synaptic vesicle trafficking</a></p><p class='muted'>Identifies Pacsin1 and Synaptojanin1 as PAK5 substrates and implicates PAK5 in synaptic vesicle trafficking.</p><p class='muted' style='margin-top:6px'>ID: <code>PNAS2012Pak5</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://academic.oup.com/proteincell/article/13/1/6/6746951' target='_blank' rel='noopener'>p21-activated kinases in neural cytoskeletal remodeling and related diseases</a></p><p class='muted'>Review detailing roles of PAK family kinases in neural cytoskeletal remodeling and neurological phenotypes.</p><p class='muted' style='margin-top:6px'>ID: <code>ProteinCell2022PAKReview</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://portal.gdc.cancer.gov/genes/ENSG00000101349' target='_blank' rel='noopener'>PAK5 - GDC Data Portal</a></p><p class='muted'>Cancer genomics portal listing somatic alterations in PAK5 across tumor datasets including melanoma.</p><p class='muted' style='margin-top:6px'>ID: <code>GDC2016PAK5</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='http://epsd.biocuckoo.cn/' target='_blank' rel='noopener'>EPSD: Eukaryotic Phosphorylation Site Database</a></p><p class='muted'>Curated database of experimentally supported phosphorylation sites; supports S360 and S362 in PAK5.</p><p class='muted' style='margin-top:6px'>ID: <code>EPSD2017</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://alphafold.ebi.ac.uk/entry/Q9NQU5' target='_blank' rel='noopener'>AlphaFold structure (Q9NQU5) with DSSP-derived RSA</a></p><p class='muted'>AlphaFold model for PAK5 used with DSSP to compute solvent accessibility; central ±3 residues around S360 and S362 exceed RSA threshold.</p><p class='muted' style='margin-top:6px'>ID: <code>AlphaFoldQ9NQU5DSSP</code></p></article><article class='card' id='ref-8'><p><strong>[8]</strong> <a href='internal:proximity_kinase_specificity' target='_blank' rel='noopener'>Proximity-based kinase specificity analysis (internal model)</a></p><p class='muted'>Modeling of ST-kinase specificity on 15-mer windows indicates a substantial gain for SIK2 at the S360-centered window in PAK5 S364L.</p><p class='muted' style='margin-top:6px'>ID: <code>KinaseModel2026</code></p></article><article class='card' id='ref-9'><p><strong>[9]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/27496304/' target='_blank' rel='noopener'>Nuts and bolts of the salt-inducible kinases (SIKs).</a></p><p class='muted' style='margin-top:6px'>ID: <code>BJ2016SIKReview</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

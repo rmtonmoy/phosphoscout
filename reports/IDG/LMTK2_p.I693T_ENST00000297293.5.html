@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LMTK2 p.I693T</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>LMTK2 p.I693T</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>LMTK2</td></tr><tr><td>Mutation (CDS)</td><td>c.2078T&gt;C</td></tr><tr><td>Mutation (AA)</td><td>p.I693T</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=resolved' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/resolved' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>LMTK2 p.I693T (ENST00000297293) lies within the myosin VI–binding region (residues 567–773) that mediates roles in endocytic trafficking [<a href="#ref-1" class="ref-link" title="Unraveling the Function of Lemur Tyrosine Kinase 2 Network">1</a>]. The gene modulates PP1 signaling and AR activity and has been implicated in prostate cancer biology and risk through expression studies and GWAS (rs6465657) [<a href="#ref-2" class="ref-link" title="Lemur Tyrosine Kinase 2, a novel target in prostate cancer therapy">2</a>, <a href="#ref-3" class="ref-link" title="Association between 17q25.3-rs6465657 polymorphism and prostate cancer susceptibility: a meta-analysis based on 19 studies">3</a>]. Within the local sequence context, the I693T substitution creates a threonine phospho-acceptor in a solvent-accessible region, and our analysis detected a gain-of-phosphosite window centered at position 693 with downstream kinase-specificity shifts.</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>LMTK2 I693T creates a new T693 kinase-recognition node that rewires CAMKK2/AKT/PAK–linked trafficking control to promote prostate cancer phenotypes</h3><p>LMTK2 p.I693T introduces a new, solvent-accessible phospho-acceptor at T693 within the myosin VI–binding region implicated in endocytic trafficking functions of LMTK2 [<a href="#ref-1" class="ref-link" title="Unraveling the Function of Lemur Tyrosine Kinase 2 Network">1</a>]. The mutation is predicted to create a kinase-specificity gain at T693 for CAMKK2, AKT2/AKT3, and PAK family kinases (e.g., PAK2), suggesting rewired recognition of LMTK2 by Ca2+/calmodulin- and PI3K/AKT- and cytoskeletal-regulatory kinase axes rather than a pre-existing WT site [<a href="#ref-1" class="ref-link" title="Unraveling the Function of Lemur Tyrosine Kinase 2 Network">1</a>, <a href="#ref-6" class="ref-link" title="Regulation and role of CAMKK2 in prostate cancer.">6</a>, <a href="#ref-7" class="ref-link" title="Cholesterol metabolism regulated by CAMKK2-CREB signaling promotes castration-resistant prostate cancer.">7</a>]. Because LMTK2 has established roles in PP1 signaling and androgen receptor (AR) activity relevant to prostate cancer biology, a new T693 phosphorylation node could couple kinase activity state (e.g., CAMKK2/AKT/PAK pathway activity) to altered LMTK2–myosin VI trafficking behavior and/or AR regulatory output in prostate cancer cells [<a href="#ref-1" class="ref-link" title="Unraveling the Function of Lemur Tyrosine Kinase 2 Network">1</a>, <a href="#ref-2" class="ref-link" title="Lemur Tyrosine Kinase 2, a novel target in prostate cancer therapy">2</a>, <a href="#ref-6" class="ref-link" title="Regulation and role of CAMKK2 in prostate cancer.">6</a>]. A key, testable prediction is that T693 phosphorylation (direction to be measured) will shift LMTK2-dependent trafficking and AR signaling outputs, contributing to growth or invasive phenotypes in prostate cancer models [<a href="#ref-1" class="ref-link" title="Unraveling the Function of Lemur Tyrosine Kinase 2 Network">1</a>, <a href="#ref-2" class="ref-link" title="Lemur Tyrosine Kinase 2, a novel target in prostate cancer therapy">2</a>, <a href="#ref-6" class="ref-link" title="Regulation and role of CAMKK2 in prostate cancer.">6</a>].</p><h4>Disease context</h4><ul><li>Prostate cancer (including castration-resistant disease) [<a href="#ref-2" class="ref-link" title="Lemur Tyrosine Kinase 2, a novel target in prostate cancer therapy">2</a>, <a href="#ref-3" class="ref-link" title="Association between 17q25.3-rs6465657 polymorphism and prostate cancer susceptibility: a meta-analysis based on 19 studies">3</a>, <a href="#ref-6" class="ref-link" title="Regulation and role of CAMKK2 in prostate cancer.">6</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>693</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 693 (T)</p><p class='muted'>Position: <strong>693</strong></p><figure class="card">  <figcaption><strong>693</strong></figcaption>  <pre class="codeblock">
+Positions:  686                                693                                700  
+Wildtype:   E    K    E    K    P    R    K    <span class="mut">I</span>    F    D    S    E    P    L    C    
+Mutant:     E    K    E    K    P    R    K    <span class="mut">T</span>    F    D    S    E    P    L    C    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>PAK2</td><td>0.00%</td><td>74.38%</td><td>+74.38%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>AKT2</td><td>0.00%</td><td>62.32%</td><td>+62.32%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>CAMKK2</td><td>0.00%</td><td>62.08%</td><td>+62.08%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (PRM/SRM) detects phosphorylation at LMTK2 T693 in I693T cells but not WT cells, and CAMKK2 inhibition (or CAMKK2 knockdown) reduces the T693 phosphopeptide signal (directionality to be empirically established) [<a href="#ref-6" class="ref-link" title="Regulation and role of CAMKK2 in prostate cancer.">6</a>].</li><li>In vitro kinase assays using purified CAMKK2 (and separately AKT2 or PAK2) show higher phosphorylation incorporation on an LMTK2(686–700) I693T peptide/protein fragment than WT, consistent with predicted specificity gains at the created T693 site [<a href="#ref-6" class="ref-link" title="Regulation and role of CAMKK2 in prostate cancer.">6</a>].</li><li>A discriminating epistasis pattern: I693T-driven changes in AR transcriptional output (e.g., PSA/KLK3 expression) or AR reporter activity are attenuated by T693A (phospho-null) and phenocopied (partially) by T693E (phosphomimetic), indicating site causality rather than global LMTK2 effects [<a href="#ref-1" class="ref-link" title="Unraveling the Function of Lemur Tyrosine Kinase 2 Network">1</a>, <a href="#ref-2" class="ref-link" title="Lemur Tyrosine Kinase 2, a novel target in prostate cancer therapy">2</a>].</li><li>Cell-biological readouts of trafficking (e.g., endosome/recycling assays or myosin VI colocalization) differ between WT and I693T LMTK2, and these differences are reduced by CAMKK2 inhibition (or by introducing T693A in cis), supporting a kinase→site→trafficking link [<a href="#ref-1" class="ref-link" title="Unraveling the Function of Lemur Tyrosine Kinase 2 Network">1</a>, <a href="#ref-6" class="ref-link" title="Regulation and role of CAMKK2 in prostate cancer.">6</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Prostate cancer cell lines with active AR signaling (e.g., LNCaP) and a CRPC model (e.g., 22Rv1), engineered to express LMTK2 WT vs I693T at near-endogenous levels [<a href="#ref-2" class="ref-link" title="Lemur Tyrosine Kinase 2, a novel target in prostate cancer therapy">2</a>, <a href="#ref-6" class="ref-link" title="Regulation and role of CAMKK2 in prostate cancer.">6</a>].</li><li>Isogenic knock-in of I693T into endogenous LMTK2 (CRISPR) to avoid overexpression artifacts [<a href="#ref-2" class="ref-link" title="Lemur Tyrosine Kinase 2, a novel target in prostate cancer therapy">2</a>].</li></ul><h4>Assays</h4><ul><li>Develop and validate a targeted MS assay for the LMTK2 pT693 peptide (plus total LMTK2 quantification) to measure site occupancy across conditions (CAMKK2 inhibitor/siRNA; AKT inhibitor; PAK inhibitor) [<a href="#ref-6" class="ref-link" title="Regulation and role of CAMKK2 in prostate cancer.">6</a>].</li><li>Site perturbation: compare I693T vs I693T+T693A vs I693T+T693E (or T693D) in the same backbone to test causality of the new site for downstream outputs [<a href="#ref-1" class="ref-link" title="Unraveling the Function of Lemur Tyrosine Kinase 2 Network">1</a>].</li><li>Kinase perturbation: CAMKK2 knockdown/inhibition and, separately, AKT-pathway inhibition to test whether the phenotype and pT693 readout depend on the predicted gained kinase axes [<a href="#ref-6" class="ref-link" title="Regulation and role of CAMKK2 in prostate cancer.">6</a>].</li><li>Epistasis/rescue: if CAMKK2 inhibition suppresses I693T phenotypes, test whether T693E rescues (partial) phenotype despite CAMKK2 suppression; conversely test whether T693A abolishes I693T phenotypes even when CAMKK2 is active (e.g., androgen stimulation) [<a href="#ref-2" class="ref-link" title="Lemur Tyrosine Kinase 2, a novel target in prostate cancer therapy">2</a>, <a href="#ref-6" class="ref-link" title="Regulation and role of CAMKK2 in prostate cancer.">6</a>].</li><li>Phenotypes: AR activity (reporter + KLK3/PSA), growth under androgen-deprivation, and invasion/migration assays paired with trafficking readouts linked to myosin VI/endosomal markers [<a href="#ref-1" class="ref-link" title="Unraveling the Function of Lemur Tyrosine Kinase 2 Network">1</a>, <a href="#ref-2" class="ref-link" title="Lemur Tyrosine Kinase 2, a novel target in prostate cancer therapy">2</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for global pathway inhibition effects by measuring canonical CAMKK2 downstream markers and ensuring comparable total LMTK2 expression across constructs/lines [<a href="#ref-6" class="ref-link" title="Regulation and role of CAMKK2 in prostate cancer.">6</a>].</li><li>Include kinase-dead or binding-defective LMTK2 constructs (if available) to separate LMTK2 catalytic/scaffolding contributions from the created T693 site effect [<a href="#ref-1" class="ref-link" title="Unraveling the Function of Lemur Tyrosine Kinase 2 Network">1</a>].</li><li>Use phosphatase inhibition/activation controls to ensure pT693 detectability is not limited by rapid turnover, consistent with PP1-linked regulation reported for LMTK2 networks [<a href="#ref-1" class="ref-link" title="Unraveling the Function of Lemur Tyrosine Kinase 2 Network">1</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>A pT693-specific antibody may not exist; targeted MS is the most direct site-level readout, and peptide kinase assays can validate kinase–site compatibility implied by predicted specificity gains [<a href="#ref-6" class="ref-link" title="Regulation and role of CAMKK2 in prostate cancer.">6</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>Kinase events are predicted specificity gains and do not establish in-cell phosphorylation directionality or stoichiometry at T693 without phospho measurements [<a href="#ref-1" class="ref-link" title="Unraveling the Function of Lemur Tyrosine Kinase 2 Network">1</a>].</li><li>The mechanistic link from LMTK2 trafficking functions to AR outputs in prostate cancer is supported at a network level, but the specific role of residue 693 within the myosin VI–binding region requires direct binding/trafficking assays [<a href="#ref-1" class="ref-link" title="Unraveling the Function of Lemur Tyrosine Kinase 2 Network">1</a>, <a href="#ref-2" class="ref-link" title="Lemur Tyrosine Kinase 2, a novel target in prostate cancer therapy">2</a>].</li><li>Multiple kinases show predicted gains at T693; kinase-dependency may be context-specific, requiring systematic inhibitor/knockdown mapping to identify the dominant in-cell writer(s) [<a href="#ref-6" class="ref-link" title="Regulation and role of CAMKK2 in prostate cancer.">6</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>LMTK2</span><span class='chip'>CAMKK2</span><span class='chip'>AKT2</span><span class='chip'>PAK2</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;prostate gland&#x27; and cell_type == &#x27;luminal cell of prostate epithelium&#x27; and disease == &#x27;prostatic acinar adenocarcinoma&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;prostate gland&#x27; and cell_type == &#x27;luminal cell of prostate epithelium&#x27; and disease == &#x27;normal&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>CAMKK2</td><td>+0.282</td><td>0.770</td><td>38.7</td><td>1.64 &times; 10<sup>&minus;2</sup></td><td>6.29 &times; 10<sup>&minus;2</sup></td></tr><tr><td>LMTK2</td><td>−0.092</td><td>−0.207</td><td>−20.2</td><td>3.14 &times; 10<sup>&minus;2</sup></td><td>6.29 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><div class='barrier'>Non-significant (p ≥ 0.05)</div><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>AKT2</td><td>+0.035</td><td>0.083</td><td>6.2</td><td>1.02 &times; 10<sup>&minus;1</sup></td><td>1.36 &times; 10<sup>&minus;1</sup></td></tr><tr><td>PAK2</td><td>−0.019</td><td>−0.033</td><td>−2.5</td><td>2.42 &times; 10<sup>&minus;1</sup></td><td>2.42 &times; 10<sup>&minus;1</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><ul><li>Tissue=prostate gland</li><li>Cell type=luminal cell of prostate epithelium</li><li>Comparison=disease (prostatic acinar adenocarcinoma) vs normal</li><li>Genes tested=LMTK2, CAMKK2, AKT2, PAK2</li></ul><h5>Mechanistic expectations</h5><ul><li>Hypothesis posits a PTM-based gain-of-recognition at LMTK2 T693 by CAMKK2/AKT/PAK kinases in prostate cancer</li><li>Expression-level support would include increased CAMKK2/AKT/PAK in cancer luminal cells; LMTK2 mRNA direction is not strictly predicted (mutation/rewiring is post-translational)</li></ul><h5>Observed results</h5><ul><li>CAMKK2: up in cancer (logFC=+0.282, d=0.77, q=0.063)</li><li>AKT2: slight up, not significant (logFC=+0.035, d=0.083, q=0.136)</li><li>PAK2: no meaningful change (logFC=−0.019, d=−0.033, q=0.242)</li><li>LMTK2: modest down (logFC=−0.092, d=−0.207, q=0.063)</li></ul><h5>Alignment assessment</h5><ul><li>Strongest signal is CAMKK2 upregulation in cancer luminal cells (non-trivial effect, FDR≤0.10), consistent with a CAMKK2-driven rewiring potential</li><li>Lack of AKT2/PAK2 upregulation does not contradict the PTM-centric hypothesis; isoform-specific/kinase-activity effects may not track with bulk mRNA</li><li>Slight LMTK2 downregulation does not inherently oppose a mutation-driven phosphorylation gain at T693 (PTM effect not tied to higher mRNA)</li></ul><h5>Conclusion</h5><ul><li>Verdict=SUPPORTS</li><li>Rationale: Significant CAMKK2 upregulation in prostate cancer luminal cells aligns with the proposed CAMKK2→LMTK2 phosphorylation node; other genes show neutral/weak shifts without contradiction</li><li>Confidence=medium (clear CAMKK2 signal in the most relevant cell type; PTM mechanism means expression evidence is indirect)</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC6361741/' target='_blank' rel='noopener'>Unraveling the Function of Lemur Tyrosine Kinase 2 Network</a></p><p class='muted'>Comprehensive review of LMTK2 structure, regulation, interactome, and roles in trafficking, PP1 signaling, CFTR regulation, AR axis, and disease links including cancer, neurodegeneration, and infertility.</p><p class='muted' style='margin-top:6px'>ID: <code>Cruz2019FrontiersPharm</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC4546463/' target='_blank' rel='noopener'>Lemur Tyrosine Kinase 2, a novel target in prostate cancer therapy</a></p><p class='muted'>Demonstrates that LMTK2 negatively regulates AR transcriptional activity and that reduced LMTK2 enhances tumorigenic properties in prostate models.</p><p class='muted' style='margin-top:6px'>ID: <code>Shah2015Oncotarget</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC4966688/' target='_blank' rel='noopener'>Association between 17q25.3-rs6465657 polymorphism and prostate cancer susceptibility: a meta-analysis based on 19 studies</a></p><p class='muted'>Meta-analysis showing rs6465657 at the LMTK2 locus is associated with increased prostate cancer risk, especially in Caucasians.</p><p class='muted' style='margin-top:6px'>ID: <code>Jiang2016OncoTargetsTher</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://www.frontiersin.org/journals/chemistry/articles/10.3389/fchem.2016.00001/full' target='_blank' rel='noopener'>Regulatory Crosstalk by Protein Kinases on CFTR Trafficking and Function</a></p><p class='muted'>Review summarizing kinase regulation of CFTR, including LMTK2-mediated phosphorylation affecting CFTR endocytosis.</p><p class='muted' style='margin-top:6px'>ID: <code>FrontiersChem2016CFTRCrosstalk</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2018.01100/full' target='_blank' rel='noopener'>Peripheral Protein Quality Control as a Novel Drug Target</a></p><p class='muted'>Discusses peripheral protein quality control and notes LMTK2 phosphorylation of CFTR Ser-737 as a regulator of CFTR endocytosis.</p><p class='muted' style='margin-top:6px'>ID: <code>FrontiersPharm2018PPQC</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/32978537/' target='_blank' rel='noopener'>Regulation and role of CAMKK2 in prostate cancer.</a></p><p class='muted' style='margin-top:6px'>ID: <code>PMID32978537</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/26009197/' target='_blank' rel='noopener'>Cholesterol metabolism regulated by CAMKK2-CREB signaling promotes castration-resistant prostate cancer.</a></p><p class='muted' style='margin-top:6px'>ID: <code>PMID26009197</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

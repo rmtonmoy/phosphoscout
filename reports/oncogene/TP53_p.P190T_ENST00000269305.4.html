@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TP53 p.P190T</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>TP53 p.P190T</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>TP53</td></tr><tr><td>Mutation (CDS)</td><td>c.568C&gt;A</td></tr><tr><td>Mutation (AA)</td><td>p.P190T</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=P04637' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/P04637' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>TP53 p.P190T resides within the DNA-binding domain and lies proximal to Ser183/Ser185 sites that regulate p53 DNA-binding cooperativity; phosphorylation at these sites has been shown to alter p53 activity [<a href="#ref-1" class="ref-link" title="Cellular tumor antigen p53 (TP53) – UniProtKB entry P04637">1</a>, <a href="#ref-3" class="ref-link" title="Phosphorylation Control of p53 DNA-Binding Cooperativity">3</a>, <a href="#ref-4" class="ref-link" title="Rely on Each Other: DNA Binding Cooperativity Shapes p53 Biological Responses">4</a>]. p.P190T has been reported to drive mutant p53 gain-of-function transcriptional programs in esophageal squamous cell carcinoma models [<a href="#ref-5" class="ref-link" title="Novel oncogenic transcriptional targets of mutant p53 in esophageal squamous cell carcinoma">5</a>]. In our local PTM window, evidence-supported phosphosites were detected at S183 and S185, and the mutation creates a candidate T190 phosphoacceptor site within an accessible segment; kinase-specificity scoring indicates substantial gains for multiple serine/threonine kinases at the T190-centered window [<a href="#ref-1" class="ref-link" title="Cellular tumor antigen p53 (TP53) – UniProtKB entry P04637">1</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>TP53 P190T creates a novel MAPK/CDK-targetable T190 phosphosite that shifts mutant p53 transcriptional gain-of-function programs in esophageal squamous cell carcinoma</h3><p>TP53 P190T introduces a new threonine phospho-acceptor at center_pos T190 within the p53 DNA-binding domain, adjacent to the cooperativity-regulating Ser183/Ser185 segment that modulates p53 DNA-binding and response selection [<a href="#ref-1" class="ref-link" title="Cellular tumor antigen p53 (TP53) – UniProtKB entry P04637">1</a>, <a href="#ref-3" class="ref-link" title="Phosphorylation Control of p53 DNA-Binding Cooperativity">3</a>, <a href="#ref-4" class="ref-link" title="Rely on Each Other: DNA Binding Cooperativity Shapes p53 Biological Responses">4</a>]. Kinase–substrate specificity models predict strong gain of recognition for multiple MAPKs (e.g., MAPK14/p38α gain; MAPK3/ERK1 gain; MAPK1/ERK2 gain) and cell-cycle/CDK family kinases (e.g., CDK2 gain; CDK7 gain) at the T190-centered motif, implying rewired kinase coupling to this new site rather than an observed change in phosphorylation level [<a href="#ref-1" class="ref-link" title="Cellular tumor antigen p53 (TP53) – UniProtKB entry P04637">1</a>]. Mechanistically, stimulus-dependent engagement of these MAPK/CDK activities could drive condition-specific phosphorylation at T190 (direction to be empirically determined), altering local PTM crosstalk near S183/S185 and thereby biasing mutant p53 toward the gain-of-function transcriptional programs reported for TP53 P190T in esophageal squamous cell carcinoma models [<a href="#ref-3" class="ref-link" title="Phosphorylation Control of p53 DNA-Binding Cooperativity">3</a>, <a href="#ref-4" class="ref-link" title="Rely on Each Other: DNA Binding Cooperativity Shapes p53 Biological Responses">4</a>, <a href="#ref-5" class="ref-link" title="Novel oncogenic transcriptional targets of mutant p53 in esophageal squamous cell carcinoma">5</a>].</p><h4>Disease context</h4><ul><li>Esophageal squamous cell carcinoma (mutation-specific model evidence) [<a href="#ref-5" class="ref-link" title="Novel oncogenic transcriptional targets of mutant p53 in esophageal squamous cell carcinoma">5</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>190</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 190 (T)</p><p class='muted'>Position: <strong>190</strong></p><figure class="card">  <figcaption><strong>190</strong></figcaption>  <pre class="codeblock">
+Positions:  183                                190                                197  
+Wildtype:   S    D    S    D    G    L    A    <span class="mut">P</span>    P    Q    H    L    I    R    V    
+Mutant:     S    D    S    D    G    L    A    <span class="mut">T</span>    P    Q    H    L    I    R    V    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>MAPK14</td><td>0.00%</td><td>85.85%</td><td>+85.85%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>MAPK1</td><td>0.00%</td><td>82.84%</td><td>+82.84%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>MAPK3</td><td>0.00%</td><td>79.53%</td><td>+79.53%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>CDK2</td><td>0.00%</td><td>66.18%</td><td>+66.18%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>CDK7</td><td>0.00%</td><td>61.28%</td><td>+61.28%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (PRM/SRM) detects a TP53 pT190 peptide specifically in P190T-expressing cells and not in TP53 P190 (WT at 190) controls, establishing whether the predicted new site is phosphorylated and enabling quantification across stimuli (e.g., growth factor vs stress) [<a href="#ref-1" class="ref-link" title="Cellular tumor antigen p53 (TP53) – UniProtKB entry P04637">1</a>].</li><li>Kinase dependency discrimination: pharmacologic inhibition or CRISPR knockdown of MAPK14 (p38) versus MEK/ERK pathway components versus CDK2/CDK7 causes distinct changes in the pT190 signal (direction to be determined by measurement) and correspondingly shifts the mutant p53 transcriptional signature reported in ESCC models (e.g., reduced induction of the P190T-associated target set upon the kinase whose activity best tracks pT190) [<a href="#ref-1" class="ref-link" title="Cellular tumor antigen p53 (TP53) – UniProtKB entry P04637">1</a>, <a href="#ref-5" class="ref-link" title="Novel oncogenic transcriptional targets of mutant p53 in esophageal squamous cell carcinoma">5</a>].</li><li>Site-causality discrimination: T190A (phospho-null) introduced in the P190T background reduces (or qualitatively alters) the P190T-associated gain-of-function transcriptional program and related oncogenic phenotypes in ESCC models compared with P190T, while a phosphomimetic (e.g., T190E) partially restores the phenotype, tying output to modification at residue 190 rather than generic structural effects [<a href="#ref-1" class="ref-link" title="Cellular tumor antigen p53 (TP53) – UniProtKB entry P04637">1</a>, <a href="#ref-5" class="ref-link" title="Novel oncogenic transcriptional targets of mutant p53 in esophageal squamous cell carcinoma">5</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Esophageal squamous cell carcinoma cell lines used in the TP53 P190T gain-of-function study, with engineered TP53 P190T vs isogenic controls [<a href="#ref-5" class="ref-link" title="Novel oncogenic transcriptional targets of mutant p53 in esophageal squamous cell carcinoma">5</a>].</li><li>p53-null background (e.g., engineered TP53-null ESCC cells) reconstituted with TP53 P190T, P190T+T190A, and P190T+T190E to isolate allele-specific effects [<a href="#ref-5" class="ref-link" title="Novel oncogenic transcriptional targets of mutant p53 in esophageal squamous cell carcinoma">5</a>].</li></ul><h4>Assays</h4><ul><li>Targeted MS assay for the pT190-containing peptide (and parallel monitoring of nearby pS183/pS185 peptides to test local PTM coupling) across defined stimuli [<a href="#ref-1" class="ref-link" title="Cellular tumor antigen p53 (TP53) – UniProtKB entry P04637">1</a>, <a href="#ref-3" class="ref-link" title="Phosphorylation Control of p53 DNA-Binding Cooperativity">3</a>].</li><li>Kinase perturbations: MAPK14 inhibitor/KO, MEK/ERK pathway inhibitor/KO, and CDK2/CDK7 inhibitor/KO with time-course sampling for pT190 and transcriptional outputs [<a href="#ref-1" class="ref-link" title="Cellular tumor antigen p53 (TP53) – UniProtKB entry P04637">1</a>].</li><li>Mutant p53 gain-of-function readouts reported in ESCC: RNA-seq/qPCR for the P190T-associated oncogenic target set plus proliferation/invasion assays [<a href="#ref-5" class="ref-link" title="Novel oncogenic transcriptional targets of mutant p53 in esophageal squamous cell carcinoma">5</a>].</li><li>Epistasis/rescue: test whether phosphomimetic T190E restores transcription/phenotype under the kinase perturbation that most reduces pT190 (or conversely whether T190A phenocopies that kinase perturbation), establishing a kinase→site→phenotype chain [<a href="#ref-1" class="ref-link" title="Cellular tumor antigen p53 (TP53) – UniProtKB entry P04637">1</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for total p53 abundance and stability to distinguish phosphorylation-dependent signaling from altered protein levels (e.g., immunoblot total p53; cycloheximide chase) [<a href="#ref-1" class="ref-link" title="Cellular tumor antigen p53 (TP53) – UniProtKB entry P04637">1</a>].</li><li>Use isogenic expression levels and matched stress/growth conditions because MAPK/CDK activities are context-dependent and could confound phosphorylation occupancy interpretation [<a href="#ref-1" class="ref-link" title="Cellular tumor antigen p53 (TP53) – UniProtKB entry P04637">1</a>].</li><li>Include DNA-binding/cooperativity functional assays (e.g., reporter assays tied to cooperativity-sensitive response elements) to connect the local PTM mechanism to cooperativity concepts [<a href="#ref-3" class="ref-link" title="Phosphorylation Control of p53 DNA-Binding Cooperativity">3</a>, <a href="#ref-4" class="ref-link" title="Rely on Each Other: DNA Binding Cooperativity Shapes p53 Biological Responses">4</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>Because kinase_events represent predicted specificity rewiring rather than measured phosphorylation, the first gate is to empirically detect and quantify pT190 by targeted MS; subsequent kinase perturbation and T190A/T190E epistasis then tests causality and assigns the dominant kinase pathway in the relevant ESCC context [<a href="#ref-1" class="ref-link" title="Cellular tumor antigen p53 (TP53) – UniProtKB entry P04637">1</a>, <a href="#ref-5" class="ref-link" title="Novel oncogenic transcriptional targets of mutant p53 in esophageal squamous cell carcinoma">5</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>The payload indicates no significant specificity rewiring at S183/S185 despite literature linking those sites to cooperativity, so the proposed crosstalk from T190 to the cooperativity module is an inference that requires direct PTM mapping and functional testing [<a href="#ref-1" class="ref-link" title="Cellular tumor antigen p53 (TP53) – UniProtKB entry P04637">1</a>, <a href="#ref-3" class="ref-link" title="Phosphorylation Control of p53 DNA-Binding Cooperativity">3</a>].</li><li>Predicted gains span many MAPKs/CDKs, so the dominant kinase in cells is uncertain; kinase attribution must be empirically resolved via perturbation plus pT190 quantification [<a href="#ref-1" class="ref-link" title="Cellular tumor antigen p53 (TP53) – UniProtKB entry P04637">1</a>].</li><li>Mutation-specific ESCC evidence supports a gain-of-function transcriptional phenotype but does not by itself establish phosphorylation at T190; the phosphosite-centric mechanism is therefore contingent on detecting pT190 in relevant models [<a href="#ref-1" class="ref-link" title="Cellular tumor antigen p53 (TP53) – UniProtKB entry P04637">1</a>, <a href="#ref-5" class="ref-link" title="Novel oncogenic transcriptional targets of mutant p53 in esophageal squamous cell carcinoma">5</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><p class='muted'>No differential-expression table was returned for this run.</p></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://www.uniprot.org/uniprotkb/P04637' target='_blank' rel='noopener'>Cellular tumor antigen p53 (TP53) – UniProtKB entry P04637</a></p><p class='muted'>Curated overview of human p53 including function, domains, and post-translational regulation.</p><p class='muted' style='margin-top:6px'>ID: <code>UniProtP04637</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC9367397/' target='_blank' rel='noopener'>Li–Fraumeni Syndrome: Mutation of TP53 Is a Biomarker of Cancer Predisposition</a></p><p class='muted'>Review of Li–Fraumeni syndrome, genetics of TP53 germline variants, and clinical implications.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC9367397</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://aacrjournals.org/cancerres/article/80/23/5231/646079/Phosphorylation-Control-of-p53-DNA-Binding' target='_blank' rel='noopener'>Phosphorylation Control of p53 DNA-Binding Cooperativity</a></p><p class='muted'>Demonstrates that modifications including S183/S185 influence p53 DNA-binding cooperativity and activity.</p><p class='muted' style='margin-top:6px'>ID: <code>CancerRes2020</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC8155944/' target='_blank' rel='noopener'>Rely on Each Other: DNA Binding Cooperativity Shapes p53 Biological Responses</a></p><p class='muted'>Review discussing how residues near S183/S185 modulate p53 cooperativity and downstream responses.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC8155944</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/38358025/' target='_blank' rel='noopener'>Novel oncogenic transcriptional targets of mutant p53 in esophageal squamous cell carcinoma</a></p><p class='muted'>Reports gain-of-function recruitment and target activation by non-hotspot p53 variants including P190T in ESCC models.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID38358025</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

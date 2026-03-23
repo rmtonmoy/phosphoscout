@@ -1,0 +1,144 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MYCN p.P60S</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>MYCN p.P60S</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>MYCN</td></tr><tr><td>Mutation (CDS)</td><td>c.178C&gt;T</td></tr><tr><td>Mutation (AA)</td><td>p.P60S</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=P04198' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/P04198' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>MYCN p.P60S (ENST00000281043) is located in the N‑terminal regulatory region adjacent to the S62/T58 phospho‑degron that controls MYCN stability via CDK1/ERK priming of S62 and subsequent GSK3β phosphorylation at T58 [<a href="#ref-3" class="ref-link" title="Targeting MYCN in Pediatric and Adult Cancers">3</a>, <a href="#ref-4" class="ref-link" title="Neuroblastoma and MYCN">4</a>, <a href="#ref-5" class="ref-link" title="Multiple Ras-dependent phosphorylation pathways regulate Myc protein stability">5</a>]. Within the local 29‑mer, curated phosphosites at S58, S62, and S64 are recorded in EPSD, and our analysis indicates a gain of an S60 phosphosite; all four sites are solvent‑accessible by AlphaFold‑based RSA [<a href="#ref-6" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">6</a>, <a href="#ref-8" class="ref-link" title="AlphaFold Protein Structure Database – MYCN (P04198)">8</a>, <a href="#ref-9" class="ref-link" title="In silico phosphosite and kinase-specificity analysis for MYCN p.P60S">9</a>]. COSMIC‑3D lists MYCN p.P60S among somatic variants observed in cancer datasets [<a href="#ref-7" class="ref-link" title="MYCN P04198 in COSMIC-3D">7</a>]. Kinase‑specificity scoring on solvent‑accessible phosphosite windows suggests increased preference at S60 for CHEK1, MAPKAPK2/3/5, LATS2, MKNK1, PRKD2/3, and TBK1, with decreased preference at S62 for ATR/CSNK1D/EEF2K [<a href="#ref-9" class="ref-link" title="In silico phosphosite and kinase-specificity analysis for MYCN p.P60S">9</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>MYCN P60S creates a new S60 phospho-switch that recruits stress/DNA-damage kinases and functionally bypasses the canonical T58/S62 degron, increasing MYCN persistence in neuroblastoma</h3><p>MYCN p.P60S introduces a new solvent-accessible phospho-acceptor at S60 (center_pos=60) with predicted kinase-specificity gains for CHEK1, MAPKAPK2/3/5, PRKD2/3, and TBK1, consistent with rewiring of N-terminal regulatory inputs into the MYCN phospho-degron neighborhood [<a href="#ref-7" class="ref-link" title="MYCN P04198 in COSMIC-3D">7</a>]. In the same local region, the mutation is predicted to cause kinase-specificity losses at the established S62 site (center_pos=62) for ATR and CSNK1D (and EEF2K), potentially weakening DNA-damage/cell-cycle–associated phosphorylation control that normally interfaces with MYCN stability regulation near the canonical T58/S62 degron module (S62 priming with subsequent T58 phosphorylation) [<a href="#ref-3" class="ref-link" title="Targeting MYCN in Pediatric and Adult Cancers">3</a>, <a href="#ref-4" class="ref-link" title="Neuroblastoma and MYCN">4</a>, <a href="#ref-5" class="ref-link" title="Multiple Ras-dependent phosphorylation pathways regulate Myc protein stability">5</a>]. Mechanistically, this creates a testable “phospho-switch competition” model in which phosphorylation (to be measured) at S60 becomes a dominant regulatory mark that changes degron recognition and proteasomal turnover logic near the T58/S62 module, thereby sustaining MYCN-driven transcriptional programs relevant to neuroblastoma pathogenesis [<a href="#ref-2" class="ref-link" title="MYCN in Neuroblastoma: “Old Wine into New Wineskins”">2</a>, <a href="#ref-3" class="ref-link" title="Targeting MYCN in Pediatric and Adult Cancers">3</a>, <a href="#ref-4" class="ref-link" title="Neuroblastoma and MYCN">4</a>]. This hypothesis is novel relative to the provided literature because it centers on a new S60 site and the specific predicted CHEK1/MAPKAPK-family gains (and ATR/CSNK1D losses at S62) rather than the well-described S62/T58-only degron mechanism [<a href="#ref-3" class="ref-link" title="Targeting MYCN in Pediatric and Adult Cancers">3</a>, <a href="#ref-4" class="ref-link" title="Neuroblastoma and MYCN">4</a>, <a href="#ref-7" class="ref-link" title="MYCN P04198 in COSMIC-3D">7</a>].</p><h4>Disease context</h4><ul><li>Neuroblastoma (MYCN-driven tumors) [<a href="#ref-2" class="ref-link" title="MYCN in Neuroblastoma: “Old Wine into New Wineskins”">2</a>, <a href="#ref-3" class="ref-link" title="Targeting MYCN in Pediatric and Adult Cancers">3</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>60</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 60 (S)</p><p class='muted'>Position: <strong>60</strong></p><figure class="card">  <figcaption><strong>60</strong></figcaption>  <pre class="codeblock">
+Positions:  53                                 60                                 67   
+Wildtype:   F    E    L    L    P    T    P    <span class="mut">P</span>    L    S    P    S    R    G    F    
+Mutant:     F    E    L    L    P    T    P    <span class="mut">S</span>    L    S    P    S    R    G    F    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>MAPKAPK2</td><td>0.00%</td><td>82.01%</td><td>+82.01%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>CHEK1</td><td>0.00%</td><td>81.15%</td><td>+81.15%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>MAPKAPK3</td><td>0.00%</td><td>80.81%</td><td>+80.81%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>PRKD2</td><td>0.00%</td><td>78.02%</td><td>+78.02%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>PRKD3</td><td>0.00%</td><td>71.35%</td><td>+71.35%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>TBK1</td><td>0.00%</td><td>67.86%</td><td>+67.86%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>MAPKAPK5</td><td>0.00%</td><td>65.75%</td><td>+65.75%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><div class='card' style='margin:10px 0'><h4><strong>62</strong></h4><p class='muted'>Known phosphosite at position 62 in the EPSD database</p><p class='muted'>Position: <strong>62</strong></p><figure class="card">  <figcaption><strong>62</strong></figcaption>  <pre class="codeblock">
+Positions:  55                       60                                           69   
+Wildtype:   L    L    P    T    P    <span class="mut">P</span>    L    S    P    S    R    G    F    A    E    
+Mutant:     L    L    P    T    P    <span class="mut">S</span>    L    S    P    S    R    G    F    A    E    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>ATR</td><td>84.64%</td><td>0.88%</td><td>−83.76%</td><td><span style='color:#dc2626;font-weight:700'>loss</span></td></tr><tr><td>CSNK1D</td><td>61.99%</td><td>1.24%</td><td>−60.76%</td><td><span style='color:#dc2626;font-weight:700'>loss</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (PRM/SRM) or a custom phospho-specific antibody detects phosphorylation at MYCN S60 (center_pos=60) in P60S but not WT, and kinase perturbation suggests dependence on at least one of the predicted gained kinases (e.g., CHEK1 or MAPKAPK2/3/5) [<a href="#ref-7" class="ref-link" title="MYCN P04198 in COSMIC-3D">7</a>].</li><li>Compared with WT MYCN, MYCN P60S shows an altered phosphorylation pattern at S62 (center_pos=62) consistent with reduced engagement by ATR/CSNK1D (directionality to be empirically determined by phospho-S62 measurement and kinase perturbation) [<a href="#ref-6" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">6</a>, <a href="#ref-7" class="ref-link" title="MYCN P04198 in COSMIC-3D">7</a>].</li><li>Cycloheximide-chase (or pulse-chase) shows increased MYCN protein half-life for P60S versus WT, and this stability phenotype is selectively reversed by preventing S60 phosphorylation (S60A) or by inhibiting/knocking down a gained kinase (e.g., CHEK1 or MAPKAPK2) in a manner not fully recapitulated by manipulating the canonical S62/T58 axis alone (mechanism-discriminating epistasis) [<a href="#ref-3" class="ref-link" title="Targeting MYCN in Pediatric and Adult Cancers">3</a>, <a href="#ref-4" class="ref-link" title="Neuroblastoma and MYCN">4</a>, <a href="#ref-5" class="ref-link" title="Multiple Ras-dependent phosphorylation pathways regulate Myc protein stability">5</a>].</li><li>Neuroblastoma-relevant MYCN transcriptional outputs (e.g., MYCN target gene expression signatures) and proliferation are higher in P60S than WT and are reduced by S60A or kinase perturbation, providing a functional readout linked to MYCN oncogenicity in neuroblastoma [<a href="#ref-2" class="ref-link" title="MYCN in Neuroblastoma: “Old Wine into New Wineskins”">2</a>, <a href="#ref-3" class="ref-link" title="Targeting MYCN in Pediatric and Adult Cancers">3</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>MYCN-amplified neuroblastoma cell lines engineered to express MYCN WT vs P60S at comparable levels (e.g., inducible systems) [<a href="#ref-2" class="ref-link" title="MYCN in Neuroblastoma: “Old Wine into New Wineskins”">2</a>].</li><li>Isogenic knock-in of P60S in a MYCN-expressing neuroblastoma model to preserve endogenous regulation [<a href="#ref-2" class="ref-link" title="MYCN in Neuroblastoma: “Old Wine into New Wineskins”">2</a>].</li></ul><h4>Assays</h4><ul><li>Site-resolved phosphoproteomics (PRM) spanning residues 55–67 to quantify pS60 and pS62 under basal and stress/DNA-damage conditions [<a href="#ref-7" class="ref-link" title="MYCN P04198 in COSMIC-3D">7</a>].</li><li>Kinase perturbation: CHEK1 inhibition/CRISPRi and/or MAPKAPK2/3 inhibition/CRISPRi followed by pS60/pS62 readouts and MYCN stability assays [<a href="#ref-7" class="ref-link" title="MYCN P04198 in COSMIC-3D">7</a>].</li><li>Site perturbation: generate MYCN P60S+S60A (phospho-null), P60S+S60D/E (phosphomimetic), and S62A/S62D controls; test MYCN half-life (cycloheximide chase), ubiquitination, and transcriptional activity [<a href="#ref-3" class="ref-link" title="Targeting MYCN in Pediatric and Adult Cancers">3</a>, <a href="#ref-4" class="ref-link" title="Neuroblastoma and MYCN">4</a>, <a href="#ref-5" class="ref-link" title="Multiple Ras-dependent phosphorylation pathways regulate Myc protein stability">5</a>].</li><li>Epistasis/rescue: if CHEK1 (or MAPKAPK2/3) perturbation reduces MYCN P60S stability/proliferation, test whether phosphomimetic S60D/E rescues those effects (and whether S62D/E fails to rescue), to specifically implicate the new S60 phospho-switch over the canonical S62 route [<a href="#ref-3" class="ref-link" title="Targeting MYCN in Pediatric and Adult Cancers">3</a>, <a href="#ref-4" class="ref-link" title="Neuroblastoma and MYCN">4</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for MYCN expression level and cell-cycle distribution to avoid conflating phosphorylation patterns with abundance/cell-cycle effects [<a href="#ref-3" class="ref-link" title="Targeting MYCN in Pediatric and Adult Cancers">3</a>].</li><li>Include WT MYCN with the same epitope tag/induction regimen to control for tagging or overexpression artifacts [<a href="#ref-2" class="ref-link" title="MYCN in Neuroblastoma: “Old Wine into New Wineskins”">2</a>].</li><li>Use multiple orthogonal kinase perturbations (small molecule + genetic) to mitigate off-target effects in kinase dependency claims [<a href="#ref-3" class="ref-link" title="Targeting MYCN in Pediatric and Adult Cancers">3</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>Because S60 is a mutation-created site, the cleanest causal test is site-directed mutagenesis (S60A/S60D) within the P60S background combined with quantitative phosphopeptide measurements at S60 and S62 to establish directionality and kinase dependence [<a href="#ref-7" class="ref-link" title="MYCN P04198 in COSMIC-3D">7</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>Kinase events represent predicted specificity rewiring, not measured phosphorylation; phosphorylation directionality at S60/S62 requires direct phospho-quantification under controlled kinase perturbations [<a href="#ref-7" class="ref-link" title="MYCN P04198 in COSMIC-3D">7</a>].</li><li>The downstream consequence is framed as degron remodeling near the established T58/S62 module; direct evidence for altered E3-ligase engagement or ubiquitination must be experimentally established in the P60S context [<a href="#ref-3" class="ref-link" title="Targeting MYCN in Pediatric and Adult Cancers">3</a>, <a href="#ref-4" class="ref-link" title="Neuroblastoma and MYCN">4</a>, <a href="#ref-5" class="ref-link" title="Multiple Ras-dependent phosphorylation pathways regulate Myc protein stability">5</a>].</li><li>Additional impacted site S64 kinase losses (BUB1/HASPIN) may contribute to phenotypes but were not used here to keep a single coherent mechanism centered on degron-proximal rewiring [<a href="#ref-6" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">6</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>MYCN</span><span class='chip'>CHEK1</span><span class='chip'>MAPKAPK2</span><span class='chip'>MAPKAPK3</span><span class='chip'>MAPKAPK5</span><span class='chip'>ATR</span><span class='chip'>CSNK1D</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;adrenal gland&#x27; and disease == &#x27;neuroblastoma&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;adrenal gland&#x27; and disease == &#x27;normal&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>MAPKAPK2</td><td>+0.393</td><td>0.860</td><td>190.8</td><td>3.34 &times; 10<sup>&minus;3</sup></td><td>8.69 &times; 10<sup>&minus;3</sup></td></tr><tr><td>MYCN</td><td>+0.423</td><td>0.766</td><td>168.7</td><td>3.77 &times; 10<sup>&minus;3</sup></td><td>8.69 &times; 10<sup>&minus;3</sup></td></tr><tr><td>CSNK1D</td><td>+0.419</td><td>0.656</td><td>156.9</td><td>4.06 &times; 10<sup>&minus;3</sup></td><td>8.69 &times; 10<sup>&minus;3</sup></td></tr><tr><td>MAPKAPK5</td><td>+0.258</td><td>0.545</td><td>128.1</td><td>4.97 &times; 10<sup>&minus;3</sup></td><td>8.69 &times; 10<sup>&minus;3</sup></td></tr><tr><td>ATR</td><td>+0.176</td><td>0.197</td><td>48.8</td><td>1.30 &times; 10<sup>&minus;2</sup></td><td>1.82 &times; 10<sup>&minus;2</sup></td></tr><tr><td>CHEK1</td><td>+0.037</td><td>0.144</td><td>34.4</td><td>1.85 &times; 10<sup>&minus;2</sup></td><td>2.16 &times; 10<sup>&minus;2</sup></td></tr><tr><td>MAPKAPK3</td><td>−0.038</td><td>−0.108</td><td>−27.4</td><td>2.32 &times; 10<sup>&minus;2</sup></td><td>2.32 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><ul><li>Human adrenal gland, neuroblastoma vs normal, tissue-level fallback (no cell-type filter) validated for non-zero cells in both groups.</li><li>Genes tested: MYCN, CHEK1, MAPKAPK2/3/5, ATR, CSNK1D</li></ul><h5>Mechanistic expectations</h5><p>p.P60S adds an S60 phospho-switch recruiting stress/DNA-damage kinases (CHEK1, MAPKAPK2/3/5) and bypasses T58/S62 degron, sustaining MYCN programs. mRNA-level proxies that would support: elevated MYCN; elevation of recruited kinase mRNAs (CHEK1, MAPKAPK2/5; MAPKAPK3 direction less certain); no specific mRNA-direction required for ATR/CSNK1D (losses were at recruitment site, not necessarily transcription).</p><h5>Observed results</h5><ul><li>Robust up in neuroblastoma for MYCN (logFC +0.423, d 0.77, q 0.0087)</li><li>MAPKAPK2 up (logFC +0.393, d 0.86, q 0.0087)</li><li>MAPKAPK5 up (logFC +0.258, d 0.55, q 0.0087)</li><li>CSNK1D up (logFC +0.419, d 0.66, q 0.0087)</li><li>ATR mildly up (logFC +0.176, d 0.20, q 0.018)</li><li>CHEK1 small up (logFC +0.037, d 0.14, q 0.022)</li><li>MAPKAPK3 small down (logFC −0.038, d −0.108, q 0.023).</li></ul><h5>Alignment assessment</h5><p>Strong, coordinated increases of MYCN and key stress-kinase partner MAPKAPK2 (and MAPKAPK5) are consistent with a kinase-recruited, MYCN-sustaining axis in neuroblastoma. CHEK1 shows a small but significant increase; MAPKAPK3 shows a small decrease (minor deviation). ATR/CSNK1D upregulation does not contradict the PTM-based loss-of-recruitment prediction (which does not require mRNA down).</p><h5>Conclusion</h5><ul><li>SUPPORTS</li><li>Bulk tissue-level single-cell comparison shows non-trivial, FDR-controlled upregulation of MYCN and multiple predicted kinase partners (notably MAPKAPK2/5), supporting the presence of the proposed signaling axis in neuroblastoma. Confidence: medium (PTM-specific and mutation-specific effects cannot be isolated; tissue-level fallback may include composition effects).</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://www.uniprot.org/uniprotkb/P04198/entry' target='_blank' rel='noopener'>N-myc proto-oncogene protein (MYCN) – Homo sapiens (Human) | UniProtKB</a></p><p class='muted'>Reviewed UniProt entry for MYCN describing function as a DNA-binding transcription factor and disease associations including neuroblastoma.</p><p class='muted' style='margin-top:6px'>ID: <code>UniProtP04198</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC8628738/' target='_blank' rel='noopener'>MYCN in Neuroblastoma: “Old Wine into New Wineskins”</a></p><p class='muted'>Review of MYCN biology in neuroblastoma, covering transcriptional programs, regulation, and therapeutic strategies.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC8628738</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC7898977/' target='_blank' rel='noopener'>Targeting MYCN in Pediatric and Adult Cancers</a></p><p class='muted'>Comprehensive review including N‑terminal phosphorylation control of MYCN stability (S62 priming and T58 by GSK3β) and therapeutic approaches.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC7898977</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC3784814/' target='_blank' rel='noopener'>Neuroblastoma and MYCN</a></p><p class='muted'>Overview of MYCN in neuroblastoma including regulation of protein stability via sequential phosphorylation.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC3784814</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC316970/' target='_blank' rel='noopener'>Multiple Ras-dependent phosphorylation pathways regulate Myc protein stability</a></p><p class='muted'>Foundational study in the Myc family showing Ras–ERK-dependent S62 phosphorylation and GSK3-dependent T58 phosphorylation controlling stability.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC316970</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://academic.oup.com/bib/article-abstract/22/1/298/5686325' target='_blank' rel='noopener'>EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes</a></p><p class='muted'>Describes the EPSD database of experimentally identified eukaryotic phosphorylation sites, used here to support known MYCN phosphosites.</p><p class='muted' style='margin-top:6px'>ID: <code>Lin2020BriefBioinform</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://cancer.sanger.ac.uk/cosmic3d/protein/MYCN' target='_blank' rel='noopener'>MYCN P04198 in COSMIC-3D</a></p><p class='muted'>COSMIC-3D entry for MYCN (P04198) listing observed somatic variants, including p.P60S, across cancer datasets.</p><p class='muted' style='margin-top:6px'>ID: <code>COSMIC3D_MYCN</code></p></article><article class='card' id='ref-8'><p><strong>[8]</strong> <a href='https://alphafold.ebi.ac.uk/entry/P04198' target='_blank' rel='noopener'>AlphaFold Protein Structure Database – MYCN (P04198)</a></p><p class='muted'>AlphaFold structural model used indirectly for solvent accessibility assessment (RSA) in this analysis.</p><p class='muted' style='margin-top:6px'>ID: <code>AlphaFoldDB</code></p></article><article class='card' id='ref-9'><p><strong>[9]</strong> <a href='N/A' target='_blank' rel='noopener'>In silico phosphosite and kinase-specificity analysis for MYCN p.P60S</a></p><p class='muted'>This work: differential phosphosite, solvent-accessibility, and kinase-specificity scoring on mutation-centered windows.</p><p class='muted' style='margin-top:6px'>ID: <code>InternalAnalysis2026</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

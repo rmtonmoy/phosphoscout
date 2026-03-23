@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NEK9 p.G755S</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>NEK9 p.G755S</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>NEK9</td></tr><tr><td>Mutation (CDS)</td><td>c.2263G&gt;A</td></tr><tr><td>Mutation (AA)</td><td>p.G755S</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=Q8TD19' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/Q8TD19' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>NEK9 p.G755S (c.2263G&gt;A) lies within the RCC1-like repeat region of NEK9 [<a href="#ref-7" class="ref-link" title="UniProt entry Q8TD19 (NEK9)">7</a>]. Within the 29-mer window around the variant, curated phosphosites at S748–S750 are reported in EPSD, and the substitution introduces a new serine at 755 that forms a potential phospho-acceptor in a solvent-accessible context [<a href="#ref-5" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation in eukaryotes">5</a>, <a href="#ref-8" class="ref-link" title="AlphaFold structure model for NEK9 (Q8TD19)">8</a>]. Given NEK9’s mitotic signaling role via the NEK6/NEK7 module and centrosomal machinery, PTM changes in this region could influence regulatory interactions during cell division [<a href="#ref-1" class="ref-link" title="Nek9 is a Plk1-activated kinase that controls early centrosome separation through Nek6/7 and Eg5">1</a>, <a href="#ref-2" class="ref-link" title="Mitotic Regulation by NEK Kinase Networks">2</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>NEK9 G755S creates a CDK/MAPK7-rewired phosphosite at S755 that perturbs NEK9 mitotic activation timing and promotes mitotic errors linked to tumorigenesis</h3><p>NEK9 G755S introduces a new solvent-accessible serine phospho-acceptor at center_pos 755 within the RCC1-like repeat region [<a href="#ref-5" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation in eukaryotes">5</a>, <a href="#ref-7" class="ref-link" title="UniProt entry Q8TD19 (NEK9)">7</a>]. Kinase–substrate specificity models predict a strong gain of recognition at S755 by CDK2/CDK4/CDK6 and MAPK7 (ERK5) (preference rewiring, not measured phosphorylation) [<a href="#ref-5" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation in eukaryotes">5</a>]. Because NEK9 is a Plk1-activated mitotic kinase that drives centrosome separation through the NEK6/NEK7 module and Eg5 during early mitosis, a new S755 phospho-regulatory input could shift the timing/strength of NEK9 pathway activation and increase mitotic defects (a testable prediction requiring site-level phospho readouts) [<a href="#ref-1" class="ref-link" title="Nek9 is a Plk1-activated kinase that controls early centrosome separation through Nek6/7 and Eg5">1</a>, <a href="#ref-2" class="ref-link" title="Mitotic Regulation by NEK Kinase Networks">2</a>]. The resulting centrosome separation/spindle assembly perturbations are predicted to elevate chromosomal instability, a hallmark phenotype selected during tumorigenesis (inference) [<a href="#ref-2" class="ref-link" title="Mitotic Regulation by NEK Kinase Networks">2</a>].</p><h4>Disease context</h4><ul><li>Cancer with chromosomal instability/aneuploidy as a selected phenotype (inference) [<a href="#ref-2" class="ref-link" title="Mitotic Regulation by NEK Kinase Networks">2</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>755</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 755 (S)</p><p class='muted'>Position: <strong>755</strong></p><figure class="card">  <figcaption><strong>755</strong></figcaption>  <pre class="codeblock">
+Positions:  748                                755                                762  
+Wildtype:   S    S    S    P    G    G    G    <span class="mut">G</span>    G    G    G    G    G    E    E    
+Mutant:     S    S    S    P    G    G    G    <span class="mut">S</span>    G    G    G    G    G    E    E    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>MAPK7</td><td>0.00%</td><td>86.72%</td><td>+86.72%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>CDK6</td><td>0.00%</td><td>84.42%</td><td>+84.42%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>CDK2</td><td>0.00%</td><td>82.10%</td><td>+82.10%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>CDK4</td><td>0.00%</td><td>79.79%</td><td>+79.79%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (PRM/SRM) detects phosphorylation on the S755-containing peptide in NEK9 G755S but not WT, establishing that the created acceptor is utilized in cells (direction/stoichiometry to be measured) [<a href="#ref-5" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation in eukaryotes">5</a>].</li><li>Acute CDK2/4/6 inhibition (or genetic depletion) reduces S755 phosphorylation signal preferentially in the G755S background (dependency shift prediction consistent with CDK gain-of-recognition) [<a href="#ref-5" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation in eukaryotes">5</a>].</li><li>Compared with WT NEK9, NEK9 G755S shows increased mitotic abnormalities (e.g., delayed/aberrant centrosome separation, spindle defects, lagging chromosomes) consistent with perturbation of the NEK9→NEK6/NEK7→Eg5 mitotic module (phenotype direction to be empirically determined) [<a href="#ref-1" class="ref-link" title="Nek9 is a Plk1-activated kinase that controls early centrosome separation through Nek6/7 and Eg5">1</a>, <a href="#ref-2" class="ref-link" title="Mitotic Regulation by NEK Kinase Networks">2</a>].</li><li>Discriminating readout: substituting S755A in the G755S background (i.e., reverting the created phospho-acceptor) abolishes the CDK-dependent S755 phospho-signal and suppresses the mitotic-defect phenotype, separating this mechanism from phospho-independent effects of the local sequence change [<a href="#ref-1" class="ref-link" title="Nek9 is a Plk1-activated kinase that controls early centrosome separation through Nek6/7 and Eg5">1</a>, <a href="#ref-5" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation in eukaryotes">5</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Isogenic human cell lines (e.g., hTERT-RPE1 or HeLa) engineered to express NEK9 WT vs G755S at near-endogenous levels [<a href="#ref-1" class="ref-link" title="Nek9 is a Plk1-activated kinase that controls early centrosome separation through Nek6/7 and Eg5">1</a>].</li></ul><h4>Assays</h4><ul><li>Targeted MS (PRM) for the S755 phosphopeptide and surrounding region peptides to confirm site utilization and quantify kinase-perturbation effects [<a href="#ref-5" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation in eukaryotes">5</a>].</li><li>Kinase perturbation: CDK2 and CDK4/6 pharmacology and/or CRISPRi/siRNA, followed by S755 phospho-quantification (tests predicted rewired dependency) [<a href="#ref-5" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation in eukaryotes">5</a>].</li><li>Mitotic phenotyping: live-cell imaging for timing of centrosome separation and spindle assembly; fixed-cell immunofluorescence for centrosome/spindle markers and chromosome segregation errors (links to NEK9 pathway function) [<a href="#ref-1" class="ref-link" title="Nek9 is a Plk1-activated kinase that controls early centrosome separation through Nek6/7 and Eg5">1</a>, <a href="#ref-2" class="ref-link" title="Mitotic Regulation by NEK Kinase Networks">2</a>].</li><li>Epistasis/rescue: NEK9(G755S) vs NEK9(G755S+S755A) (site-loss) and NEK9(G755S+S755D/E) (phosphomimetic) combined with CDK inhibition to test whether the phenotype requires the S755 phospho-switch and CDK activity (causal chain) [<a href="#ref-1" class="ref-link" title="Nek9 is a Plk1-activated kinase that controls early centrosome separation through Nek6/7 and Eg5">1</a>, <a href="#ref-5" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation in eukaryotes">5</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for expression level/localization of NEK9 constructs to avoid artifactual mitotic phenotypes from overexpression (use endogenous tagging or inducible low expression) [<a href="#ref-1" class="ref-link" title="Nek9 is a Plk1-activated kinase that controls early centrosome separation through Nek6/7 and Eg5">1</a>].</li><li>Include a kinase-dead NEK9 control to confirm phenotypes map to NEK9 pathway function rather than unrelated scaffold effects (inference) [<a href="#ref-1" class="ref-link" title="Nek9 is a Plk1-activated kinase that controls early centrosome separation through Nek6/7 and Eg5">1</a>].</li><li>Because kinase-events are specificity predictions, validate both presence and directionality of phosphorylation changes at S755 experimentally rather than assuming gain of phosphorylation [<a href="#ref-5" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation in eukaryotes">5</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>S755 is in a low-complexity Gly-rich window, which may challenge antibody development; targeted MS is likely the most practical primary phospho readout [<a href="#ref-5" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation in eukaryotes">5</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>No mutation-specific functional literature for NEK9 G755S was provided; the hypothesis extrapolates from NEK9’s established mitotic role and the predicted kinase rewiring at the created S755 site [<a href="#ref-1" class="ref-link" title="Nek9 is a Plk1-activated kinase that controls early centrosome separation through Nek6/7 and Eg5">1</a>, <a href="#ref-2" class="ref-link" title="Mitotic Regulation by NEK Kinase Networks">2</a>, <a href="#ref-5" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation in eukaryotes">5</a>].</li><li>Kinase specificity gains (CDKs/MAPK7) do not prove in-cell phosphorylation or pathway directionality; direct phospho-quantification and perturbation are required [<a href="#ref-5" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation in eukaryotes">5</a>].</li><li>The disease context is stated as general tumorigenesis via mitotic errors/CIN (inference) rather than a mutation-enriched cancer type due to limited disease-linked references in the provided set [<a href="#ref-2" class="ref-link" title="Mitotic Regulation by NEK Kinase Networks">2</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>NEK9</span><span class='chip'>CDK2</span><span class='chip'>CDK4</span><span class='chip'>CDK6</span><span class='chip'>MAPK7</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;lung&#x27; and cell_type == &#x27;pulmonary alveolar type 2 cell&#x27; and disease == &#x27;lung adenocarcinoma&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;lung&#x27; and cell_type == &#x27;pulmonary alveolar type 2 cell&#x27; and disease == &#x27;normal&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>CDK6</td><td>−0.045</td><td>−0.155</td><td>−30.9</td><td>2.06 &times; 10<sup>&minus;2</sup></td><td>5.91 &times; 10<sup>&minus;2</sup></td></tr><tr><td>NEK9</td><td>−0.067</td><td>−0.178</td><td>−26.9</td><td>2.37 &times; 10<sup>&minus;2</sup></td><td>5.91 &times; 10<sup>&minus;2</sup></td></tr><tr><td>CDK4</td><td>−0.057</td><td>−0.110</td><td>−13.1</td><td>4.85 &times; 10<sup>&minus;2</sup></td><td>8.09 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><div class='barrier'>Non-significant (p ≥ 0.05)</div><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>MAPK7</td><td>−0.006</td><td>−0.041</td><td>−5.2</td><td>1.22 &times; 10<sup>&minus;1</sup></td><td>1.52 &times; 10<sup>&minus;1</sup></td></tr><tr><td>CDK2</td><td>−0.007</td><td>−0.033</td><td>−3.8</td><td>1.63 &times; 10<sup>&minus;1</sup></td><td>1.63 &times; 10<sup>&minus;1</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><p>lung adenocarcinoma vs normal in pulmonary alveolar type 2 cells (primary data only).</p><h5>Mechanistic expectations</h5><p>Hypothesis is PTM-centric (NEK9 G755S rewires CDK2/4/6 or MAPK7 input at S755) and does not require mRNA upregulation; expression co-dysregulation could be supportive but absence does not contradict.</p><h5>Observed results</h5><ul><li>NEK9 ↓ small (logFC -0.067, d -0.178, q 0.059)</li><li>CDK6 ↓ small (logFC -0.045, d -0.155, q 0.059)</li><li>CDK4 ↓ small (logFC -0.057, d -0.110, q 0.081)</li><li>MAPK7 ~ no change (logFC -0.006, d -0.041, q 0.152)</li><li>CDK2 ~ no change (logFC -0.007, d -0.033, q 0.163).</li></ul><h5>Alignment assessment</h5><p>No coherent upregulation of NEK9 or predicted kinases in tumor AT2 cells; modest decreases for NEK9 and CDK4/6 with borderline FDR suggest, at most, slight downregulation. Given the mutation-driven, phosphorylation-specific mechanism, these mRNA-level shifts neither establish nor refute the proposed rewiring.</p><h5>Conclusion</h5><ul><li>VERDICT = UNINFORMATIVE</li><li>The single-cell expression data do not provide directional support or robust contradiction for a PTM-specific NEK9 G755S rewiring mechanism in this context</li><li>Confidence: low (PTM mechanism, modest effects, transcript-level readout).</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/21642957/' target='_blank' rel='noopener'>Nek9 is a Plk1-activated kinase that controls early centrosome separation through Nek6/7 and Eg5</a></p><p class='muted'>Demonstrates that NEK9 is activated by PLK1 and coordinates NEK6/7 to promote centrosome separation and spindle assembly in early mitosis.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID21642957</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://www.frontiersin.org/articles/10.3389/fcell.2017.00102/full' target='_blank' rel='noopener'>Mitotic Regulation by NEK Kinase Networks</a></p><p class='muted'>Review of NEK kinases outlining NEK9 functions in centrosome maturation, NEDD1 phosphorylation, and mitotic control.</p><p class='muted' style='margin-top:6px'>ID: <code>ORegan2017FrontCellDevBiol</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://academic.oup.com/hmg/article/25/9/1824/2385447' target='_blank' rel='noopener'>Recessive NEK9 mutation causes a lethal skeletal dysplasia with evidence of cell cycle and ciliary defects</a></p><p class='muted'>Reports recessive NEK9 mutations underlying lethal skeletal dysplasia with ciliary and cell-cycle abnormalities.</p><p class='muted' style='margin-top:6px'>ID: <code>HMG2016NEK9</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC9879004/' target='_blank' rel='noopener'>Novel variants of NEK9 associated with neonatal arthrogryposis</a></p><p class='muted'>Describes additional NEK9 variants associated with arthrogryposis and discusses mechanistic links to NEK9 function.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC9879004</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://academic.oup.com/bib/article-abstract/22/1/298/5686325' target='_blank' rel='noopener'>EPSD: a well-annotated data resource of protein phosphorylation in eukaryotes</a></p><p class='muted'>Database description and curation of experimentally identified phosphorylation sites across eukaryotes; used here to reference NEK9 S748–S750 sites.</p><p class='muted' style='margin-top:6px'>ID: <code>EPSD2021BriefBioinf</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://www.tandfonline.com/doi/pdf/10.4161/cc.10.22.18226' target='_blank' rel='noopener'>Nek9, Nek6, Nek7 and the separation of centrosomes</a></p><p class='muted'>Perspective on the Nek9–Nek6/7 signaling module in centrosome separation and early mitosis.</p><p class='muted' style='margin-top:6px'>ID: <code>CellCycle2011Nek9</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://www.uniprot.org/uniprot/Q8TD19' target='_blank' rel='noopener'>UniProt entry Q8TD19 (NEK9)</a></p><p class='muted'>Curated NEK9 entry including domain architecture (kinase domain and RCC1-like repeats) and functional annotations.</p><p class='muted' style='margin-top:6px'>ID: <code>UniProtQ8TD19</code></p></article><article class='card' id='ref-8'><p><strong>[8]</strong> <a href='https://alphafold.ebi.ac.uk/entry/Q8TD19' target='_blank' rel='noopener'>AlphaFold structure model for NEK9 (Q8TD19)</a></p><p class='muted'>3D structure prediction used as the template for DSSP solvent accessibility estimation around the phosphosite windows.</p><p class='muted' style='margin-top:6px'>ID: <code>AlphaFoldDB_Q8TD19</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

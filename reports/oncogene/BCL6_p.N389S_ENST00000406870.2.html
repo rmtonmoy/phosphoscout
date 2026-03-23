@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BCL6 p.N389S</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>BCL6 p.N389S</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>BCL6</td></tr><tr><td>Mutation (CDS)</td><td>c.1166A&gt;G</td></tr><tr><td>Mutation (AA)</td><td>p.N389S</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=P41182' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/P41182' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>BCL6 p.N389S lies within the serine/proline‑clustered region (aa 250–483) that is phosphorylated in vivo by MAPK and regulates BCL6 function [<a href="#ref-4" class="ref-link" title="BCL-6 is phosphorylated at multiple sites in its serine- and proline-clustered region by MAPK in vivo">4</a>, <a href="#ref-5" class="ref-link" title="Integrated biochemical and computational approach identifies BCL6 phosphorylation events controlling stability">5</a>]. BCL6 is a master regulator of GC B cells, and its dysregulation is implicated in DLBCL and follicular lymphoma [<a href="#ref-1" class="ref-link" title="BCL6: master regulator of the germinal center reaction and follicular lymphoma pathogenesis">1</a>, <a href="#ref-2" class="ref-link" title="How deregulation of BCL6 contributes to lymphomagenesis">2</a>, <a href="#ref-3" class="ref-link" title="Distinctive patterns of BCL6 molecular alterations and their oncogenic contribution to diffuse large B‑cell lymphoma">3</a>]. Within the mutation-centered 29-mer, we identified an evidence-supported S385 phosphosite and a mutation-created S389 phosphoacceptor; both centers passed solvent-accessibility checks (RSA ≥ 0.1, ±3) [<a href="#ref-9" class="ref-link" title="This computational PTM impact analysis (mutation_data_collector pipeline)">9</a>]. Kinase-scoring predicted substantial serine/threonine kinase specificity gains at the S389-centered window for NEK2/5/6/7/9, while no substantial change was detected at the S385-centered window [<a href="#ref-9" class="ref-link" title="This computational PTM impact analysis (mutation_data_collector pipeline)">9</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>BCL6 N389S creates a NEK-kinase–targetable phospho-switch at S389 that perturbs BCL6 post-translational control in germinal-center–derived lymphomas</h3><p>BCL6 N389S introduces a new phospho-acceptor at S389 (center_pos 389) within the serine/proline-clustered regulatory region where phosphorylation is known to modulate BCL6 function and stability [<a href="#ref-4" class="ref-link" title="BCL-6 is phosphorylated at multiple sites in its serine- and proline-clustered region by MAPK in vivo">4</a>, <a href="#ref-5" class="ref-link" title="Integrated biochemical and computational approach identifies BCL6 phosphorylation events controlling stability">5</a>, <a href="#ref-9" class="ref-link" title="This computational PTM impact analysis (mutation_data_collector pipeline)">9</a>]. Kinase-substrate modeling predicts a specificity gain at the S389-centered window for multiple NEK family kinases (NEK2/5/6/7/9; all gains), implying that the mutant sequence becomes a higher-confidence NEK substrate motif relative to wild-type at this position (preference rewiring, not measured phosphorylation) [<a href="#ref-9" class="ref-link" title="This computational PTM impact analysis (mutation_data_collector pipeline)">9</a>]. Because BCL6 dysregulation is a driver of germinal-center B-cell–derived lymphomas including DLBCL, a NEK-mediated phospho-switch at S389 could rewire BCL6 post-translational control (e.g., changing turnover or corepressor engagement) and thereby shift the BCL6 transcriptional repression program that sustains lymphoma cell fitness [<a href="#ref-1" class="ref-link" title="BCL6: master regulator of the germinal center reaction and follicular lymphoma pathogenesis">1</a>, <a href="#ref-2" class="ref-link" title="How deregulation of BCL6 contributes to lymphomagenesis">2</a>, <a href="#ref-3" class="ref-link" title="Distinctive patterns of BCL6 molecular alterations and their oncogenic contribution to diffuse large B‑cell lymphoma">3</a>]. This hypothesis predicts that the oncogenic effect is contingent on both the created S389 site and NEK activity, and should be testable by site/kinase epistasis experiments rather than inferred from sequence preference alone [<a href="#ref-9" class="ref-link" title="This computational PTM impact analysis (mutation_data_collector pipeline)">9</a>].</p><h4>Disease context</h4><ul><li>Diffuse large B-cell lymphoma (DLBCL) [<a href="#ref-3" class="ref-link" title="Distinctive patterns of BCL6 molecular alterations and their oncogenic contribution to diffuse large B‑cell lymphoma">3</a>]</li><li>Follicular lymphoma [<a href="#ref-1" class="ref-link" title="BCL6: master regulator of the germinal center reaction and follicular lymphoma pathogenesis">1</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>389</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 389 (S)</p><p class='muted'>Position: <strong>389</strong></p><figure class="card">  <figcaption><strong>389</strong></figcaption>  <pre class="codeblock">
+Positions:  382                                389                                396  
+Wildtype:   V    L    N    S    L    N    Q    <span class="mut">N</span>    A    K    P    E    G    P    E    
+Mutant:     V    L    N    S    L    N    Q    <span class="mut">S</span>    A    K    P    E    G    P    E    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>NEK7</td><td>0.00%</td><td>73.99%</td><td>+73.99%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>NEK6</td><td>0.00%</td><td>68.98%</td><td>+68.98%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>NEK9</td><td>0.00%</td><td>66.20%</td><td>+66.20%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>NEK2</td><td>0.00%</td><td>65.04%</td><td>+65.04%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (PRM/SRM) detects a BCL6 pS389 peptide in N389S-expressing cells but not in WT BCL6 cells under matched conditions (site-specific readout of the created phosphosite; directionality to be quantified) [<a href="#ref-9" class="ref-link" title="This computational PTM impact analysis (mutation_data_collector pipeline)">9</a>].</li><li>Perturbing NEK2 (and/or NEK6/NEK7/NEK9) activity (e.g., genetic knockdown/knockout) selectively reduces the pS389 signal in the N389S background more than in WT, consistent with NEK-dependent utilization of the new motif (dependency-shift discriminator; phosphorylation directionality to be measured) [<a href="#ref-9" class="ref-link" title="This computational PTM impact analysis (mutation_data_collector pipeline)">9</a>].</li><li>Compared with WT, BCL6 N389S shows an altered BCL6 proteostasis phenotype (e.g., changed half-life in cycloheximide chase) that is reversed by S389A (N389A or N389S+S389A logic depending on construct design) and by NEK perturbation, linking the site to protein stability control known to be phosphorylation-sensitive in this region (causal discriminator) [<a href="#ref-5" class="ref-link" title="Integrated biochemical and computational approach identifies BCL6 phosphorylation events controlling stability">5</a>, <a href="#ref-9" class="ref-link" title="This computational PTM impact analysis (mutation_data_collector pipeline)">9</a>].</li><li>BCL6 transcriptional repression output (e.g., repression of canonical BCL6 target genes assessed by reporter or qPCR) changes in N389S and is rescued by S389A and/or NEK perturbation, connecting the PTM switch to BCL6 functional output relevant to lymphoma fitness (functional discriminator) [<a href="#ref-2" class="ref-link" title="How deregulation of BCL6 contributes to lymphomagenesis">2</a>, <a href="#ref-9" class="ref-link" title="This computational PTM impact analysis (mutation_data_collector pipeline)">9</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>DLBCL cell lines with endogenous BCL6 dependence (e.g., BCL6-high GCB-DLBCL) engineered to express WT vs N389S BCL6 at matched levels [<a href="#ref-2" class="ref-link" title="How deregulation of BCL6 contributes to lymphomagenesis">2</a>, <a href="#ref-3" class="ref-link" title="Distinctive patterns of BCL6 molecular alterations and their oncogenic contribution to diffuse large B‑cell lymphoma">3</a>]</li><li>Isogenic engineered human B-cell model with inducible BCL6 WT vs N389S constructs to control expression and timing [<a href="#ref-1" class="ref-link" title="BCL6: master regulator of the germinal center reaction and follicular lymphoma pathogenesis">1</a>]</li></ul><h4>Assays</h4><ul><li>Site validation: targeted MS for BCL6 pS389 peptide; optionally generate a custom pS389 antibody for immunoblot/IP if feasible (must quantify directionality rather than assume it) [<a href="#ref-9" class="ref-link" title="This computational PTM impact analysis (mutation_data_collector pipeline)">9</a>].</li><li>Kinase dependency: CRISPRi/siRNA KO/KD of NEK2 (primary) and NEK6/NEK7/NEK9 (secondary), followed by pS389 readout and BCL6 stability assays (cycloheximide chase) [<a href="#ref-5" class="ref-link" title="Integrated biochemical and computational approach identifies BCL6 phosphorylation events controlling stability">5</a>, <a href="#ref-9" class="ref-link" title="This computational PTM impact analysis (mutation_data_collector pipeline)">9</a>].</li><li>Site causality: introduce S389A (non-phosphorylatable) and S389D/E (phosphomimetic) in the N389S background and test whether these recapitulate or block the N389S phenotypes on stability and transcriptional repression (site epistasis) [<a href="#ref-5" class="ref-link" title="Integrated biochemical and computational approach identifies BCL6 phosphorylation events controlling stability">5</a>, <a href="#ref-9" class="ref-link" title="This computational PTM impact analysis (mutation_data_collector pipeline)">9</a>].</li><li>Phenotype linkage: proliferation/viability and apoptosis assays under conditions of BCL6 dependence; assess whether NEK perturbation phenocopies S389A and whether phosphomimetic S389D/E rescues NEK perturbation effects (rescue/epistasis) [<a href="#ref-2" class="ref-link" title="How deregulation of BCL6 contributes to lymphomagenesis">2</a>, <a href="#ref-9" class="ref-link" title="This computational PTM impact analysis (mutation_data_collector pipeline)">9</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for BCL6 expression level (phosphorylation and stability phenotypes can be confounded by altered expression) [<a href="#ref-5" class="ref-link" title="Integrated biochemical and computational approach identifies BCL6 phosphorylation events controlling stability">5</a>].</li><li>Use kinase-dead NEK2 rescue (or NEK2 re-expression) to verify on-target kinase dependence of the pS389 and phenotype changes [<a href="#ref-9" class="ref-link" title="This computational PTM impact analysis (mutation_data_collector pipeline)">9</a>].</li><li>Include assays for MAPK pathway activity to ensure observed effects are not simply global MAPK changes in the SPC region (region is MAPK-phosphorylated) [<a href="#ref-4" class="ref-link" title="BCL-6 is phosphorylated at multiple sites in its serine- and proline-clustered region by MAPK in vivo">4</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>Because the key event is a mutation-created phosphosite at S389, targeted MS is the most direct validation route; the predicted kinase events imply a candidate set (NEK2/5/6/7/9) for genetic perturbation and epistasis mapping without presuming phosphorylation directionality a priori [<a href="#ref-9" class="ref-link" title="This computational PTM impact analysis (mutation_data_collector pipeline)">9</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>The NEK-family effects are based on predicted substrate specificity rewiring, not observed phosphorylation stoichiometry; the direction and magnitude of pS389 must be empirically measured [<a href="#ref-9" class="ref-link" title="This computational PTM impact analysis (mutation_data_collector pipeline)">9</a>].</li><li>No mutation-specific clinical literature for BCL6 N389S is provided here, so disease relevance is inferred from BCL6 biology in lymphoma rather than from direct patient association for this exact variant [<a href="#ref-1" class="ref-link" title="BCL6: master regulator of the germinal center reaction and follicular lymphoma pathogenesis">1</a>, <a href="#ref-3" class="ref-link" title="Distinctive patterns of BCL6 molecular alterations and their oncogenic contribution to diffuse large B‑cell lymphoma">3</a>].</li><li>Direct mechanistic links between NEK kinases and BCL6 regulation are not established in the provided sources; causality must be demonstrated by kinase/site epistasis rather than assumed from kinase family identity [<a href="#ref-9" class="ref-link" title="This computational PTM impact analysis (mutation_data_collector pipeline)">9</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>BCL6</span><span class='chip'>NEK2</span><span class='chip'>NEK6</span><span class='chip'>NEK7</span><span class='chip'>NEK9</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;lymph node&#x27; and disease == &#x27;diffuse large B-cell lymphoma&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;lymph node&#x27; and disease == &#x27;normal&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>NEK6</td><td>+1.067</td><td>2.828</td><td>133.8</td><td>4.76 &times; 10<sup>&minus;3</sup></td><td>1.72 &times; 10<sup>&minus;2</sup></td></tr><tr><td>BCL6</td><td>+0.638</td><td>1.275</td><td>92.3</td><td>6.89 &times; 10<sup>&minus;3</sup></td><td>1.72 &times; 10<sup>&minus;2</sup></td></tr><tr><td>NEK2</td><td>+0.069</td><td>0.915</td><td>30.4</td><td>2.09 &times; 10<sup>&minus;2</sup></td><td>2.65 &times; 10<sup>&minus;2</sup></td></tr><tr><td>NEK9</td><td>+0.140</td><td>0.315</td><td>30.1</td><td>2.12 &times; 10<sup>&minus;2</sup></td><td>2.65 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><div class='barrier'>Non-significant (p ≥ 0.05)</div><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>NEK7</td><td>+0.005</td><td>0.008</td><td>1.0</td><td>5.03 &times; 10<sup>&minus;1</sup></td><td>5.03 &times; 10<sup>&minus;1</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><ul><li>Human lymph node; comparison = DLBCL vs normal; tissue+disease-only fallback (no cell-type filter)</li><li>Genes queried: BCL6, NEK2, NEK6, NEK7, NEK9</li><li>Stats on ln(CPTT+1) scale per Census diffexp</li></ul><h5>Mechanistic expectations</h5><ul><li>If a NEK-driven BCL6 S389 phospho-switch sustains lymphoma fitness, malignant contexts should show co-expression/elevation of BCL6 and NEK kinases implicated by the motif gain (esp. NEK2/6/7/9)</li><li>Directional mRNA changes are not required by a PTM hypothesis, but coordinated upregulation would be supportive</li></ul><h5>Observed results</h5><ul><li>BCL6 ↑ (logFC +0.638; ~e^0.638 ≈ 1.9×; q=0.017; d=1.27)</li><li>NEK6 ↑ (logFC +1.067; ~2.9×; q=0.017; d=2.83)</li><li>NEK2 slightly ↑ (logFC +0.069; ~1.07×) but strong effect size (d=0.92; q=0.026)</li><li>NEK9 modest ↑ (logFC +0.140; ~1.15×; q=0.026; d=0.31)</li><li>NEK7 ~no change (q=0.50)</li></ul><h5>Alignment assessment</h5><ul><li>Multiple hypothesis genes (BCL6, NEK6, NEK2, NEK9) show concordant, non-trivial increases in DLBCL vs normal within lymph node</li><li>Signal is strongest for NEK6 and BCL6, consistent with a NEK–BCL6 axis being active in disease</li><li>Cell-type mixing may dilute specificity, but malignant-cell enrichment in DLBCL suggests tumor-intrinsic signal likely contributes</li></ul><h5>Conclusion</h5><ul><li>SUPPORTS</li><li>Coordinated upregulation of BCL6 with several NEKs (notably NEK6) in DLBCL supports the plausibility of a NEK-dependent BCL6 phospho-switch contributing to lymphoma</li><li>Confidence: medium (PTM-centric hypothesis and fallback aggregation without GC-B-specific diseased cells).</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/20510734/' target='_blank' rel='noopener'>BCL6: master regulator of the germinal center reaction and follicular lymphoma pathogenesis</a></p><p class='muted'>Review detailing BCL6 as a central GC B-cell regulator and its role in follicular lymphoma and DLBCL.</p><p class='muted' style='margin-top:6px'>ID: <code>Basso2010ImmunolRev</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://www.cell.com/cell/abstract/S1471-4914(14)00032-X' target='_blank' rel='noopener'>How deregulation of BCL6 contributes to lymphomagenesis</a></p><p class='muted'>Review of mechanisms by which BCL6 dysregulation drives lymphoma, including transcriptional programs and post-translational regulation.</p><p class='muted' style='margin-top:6px'>ID: <code>Hatzi2014TrendsImmunol</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC2366166/' target='_blank' rel='noopener'>Distinctive patterns of BCL6 molecular alterations and their oncogenic contribution to diffuse large B‑cell lymphoma</a></p><p class='muted'>Study summarizing BCL6 alterations in DLBCL and their contribution to lymphomagenesis.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC2366166</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/9188861/' target='_blank' rel='noopener'>BCL-6 is phosphorylated at multiple sites in its serine- and proline-clustered region by MAPK in vivo</a></p><p class='muted'>Demonstrates that BCL6 SPC region (aa 250–483) is phosphorylated in vivo and targeted by MAPK, linking signaling to BCL6 function.</p><p class='muted' style='margin-top:6px'>ID: <code>Moriyama1997Oncogene</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC2817639/' target='_blank' rel='noopener'>Integrated biochemical and computational approach identifies BCL6 phosphorylation events controlling stability</a></p><p class='muted'>Shows that BCR/MAPK signaling modulates BCL6 phosphorylation with effects on protein stability and function.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC2817639</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC11507070/' target='_blank' rel='noopener'>B Cell Lymphoma 6 (BCL6): A Conserved Regulator of Immunity</a></p><p class='muted'>Comprehensive review of BCL6 roles across immune cell types and relevance to disease.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC11507070</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://www.mycancergenome.org/content/gene/bcl6/' target='_blank' rel='noopener'>BCL6 - My Cancer Genome</a></p><p class='muted'>Clinical resource summarizing BCL6 alterations and related clinical trials.</p><p class='muted' style='margin-top:6px'>ID: <code>MyCancerGenomeBCL6</code></p></article><article class='card' id='ref-8'><p><strong>[8]</strong> <a href='https://www.researchgate.net/figure/pN389S-mutation-enhances-MEF2C-transcriptional-activity-A-Luciferase-reporter-assay_fig4_338373866' target='_blank' rel='noopener'>p.N389S mutation enhances MEF2C transcriptional activity (figure resource)</a></p><p class='muted'>Web figure referencing BCL6 N389S; not peer-reviewed evidence. Included for completeness.</p><p class='muted' style='margin-top:6px'>ID: <code>ResearchGateN389S</code></p></article><article class='card' id='ref-9'><p><strong>[9]</strong> This computational PTM impact analysis (mutation_data_collector pipeline)</p><p class='muted'>Internal in silico analysis using mutation-centered windows, phosphosite evidence filtering, solvent accessibility checks, and kinase specificity scoring.</p><p class='muted' style='margin-top:6px'>ID: <code>ThisWork2026</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

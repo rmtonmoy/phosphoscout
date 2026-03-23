@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KAT6A p.A1316T</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>KAT6A p.A1316T</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>KAT6A</td></tr><tr><td>Mutation (CDS)</td><td>c.3946G&gt;A</td></tr><tr><td>Mutation (AA)</td><td>p.A1316T</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=Q92794' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/Q92794' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>KAT6A (ENST00000396930) p.A1316T substitutes alanine with threonine in the C-terminal region of the protein; KAT6A is a histone acetyltransferase impacting transcriptional regulation and development [<a href="#ref-1" class="ref-link" title="Histone acetyltransferase KAT6A - Homo sapiens (Human)">1</a>, <a href="#ref-2" class="ref-link" title="The histone acetyltransferase KAT6A is recruited to unmethylated CpG islands via a DNA-binding winged-helix domain">2</a>]. Germline KAT6A variants underlie KAT6A (Arboleda–Tham) syndrome, while KAT6A fusions occur in AML [<a href="#ref-1" class="ref-link" title="Histone acetyltransferase KAT6A - Homo sapiens (Human)">1</a>, <a href="#ref-3" class="ref-link" title="KAT6A syndrome: Genotype–phenotype correlation in 76 patients">3</a>, <a href="#ref-4" class="ref-link" title="De novo nonsense mutations in KAT6A, a lysine acetyl-transferase gene, cause a syndrome including microcephaly and global developmental delay">4</a>]. Within the local 29-mer window, this variant creates a new threonine-centered phosphosite at T1316 that is solvent-accessible, indicating potential S/T kinase regulation [<a href="#ref-10" class="ref-link" title="Computational PTM and kinase-specificity analysis for KAT6A p.A1316T (this work)">10</a>]. Our kinase-specificity analysis predicts substantial increases for multiple S/T kinases on the mutant peptide (e.g., PLK1/2/3, CSNK2A1/2, MAP2K1, ATM, TTK) relative to wildtype [<a href="#ref-10" class="ref-link" title="Computational PTM and kinase-specificity analysis for KAT6A p.A1316T (this work)">10</a>]. Public variant aggregators list p.A1316T among KAT6A variants but we did not find a clear clinical classification in quick checks [<a href="#ref-8" class="ref-link" title="Variant listing for KAT6A (Bibliome.ai)">8</a>, <a href="#ref-9" class="ref-link" title="Variants in gene KAT6A (ClinVar Miner)">9</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>KAT6A A1316T creates a novel PLK1-class phospho-motif that functionally rewires mitotic kinase docking to KAT6A’s C-terminus, perturbing chromatin/transcription programs that support KAT6A-rearranged AML phenotypes</h3><p>KAT6A A1316T introduces a new solvent-accessible phospho-acceptor at center_pos 1316 within the disordered C-terminus of KAT6A, creating a predicted kinase–substrate specificity gain for PLK1/PLK2/PLK3 and TTK (i.e., higher model confidence for these kinases to target the mutant 15-mer versus wildtype) [<a href="#ref-1" class="ref-link" title="Histone acetyltransferase KAT6A - Homo sapiens (Human)">1</a>, <a href="#ref-10" class="ref-link" title="Computational PTM and kinase-specificity analysis for KAT6A p.A1316T (this work)">10</a>]. I hypothesize that this new T1316 motif enables mitotic kinase-dependent recruitment/docking events (via PLK1-class and/or TTK engagement) that alter KAT6A complex behavior on chromatin and thereby shift transcriptional programs controlled by KAT6A (e.g., CpG-island-associated recruitment and downstream gene regulation) [<a href="#ref-1" class="ref-link" title="Histone acetyltransferase KAT6A - Homo sapiens (Human)">1</a>, <a href="#ref-2" class="ref-link" title="The histone acetyltransferase KAT6A is recruited to unmethylated CpG islands via a DNA-binding winged-helix domain">2</a>]. In KAT6A-driven leukemias, KAT6A biology is directly linked to leukemic self-renewal/differentiation programs and therapeutic vulnerability, so a mutation that rewires kinase control of KAT6A’s regulatory tail could modify leukemic state stability and drug responses in KAT6A-rearranged AML contexts [<a href="#ref-11" class="ref-link" title="The small inhibitor WM-1119 effectively targets KAT6A-rearranged AML, but not KMT2A-rearranged AML, despite shared KAT6 genetic dependency.">11</a>]. Directionality of phosphorylation at T1316 is a testable prediction (not an observation) that must be resolved by site-specific phospho readouts under mitotic kinase perturbation [<a href="#ref-10" class="ref-link" title="Computational PTM and kinase-specificity analysis for KAT6A p.A1316T (this work)">10</a>].</p><h4>Disease context</h4><ul><li>Acute myeloid leukemia with KAT6A rearrangements (KAT6Ar AML) [<a href="#ref-11" class="ref-link" title="The small inhibitor WM-1119 effectively targets KAT6A-rearranged AML, but not KMT2A-rearranged AML, despite shared KAT6 genetic dependency.">11</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>1316</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 1316 (T)</p><p class='muted'>Position: <strong>1316</strong></p><figure class="card">  <figcaption><strong>1316</strong></figcaption>  <pre class="codeblock">
+Positions:  1309                               1316                               1323 
+Wildtype:   A    Q    N    D    D    H    D    <span class="mut">A</span>    D    D    E    D    D    G    H    
+Mutant:     A    Q    N    D    D    H    D    <span class="mut">T</span>    D    D    E    D    D    G    H    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>PLK3</td><td>0.00%</td><td>97.30%</td><td>+97.30%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>PLK1</td><td>0.00%</td><td>96.51%</td><td>+96.51%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>TTK</td><td>0.00%</td><td>80.01%</td><td>+80.01%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (PRM/SRM) or a custom phospho-specific antibody detects phosphorylation on KAT6A at T1316 in A1316T-expressing cells, but not in KAT6A-A1316 (WT) controls; the directionality (increase/appearance) is tested rather than assumed [<a href="#ref-10" class="ref-link" title="Computational PTM and kinase-specificity analysis for KAT6A p.A1316T (this work)">10</a>].</li><li>Pharmacologic inhibition or knockdown of PLK1 (and/or TTK) reduces the T1316 phospho-signal in A1316T cells more strongly than in WT controls, consistent with a mutant-specific kinase dependency created by predicted specificity gains [<a href="#ref-10" class="ref-link" title="Computational PTM and kinase-specificity analysis for KAT6A p.A1316T (this work)">10</a>].</li><li>Mechanism-discriminating readout: KAT6A A1316T (but not WT) shows altered cell-cycle–coupled chromatin association or complex composition (e.g., differential co-IP with known KAT6A complex partners across mitotic vs interphase synchronization), and this difference collapses upon PLK1/TTK perturbation [<a href="#ref-1" class="ref-link" title="Histone acetyltransferase KAT6A - Homo sapiens (Human)">1</a>, <a href="#ref-2" class="ref-link" title="The histone acetyltransferase KAT6A is recruited to unmethylated CpG islands via a DNA-binding winged-helix domain">2</a>, <a href="#ref-10" class="ref-link" title="Computational PTM and kinase-specificity analysis for KAT6A p.A1316T (this work)">10</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Human AML model systems relevant to KAT6A rearrangements (KAT6Ar AML cell lines or patient-derived material where feasible) [<a href="#ref-11" class="ref-link" title="The small inhibitor WM-1119 effectively targets KAT6A-rearranged AML, but not KMT2A-rearranged AML, despite shared KAT6 genetic dependency.">11</a>].</li><li>Isogenic engineered cells expressing KAT6A WT vs A1316T from the same locus (CRISPR knock-in) to control for expression/dosage effects [<a href="#ref-1" class="ref-link" title="Histone acetyltransferase KAT6A - Homo sapiens (Human)">1</a>].</li></ul><h4>Assays</h4><ul><li>Site-causality: engineer T1316A (phospho-null) and T1316E/T1316D (phosphomimetic) in the A1316T background; assay whether these revert/phenocopy the A1316T-specific molecular and cellular phenotypes [<a href="#ref-10" class="ref-link" title="Computational PTM and kinase-specificity analysis for KAT6A p.A1316T (this work)">10</a>].</li><li>Kinase dependency: PLK1 inhibitor or PLK1 CRISPRi/siRNA ± TTK inhibitor/knockdown to test whether T1316 phosphorylation and downstream readouts depend on these kinases in the A1316T context [<a href="#ref-10" class="ref-link" title="Computational PTM and kinase-specificity analysis for KAT6A p.A1316T (this work)">10</a>].</li><li>Epistasis/rescue: test whether T1316A abolishes any PLK1/TTK-perturbation sensitivity shift seen in A1316T cells (site→kinase epistasis), and whether phosphomimetic T1316E partially rescues phenotypes under PLK1 inhibition (kinase→site rescue logic) [<a href="#ref-10" class="ref-link" title="Computational PTM and kinase-specificity analysis for KAT6A p.A1316T (this work)">10</a>].</li><li>Downstream functional phenotypes relevant to AML: colony formation, differentiation markers, and transcriptional programs used as outcome measures in KAT6A-driven AML models [<a href="#ref-11" class="ref-link" title="The small inhibitor WM-1119 effectively targets KAT6A-rearranged AML, but not KMT2A-rearranged AML, despite shared KAT6 genetic dependency.">11</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Cell-cycle synchronization controls (PLK/TTK are mitotic; compare interphase vs mitosis) to avoid misattributing cell-cycle redistribution to direct phosphorylation effects [<a href="#ref-10" class="ref-link" title="Computational PTM and kinase-specificity analysis for KAT6A p.A1316T (this work)">10</a>].</li><li>Include kinase-inhibitor off-target controls (use orthogonal inhibitors and/or genetic depletion) when attributing effects to PLK1 vs TTK [<a href="#ref-10" class="ref-link" title="Computational PTM and kinase-specificity analysis for KAT6A p.A1316T (this work)">10</a>].</li><li>Confirm KAT6A protein abundance/localization is unchanged across constructs to separate phosphorylation-dependent regulation from stability effects [<a href="#ref-1" class="ref-link" title="Histone acetyltransferase KAT6A - Homo sapiens (Human)">1</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>Because T1316 is a mutation-created site, a targeted MS assay (PRM) is often the fastest way to establish whether phosphorylation occurs and which kinase perturbations modulate it before investing in custom antibodies [<a href="#ref-10" class="ref-link" title="Computational PTM and kinase-specificity analysis for KAT6A p.A1316T (this work)">10</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>Kinase-events are predicted specificity gains and do not establish that T1316 is phosphorylated in cells or which kinase is responsible; direct phospho-site measurement and kinase perturbation are required to determine directionality and causality [<a href="#ref-10" class="ref-link" title="Computational PTM and kinase-specificity analysis for KAT6A p.A1316T (this work)">10</a>].</li><li>The C-terminal region is described as disordered, so functional consequences may depend on context-specific binding partners not captured in the provided literature and will require empirical interactome/chromatin assays [<a href="#ref-1" class="ref-link" title="Histone acetyltransferase KAT6A - Homo sapiens (Human)">1</a>, <a href="#ref-2" class="ref-link" title="The histone acetyltransferase KAT6A is recruited to unmethylated CpG islands via a DNA-binding winged-helix domain">2</a>].</li><li>Disease linkage is strongest for KAT6A-rearranged AML rather than for this exact A1316T variant, so relevance to patient cohorts requires genotype prevalence and clinical association studies [<a href="#ref-11" class="ref-link" title="The small inhibitor WM-1119 effectively targets KAT6A-rearranged AML, but not KMT2A-rearranged AML, despite shared KAT6 genetic dependency.">11</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><p class='muted'>No differential-expression table was returned for this run.</p></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://www.uniprot.org/uniprotkb/Q92794/entry' target='_blank' rel='noopener'>Histone acetyltransferase KAT6A - Homo sapiens (Human)</a></p><p class='muted'>UniProt entry describing KAT6A (MOZ/MYST3) function as a histone acetyltransferase (H3 acetylation) and disease associations including AML fusions and KAT6A syndrome.</p><p class='muted' style='margin-top:6px'>ID: <code>UniProtQ92794</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9881136/' target='_blank' rel='noopener'>The histone acetyltransferase KAT6A is recruited to unmethylated CpG islands via a DNA-binding winged-helix domain</a></p><p class='muted'>Mechanistic study showing KAT6A recruitment to unmethylated CpG islands via a winged-helix domain, informing promoter chromatin regulation.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC9881136</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6634310/' target='_blank' rel='noopener'>KAT6A syndrome: Genotype–phenotype correlation in 76 patients</a></p><p class='muted'>Large cohort delineating clinical spectrum of KAT6A (Arboleda–Tham) syndrome due to germline variants, with developmental delay and multisystem features.</p><p class='muted' style='margin-top:6px'>ID: <code>Kennedy2019GenetMed</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/26235985/' target='_blank' rel='noopener'>De novo nonsense mutations in KAT6A, a lysine acetyl-transferase gene, cause a syndrome including microcephaly and global developmental delay</a></p><p class='muted'>Foundational report linking de novo truncating KAT6A mutations to a neurodevelopmental syndrome with microcephaly and developmental delay.</p><p class='muted' style='margin-top:6px'>ID: <code>Arboleda2015AJHG</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/29899504/' target='_blank' rel='noopener'>A KAT6A variant in a family with autosomal dominantly inherited cognitive developmental disorder</a></p><p class='muted'>Case report of a dominantly inherited KAT6A missense variant with neurodevelopmental features, highlighting that not all pathogenic KAT6A variants are truncating.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID29899504</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://www.genecards.org/cgi-bin/carddisp.pl?gene=KAT6A' target='_blank' rel='noopener'>KAT6A Gene - Lysine Acetyltransferase 6A (GeneCards)</a></p><p class='muted'>Aggregated gene-centric resource summarizing KAT6A functions and associated conditions including Arboleda–Tham syndrome and AML.</p><p class='muted' style='margin-top:6px'>ID: <code>GeneCardsKAT6A</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://www.mdpi.com/2673-8856/5/2/21' target='_blank' rel='noopener'>Research Themes in KAT6A Syndrome: A Scoping Review</a></p><p class='muted'>Scoping review summarizing mechanisms and phenotypes in KAT6A syndrome, including effects on histone acetylation and gene expression.</p><p class='muted' style='margin-top:6px'>ID: <code>MDPI2024ScopingReview</code></p></article><article class='card' id='ref-8'><p><strong>[8]</strong> <a href='https://bibliome.ai/hg19/gene/KAT6A' target='_blank' rel='noopener'>Variant listing for KAT6A (Bibliome.ai)</a></p><p class='muted'>Aggregator listing KAT6A variants observed in datasets; includes p.A1316T among other missense changes without detailed curation.</p><p class='muted' style='margin-top:6px'>ID: <code>BibliomeKAT6A</code></p></article><article class='card' id='ref-9'><p><strong>[9]</strong> <a href='https://clinvarminer.genetics.utah.edu/variants-by-gene/KAT6A' target='_blank' rel='noopener'>Variants in gene KAT6A (ClinVar Miner)</a></p><p class='muted'>ClinVar-derived aggregation of KAT6A submissions, useful for surveying variant interpretations and gaps.</p><p class='muted' style='margin-top:6px'>ID: <code>ClinVarMinerKAT6A</code></p></article><article class='card' id='ref-10'><p><strong>[10]</strong> <a href='N/A' target='_blank' rel='noopener'>Computational PTM and kinase-specificity analysis for KAT6A p.A1316T (this work)</a></p><p class='muted'>Internal pipeline results: 29-mer resolution, differential phosphosite detection (gain at T1316), solvent accessibility (RSA ≥ 0.1 within ±3), and kinase specificity changes.</p><p class='muted' style='margin-top:6px'>ID: <code>InternalAnalysis2026</code></p></article><article class='card' id='ref-11'><p><strong>[11]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/' target='_blank' rel='noopener'>The small inhibitor WM-1119 effectively targets KAT6A-rearranged AML, but not KMT2A-rearranged AML, despite shared KAT6 genetic dependency.</a></p><p class='muted' style='margin-top:6px'>ID: <code>JHematolOncol_WM1119_KAT6Ar</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

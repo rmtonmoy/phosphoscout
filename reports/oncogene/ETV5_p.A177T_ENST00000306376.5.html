@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ETV5 p.A177T</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>ETV5 p.A177T</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>ETV5</td></tr><tr><td>Mutation (CDS)</td><td>c.529G&gt;A</td></tr><tr><td>Mutation (AA)</td><td>p.A177T</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=resolved' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/resolved' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>ETV5 p.A177T (ENST00000306376) lies in the N-terminal regulatory region outside the ETS DNA-binding domain; PEA3 factors in this region are subject to regulation by phosphorylation and other PTMs [<a href="#ref-1" class="ref-link" title="ETV1, 4 and 5: An Oncogenic Subfamily of ETS Transcription Factors">1</a>]. Mutation-specific clinical data are scarce; one structural-annotation portal labels ETV5 A177T as likely benign [<a href="#ref-4" class="ref-link" title="MOKCa-3D mutation-level annotation for ETV5 position 177">4</a>]. Within this solvent-accessible segment, our analysis detected a gain of a threonine-centered phosphosite at residue 177 and predicted shifts toward serine/threonine kinase preferences (e.g., DYRK family, MAPK14), consistent with known kinase regulation of PEA3 transcription factors [<a href="#ref-1" class="ref-link" title="ETV1, 4 and 5: An Oncogenic Subfamily of ETS Transcription Factors">1</a>, <a href="#ref-2" class="ref-link" title="Function and regulation of the PEA3 subfamily of ETS transcription factors in cancer">2</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>ETV5 A177T creates a novel T177 site that rewires predicted MAPK14/DYRK1A docking to modulate ETV5-driven invasion programs in endometrial cancer</h3><p>ETV5 A177T creates a new solvent-accessible phospho-acceptor at T177 (center_pos=177) within a proline-rich regulatory segment outside the ETS DNA-binding domain, introducing a new local phosphomotif [<a href="#ref-1" class="ref-link" title="ETV1, 4 and 5: An Oncogenic Subfamily of ETS Transcription Factors">1</a>, <a href="#ref-2" class="ref-link" title="Function and regulation of the PEA3 subfamily of ETS transcription factors in cancer">2</a>, <a href="#ref-4" class="ref-link" title="MOKCa-3D mutation-level annotation for ETV5 position 177">4</a>]. Kinase–substrate specificity models predict a gain in MAPK14 (p38α) and DYRK1A preference for the T177-centered 15mer in the mutant versus wild-type (MAPK14 gain; DYRK1A gain), implying mutation-driven rewiring of which kinases can productively target this region rather than a measured phosphorylation change [<a href="#ref-4" class="ref-link" title="MOKCa-3D mutation-level annotation for ETV5 position 177">4</a>]. This predicted rewiring could tune ETV5 transcriptional output toward invasion/EMT programs that are implicated at the invasive front of endometrial carcinoma, where ETV5 upregulation promotes EMT and metastasis via an invasion-associated transcriptional program (including BDNF/TrkB/ERK axis effects) [<a href="#ref-2" class="ref-link" title="Function and regulation of the PEA3 subfamily of ETS transcription factors in cancer">2</a>, <a href="#ref-6" class="ref-link" title="ETV5 transcription program links BDNF and promotion of EMT at invasive front of endometrial carcinomas.">6</a>]. Consequently, the A177T-created T177 site may act as a regulatory “switch” enabling stress-kinase/DYRK inputs to modulate ETV5-driven invasive phenotypes in endometrial cancer models [<a href="#ref-2" class="ref-link" title="Function and regulation of the PEA3 subfamily of ETS transcription factors in cancer">2</a>, <a href="#ref-5" class="ref-link" title="Nidogen 1 and Nuclear Protein 1: novel targets of ETV5 transcription factor involved in endometrial cancer invasion.">5</a>].</p><h4>Disease context</h4><ul><li>Endometrial carcinoma (myometrial invasion / invasive front) [<a href="#ref-5" class="ref-link" title="Nidogen 1 and Nuclear Protein 1: novel targets of ETV5 transcription factor involved in endometrial cancer invasion.">5</a>, <a href="#ref-6" class="ref-link" title="ETV5 transcription program links BDNF and promotion of EMT at invasive front of endometrial carcinomas.">6</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>177</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 177 (T)</p><p class='muted'>Position: <strong>177</strong></p><figure class="card">  <figcaption><strong>177</strong></figcaption>  <pre class="codeblock">
+Positions:  170                                177                                184  
+Wildtype:   Q    G    V    G    P    A    P    <span class="mut">A</span>    P    H    S    L    P    E    P    
+Mutant:     Q    G    V    G    P    A    P    <span class="mut">T</span>    P    H    S    L    P    E    P    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>DYRK1A</td><td>0.00%</td><td>68.87%</td><td>+68.87%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>MAPK14</td><td>0.00%</td><td>67.40%</td><td>+67.40%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (PRM/SRM) on ETV5 immunoprecipitates detects a phosphopeptide at T177 in A177T-expressing cells, while the corresponding WT peptide lacks that modification site; directionality (presence/stoichiometry) is measured rather than assumed.</li><li>In vitro kinase assays using recombinant ETV5(170–184) peptides show higher incorporation of phosphate onto the mutant (T177-containing) peptide by MAPK14 and/or DYRK1A than onto the WT peptide, consistent with predicted specificity gain; directionality is established experimentally by the assay.</li><li>Mechanism-discriminating dependency shift: the pro-migratory/invasive phenotype driven by ETV5 A177T is more sensitive to MAPK14 (p38α) inhibition and/or DYRK1A inhibition than WT ETV5-driven phenotypes in matched endometrial cancer models, indicating a kinase dependence consistent with specificity rewiring at T177.</li><li>Transcriptional output change consistent with altered ETV5 activity: increased expression of ETV5 invasion-associated target genes (e.g., NID1, NUPR1 and/or BDNF/TrkB/ERK-linked program genes) in A177T versus WT, with reduction upon MAPK14/DYRK1A perturbation, supporting a kinase→ETV5→invasion-program chain.</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Hec1A endometrial cancer cells with stable expression of ETV5 WT vs ETV5 A177T (as used in ETV5 invasion studies).</li><li>Orthotopic endometrial cancer mouse model using engineered cells (for invasion/dissemination endpoints).</li></ul><h4>Assays</h4><ul><li>Site causality: generate ETV5 A177T/T177A (phospho-null) and ETV5 A177T/T177E (phosphomimetic proxy) constructs; compare invasion/migration vs A177T to test T177 dependence.</li><li>Kinase perturbation: treat with MAPK14 inhibitor and DYRK1A inhibitor (or CRISPR/siRNA knockdown) and measure (i) T177 phospho-occupancy by targeted phosphoproteomics and (ii) invasion/EMT phenotypes (Transwell invasion, wound healing).</li><li>Epistasis/rescue: if MAPK14 inhibition suppresses A177T invasion, test whether T177E partially rescues invasion under MAPK14 inhibition (supporting T177 phosphorylation as downstream effector), while T177A should phenocopy kinase inhibition even when MAPK14/DYRK1A are active.</li><li>Transcriptional readouts: quantify NID1/NUPR1 and BDNF/TrkB/ERK-program markers and EMT markers (e.g., CDH1/VIM) alongside invasion assays to connect site/kinase perturbations to ETV5 invasion programs.</li></ul><h4>Controls and confounders</h4><ul><li>Control for ETV5 protein abundance and nuclear localization across constructs to avoid conflating phosphorylation effects with stability/trafficking changes.</li><li>Include kinase-inhibitor off-target controls (use at least two chemically distinct inhibitors per kinase and/or genetic perturbation) to attribute phenotypes specifically to MAPK14 or DYRK1A.</li><li>Include ETS-domain DNA-binding controls (e.g., ETS-domain mutant) to confirm phenotypes depend on transcriptional activity rather than non-specific effects.</li></ul><h4>Feasibility notes</h4><p class='muted'>Because T177 is a mutation-created site, phospho-specific antibodies may not exist; targeted MS on the ETV5 T177 peptide is the most direct phospho readout, complemented by peptide-based kinase assays to validate MAPK14/DYRK1A specificity changes.</p></details><details class='details' open><summary>Limitations</summary><ul><li>Kinase-events represent predicted specificity rewiring at T177, not measured phosphorylation; direction and magnitude must be established by phosphoproteomics/kinase assays.</li><li>Direct literature linking MAPK14 or DYRK1A to phosphorylation of ETV5 at this region is not established in the provided sources, so kinase→site linkage is currently model-predicted and requires biochemical validation.</li><li>ETV5-driven invasion programs in endometrial cancer are supported, but whether A177T occurs or is selected in that disease context is not addressed by the provided literature and would require genomic prevalence assessment.</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><p class='muted'>No differential-expression table was returned for this run.</p></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC3362686/' target='_blank' rel='noopener'>ETV1, 4 and 5: An Oncogenic Subfamily of ETS Transcription Factors</a></p><p class='muted'>Comprehensive review of PEA3 (ETV1/ETV4/ETV5) roles in development and cancer, with emphasis on MAPK/PKA-dependent phosphorylation and oncogenic functions.</p><p class='muted' style='margin-top:6px'>ID: <code>Oh2012GenesCancer</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC7642666/' target='_blank' rel='noopener'>Function and regulation of the PEA3 subfamily of ETS transcription factors in cancer</a></p><p class='muted'>Review of ETV1/ETV4/ETV5 structure, regulation (MAPK, PI3K/Akt, CIC/COP1/DET1), and roles across tumor types, including metastasis and therapy resistance.</p><p class='muted' style='margin-top:6px'>ID: <code>Qi2020AmJTranslRes</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://www.nature.com/articles/s41598-024-82973-9' target='_blank' rel='noopener'>Pan-cancer analysis of the potential of PEA3 subfamily genes as tumor markers</a></p><p class='muted'>Data-driven pan-cancer assessment showing high expression and prognostic associations of ETV1/ETV4/ETV5 across multiple cancers.</p><p class='muted' style='margin-top:6px'>ID: <code>PanCancerPEA3_2024SciRep</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://bioinformaticslab.sussex.ac.uk/MOKCa-3D/mutationLevel/ETV5/2415255' target='_blank' rel='noopener'>MOKCa-3D mutation-level annotation for ETV5 position 177</a></p><p class='muted'>Automated structural annotation page listing ETV5 residue 177 with a likely-benign AlphaMissense score and no annotated modified residues near the site.</p><p class='muted' style='margin-top:6px'>ID: <code>MOKCa3D_ETV5</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/?term=Nidogen+1+and+Nuclear+Protein+1+novel+targets+of+ETV5+transcription+factor+involved+in+endometrial+cancer+invasion' target='_blank' rel='noopener'>Nidogen 1 and Nuclear Protein 1: novel targets of ETV5 transcription factor involved in endometrial cancer invasion.</a></p><p class='muted' style='margin-top:6px'>ID: <code>PMID_ETV5_NID1_NUPR1_EC</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/?term=ETV5+transcription+program+links+BDNF+and+promotion+of+EMT+at+invasive+front+of+endometrial+carcinomas' target='_blank' rel='noopener'>ETV5 transcription program links BDNF and promotion of EMT at invasive front of endometrial carcinomas.</a></p><p class='muted' style='margin-top:6px'>ID: <code>PMID_ETV5_EC_BDNF_TrkB_ERK</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

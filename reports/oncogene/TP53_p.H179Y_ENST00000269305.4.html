@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TP53 p.H179Y</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>TP53 p.H179Y</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>TP53</td></tr><tr><td>Mutation (CDS)</td><td>c.535C&gt;T</td></tr><tr><td>Mutation (AA)</td><td>p.H179Y</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=P04637' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/P04637' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>TP53 p.H179Y (His179Tyr) resides in the DNA-binding domain and is annotated as pathogenic/likely pathogenic in ClinVar [<a href="#ref-1" class="ref-link" title="VCV000127815.23 - ClinVar - TP53 p.His179Tyr">1</a>]; OncoKB classifies H179Y as an inactivating (loss-of-function) mutation [<a href="#ref-2" class="ref-link" title="Somatic TP53 H179Y | OncoKB">2</a>]. The variant has been reported somatically in multiple tumor contexts, including breast cancer cohorts and metastatic lesions [<a href="#ref-3" class="ref-link" title="Near-Comprehensive Resequencing of Cancer-Associated Genes in Metastatic Tumors">3</a>, <a href="#ref-4" class="ref-link" title="Genomic profiling of multiple breast cancer reveals inter-lesional heterogeneity">4</a>]. The local region of p53 is known to be regulated by phosphorylation, supporting potential PTM impact for variants in this segment [<a href="#ref-5" class="ref-link" title="TP53 - Cellular tumor antigen p53 (UniProt P04637)">5</a>, <a href="#ref-7" class="ref-link" title="p53: Protection against Tumor Growth beyond Effects on Cell Cycle Arrest">7</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>TP53 H179Y creates a novel Y179 phospho-acceptor whose predicted RTK/AXL-family docking rewires p53 DNA-binding and blunts p53 pathway output in breast cancer and metastasis</h3><p>TP53 p.H179Y (DNA-binding domain) is annotated as an inactivating/LOF variant in cancer, implying reduced p53 pathway transcriptional output [<a href="#ref-2" class="ref-link" title="Somatic TP53 H179Y | OncoKB">2</a>]. The substitution creates a new solvent-accessible phospho-acceptor at Y179 (center_pos=179) with predicted kinase-substrate specificity gains for AXL, FGFR2, and VEGFR2/KDR at this exact site (gain events), suggesting rewired potential for RTK-mediated tyrosine phosphorylation of p53 at Y179 (a prediction, not an observed phospho-change) [<a href="#ref-2" class="ref-link" title="Somatic TP53 H179Y | OncoKB">2</a>, <a href="#ref-5" class="ref-link" title="TP53 - Cellular tumor antigen p53 (UniProt P04637)">5</a>]. This new Y179 phosphorylation potential is hypothesized to further destabilize or allosterically alter p53’s DNA-binding domain behavior, compounding functional inactivation and dampening DNA damage response/apoptosis gene programs (to be tested with p53 target-gene readouts) [<a href="#ref-6" class="ref-link" title="Cellular tumor antigen p53 (P04637) - InterPro entry">6</a>, <a href="#ref-7" class="ref-link" title="p53: Protection against Tumor Growth beyond Effects on Cell Cycle Arrest">7</a>, <a href="#ref-8" class="ref-link" title="The TP53 tumor suppressor gene: From molecular biology to clinical applications (Review)">8</a>]. The mechanism is relevant in tumor contexts where TP53 H179Y is observed, including breast cancer lesions and metastatic samples, because additional kinase-dependent suppression of residual p53 function could promote stress tolerance and progression (testable via kinase dependency and p53-rescue epistasis) [<a href="#ref-3" class="ref-link" title="Near-Comprehensive Resequencing of Cancer-Associated Genes in Metastatic Tumors">3</a>, <a href="#ref-4" class="ref-link" title="Genomic profiling of multiple breast cancer reveals inter-lesional heterogeneity">4</a>].</p><h4>Disease context</h4><ul><li>Breast carcinoma (including multi-lesion disease/heterogeneity) [<a href="#ref-4" class="ref-link" title="Genomic profiling of multiple breast cancer reveals inter-lesional heterogeneity">4</a>]</li><li>Metastatic solid tumors [<a href="#ref-3" class="ref-link" title="Near-Comprehensive Resequencing of Cancer-Associated Genes in Metastatic Tumors">3</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>179</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 179 (Y)</p><p class='muted'>Position: <strong>179</strong></p><figure class="card">  <figcaption><strong>179</strong></figcaption>  <pre class="codeblock">
+Positions:  172                                179                                186  
+Wildtype:   V    V    R    R    C    P    H    <span class="mut">H</span>    E    R    C    S    D    S    D    
+Mutant:     V    V    R    R    C    P    H    <span class="mut">Y</span>    E    R    C    S    D    S    D    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>FGFR2</td><td>0.00%</td><td>90.17%</td><td>+90.17%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>AXL</td><td>0.00%</td><td>89.47%</td><td>+89.47%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>VEGFR2</td><td>0.00%</td><td>86.48%</td><td>+86.48%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (or a custom phospho-peptide enrichment/MRM assay) detects Y179 phosphorylation in TP53 H179Y-expressing cells but not TP53 WT, with signal reduction upon AXL and/or FGFR inhibition/knockdown (directionality and kinase assignment to be empirically determined) [<a href="#ref-5" class="ref-link" title="TP53 - Cellular tumor antigen p53 (UniProt P04637)">5</a>].</li><li>Compared with TP53 H179Y alone, introducing a site-blocking Y179F substitution in cis (H179Y/Y179F not possible simultaneously; operationally: compare H179Y vs engineered Y179F in a matched p53-null background) increases p53 transcriptional reporter activity and/or canonical p53 target induction after DNA damage (e.g., CDKN1A/p21, BBC3/PUMA) if Y179 phosphorylation is functionally suppressive (to be measured) [<a href="#ref-7" class="ref-link" title="p53: Protection against Tumor Growth beyond Effects on Cell Cycle Arrest">7</a>, <a href="#ref-8" class="ref-link" title="The TP53 tumor suppressor gene: From molecular biology to clinical applications (Review)">8</a>].</li><li>Mechanism-discriminating dependency shift: growth/survival of cells expressing TP53 H179Y shows greater sensitivity to inhibiting the implicated kinase(s) (AXL and/or FGFR2 and/or VEGFR2/KDR) than cells expressing a non-phosphorylatable control at the same position (Y179F), consistent with a kinase→site→phenotype chain rather than generic TP53 LOF (to be tested by matched isogenic comparisons) [<a href="#ref-2" class="ref-link" title="Somatic TP53 H179Y | OncoKB">2</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Isogenic TP53-null human cancer cell line reconstituted with doxy-inducible TP53 WT vs TP53 H179Y vs TP53 Y179F (and, if feasible, TP53 H179Y plus second-site edits that disrupt local motif) [<a href="#ref-2" class="ref-link" title="Somatic TP53 H179Y | OncoKB">2</a>].</li><li>Breast cancer cell models with endogenous TP53 alteration background engineered by CRISPR knock-in of H179Y (or CRISPR correction to WT) to test context dependence in breast cancer setting [<a href="#ref-4" class="ref-link" title="Genomic profiling of multiple breast cancer reveals inter-lesional heterogeneity">4</a>].</li></ul><h4>Assays</h4><ul><li>Site-level phospho readout: targeted LC–MS/MS for the peptide spanning residue 179 to quantify pY179 occupancy across conditions ± kinase perturbation [<a href="#ref-5" class="ref-link" title="TP53 - Cellular tumor antigen p53 (UniProt P04637)">5</a>].</li><li>Kinase perturbation: AXL inhibitor/CRISPRi and FGFR inhibitor/CRISPRi (and optionally VEGFR2/KDR perturbation where expressed) followed by pY179 targeted MS and p53 pathway reporters/target-gene qPCR [<a href="#ref-7" class="ref-link" title="p53: Protection against Tumor Growth beyond Effects on Cell Cycle Arrest">7</a>].</li><li>Functional output: p53 transcriptional reporter (p53RE-luc) and DNA-damage challenge (e.g., doxorubicin/irradiation) with readouts of apoptosis/cell-cycle arrest markers to link site state to phenotype [<a href="#ref-8" class="ref-link" title="The TP53 tumor suppressor gene: From molecular biology to clinical applications (Review)">8</a>].</li><li>Epistasis/rescue: test whether Y179F (site-blocking) attenuates the effect of kinase inhibition on p53 outputs and viability, and whether phosphomimetic substitution at Y179 (where interpretable for Tyr, e.g., Y→E as a crude mimic) phenocopies kinase-dependent suppression (acknowledging mimic limitations) [<a href="#ref-5" class="ref-link" title="TP53 - Cellular tumor antigen p53 (UniProt P04637)">5</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for baseline TP53 LOF by including a known DNA-binding-defective TP53 mutant without a new Tyr site to distinguish generic LOF from Y179-dependent kinase effects [<a href="#ref-2" class="ref-link" title="Somatic TP53 H179Y | OncoKB">2</a>].</li><li>Confirm comparable p53 protein levels and nuclear localization across constructs to avoid misattributing expression/stability differences to phosphorylation effects [<a href="#ref-5" class="ref-link" title="TP53 - Cellular tumor antigen p53 (UniProt P04637)">5</a>].</li><li>Use multiple kinase perturbation modalities (chemical + genetic) to reduce off-target interpretation risk and to map which kinase(s) dominantly drive the pY179 signal [<a href="#ref-5" class="ref-link" title="TP53 - Cellular tumor antigen p53 (UniProt P04637)">5</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>Because Y179 is a newly created site, phospho-specific antibodies may not exist; targeted MS is the most direct way to validate site occupancy and its modulation by kinase perturbations [<a href="#ref-5" class="ref-link" title="TP53 - Cellular tumor antigen p53 (UniProt P04637)">5</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>Kinase events represent predicted specificity rewiring at Y179, not measured phosphorylation; the actual upstream kinase(s) and phosphorylation directionality must be established experimentally [<a href="#ref-5" class="ref-link" title="TP53 - Cellular tumor antigen p53 (UniProt P04637)">5</a>].</li><li>TP53 H179Y is already annotated as LOF, so additional Y179 phosphorylation effects may be subtle and require sensitive assays and isogenic controls to detect [<a href="#ref-2" class="ref-link" title="Somatic TP53 H179Y | OncoKB">2</a>].</li><li>VEGFR2/KDR is often stromal/endothelial; tumor-cell relevance may be context-specific and should be validated in the chosen model system before prioritizing KDR perturbations [<a href="#ref-3" class="ref-link" title="Near-Comprehensive Resequencing of Cancer-Associated Genes in Metastatic Tumors">3</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>TP53</span><span class='chip'>AXL</span><span class='chip'>FGFR2</span><span class='chip'>KDR</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;breast&#x27; and cell_type == &#x27;luminal epithelial cell of mammary gland&#x27; and disease == &#x27;invasive ductal breast carcinoma&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;breast&#x27; and cell_type == &#x27;luminal epithelial cell of mammary gland&#x27; and disease == &#x27;normal&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>AXL</td><td>−0.050</td><td>−0.217</td><td>−63.9</td><td>9.96 &times; 10<sup>&minus;3</sup></td><td>3.99 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><div class='barrier'>Non-significant (p ≥ 0.05)</div><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>TP53</td><td>−0.024</td><td>−0.068</td><td>−7.9</td><td>8.00 &times; 10<sup>&minus;2</sup></td><td>1.07 &times; 10<sup>&minus;1</sup></td></tr><tr><td>KDR</td><td>−0.006</td><td>−0.061</td><td>−12.5</td><td>5.09 &times; 10<sup>&minus;2</sup></td><td>1.02 &times; 10<sup>&minus;1</sup></td></tr><tr><td>FGFR2</td><td>+0.007</td><td>0.023</td><td>2.6</td><td>2.35 &times; 10<sup>&minus;1</sup></td><td>2.35 &times; 10<sup>&minus;1</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><p>breast luminal epithelial cells; invasive ductal breast carcinoma vs normal; genes queried: TP53, AXL, FGFR2, KDR</p><h5>Mechanistic expectations</h5><p>TP53 H179Y is an LOF/attenuated-output variant; PTM-driven rewiring via AXL/FGFR2/KDR does not require TP53 mRNA change but could coincide with higher RTK pathway components in tumor epithelium; co-upregulation of AXL/FGFR2/KDR would be supportive, substantial downregulation would be contradictory</p><h5>Observed results</h5><ul><li>AXL</li><li>logFC -0.050, d -0.217, q 0.040 (slightly lower in cancer); FGFR2</li><li>logFC +0.007, d +0.023, q 0.235 (flat); KDR</li><li>logFC -0.006, d -0.061, q 0.102 (near flat); TP53</li><li>logFC -0.024, d -0.068, q 0.107 (near flat)</li></ul><h5>Alignment assessment</h5><p>No coherent RTK upregulation; small but significant AXL decrease trends opposite to a simple “AXL-high” expectation; TP53 mRNA is ~unchanged (consistent with PTM/LOF not requiring mRNA loss); effects are small and the analysis is not stratified by TP53 H179Y genotype</p><h5>Conclusion</h5><ul><li>Verdict = UNINFORMATIVE</li><li>The PTM-centric hypothesis lacks a required mRNA-direction signal, and the modest, mixed gene-level changes in tumor epithelium neither support nor robustly contradict the proposed AXL/FGFR2/KDR→p53(Y179) mechanism (confidence: low).</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://www.ncbi.nlm.nih.gov/clinvar/variation/VCV000127815' target='_blank' rel='noopener'>VCV000127815.23 - ClinVar - TP53 p.His179Tyr</a></p><p class='muted'>ClinVar entry for TP53 p.H179Y with clinical significance and condition associations; commonly classified as pathogenic/likely pathogenic.</p><p class='muted' style='margin-top:6px'>ID: <code>ClinVarVCV127815</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://www.oncokb.org/gene/TP53/H179Y' target='_blank' rel='noopener'>Somatic TP53 H179Y | OncoKB</a></p><p class='muted'>OncoKB annotation for TP53 H179Y indicating location in DNA-binding domain and inactivating (loss-of-function) effect based on functional data.</p><p class='muted' style='margin-top:6px'>ID: <code>OncoKB_TP53_H179Y</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://ajp.amjpathol.org/article/S0002-9440(18)30479-6/fulltext' target='_blank' rel='noopener'>Near-Comprehensive Resequencing of Cancer-Associated Genes in Metastatic Tumors</a></p><p class='muted'>Study of metastatic tumors reporting several TP53 mutations including H179Y in metastatic samples.</p><p class='muted' style='margin-top:6px'>ID: <code>AJP2018MetastasisTP53</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://www.nature.com/articles/s41416-019-0713-1' target='_blank' rel='noopener'>Genomic profiling of multiple breast cancer reveals inter-lesional heterogeneity</a></p><p class='muted'>Breast cancer multi-lesion profiling reporting a TP53 H179Y variant in one tumor focus with low VAF, highlighting inter-lesional heterogeneity.</p><p class='muted' style='margin-top:6px'>ID: <code>BJC2019Interlesional</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://www.uniprot.org/uniprotkb/P04637/entry' target='_blank' rel='noopener'>TP53 - Cellular tumor antigen p53 (UniProt P04637)</a></p><p class='muted'>Curated TP53 entry summarizing p53 functions, regulation, and PTMs, including phosphorylation.</p><p class='muted' style='margin-top:6px'>ID: <code>UniProtP04637</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://www.ebi.ac.uk/interpro/protein/reviewed/P04637' target='_blank' rel='noopener'>Cellular tumor antigen p53 (P04637) - InterPro entry</a></p><p class='muted'>InterPro overview of p53 with domain architecture and functional annotations as a transcription factor controlling stress responses.</p><p class='muted' style='margin-top:6px'>ID: <code>InterProP04637</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://aacrjournals.org/cancerres/article/75/23/5001/606337/p53-Protection-against-Tumor-Growth-beyond-Effects' target='_blank' rel='noopener'>p53: Protection against Tumor Growth beyond Effects on Cell Cycle Arrest</a></p><p class='muted'>Review of p53 biology emphasizing its roles beyond canonical cell-cycle arrest, including apoptosis and tumor suppression mechanisms.</p><p class='muted' style='margin-top:6px'>ID: <code>CancerRes2015P53Review</code></p></article><article class='card' id='ref-8'><p><strong>[8]</strong> <a href='https://onlinelibrary.wiley.com/doi/10.1111/joim.20106?af=R' target='_blank' rel='noopener'>The TP53 tumor suppressor gene: From molecular biology to clinical applications (Review)</a></p><p class='muted'>Comprehensive review of TP53 biology, clinical implications, and therapeutic targeting.</p><p class='muted' style='margin-top:6px'>ID: <code>JIM2021TP53Review</code></p></article><article class='card' id='ref-9'><p><strong>[9]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC11190820/' target='_blank' rel='noopener'>Understanding the complexity of p53 in a new era of tumor biology</a></p><p class='muted'>Open-access review detailing the multifaceted roles of p53 in tumor biology and stress responses.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC11190820</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

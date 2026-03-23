@@ -1,0 +1,144 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LMTK2 p.S886C</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>LMTK2 p.S886C</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>LMTK2</td></tr><tr><td>Mutation (CDS)</td><td>c.2657C&gt;G</td></tr><tr><td>Mutation (AA)</td><td>p.S886C</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=resolved' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/resolved' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>LMTK2 p.S886C (ENST00000297293) replaces a serine within a serine-rich region of the long cytosolic C-terminal tail of LMTK2, a serine/threonine kinase implicated in endocytic trafficking, NGF signaling, apoptosis, and CFTR regulation, with disease links including prostate cancer and neurodegeneration [<a href="#ref-1" class="ref-link" title="Unraveling the Function of Lemur Tyrosine Kinase 2 Network">1</a>]. EPSD curation indicates experimentally-observed phosphosites in this local region at S883, S886, S890, and T893 [<a href="#ref-3" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">3</a>]. All four corresponding phosphosite windows in the 29-mer passed solvent-accessibility checks; the central S886 site is lost (S→C) while adjacent S/T centers remain within-class. Given LMTK2’s role in PP1–GSK3β–KLC2/Smad2 transport and TGF-β signaling, altered local phosphorylation could modulate these pathways [<a href="#ref-2" class="ref-link" title="Lemur tyrosine kinase-2 signalling regulates kinesin-1 light chain-2 phosphorylation and binding of Smad2 cargo">2</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>LMTK2 S886C rewires predicted TGFβ/BMP-receptor kinase (TGFBR1/ACVR1/ACVR1B) recognition at adjacent LMTK2 tail phosphosites (S883/S890), impairing LMTK2–kinesin/Smad2 cargo handling and promoting invasive phenotypes in lung adenocarcinoma</h3><p>The LMTK2 S886C substitution sits in a serine-rich C-terminal tail that carries curated phosphosites S883/S886/S890 [<a href="#ref-1" class="ref-link" title="Unraveling the Function of Lemur Tyrosine Kinase 2 Network">1</a>, <a href="#ref-3" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">3</a>] and abolishes the S886 phospho-acceptor itself [<a href="#ref-3" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">3</a>]. The mutation is predicted to cause a loss of kinase–substrate specificity for TGFBR1 and BMP/TGFβ type I receptors (ACVR1/ACVR1B) at nearby solvent-accessible sites S883 and S890 (loss events at center_pos 883 and 890) [<a href="#ref-3" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">3</a>]. Given that LMTK2 signaling regulates kinesin-1 light chain-2 phosphorylation and Smad2 cargo binding/transport, reduced receptor-kinase recognition of the LMTK2 tail is predicted to disrupt LMTK2-dependent handling of Smad2/kinesin-linked trafficking (to be tested via site phosphorylation readouts and transport assays), thereby shifting TGFβ/Smad2 pathway output toward disease-relevant cellular behaviors such as altered migration/invasion in cancer contexts [<a href="#ref-1" class="ref-link" title="Unraveling the Function of Lemur Tyrosine Kinase 2 Network">1</a>, <a href="#ref-2" class="ref-link" title="Lemur tyrosine kinase-2 signalling regulates kinesin-1 light chain-2 phosphorylation and binding of Smad2 cargo">2</a>]. This hypothesis is disease-relevant because LMTK2 has been linked to tumor-cell phenotypes including apoptotic sensitivity pathways in cancer cells, indicating that perturbing LMTK2 regulatory wiring can be phenotypically consequential in carcinoma models [<a href="#ref-4" class="ref-link" title="Lemur tyrosine kinase 2 (LMTK2) is a determinant of cell sensitivity to TRAIL">4</a>].</p><h4>Disease context</h4><ul><li>lung adenocarcinoma (AT2-like tumor cells) [<a href="#ref-4" class="ref-link" title="Lemur tyrosine kinase 2 (LMTK2) is a determinant of cell sensitivity to TRAIL">4</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>883</strong></h4><p class='muted'>EPSD phosphosite S883</p><p class='muted'>Position: <strong>883</strong></p><figure class="card">  <figcaption><strong>883</strong></figcaption>  <pre class="codeblock">
+Positions:  876                                               886                 890  
+Wildtype:   T    H    S    L    D    N    R    S    Q    D    <span class="mut">S</span>    P    G    E    S    
+Mutant:     T    H    S    L    D    N    R    S    Q    D    <span class="mut">C</span>    P    G    E    S    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>ACVR1B</td><td>73.40%</td><td>27.24%</td><td>−46.16%</td><td><span style='color:#dc2626;font-weight:700'>loss</span></td></tr><tr><td>ACVR1</td><td>61.21%</td><td>15.59%</td><td>−45.62%</td><td><span style='color:#dc2626;font-weight:700'>loss</span></td></tr><tr><td>TGFBR1</td><td>73.46%</td><td>33.22%</td><td>−40.24%</td><td><span style='color:#dc2626;font-weight:700'>loss</span></td></tr></tbody></table></div></div><div class='card' style='margin:10px 0'><h4><strong>890</strong></h4><p class='muted'>EPSD phosphosite S890</p><p class='muted'>Position: <strong>890</strong></p><figure class="card">  <figcaption><strong>890</strong></figcaption>  <pre class="codeblock">
+Positions:  883            886                                                    897  
+Wildtype:   S    Q    D    <span class="mut">S</span>    P    G    E    S    E    E    T    L    R    L    T    
+Mutant:     S    Q    D    <span class="mut">C</span>    P    G    E    S    E    E    T    L    R    L    T    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>ACVR1B</td><td>64.13%</td><td>39.49%</td><td>−24.64%</td><td><span style='color:#dc2626;font-weight:700'>loss</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (PRM/SRM) on LMTK2 peptides spanning center_pos S883 and S890 will show altered phosphorylation occupancy in S886C vs WT under TGFβ/BMP receptor activation (directionality to be empirically determined), consistent with predicted loss of TGFBR1/ACVR1/ACVR1B substrate preference at these sites [<a href="#ref-3" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">3</a>].</li><li>Upon ligand stimulation (TGFβ or BMP pathway agonists), S886C cells will show a selective change in Smad2 cargo trafficking/association with kinesin-1 light chain-2 complexes relative to WT (e.g., reduced co-IP of Smad2 with KLC2 and/or altered subcellular distribution), consistent with LMTK2 control of KLC2 phosphorylation and Smad2 cargo binding [<a href="#ref-2" class="ref-link" title="Lemur tyrosine kinase-2 signalling regulates kinesin-1 light chain-2 phosphorylation and binding of Smad2 cargo">2</a>].</li><li>Mechanism-discriminating dependency: pharmacologic or genetic inhibition of TGFBR1/ACVR1/ACVR1B will produce a smaller incremental effect on the LMTK2 S883/S890 phospho-occupancy readouts and on Smad2–KLC2 association in S886C than in WT (occlusion/epistasis consistent with receptor-kinase recognition already being reduced by S886C at these sites) [<a href="#ref-2" class="ref-link" title="Lemur tyrosine kinase-2 signalling regulates kinesin-1 light chain-2 phosphorylation and binding of Smad2 cargo">2</a>, <a href="#ref-3" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">3</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Isogenic human lung adenocarcinoma cell line edited to LMTK2 S886C vs WT (CRISPR knock-in) [<a href="#ref-4" class="ref-link" title="Lemur tyrosine kinase 2 (LMTK2) is a determinant of cell sensitivity to TRAIL">4</a>]</li><li>HEK293 or other tractable epithelial cells for mechanistic reconstitution of LMTK2–KLC2–Smad2 modules (WT vs S886C) [<a href="#ref-2" class="ref-link" title="Lemur tyrosine kinase-2 signalling regulates kinesin-1 light chain-2 phosphorylation and binding of Smad2 cargo">2</a>]</li></ul><h4>Assays</h4><ul><li>Site-level causality: LMTK2 S883A and S890A (and phosphomimetic S883D/S890D as appropriate) in WT and S886C backgrounds to test whether these sites mediate the S886C phenotype (epistasis) [<a href="#ref-3" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">3</a>].</li><li>Kinase-level perturbation: TGFBR1 inhibitor (e.g., ALK5 inhibitor) and ACVR1/ACVR1B inhibition/knockdown to test whether receptor kinase activity is required for WT-site phosphorylation and whether S886C shifts this dependency (rescue/occlusion logic) [<a href="#ref-3" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">3</a>].</li><li>Phospho readout: targeted MS quantification of pS883 and pS890 (and attempted pS886 in WT only) across perturbations to validate directionality and kinase dependence [<a href="#ref-3" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">3</a>].</li><li>Downstream functional readouts: Smad2–KLC2 co-IP and imaging-based trafficking assays (subcellular localization/transport), plus migration/invasion assays to link molecular changes to disease-relevant phenotypes [<a href="#ref-1" class="ref-link" title="Unraveling the Function of Lemur Tyrosine Kinase 2 Network">1</a>, <a href="#ref-2" class="ref-link" title="Lemur tyrosine kinase-2 signalling regulates kinesin-1 light chain-2 phosphorylation and binding of Smad2 cargo">2</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for LMTK2 protein abundance/stability in WT vs S886C to ensure phospho-occupancy changes are not driven by expression differences (total LMTK2 immunoblot + MS) [<a href="#ref-1" class="ref-link" title="Unraveling the Function of Lemur Tyrosine Kinase 2 Network">1</a>].</li><li>Use kinase-dead or catalytically impaired LMTK2 (if available) as a control to distinguish tail-site effects from global LMTK2 catalytic effects in trafficking phenotypes [<a href="#ref-1" class="ref-link" title="Unraveling the Function of Lemur Tyrosine Kinase 2 Network">1</a>].</li><li>Include ligand-stimulated vs unstimulated conditions to test receptor-kinase coupling specifically (TGFβ/BMP stimulation time course) [<a href="#ref-2" class="ref-link" title="Lemur tyrosine kinase-2 signalling regulates kinesin-1 light chain-2 phosphorylation and binding of Smad2 cargo">2</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>Because the kinase_events represent predicted substrate-specificity losses rather than measured phosphorylation, targeted phosphoproteomics is required to establish whether pS883/pS890 decrease, increase, or redistribute across conditions, and whether receptor-kinase perturbations show the predicted epistasis pattern [<a href="#ref-3" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">3</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>The implicated kinases (TGFBR1/ACVR1/ACVR1B) are predicted substrate-recognition changes at LMTK2 tail motifs, not confirmed direct kinases of LMTK2 S883/S890, so biochemical validation is required [<a href="#ref-3" class="ref-link" title="EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes">3</a>].</li><li>The causal connection from altered LMTK2 tail phosphorylation to Smad2 transcriptional output vs trafficking is inferred from LMTK2–KLC2–Smad2 cargo literature and may reflect trafficking rather than canonical SMAD phosphorylation dynamics [<a href="#ref-2" class="ref-link" title="Lemur tyrosine kinase-2 signalling regulates kinesin-1 light chain-2 phosphorylation and binding of Smad2 cargo">2</a>].</li><li>Disease specificity to lung adenocarcinoma is a prioritization for testing rather than a mutation-specific clinical association, since no mutation-specific disease report was provided [<a href="#ref-4" class="ref-link" title="Lemur tyrosine kinase 2 (LMTK2) is a determinant of cell sensitivity to TRAIL">4</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>LMTK2</span><span class='chip'>SMAD2</span><span class='chip'>TGFBR1</span><span class='chip'>ACVR1B</span><span class='chip'>ACVR1</span><span class='chip'>CAMK2G</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;lung&#x27; and cell_type == &#x27;pulmonary alveolar type 2 cell&#x27; and disease == &#x27;lung adenocarcinoma&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;lung&#x27; and cell_type == &#x27;pulmonary alveolar type 2 cell&#x27; and disease == &#x27;normal&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>LMTK2</td><td>−0.243</td><td>−0.415</td><td>−103.7</td><td>6.14 &times; 10<sup>&minus;3</sup></td><td>2.88 &times; 10<sup>&minus;2</sup></td></tr><tr><td>SMAD2</td><td>−0.259</td><td>−0.388</td><td>−61.6</td><td>1.03 &times; 10<sup>&minus;2</sup></td><td>2.88 &times; 10<sup>&minus;2</sup></td></tr><tr><td>CAMK2G</td><td>−0.113</td><td>−0.239</td><td>−36.3</td><td>1.76 &times; 10<sup>&minus;2</sup></td><td>2.88 &times; 10<sup>&minus;2</sup></td></tr><tr><td>ACVR1</td><td>−0.068</td><td>−0.187</td><td>−30.9</td><td>2.06 &times; 10<sup>&minus;2</sup></td><td>2.88 &times; 10<sup>&minus;2</sup></td></tr><tr><td>ACVR1B</td><td>−0.064</td><td>−0.177</td><td>−26.5</td><td>2.40 &times; 10<sup>&minus;2</sup></td><td>2.88 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><div class='barrier'>Non-significant (p ≥ 0.05)</div><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>TGFBR1</td><td>−0.027</td><td>−0.092</td><td>−12.1</td><td>5.24 &times; 10<sup>&minus;2</sup></td><td>5.24 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><ul><li>Tissue=lung</li><li>Cell type=pulmonary alveolar type 2 (AT2) cells</li><li>Comparison=disease (lung adenocarcinoma) vs normal</li><li>Genes tested=LMTK2, SMAD2, TGFBR1, ACVR1B, ACVR1, CAMK2G</li></ul><h5>Mechanistic expectations</h5><ul><li>Hypothesis is PTM-specific (LMTK2 S886C rewires TGFβ/BMP receptor recognition at nearby sites S883/S890)</li><li>Predicts altered LMTK2–kinesin/Smad2 cargo handling and invasion in LUAD epithelial cells; no explicit mRNA up/down requirement</li></ul><h5>Observed results (logFC on ln(CPTT+1) scale; positive=higher in LUAD)</h5><ul><li>LMTK2 −0.243 (d=−0.415, q=0.0288)</li><li>SMAD2 −0.259 (d=−0.388, q=0.0288)</li><li>CAMK2G −0.113 (d=−0.239, q=0.0288)</li><li>ACVR1 −0.068 (d=−0.187, q=0.0288)</li><li>ACVR1B −0.064 (d=−0.177, q=0.0288)</li><li>TGFBR1 −0.027 (d=−0.092, q=0.052; not significant at 0.05)</li><li>Pattern: coordinated modest downregulation of LMTK2/SMAD2 and several receptor components in LUAD AT2 vs normal</li></ul><h5>Alignment assessment</h5><ul><li>Because the mechanism is post-translational, mRNA changes do not directly test kinase–substrate specificity rewiring</li><li>The coordinated downregulation does not provide positive evidence for a gain-of-function rewiring; nor does it robustly contradict the hypothesis absent a stated mRNA-direction expectation</li></ul><h5>Conclusion</h5><ul><li>VERDICT = UNINFORMATIVE</li><li>Single-cell data in LUAD AT2 show modest co-downregulation of the LMTK2–Smad/TGFβ module, but transcript levels alone cannot validate or refute a PTM-driven specificity-rewiring mechanism; confidence=medium (good context, PTM-centric hypothesis).</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC6361741/' target='_blank' rel='noopener'>Unraveling the Function of Lemur Tyrosine Kinase 2 Network</a></p><p class='muted'>Comprehensive review of LMTK2 structure, regulation, interactome, and roles in endocytic trafficking, NGF signaling, apoptosis, CFTR regulation, with disease links to cancer, infertility, and neurodegeneration.</p><p class='muted' style='margin-top:6px'>ID: <code>Cruz2019FrontPharm</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://www.nature.com/articles/onc2012481' target='_blank' rel='noopener'>Lemur tyrosine kinase-2 signalling regulates kinesin-1 light chain-2 phosphorylation and binding of Smad2 cargo</a></p><p class='muted'>Demonstrates that LMTK2 modulates PP1–GSK3β signaling to control KLC2 phosphorylation and Smad2 transport, linking LMTK2 to TGF-β signaling and cargo trafficking.</p><p class='muted' style='margin-top:6px'>ID: <code>Manser2012Oncogene</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/32008039/' target='_blank' rel='noopener'>EPSD: a well-annotated data resource of protein phosphorylation sites in eukaryotes</a></p><p class='muted'>Database paper describing EPSD, a curated resource of experimentally identified phosphorylation sites across eukaryotes.</p><p class='muted' style='margin-top:6px'>ID: <code>EPSD2020NAR</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/28040547/' target='_blank' rel='noopener'>Lemur tyrosine kinase 2 (LMTK2) is a determinant of cell sensitivity to TRAIL</a></p><p class='muted'>Reports that LMTK2 silencing sensitizes cells to TRAIL-induced apoptosis, implicating LMTK2 in apoptotic regulation.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID28040547</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

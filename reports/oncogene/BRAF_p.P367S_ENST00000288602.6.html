@@ -1,0 +1,144 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BRAF p.P367S</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>BRAF p.P367S</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>BRAF</td></tr><tr><td>Mutation (CDS)</td><td>c.1099C&gt;T</td></tr><tr><td>Mutation (AA)</td><td>p.P367S</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=resolved' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/resolved' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>BRAF p.P367S (ENST00000288602.6) resides in the N‑terminal regulatory segment adjacent to the autoinhibitory 14‑3‑3 binding site centered on Ser365, where 14‑3‑3 binding (to pSer365/pSer729) supports autoinhibition of full-length BRAF [<a href="#ref-3" class="ref-link" title="B‑Raf autoinhibition in the presence and absence of 14‑3‑3">3</a>, <a href="#ref-4" class="ref-link" title="Cryo‑EM structure of a dimeric B‑Raf:14‑3‑3 complex reveals autoinhibition and activation mechanisms">4</a>]. This variant has been reported in melanoma and is classified as likely oncogenic in OncoKB; MEK inhibitors are listed for MAPK‑altered Erdheim–Chester disease including BRAFP367S [<a href="#ref-6" class="ref-link" title="Somatic BRAF P367S | OncoKB">6</a>, <a href="#ref-7" class="ref-link" title="Somatic BRAF P367S in Erdheim‑Chester Disease | OncoKB">7</a>]. Curated phosphorylation resources annotate nearby phosphosites in this region (S363–S365; T373), underscoring local regulatory phosphorylation potential [<a href="#ref-8" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites Across Eukaryotic Species">8</a>, <a href="#ref-9" class="ref-link" title="EPSD: Eukaryotic Phosphorylation Sites Database (resource)">9</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>BRAF P367S creates a new AMPK/MARK/SIK-targetable phosphosite that functionally interferes with the nearby pS365–14-3-3 autoinhibitory module, promoting MAPK-pathway signaling in melanoma and Erdheim–Chester disease .</h3><p>BRAF P367S occurs adjacent to the inhibitory 14-3-3 binding phosphosite Ser365, a site whose phosphorylation with Ser729 stabilizes autoinhibited full-length BRAF [<a href="#ref-3" class="ref-link" title="B‑Raf autoinhibition in the presence and absence of 14‑3‑3">3</a>, <a href="#ref-4" class="ref-link" title="Cryo‑EM structure of a dimeric B‑Raf:14‑3‑3 complex reveals autoinhibition and activation mechanisms">4</a>]. The mutation is predicted to (i) increase kinase-substrate specificity at Ser365 (center_pos=365) for MASTL and PKC isoforms (PRKCB/PRKCH) (gain events), and (ii) create a new phospho-acceptor at Ser367 (center_pos=367) with strong predicted specificity gains for AMPK (PRKAA1/PRKAA2) and AMPK-family kinases (SIK1/2/3, MARK1-4) [<a href="#ref-6" class="ref-link" title="Somatic BRAF P367S | OncoKB">6</a>]. A testable mechanistic model is that phosphorylation in this local 363–367 cluster—potentially redistributed toward the new Ser367 site and/or altered at Ser365—changes the stability or geometry of the pSer365-dependent 14-3-3 autoinhibitory clamp, shifting BRAF toward a more signaling-competent state and increasing downstream MEK/ERK output in BRAFP367S tumors [<a href="#ref-2" class="ref-link" title="Targeting RAS–RAF–MEK–ERK signaling pathway in human cancer">2</a>, <a href="#ref-3" class="ref-link" title="B‑Raf autoinhibition in the presence and absence of 14‑3‑3">3</a>, <a href="#ref-5" class="ref-link" title="Role of serine 365 in BRAF V600E sensitivity to RAF inhibition">5</a>].</p><h4>Disease context</h4><ul><li>Melanoma (reported BRAFP367S; MAPK pathway oncogenic context) [<a href="#ref-2" class="ref-link" title="Targeting RAS–RAF–MEK–ERK signaling pathway in human cancer">2</a>, <a href="#ref-6" class="ref-link" title="Somatic BRAF P367S | OncoKB">6</a>]</li><li>Erdheim–Chester disease (clinical actionability via MEK inhibitors for MAPK-altered disease including BRAFP367S) [<a href="#ref-7" class="ref-link" title="Somatic BRAF P367S in Erdheim‑Chester Disease | OncoKB">7</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>365</strong></h4><p class='muted'>Known phosphosite at position 365 in the EPSD database</p><p class='muted'>Position: <strong>365</strong></p><figure class="card">  <figcaption><strong>365</strong></figcaption>  <pre class="codeblock">
+Positions:  358                                          367                      372  
+Wildtype:   G    Q    R    D    R    S    S    S    A    <span class="mut">P</span>    N    V    H    I    N    
+Mutant:     G    Q    R    D    R    S    S    S    A    <span class="mut">S</span>    N    V    H    I    N    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>MASTL</td><td>25.56%</td><td>68.52%</td><td>+42.96%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>PRKCB</td><td>33.28%</td><td>60.62%</td><td>+27.35%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>PRKCH</td><td>38.90%</td><td>65.77%</td><td>+26.88%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><div class='card' style='margin:10px 0'><h4><strong>367</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 367 (S)</p><p class='muted'>Position: <strong>367</strong></p><figure class="card">  <figcaption><strong>367</strong></figcaption>  <pre class="codeblock">
+Positions:  360                                367                                374  
+Wildtype:   R    D    R    S    S    S    A    <span class="mut">P</span>    N    V    H    I    N    T    I    
+Mutant:     R    D    R    S    S    S    A    <span class="mut">S</span>    N    V    H    I    N    T    I    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>SIK2</td><td>0.00%</td><td>82.17%</td><td>+82.17%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>PRKAA2</td><td>0.00%</td><td>81.10%</td><td>+81.10%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>PRKAA1</td><td>0.00%</td><td>80.34%</td><td>+80.34%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>MARK2</td><td>0.00%</td><td>78.09%</td><td>+78.09%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (or custom PRM) detects a BRAFP367S-specific phosphopeptide at Ser367 (center_pos=367) that is absent in BRAF-WT, establishing whether the new site is used in cells/tumors [<a href="#ref-6" class="ref-link" title="Somatic BRAF P367S | OncoKB">6</a>].</li><li>Quantitative measurement of pSer365 (center_pos=365) and BRAF:14-3-3 association shows an altered relationship in BRAFP367S versus WT (directionality to be determined experimentally), consistent with a perturbed pS365-dependent autoinhibitory clamp [<a href="#ref-3" class="ref-link" title="B‑Raf autoinhibition in the presence and absence of 14‑3‑3">3</a>, <a href="#ref-4" class="ref-link" title="Cryo‑EM structure of a dimeric B‑Raf:14‑3‑3 complex reveals autoinhibition and activation mechanisms">4</a>].</li><li>Mechanism-discriminating dependency shift: acute AMPK-family inhibition/knockdown (PRKAA1/2 or SIK/MARK) preferentially reduces BRAFP367S-driven MEK/ERK pathway output (pMEK/pERK) compared with WT BRAF, implicating the S367 gain-of-site module rather than generic BRAF activation [<a href="#ref-2" class="ref-link" title="Targeting RAS–RAF–MEK–ERK signaling pathway in human cancer">2</a>, <a href="#ref-6" class="ref-link" title="Somatic BRAF P367S | OncoKB">6</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Isogenic melanoma cell line engineered to express BRAF WT vs BRAF P367S at the endogenous locus (CRISPR knock-in) [<a href="#ref-6" class="ref-link" title="Somatic BRAF P367S | OncoKB">6</a>].</li><li>MAPK-altered histiocytic neoplasm model (or ECD-relevant MAPK-driven myeloid model) with ectopic WT vs P367S BRAF for pathway readouts [<a href="#ref-2" class="ref-link" title="Targeting RAS–RAF–MEK–ERK signaling pathway in human cancer">2</a>, <a href="#ref-7" class="ref-link" title="Somatic BRAF P367S in Erdheim‑Chester Disease | OncoKB">7</a>].</li></ul><h4>Assays</h4><ul><li>Phosphosite validation: targeted MS for pS367 and pS365; if feasible, generate a phospho-specific antibody to pS367 for immunoblot/ELISA readouts [<a href="#ref-3" class="ref-link" title="B‑Raf autoinhibition in the presence and absence of 14‑3‑3">3</a>, <a href="#ref-8" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites Across Eukaryotic Species">8</a>].</li><li>BRAF:14-3-3 binding and complex integrity: co-immunoprecipitation of BRAF with 14-3-3 under basal and stimulated conditions, coupled to pMEK/pERK immunoblotting [<a href="#ref-3" class="ref-link" title="B‑Raf autoinhibition in the presence and absence of 14‑3‑3">3</a>, <a href="#ref-4" class="ref-link" title="Cryo‑EM structure of a dimeric B‑Raf:14‑3‑3 complex reveals autoinhibition and activation mechanisms">4</a>].</li><li>Causality via site perturbation: introduce S367A (phospho-null) and S367D/E (phosphomimetic) in the P367S background, and S365A as a comparator to benchmark disruption of the known 14-3-3 clamp [<a href="#ref-3" class="ref-link" title="B‑Raf autoinhibition in the presence and absence of 14‑3‑3">3</a>, <a href="#ref-5" class="ref-link" title="Role of serine 365 in BRAF V600E sensitivity to RAF inhibition">5</a>].</li><li>Kinase perturbation: inhibit/knock down PRKAA1/2 and/or SIK/MARK kinases and test whether this selectively impacts pS367 (if present), 14-3-3 binding, and downstream pMEK/pERK [<a href="#ref-2" class="ref-link" title="Targeting RAS–RAF–MEK–ERK signaling pathway in human cancer">2</a>].</li><li>Epistasis/rescue: if AMPK-family perturbation reduces BRAFP367S phenotypes, test rescue by expressing a phosphomimetic S367D/E construct (predicted to bypass kinase requirement) and assess whether it restores 14-3-3 disruption and pERK output [<a href="#ref-2" class="ref-link" title="Targeting RAS–RAF–MEK–ERK signaling pathway in human cancer">2</a>, <a href="#ref-3" class="ref-link" title="B‑Raf autoinhibition in the presence and absence of 14‑3‑3">3</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for total BRAF expression and dimerization state when comparing WT vs P367S constructs to avoid confounding by altered protein abundance/complex assembly [<a href="#ref-4" class="ref-link" title="Cryo‑EM structure of a dimeric B‑Raf:14‑3‑3 complex reveals autoinhibition and activation mechanisms">4</a>].</li><li>Include a known S365 clamp-disrupting condition (e.g., S365A comparator) to ensure assay sensitivity to changes in 14-3-3 autoinhibition [<a href="#ref-5" class="ref-link" title="Role of serine 365 in BRAF V600E sensitivity to RAF inhibition">5</a>].</li><li>Because kinase-events are specificity predictions, directly measure phosphorylation occupancy at S365 and S367 before inferring functional directionality [<a href="#ref-3" class="ref-link" title="B‑Raf autoinhibition in the presence and absence of 14‑3‑3">3</a>, <a href="#ref-8" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites Across Eukaryotic Species">8</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>pS365 reagents and 14-3-3 binding assays are established for BRAF autoinhibition studies, while pS367 will likely require targeted MS due to novelty of the site [<a href="#ref-3" class="ref-link" title="B‑Raf autoinhibition in the presence and absence of 14‑3‑3">3</a>, <a href="#ref-8" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites Across Eukaryotic Species">8</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>Kinase-events indicate predicted specificity rewiring and do not establish whether S365 or S367 are phosphorylated in vivo or in what direction; site occupancy must be measured directly [<a href="#ref-8" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites Across Eukaryotic Species">8</a>].</li><li>The causal link between the new S367 site and altered 14-3-3 clamp stability is inferred from proximity to the pS365 module and requires direct structural/biochemical confirmation (binding and conformational assays) [<a href="#ref-3" class="ref-link" title="B‑Raf autoinhibition in the presence and absence of 14‑3‑3">3</a>, <a href="#ref-4" class="ref-link" title="Cryo‑EM structure of a dimeric B‑Raf:14‑3‑3 complex reveals autoinhibition and activation mechanisms">4</a>].</li><li>The named kinases (e.g., AMPK/MARK/SIK/PKC/MASTL) are predictions for motif preference; the true upstream kinase(s) may differ and should be mapped empirically (kinase perturbation + MS) [<a href="#ref-8" class="ref-link" title="EPSD 2.0: An Updated Database of Protein Phosphorylation Sites Across Eukaryotic Species">8</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>BRAF</span><span class='chip'>MASTL</span><span class='chip'>PRKCB</span><span class='chip'>PRKCH</span><span class='chip'>PRKAA1</span><span class='chip'>PRKAA2</span><span class='chip'>MARK2</span><span class='chip'>SIK2</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;skin of body&#x27; and disease == &#x27;melanoma&#x27; and cell_type == &#x27;malignant cell&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;skin of body&#x27; and disease == &#x27;normal&#x27; and cell_type in [&#x27;melanocyte&#x27;,&#x27;melanocyte of skin&#x27;]</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>BRAF</td><td>+0.152</td><td>0.397</td><td>28.9</td><td>2.20 &times; 10<sup>&minus;2</sup></td><td>1.07 &times; 10<sup>&minus;1</sup></td></tr><tr><td>PRKAA1</td><td>+0.082</td><td>0.251</td><td>18.3</td><td>3.48 &times; 10<sup>&minus;2</sup></td><td>1.07 &times; 10<sup>&minus;1</sup></td></tr><tr><td>PRKCH</td><td>−0.048</td><td>−0.206</td><td>−14.6</td><td>4.35 &times; 10<sup>&minus;2</sup></td><td>1.07 &times; 10<sup>&minus;1</sup></td></tr></tbody></table></div><div class='barrier'>Non-significant (p ≥ 0.05)</div><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>PRKAA2</td><td>+0.015</td><td>0.159</td><td>11.9</td><td>5.34 &times; 10<sup>&minus;2</sup></td><td>1.07 &times; 10<sup>&minus;1</sup></td></tr><tr><td>MARK2</td><td>+0.018</td><td>0.065</td><td>4.7</td><td>1.34 &times; 10<sup>&minus;1</sup></td><td>2.14 &times; 10<sup>&minus;1</sup></td></tr><tr><td>MASTL</td><td>+0.011</td><td>0.052</td><td>3.8</td><td>1.65 &times; 10<sup>&minus;1</sup></td><td>2.20 &times; 10<sup>&minus;1</sup></td></tr><tr><td>PRKCB</td><td>−0.003</td><td>−0.035</td><td>−2.5</td><td>2.45 &times; 10<sup>&minus;1</sup></td><td>2.79 &times; 10<sup>&minus;1</sup></td></tr><tr><td>SIK2</td><td>−0.002</td><td>−0.005</td><td>−0.4</td><td>7.70 &times; 10<sup>&minus;1</sup></td><td>7.70 &times; 10<sup>&minus;1</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><ul><li>Tissue=skin</li><li>Comparison=melanoma malignant cells vs normal melanocytes</li><li>Genes tested=BRAF, MASTL, PRKCB, PRKCH, PRKAA1, PRKAA2, MARK2, SIK2</li><li>Primary data only</li></ul><h5>Mechanistic expectations</h5><ul><li>BRAFP367S alters local phosphorylation near Ser365/Ser367 to destabilize 14-3-3 autoinhibition, increasing MAPK signaling</li><li>If any mRNA-level correlate exists, one might see higher BRAF and/or AMPK-family components in melanoma cells; however the mechanism is post-translational and does not require mRNA changes</li></ul><h5>Observed results</h5><ul><li>BRAF ↑ (logFC +0.152, d 0.397, q 0.107)</li><li>PRKAA1 ↑ (logFC +0.082, d 0.251, q 0.107)</li><li>PRKAA2 slight ↑ (logFC +0.015, d 0.159, q 0.107)</li><li>PRKCH ↓ (logFC -0.048, d -0.206, q 0.107)</li><li>MARK2/MASTL small ↑ (q &gt; 0.16)</li><li>PRKCB, SIK2 ~ no change</li><li>All q-values &gt; 0.10; no coordinated strong shifts across predicted kinases</li></ul><h5>Alignment assessment</h5><ul><li>Directionally, BRAF and AMPK catalytic subunits trend higher, but signals are modest and not FDR-robust</li><li>PRKCH trends lower (opposite to any naive “higher mRNA” expectation), underscoring that transcript levels are poor proxies for kinase activity/specificity</li><li>Data aggregate all melanoma genotypes; no BRAFP367S-specific labeling; PTM-centric mechanism unlikely to manifest at mRNA</li><li>Net: expression patterns neither robustly support nor contradict the proposed PTM-driven mechanism</li></ul><h5>Conclusion</h5><ul><li>VERDICT = UNINFORMATIVE</li><li>Rationale: small, non-significant changes; no coherent multi-gene pattern; mechanism is post-translational and genotype-specific while data pool mixed melanomas</li><li>Confidence: low</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://www.cell.com/cancer-cell/fulltext/S1535-6108(14)00299-2' target='_blank' rel='noopener'>Structure of the BRAF-MEK Complex Reveals a Kinase Activity Regulatory Mechanism</a></p><p class='muted'>Review/structural study detailing BRAF–MEK complex and implications for MAPK pathway regulation and oncogenic signaling.</p><p class='muted' style='margin-top:6px'>ID: <code>Haling2014CancerCell</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC10066287/' target='_blank' rel='noopener'>Targeting RAS–RAF–MEK–ERK signaling pathway in human cancer</a></p><p class='muted'>Comprehensive review of MAPK pathway biology, oncogenic alterations (including BRAF), and targeted therapies.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC10066287</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC9907365/' target='_blank' rel='noopener'>B‑Raf autoinhibition in the presence and absence of 14‑3‑3</a></p><p class='muted'>Mechanistic study showing that 14‑3‑3 binds pSer365 and pSer729 to stabilize autoinhibited BRAF; structural/biochemical insights.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC9907365</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://europepmc.org/article/pmc/pmc7007921' target='_blank' rel='noopener'>Cryo‑EM structure of a dimeric B‑Raf:14‑3‑3 complex reveals autoinhibition and activation mechanisms</a></p><p class='muted'>Cryo‑EM structural work on BRAF:14‑3‑3 complexes describing autoinhibited vs active conformations and role of pSer365/pSer729.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC7007921</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC8285005/' target='_blank' rel='noopener'>Role of serine 365 in BRAF V600E sensitivity to RAF inhibition</a></p><p class='muted'>Functional study indicating that loss of the S365 14‑3‑3 site enhances downstream signaling and alters RAF inhibitor response in BRAF V600E models.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC8285005</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://www.oncokb.org/gene/BRAF/P367S' target='_blank' rel='noopener'>Somatic BRAF P367S | OncoKB</a></p><p class='muted'>OncoKB entry summarizing BRAF P367S as likely oncogenic with reports in melanoma and functional activation data references.</p><p class='muted' style='margin-top:6px'>ID: <code>OncoKB_BRAFP367S</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://www.oncokb.org/gene/BRAF/somatic/P367S/Erdheim-Chester%20Disease' target='_blank' rel='noopener'>Somatic BRAF P367S in Erdheim‑Chester Disease | OncoKB</a></p><p class='muted'>OncoKB clinical implications page indicating MEK inhibitors for MAPK‑altered ECD including BRAFP367S.</p><p class='muted' style='margin-top:6px'>ID: <code>OncoKB_BRAFP367S_ECD</code></p></article><article class='card' id='ref-8'><p><strong>[8]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/40581078/' target='_blank' rel='noopener'>EPSD 2.0: An Updated Database of Protein Phosphorylation Sites Across Eukaryotic Species</a></p><p class='muted'>Database article describing EPSD 2.0, aggregating experimentally supported eukaryotic phosphorylation sites.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID40581078</code></p></article><article class='card' id='ref-9'><p><strong>[9]</strong> <a href='https://epsd.biocuckoo.cn/' target='_blank' rel='noopener'>EPSD: Eukaryotic Phosphorylation Sites Database (resource)</a></p><p class='muted'>Resource portal for downloading and querying experimentally supported phosphorylation sites across eukaryotes.</p><p class='muted' style='margin-top:6px'>ID: <code>EPSD_Website</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PIK3CA p.N345Y</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>PIK3CA p.N345Y</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>PIK3CA</td></tr><tr><td>Mutation (CDS)</td><td>c.1033A&gt;T</td></tr><tr><td>Mutation (AA)</td><td>p.N345Y</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure (AlphaFold DB / Mol*)</strong></figcaption><iframe class='molstar-frame' src='https://molstar.org/viewer/?afdb=P42336' allow='webgl; fullscreen' allowfullscreen loading='lazy' referrerpolicy='no-referrer' style='border: none;'></iframe><p class='muted' style='margin-top:8px'>If the structure doesn't load, <a href='https://alphafold.ebi.ac.uk/entry/P42336' target='_blank' rel='noopener'>view it here</a>.</p></figure><div class='card'><p>PIK3CA p.N345Y resides in the C2 domain and is annotated as an oncogenic/activating somatic mutation in multiple tumor types in knowledgebases and functional studies of C2-domain alterations that enhance PI3K/AKT signaling [<a href="#ref-4" class="ref-link" title="Somatic PIK3CA N345Y | OncoKB">4</a>, <a href="#ref-5" class="ref-link" title="PIK3CA C2 Domain Deletions Hyperactivate Phosphoinositide 3-Kinase">5</a>, <a href="#ref-6" class="ref-link" title="Functional characterization of PI3K C2 domain mutations detected in cancer">6</a>]. Within the analyzed 29-mer surrounding residue 345, our PTM window analysis detected a gain of a central tyrosine phospho-acceptor at Y345 that is solvent-accessible; this enabled kinase-specificity scoring in Y-kinase mode. This regional context is consistent with the broader role of PIK3CA in PI3K/AKT pathway activation in cancer [<a href="#ref-1" class="ref-link" title="PIK3CA mutations in human solid tumors">1</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>PIK3CA N345Y creates a novel Y345 site that rewires RTK/non-receptor TK docking to PI3Kα, amplifying growth-factor→PI3K/AKT coupling in cancer</h3><p>PIK3CA N345Y introduces a new solvent-accessible phospho-acceptor tyrosine at center_pos Y345 (C2 domain) that is predicted to gain kinase-substrate specificity for EGFR, FGFR1, PDGFRA, and JAK2 (gain-direction events), creating an RTK/non-receptor TK–addressable site on p110α [<a href="#ref-4" class="ref-link" title="Somatic PIK3CA N345Y | OncoKB">4</a>]. This specificity rewiring is hypothesized to increase growth-factor-driven coupling of upstream tyrosine kinase signaling into PI3Kα activation by enabling stimulus-dependent phosphorylation of Y345 and/or stable recruitment of activated kinases to PI3Kα, thereby potentiating PI3K/AKT pathway output and oncogenic phenotypes driven by C2-domain activating mutations [<a href="#ref-1" class="ref-link" title="PIK3CA mutations in human solid tumors">1</a>, <a href="#ref-2" class="ref-link" title="The p110α isoform of PI3K is essential for proper growth factor signaling">2</a>, <a href="#ref-5" class="ref-link" title="PIK3CA C2 Domain Deletions Hyperactivate Phosphoinositide 3-Kinase">5</a>, <a href="#ref-6" class="ref-link" title="Functional characterization of PI3K C2 domain mutations detected in cancer">6</a>]. The key testable prediction is not baseline phosphorylation per se, but a mutation-dependent, ligand/RTK-dependent increase in detectable pY at Y345 and/or increased physical association of PI3Kα with the implicated kinases, accompanying enhanced AKT pathway signaling compared with WT under matched stimulation [<a href="#ref-1" class="ref-link" title="PIK3CA mutations in human solid tumors">1</a>, <a href="#ref-2" class="ref-link" title="The p110α isoform of PI3K is essential for proper growth factor signaling">2</a>, <a href="#ref-6" class="ref-link" title="Functional characterization of PI3K C2 domain mutations detected in cancer">6</a>].</p><h4>Disease context</h4><ul><li>PIK3CA-mutant solid tumors (pan-cancer) [<a href="#ref-1" class="ref-link" title="PIK3CA mutations in human solid tumors">1</a>, <a href="#ref-4" class="ref-link" title="Somatic PIK3CA N345Y | OncoKB">4</a>]</li><li>Breast cancer / invasive ductal carcinoma (as a common PIK3CA-altered context and alpelisib-relevant setting) [<a href="#ref-1" class="ref-link" title="PIK3CA mutations in human solid tumors">1</a>, <a href="#ref-3" class="ref-link" title="Therapeutic Benefit of Selective Inhibition of p110α PI3-Kinase in PIK3CA-Altered Malignancies">3</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>345</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 345 (Y)</p><p class='muted'>Position: <strong>345</strong></p><figure class="card">  <figcaption><strong>345</strong></figcaption>  <pre class="codeblock">
+Positions:  338                                345                                352  
+Wildtype:   I    L    C    A    T    Y    V    <span class="mut">N</span>    V    N    I    R    D    I    D    
+Mutant:     I    L    C    A    T    Y    V    <span class="mut">Y</span>    V    N    I    R    D    I    D    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>PDGFRA</td><td>0.00%</td><td>96.89%</td><td>+96.89%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>JAK2</td><td>0.00%</td><td>95.16%</td><td>+95.16%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>FGFR1</td><td>0.00%</td><td>94.86%</td><td>+94.86%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>EGFR</td><td>0.00%</td><td>90.57%</td><td>+90.57%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Site-level phospho readout: upon ligand stimulation of an implicated upstream kinase (e.g., EGF/FGF/PDGF or cytokine/JAK activation), PIK3CA N345Y cells show a detectable pY signal at Y345 by targeted phosphoproteomics (PRM/SRM for the Y345-containing peptide) or IP–anti-pTyr followed by MS; the direction and magnitude (increase vs none) is an explicit measurement to validate, not assumed [<a href="#ref-4" class="ref-link" title="Somatic PIK3CA N345Y | OncoKB">4</a>].</li><li>Mechanism-discriminating dependency: N345Y-driven AKT pathway output (e.g., pAKT T308/S473) becomes more sensitive to inhibition/knockdown of the predicted upstream kinases (EGFR/FGFR/PDGFRA or JAK2) compared with WT PIK3CA under matched stimulation, consistent with rewired kinase engagement at Y345 [<a href="#ref-1" class="ref-link" title="PIK3CA mutations in human solid tumors">1</a>, <a href="#ref-2" class="ref-link" title="The p110α isoform of PI3K is essential for proper growth factor signaling">2</a>].</li><li>Protein-interaction readout: co-immunoprecipitation or proximity labeling shows increased association of p110α(N345Y) with one or more implicated kinases after stimulation compared with WT p110α, consistent with creation of a new kinase-addressable interface at the C2 domain [<a href="#ref-2" class="ref-link" title="The p110α isoform of PI3K is essential for proper growth factor signaling">2</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Isogenic engineered epithelial cell line expressing WT vs PIK3CA N345Y from the same locus (CRISPR knock-in) to control for expression differences [<a href="#ref-1" class="ref-link" title="PIK3CA mutations in human solid tumors">1</a>].</li><li>PIK3CA-altered breast cancer cell line model complemented with WT vs N345Y constructs at matched expression for rescue experiments [<a href="#ref-1" class="ref-link" title="PIK3CA mutations in human solid tumors">1</a>, <a href="#ref-3" class="ref-link" title="Therapeutic Benefit of Selective Inhibition of p110α PI3-Kinase in PIK3CA-Altered Malignancies">3</a>].</li></ul><h4>Assays</h4><ul><li>Causal site perturbation: generate N345Y+Y345F (removes phospho-acceptor) and optionally N345Y+Y345E/Y345D as phosphomimetic proxies (noting tyrosine phosphomimetics are imperfect) and measure AKT pathway markers and growth-factor responsiveness [<a href="#ref-1" class="ref-link" title="PIK3CA mutations in human solid tumors">1</a>, <a href="#ref-6" class="ref-link" title="Functional characterization of PI3K C2 domain mutations detected in cancer">6</a>].</li><li>Kinase perturbation: treat with selective inhibitors (e.g., EGFR/FGFR/PDGFR inhibitors and a JAK2 inhibitor) or CRISPRi/siRNA against the implicated kinase(s), then quantify pAKT/pS6 outputs and oncogenic phenotypes (proliferation, anchorage-independent growth) [<a href="#ref-1" class="ref-link" title="PIK3CA mutations in human solid tumors">1</a>, <a href="#ref-2" class="ref-link" title="The p110α isoform of PI3K is essential for proper growth factor signaling">2</a>].</li><li>Epistasis/rescue logic: if N345Y phenotypes depend on Y345 phosphorylation, then (i) Y345F should abrogate the increased sensitivity to upstream kinase perturbation, and (ii) reintroducing a phospho-competent N345Y (but not Y345F) should restore the kinase-dependent gain in AKT signaling under stimulation [<a href="#ref-4" class="ref-link" title="Somatic PIK3CA N345Y | OncoKB">4</a>, <a href="#ref-6" class="ref-link" title="Functional characterization of PI3K C2 domain mutations detected in cancer">6</a>].</li><li>Phospho readout: targeted MS for the Y345 peptide (and/or anti-pTyr enrichment followed by MS) in WT vs N345Y vs N345Y+Y345F under ±ligand and ±kinase inhibitor conditions to directly link kinase activity to Y345 phosphorylation state [<a href="#ref-4" class="ref-link" title="Somatic PIK3CA N345Y | OncoKB">4</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for overall PI3K pathway activation intrinsic to N345Y (C2-domain activation) by comparing baseline vs ligand-stimulated conditions and including PI3Kα inhibition (alpelisib) as a pathway-on-target control [<a href="#ref-3" class="ref-link" title="Therapeutic Benefit of Selective Inhibition of p110α PI3-Kinase in PIK3CA-Altered Malignancies">3</a>, <a href="#ref-6" class="ref-link" title="Functional characterization of PI3K C2 domain mutations detected in cancer">6</a>].</li><li>Ensure equal p110α protein abundance across constructs/lines to avoid conflating rewired specificity with expression level effects [<a href="#ref-6" class="ref-link" title="Functional characterization of PI3K C2 domain mutations detected in cancer">6</a>].</li><li>Include an unrelated RTK inhibitor as a negative control to show specificity of the dependency shift [<a href="#ref-2" class="ref-link" title="The p110α isoform of PI3K is essential for proper growth factor signaling">2</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>A key practical risk is availability of a site-specific anti-pY345 antibody; targeted phosphoproteomics after pTyr enrichment provides a robust alternative to directly test Y345 phosphorylation under controlled kinase activation/inhibition [<a href="#ref-4" class="ref-link" title="Somatic PIK3CA N345Y | OncoKB">4</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>Kinase-events are predicted specificity changes at Y345 and do not guarantee phosphorylation occurs in vivo; direct phospho-site measurement is required to establish directionality and stimulus dependence [<a href="#ref-4" class="ref-link" title="Somatic PIK3CA N345Y | OncoKB">4</a>].</li><li>The mechanism assumes Y345 phosphorylation/kinase engagement adds functional gain beyond known intrinsic activation of C2-domain mutants; Y345F epistasis is essential to show added causal contribution [<a href="#ref-5" class="ref-link" title="PIK3CA C2 Domain Deletions Hyperactivate Phosphoinositide 3-Kinase">5</a>, <a href="#ref-6" class="ref-link" title="Functional characterization of PI3K C2 domain mutations detected in cancer">6</a>].</li><li>External literature directly documenting phosphorylation of PIK3CA at Y345 specifically is not provided here; this is intentionally positioned as a novel, testable consequence of the mutation-created site [<a href="#ref-4" class="ref-link" title="Somatic PIK3CA N345Y | OncoKB">4</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><div class='chips'><span class='chip'>PIK3CA</span><span class='chip'>EGFR</span><span class='chip'>FGFR1</span><span class='chip'>PDGFRA</span><span class='chip'>JAK2</span></div><details class='details' open><summary>Group definitions</summary><div><div style='margin-bottom:12px'><strong>Group 1</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;lung&#x27; and cell_type in [&#x27;epithelial cell of lung&#x27;, &#x27;pulmonary alveolar type 2 cell&#x27;, &#x27;club cell&#x27;, &#x27;respiratory basal cell&#x27;] and disease == &#x27;lung adenocarcinoma&#x27;</li></ul></div><div style='margin-bottom:12px'><strong>Group 2</strong><ul style='margin-top:4px;margin-left:20px;list-style:none'><li style='font-family:monospace'><strong>tissue_general:</strong> &#x27;lung&#x27; and cell_type in [&#x27;epithelial cell of lung&#x27;, &#x27;pulmonary alveolar type 2 cell&#x27;, &#x27;club cell&#x27;, &#x27;respiratory basal cell&#x27;] and disease == &#x27;normal&#x27;</li></ul></div></div></details><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>EGFR</td><td>−0.290</td><td>−0.373</td><td>−89.2</td><td>7.13 &times; 10<sup>&minus;3</sup></td><td>1.89 &times; 10<sup>&minus;2</sup></td></tr><tr><td>JAK2</td><td>−0.073</td><td>−0.224</td><td>−71.7</td><td>8.88 &times; 10<sup>&minus;3</sup></td><td>1.89 &times; 10<sup>&minus;2</sup></td></tr><tr><td>FGFR1</td><td>−0.089</td><td>−0.216</td><td>−49.1</td><td>1.30 &times; 10<sup>&minus;2</sup></td><td>1.89 &times; 10<sup>&minus;2</sup></td></tr><tr><td>PIK3CA</td><td>−0.074</td><td>−0.192</td><td>−42.0</td><td>1.52 &times; 10<sup>&minus;2</sup></td><td>1.89 &times; 10<sup>&minus;2</sup></td></tr></tbody></table></div><div class='barrier'>Non-significant (p ≥ 0.05)</div><div class="tablewrap"><table class="table"><thead><tr><th>gene</th><th>log_fold_change</th><th>effect_size</th><th>t_stat</th><th>p_value</th><th>q_value</th></tr></thead><tbody><tr><td>PDGFRA</td><td>−0.001</td><td>−0.019</td><td>−3.7</td><td>1.67 &times; 10<sup>&minus;1</sup></td><td>1.67 &times; 10<sup>&minus;1</sup></td></tr></tbody></table></div><details class='details' open><summary>Interpretation</summary><h5>Context</h5><ul><li>Human lung adenocarcinoma vs normal, restricting to epithelial subsets present in both (epithelial cell of lung, AT2, club, basal); primary data only</li></ul><h5>Mechanistic expectations</h5><ul><li>PIK3CA N345Y is a PTM/docking gain-of-specificity (EGFR, FGFR1, PDGFRA, JAK2) predicted to amplify growth factor→PI3K/AKT coupling; no explicit mRNA-direction requirement</li><li>Supportive transcript patterns would be maintained/heightened co-expression of PIK3CA with these RTKs in tumor epithelium; strong coordinated loss could reduce docking opportunities</li></ul><h5>Observed results (ln(CPTT+1), disease−normal)</h5><ul><li>EGFR −0.290 (d=−0.373, q=0.019)</li><li>FGFR1 −0.089 (d=−0.216, q=0.019)</li><li>JAK2 −0.073 (d=−0.224, q=0.019)</li><li>PIK3CA −0.074 (d=−0.192, q=0.019)</li><li>PDGFRA ~0 (q=0.167)</li><li>Non-trivial, significant decreases for EGFR/FGFR1/JAK2/PIK3CA</li></ul><h5>Alignment assessment</h5><ul><li>Because the hypothesis is PTM/docking-centric, mRNA decreases do not directly refute the mechanism; proteins could remain sufficient for rewired docking</li><li>However, coordinated downregulation of several proposed docking partners and PIK3CA in tumor-associated epithelium suggests reduced transcript-level availability compared to normal, offering no positive support for enhanced coupling at the transcript level</li><li>Lack of absolute expression measures prevents concluding protein scarcity; malignant-cell–specific comparison was not feasible with normal controls</li></ul><h5>Conclusion</h5><ul><li>VERDICT = UNINFORMATIVE</li><li>Data do not provide clear support for the proposed docking gain; observed mRNA decreases lean against increased receptor availability but cannot adjudicate a PTM-driven, mutation-specific mechanism (confidence: low).</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC3781181/' target='_blank' rel='noopener'>PIK3CA mutations in human solid tumors</a></p><p class='muted'>Review summarizing PIK3CA mutations across cancers, their effects on PI3K/AKT signaling, oncogenicity, and therapeutic implications.</p><p class='muted' style='margin-top:6px'>ID: <code>PMC3781181</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://www.pnas.org/doi/10.1073/pnas.0607899103' target='_blank' rel='noopener'>The p110α isoform of PI3K is essential for proper growth factor signaling</a></p><p class='muted'>Demonstrates essential roles of p110α in growth factor receptor signaling, underpinning PI3K→AKT pathway biology.</p><p class='muted' style='margin-top:6px'>ID: <code>Zhao2006PNAS</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://aacrjournals.org/clincancerres/article/22/23/5805/122860/Therapeutic-Benefit-of-Selective-Inhibition-of' target='_blank' rel='noopener'>Therapeutic Benefit of Selective Inhibition of p110α PI3-Kinase in PIK3CA-Altered Malignancies</a></p><p class='muted'>Clinical study demonstrating activity of the PI3Kα inhibitor alpelisib in PIK3CA-altered cancers.</p><p class='muted' style='margin-top:6px'>ID: <code>Juric2016CCR</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://www.oncokb.org/gene/PIK3CA/N345Y' target='_blank' rel='noopener'>Somatic PIK3CA N345Y | OncoKB</a></p><p class='muted'>Knowledgebase entry annotating PIK3CA N345Y as an oncogenic/activating somatic mutation with associated tumor types and therapeutic implications.</p><p class='muted' style='margin-top:6px'>ID: <code>OncoKBN345Y</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC5856622/' target='_blank' rel='noopener'>PIK3CA C2 Domain Deletions Hyperactivate Phosphoinositide 3-Kinase</a></p><p class='muted'>Reports that C2-domain deletions in PIK3CA are activating and impact p85 binding; supports oncogenicity of C2-domain alterations.</p><p class='muted' style='margin-top:6px'>ID: <code>Vasan2018CCR</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/38909932/' target='_blank' rel='noopener'>Functional characterization of PI3K C2 domain mutations detected in cancer</a></p><p class='muted'>Experimental study showing that C2-domain mutations activate downstream AKT signaling and enhance oncogenic phenotypes.</p><p class='muted' style='margin-top:6px'>ID: <code>PMID38909932</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://onlinelibrary.wiley.com/doi/10.1111/jdv.19316' target='_blank' rel='noopener'>Targeted management of vascular anomalies</a></p><p class='muted'>Review of genetics and targeted therapies for vascular anomalies, highlighting PI3K/AKT/mTOR and MAPK pathway involvement and use of PI3Kα inhibitors in PROS.</p><p class='muted' style='margin-top:6px'>ID: <code>JEADV2023VascularAnomalies</code></p></article><article class='card' id='ref-8'><p><strong>[8]</strong> <a href='https://www.embopress.org/doi/full/10.15252/emmm.202316338' target='_blank' rel='noopener'>Vascular malformations: from genetics to therapeutics</a></p><p class='muted'>Review connecting somatic variants in PI3K and MAPK pathway genes to vascular malformations and discussing targeted therapeutics.</p><p class='muted' style='margin-top:6px'>ID: <code>EMBOMM2024VascularMalformations</code></p></article><article class='card' id='ref-9'><p><strong>[9]</strong> <a href='https://www.sciencedirect.com/science/article/pii/S2352304224002277' target='_blank' rel='noopener'>Oncogenic activation of PIK3CA in cancers</a></p><p class='muted'>Recent review on PI3K pathway biology, oncogenic PIK3CA mutations, and therapeutic strategies.</p><p class='muted' style='margin-top:6px'>ID: <code>ScienceDirect2024PIK3CAReview</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>

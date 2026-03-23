@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MECOM p.P588S</title>
+  <style>
+    :root{
+      --bg:#f8fafc; --text:#0f172a; --muted:#475569; --card:#ffffff;
+      --accent:#2563eb; --accent-2:#0ea5e9; --line:#e2e8f0; --chip-bg:#f1f5f9;
+      --link:#2563eb; --link-visited:#6366f1;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.55}
+    a{color:var(--link);text-decoration:none}
+    a:visited{color:var(--link-visited)}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);color:white;padding:22px 0;position:relative;overflow:hidden}
+    header .wrap{padding:0 24px;position:relative;z-index:2}
+    h1{margin:0;font-size:clamp(1.35rem, 2.2vw + 1rem, 2.1rem);letter-spacing:-.02em}
+    nav{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+    nav .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 24px}
+    nav a{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:700;font-size:.92rem}
+    main{padding:22px 0}
+    section{margin:18px 0 28px 0}
+    .section-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .section-h h2{margin:0;font-size:clamp(1.5rem, 1.8vw + 1rem, 2rem);font-weight:800;letter-spacing:-0.02em}
+    .section-desc{margin-top:0;margin-bottom:16px;font-size:.95rem}
+    h3{font-size:1.15rem;font-weight:700}
+    h4{font-size:1rem;font-weight:600}
+    h5{font-size:0.95rem;font-weight:600}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px;box-shadow:0 1px 0 rgba(15,23,42,.03), 0 10px 25px rgba(15,23,42,.05);margin:12px 0}
+    .muted{color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px 0}
+    .chip{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-weight:800;font-size:.82rem}
+    figure.card{margin:12px 0}
+    figcaption{margin-bottom:8px}
+    .tablewrap{width:100%;overflow:auto;border:1px solid var(--line);border-radius:14px}
+    table.table{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;background:var(--card)}
+    .table th, .table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+    .table thead th{position:sticky;top:0;background:var(--bg);z-index:1;text-align:left}
+    .table tbody tr:nth-child(odd) td{background:rgba(241,245,249,.65)}
+    .details summary{cursor:pointer;font-weight:900}
+    .ref-link{color:var(--accent);text-decoration:none;font-weight:700}
+    .ref-link:hover{text-decoration:underline}
+    .details h4{margin:.9rem 0 .4rem 0}
+    .details h5{margin:.7rem 0 .35rem 0; font-size: 1.0rem;}
+    .details p{margin:.5rem 0}
+    .details ul {
+      margin: .4rem 0 .8rem 1.2rem;
+      padding-left: 1.1rem;
+      list-style: disc;
+    }
+    .details ul ul {
+      margin-top: .3rem;
+      list-style: circle;
+    }
+    .barrier{margin:10px 0;padding:8px 12px;border-radius:10px;background:#0f172a;color:#e2e8f0;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.8rem}
+    .codeblock{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;tab-size:5;line-height:1.35}
+    .codeblock .mut{background:rgba(37,99,235,.15);border-bottom:2px solid var(--accent);font-weight:800}
+
+    /* NEW: Mol* embed */
+    .molstar-frame {
+      width: 100%;
+      height: 520px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    @media print {
+      nav{display:none}
+      header{print-color-adjust:exact}
+      a[href]::after{content:" (" attr(href) ")";font-size:.85em;color:var(--muted)}
+      .card{break-inside:avoid}
+      section{break-inside:avoid-page}
+      .molstar-frame{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>MECOM p.P588S</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Table of Contents">
+    <div class="wrap">
+      <a href="#overview" target="_self" aria-label="Jump to Overview">Overview</a><a href="#hypotheses" target="_self" aria-label="Jump to Hypotheses">Hypotheses</a><a href="#gene-expression" target="_self" aria-label="Jump to Differential gene expression">Differential gene expression</a><a href="#references" target="_self" aria-label="Jump to References">References</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="overview" aria-label="Overview">
+      <div class="section-h">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-desc muted">What the variant is and why it's being analyzed</p>
+      <div class='card'><div class="tablewrap"><table class="table"><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Gene</td><td>MECOM</td></tr><tr><td>Mutation (CDS)</td><td>c.1762C&gt;T</td></tr><tr><td>Mutation (AA)</td><td>p.P588S</td></tr></tbody></table></div></div><figure class='card'><figcaption><strong>Predicted structure</strong></figcaption><p class='muted'>No structure could be resolved for this report.</p></figure><div class='card'><p>MECOM (EVI1/MDS1–EVI1) is a zinc-finger transcription factor whose overexpression via 3q26 rearrangements defines an adverse-risk AML entity with poor prognosis [<a href="#ref-1" class="ref-link" title="MECOM-Rearranged Acute Myeloid Leukemia: Pathobiology and Management Strategies">1</a>, <a href="#ref-2" class="ref-link" title="Aberrant EVI1 expression in acute myeloid leukaemia">2</a>, <a href="#ref-3" class="ref-link" title="Clinical, Molecular, and Prognostic Significance of inv(3)/t(3;3) and other 3q abnormalities in AML">3</a>]. For MECOM p.P588S, our sequence-centered analysis indicates a gain of a central serine phospho-acceptor at position 588 within a solvent-accessible context (see phosphosite window). Kinase-specificity scoring on this window shows increased recognition by IKKα/CHUK and IKKβ/IKBKB, key kinases in the NF-κB pathway; MECOM/EVI1 is reported to interface with NF-κB signaling programs [<a href="#ref-1" class="ref-link" title="MECOM-Rearranged Acute Myeloid Leukemia: Pathobiology and Management Strategies">1</a>, <a href="#ref-6" class="ref-link" title="EVI1 Acts as an Inducible Negative-Feedback Regulator of NF-κB by Inhibiting p65 Acetylation">6</a>]. These findings situate p.P588S in a phosphorylation-permissive region with plausible NF-κB pathway crosstalk through IKK recognition [<a href="#ref-1" class="ref-link" title="MECOM-Rearranged Acute Myeloid Leukemia: Pathobiology and Management Strategies">1</a>, <a href="#ref-6" class="ref-link" title="EVI1 Acts as an Inducible Negative-Feedback Regulator of NF-κB by Inhibiting p65 Acetylation">6</a>].</p></div>
+    </section>
+
+    
+    <section id="hypotheses" aria-label="Hypotheses">
+      <div class="section-h">
+        <h2>Hypotheses</h2>
+      </div>
+      <p class="section-desc muted">Mechanistic explanations generated from the overview and literature.</p>
+      <article class='card'><h3>MECOM P588S creates an IKK-recognized phospho-switch that rewires EVI1-mediated NF-κB negative feedback in adverse-risk AML</h3><p>The MECOM P588S substitution introduces a new solvent-accessible serine phospho-acceptor at center_pos S588 within EVI1 (…DVSTSSGSD… window), and kinase-specificity modeling predicts a gain of recognition by IKKα/CHUK and IKKβ/IKBKB at this site (specificity rewiring, not measured phosphorylation) [<a href="#ref-1" class="ref-link" title="MECOM-Rearranged Acute Myeloid Leukemia: Pathobiology and Management Strategies">1</a>]. Because EVI1 can act as an inducible negative-feedback regulator of NF-κB by inhibiting p65/RelA acetylation, an IKK-coupled modification at S588 could mechanistically modulate EVI1’s ability to restrain NF-κB transcriptional output (direction to be empirically determined by phospho-readouts and NF-κB reporter/target assays) [<a href="#ref-6" class="ref-link" title="EVI1 Acts as an Inducible Negative-Feedback Regulator of NF-κB by Inhibiting p65 Acetylation">6</a>]. In MECOM-driven AML—where MECOM deregulation defines an adverse-risk entity and NF-κB programs are implicated in disease biology—this added IKK-recognition node is predicted to shift NF-κB/EVI1 coupling toward an NF-κB state that better supports leukemic cell survival and therapy resistance (to be tested as an IKK-dependency shift) [<a href="#ref-1" class="ref-link" title="MECOM-Rearranged Acute Myeloid Leukemia: Pathobiology and Management Strategies">1</a>, <a href="#ref-3" class="ref-link" title="Clinical, Molecular, and Prognostic Significance of inv(3)/t(3;3) and other 3q abnormalities in AML">3</a>, <a href="#ref-8" class="ref-link" title="International Consensus Classification of Myeloid Neoplasms and Acute Leukemias">8</a>].</p><h4>Disease context</h4><ul><li>MECOM-rearranged acute myeloid leukemia (inv(3)/t(3;3), 3q26) [<a href="#ref-1" class="ref-link" title="MECOM-Rearranged Acute Myeloid Leukemia: Pathobiology and Management Strategies">1</a>, <a href="#ref-3" class="ref-link" title="Clinical, Molecular, and Prognostic Significance of inv(3)/t(3;3) and other 3q abnormalities in AML">3</a>, <a href="#ref-8" class="ref-link" title="International Consensus Classification of Myeloid Neoplasms and Acute Leukemias">8</a>]</li></ul><h4>Impacted sites</h4><div class='card' style='margin:10px 0'><h4><strong>588</strong></h4><p class='muted'>Mutation creates a new phosphosite at position 588 (S)</p><p class='muted'>Position: <strong>588</strong></p><figure class="card">  <figcaption><strong>588</strong></figcaption>  <pre class="codeblock">
+Positions:  581                                588                                595  
+Wildtype:   D    L    D    D    V    S    T    <span class="mut">P</span>    S    G    S    D    L    E    T    
+Mutant:     D    L    D    D    V    S    T    <span class="mut">S</span>    S    G    S    D    L    E    T    
+  </pre></figure><div class="tablewrap"><table class="table"><thead><tr><th>Kinase</th><th>WT phosphorylation conf</th><th>Mut phosphorylation conf</th><th>Δ conf</th><th>Direction</th></tr></thead><tbody><tr><td>CHUK</td><td>0.00%</td><td>75.06%</td><td>+75.06%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr><tr><td>IKBKB</td><td>0.00%</td><td>62.54%</td><td>+62.54%</td><td><span style='color:#16a34a;font-weight:700'>gain</span></td></tr></tbody></table></div></div><h4>Predicted observations</h4><ul><li>Targeted phosphoproteomics (PRM/SRM) or development/usage of a custom phospho-specific antibody detects inducible phosphorylation at MECOM S588 in P588S (but not WT) after IKK/NF-κB pathway stimulation (e.g., TNFα), and this signal is reduced by CHUK/IKBKB perturbation (directionality and dependence must be measured) [<a href="#ref-1" class="ref-link" title="MECOM-Rearranged Acute Myeloid Leukemia: Pathobiology and Management Strategies">1</a>].</li><li>Compared with WT MECOM, P588S cells show an altered coupling between IKK/NF-κB activation and EVI1’s suppression of NF-κB output, read out as changes in RelA/p65 acetylation and NF-κB transcriptional reporter/target-gene induction after TNFα (mechanism-discriminating because it specifically interrogates the EVI1↔p65-acetylation node) [<a href="#ref-6" class="ref-link" title="EVI1 Acts as an Inducible Negative-Feedback Regulator of NF-κB by Inhibiting p65 Acetylation">6</a>].</li><li>P588S confers a greater functional dependency on IKK activity for leukemic phenotypes (viability/colony formation) than WT MECOM, such that IKK inhibition/knockdown has a larger effect in P588S than WT backgrounds (a dependency-shift prediction consistent with IKK-specificity gain at S588) [<a href="#ref-1" class="ref-link" title="MECOM-Rearranged Acute Myeloid Leukemia: Pathobiology and Management Strategies">1</a>, <a href="#ref-3" class="ref-link" title="Clinical, Molecular, and Prognostic Significance of inv(3)/t(3;3) and other 3q abnormalities in AML">3</a>].</li></ul><details class='details' open><summary>Laboratory validation</summary><h4>Suggested models</h4><ul><li>Myeloid leukemia cell lines engineered to express MECOM WT vs P588S at matched levels (lentiviral or knock-in) [<a href="#ref-2" class="ref-link" title="Aberrant EVI1 expression in acute myeloid leukaemia">2</a>].</li><li>If available, primary inv(3)/t(3;3) AML samples or patient-derived xenograft cells with high MECOM/EVI1 expression to test context relevance [<a href="#ref-3" class="ref-link" title="Clinical, Molecular, and Prognostic Significance of inv(3)/t(3;3) and other 3q abnormalities in AML">3</a>, <a href="#ref-8" class="ref-link" title="International Consensus Classification of Myeloid Neoplasms and Acute Leukemias">8</a>].</li></ul><h4>Assays</h4><ul><li>Site causality: introduce MECOM P588S and a non-phosphorylatable revertant at the new site (P588S/S588A) plus a phosphomimetic (S588D/E) and quantify NF-κB reporter output and RelA/p65 acetylation after TNFα stimulation [<a href="#ref-6" class="ref-link" title="EVI1 Acts as an Inducible Negative-Feedback Regulator of NF-κB by Inhibiting p65 Acetylation">6</a>].</li><li>Kinase dependency: inhibit or CRISPR/siRNA knock down CHUK and/or IKBKB, then measure (i) S588 phospho-readout (targeted MS), (ii) p65 acetylation, and (iii) NF-κB target transcription/viability endpoints [<a href="#ref-6" class="ref-link" title="EVI1 Acts as an Inducible Negative-Feedback Regulator of NF-κB by Inhibiting p65 Acetylation">6</a>].</li><li>Epistasis/rescue: test whether S588A abolishes (and S588D/E phenocopies) the P588S-dependent shift in NF-κB readouts; additionally, assess whether CHUK/IKBKB perturbation effects are rescued by expressing phosphomimetic MECOM S588D/E (consistent with S588 being a key IKK-coupled node) [<a href="#ref-6" class="ref-link" title="EVI1 Acts as an Inducible Negative-Feedback Regulator of NF-κB by Inhibiting p65 Acetylation">6</a>].</li></ul><h4>Controls and confounders</h4><ul><li>Control for MECOM protein abundance and nuclear localization across constructs to avoid conflating phosphorylation effects with expression/localization changes [<a href="#ref-2" class="ref-link" title="Aberrant EVI1 expression in acute myeloid leukaemia">2</a>].</li><li>Use multiple NF-κB stimuli (TNFα vs IL-1β) and include NF-κB pathway activity controls (e.g., IκBα degradation/p65 nuclear translocation) to ensure pathway engagement while separating upstream activation from the EVI1 feedback node [<a href="#ref-6" class="ref-link" title="EVI1 Acts as an Inducible Negative-Feedback Regulator of NF-κB by Inhibiting p65 Acetylation">6</a>].</li><li>Because kinase-events are specificity predictions, validate actual kinase-site coupling with in vitro kinase assays (recombinant CHUK/IKBKB + MECOM peptide/protein segment spanning S588) and/or cellular kinase perturbation plus S588 phospho-readout [<a href="#ref-1" class="ref-link" title="MECOM-Rearranged Acute Myeloid Leukemia: Pathobiology and Management Strategies">1</a>].</li></ul><h4>Feasibility notes</h4><p class='muted'>S588 is a mutation-created phosphosite, so the most direct phospho readout will likely require targeted MS or a custom antibody; functional coupling can still be tested with site mutants and NF-κB/p65-acetylation assays even before antibody development [<a href="#ref-6" class="ref-link" title="EVI1 Acts as an Inducible Negative-Feedback Regulator of NF-κB by Inhibiting p65 Acetylation">6</a>].</p></details><details class='details' open><summary>Limitations</summary><ul><li>CHUK/IKBKB involvement is based on predicted kinase–substrate specificity rewiring at S588, not measured phosphorylation, so direction and stoichiometry of S588 phosphorylation require empirical validation [<a href="#ref-1" class="ref-link" title="MECOM-Rearranged Acute Myeloid Leukemia: Pathobiology and Management Strategies">1</a>].</li><li>The link from an EVI1 phospho-event at S588 to p65 acetylation control is mechanistically plausible but not established; the experiments above are required to demonstrate causality [<a href="#ref-6" class="ref-link" title="EVI1 Acts as an Inducible Negative-Feedback Regulator of NF-κB by Inhibiting p65 Acetylation">6</a>].</li><li>Disease anchoring is to MECOM-rearranged AML broadly; whether P588S occurs or is selected in that context is not established by the provided literature and would require cohort sequencing/annotation [<a href="#ref-3" class="ref-link" title="Clinical, Molecular, and Prognostic Significance of inv(3)/t(3;3) and other 3q abnormalities in AML">3</a>, <a href="#ref-8" class="ref-link" title="International Consensus Classification of Myeloid Neoplasms and Acute Leukemias">8</a>].</li></ul></details></article>
+    </section>
+    
+
+    
+    <section id="gene-expression" aria-label="Differential gene expression">
+      <div class="section-h">
+        <h2>Differential gene expression</h2>
+      </div>
+      <p class="section-desc muted">Transcriptomic evidence used to support, deprioritize, or refine the hypotheses above (when applicable).</p>
+      <article class='card'><h3>Differential expression</h3><p class='muted'>No differential-expression table was returned for this run.</p></article>
+    </section>
+    
+
+    
+    <section id="references" aria-label="References">
+      <div class="section-h">
+        <h2>References</h2>
+      </div>
+      <p class="section-desc muted">Full bibliography for all inline citations in this report.</p>
+      <article class='card' id='ref-1'><p><strong>[1]</strong> <a href='https://pmc.ncbi.nlm.nih.gov/articles/PMC12642003/' target='_blank' rel='noopener'>MECOM-Rearranged Acute Myeloid Leukemia: Pathobiology and Management Strategies</a></p><p class='muted'>Comprehensive review of MECOM-rearranged AML biology, pathways (TGF-β, NF-κB, NOTCH), enhancer hijacking with GATA2, clinical features, and outcomes.</p><p class='muted' style='margin-top:6px'>ID: <code>Joshi2025MDPI</code></p></article><article class='card' id='ref-2'><p><strong>[2]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/26729571/' target='_blank' rel='noopener'>Aberrant EVI1 expression in acute myeloid leukaemia</a></p><p class='muted'>Review detailing EVI1/MECOM function as a transcription factor in AML and its role in leukemogenesis and prognosis.</p><p class='muted' style='margin-top:6px'>ID: <code>Hinai2016BJH</code></p></article><article class='card' id='ref-3'><p><strong>[3]</strong> <a href='https://doi.org/10.1200/JCO.2010.29.2771' target='_blank' rel='noopener'>Clinical, Molecular, and Prognostic Significance of inv(3)/t(3;3) and other 3q abnormalities in AML</a></p><p class='muted'>Large clinical series establishing the adverse prognostic impact of 3q26/MECOM-rearranged AML.</p><p class='muted' style='margin-top:6px'>ID: <code>Lugthart2010JCO</code></p></article><article class='card' id='ref-4'><p><strong>[4]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/24703711/' target='_blank' rel='noopener'>A Single Oncogenic Enhancer Rearrangement Causes Concomitant EVI1 and GATA2 Deregulation in Leukemia</a></p><p class='muted'>Defines enhancer hijacking mechanism placing GATA2 enhancer near MECOM, driving EVI1 overexpression and GATA2 haploinsufficiency.</p><p class='muted' style='margin-top:6px'>ID: <code>Groschel2014Cell</code></p></article><article class='card' id='ref-5'><p><strong>[5]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/24703906/' target='_blank' rel='noopener'>A Remote GATA2 Hematopoietic Enhancer Drives Leukemogenesis in inv(3)(q21;q26) by Activating EVI1 Expression</a></p><p class='muted'>Demonstrates the role of the GATA2 distal enhancer in activating EVI1 in inv(3)/t(3;3) AML.</p><p class='muted' style='margin-top:6px'>ID: <code>Yamazaki2014CancerCell</code></p></article><article class='card' id='ref-6'><p><strong>[6]</strong> <a href='https://doi.org/10.4049/jimmunol.1103527' target='_blank' rel='noopener'>EVI1 Acts as an Inducible Negative-Feedback Regulator of NF-κB by Inhibiting p65 Acetylation</a></p><p class='muted'>Shows molecular interaction between EVI1 and NF-κB signaling via regulation of p65 acetylation.</p><p class='muted' style='margin-top:6px'>ID: <code>Xu2012JImmunol</code></p></article><article class='card' id='ref-7'><p><strong>[7]</strong> <a href='https://doi.org/10.1182/blood-2010-04-281337' target='_blank' rel='noopener'>Aberrant DNA hypermethylation signature in AML directed by EVI1</a></p><p class='muted'>Links EVI1 overexpression to characteristic DNA hypermethylation in AML.</p><p class='muted' style='margin-top:6px'>ID: <code>Lugthart2011Blood</code></p></article><article class='card' id='ref-8'><p><strong>[8]</strong> <a href='https://doi.org/10.1182/blood.2022015850' target='_blank' rel='noopener'>International Consensus Classification of Myeloid Neoplasms and Acute Leukemias</a></p><p class='muted'>Provides modern diagnostic classification recognizing MECOM-rearranged myeloid neoplasms as AML-defining genetic abnormalities.</p><p class='muted' style='margin-top:6px'>ID: <code>Arber2022BloodICC</code></p></article><article class='card' id='ref-9'><p><strong>[9]</strong> <a href='https://pubmed.ncbi.nlm.nih.gov/30315161/' target='_blank' rel='noopener'>EVI1 overexpression reprograms hematopoiesis via upregulation of Spi1 transcription</a></p><p class='muted'>Mechanistic study showing EVI1-driven transcriptional reprogramming of hematopoiesis through Spi1.</p><p class='muted' style='margin-top:6px'>ID: <code>Ayoub2018NatCommun</code></p></article>
+    </section>
+    
+
+  </main>
+</body>
+</html>
